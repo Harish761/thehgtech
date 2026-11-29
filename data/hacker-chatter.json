@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-11-28T21:49:53.703703",
-  "total_incidents": 33662,
+  "last_updated": "2026-11-29T10:48:35.806474",
+  "total_incidents": 33663,
   "incidents": [
+    {
+      "id": "rhysida_gibson_hill,_p.c._law_firm_(houston,_texas)",
+      "victim_name": "Gibson Hill, P.C. law firm (Houston, Texas)",
+      "threat_actor": "rhysida",
+      "date_discovered": "2026-11-28T22:42:33.417363+00:00",
+      "industry": "Professional Services",
+      "website": "",
+      "claim": "Gibson Hill, P.C. law firm (Houston, Texas) 732,795 files, 1.1 TB- File server of Gibson Hill, P.C. law firm (Houston, Texas).- 557 GB of active client files: medical records, SSN, driver licences, discovery.- 3,615 .msg emails, IT credentials, W-9, insurance, loan documents.- Client SSN scan, $500,000 settlement, Pradaxa grid.- CFA: 33% fee before suit, 40% after.    More",
+      "screenshot": "https://images.ransomware.live/victims/93f0fde3d4ed1fa05b6501f66da03b99.png",
+      "url": "http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=322",
+      "source": "Ransomware.live OSINT API"
+    },
     {
       "id": "puppeteer_netprevencion.app",
       "victim_name": "netprevencion.app",
