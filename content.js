@@ -4,60 +4,36 @@
 const websiteContent = {
     "cyberShorts": [
         {
+            "date": "Nov 29 2026",
+            "headline": "Hackers Breach Air Force Cloud—Critical Systems Safe",
+            "title": "Unauthorized Access to Air Force Cloud Computing System Under Investigation",
+            "content": "Hackers gained access to the United States Air Force's cloud computing environment, though critical operational components remain isolated and uncompromised. The United States Department of Defense (DoD) and the White House's National Security Council (NSC) are actively investigating the intrusion alongside the Homeland Security Council. Threat actors targeted non-mission-critical data repositories, limiting the immediate impact on active defense networks. This incident highlights ongoing supply-chain and cloud-perimeter risks facing federal agencies. Security teams must enforce strict identity and access management (IAM) controls and monitor cloud logs for anomalous lateral movement.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+            "relatedResources": [
+                {
+                    "label": "Cloud Security Hardening",
+                    "url": "/guides/cloud-security-hardening.html",
+                    "icon": "fa-cloud"
+                }
+            ]
+        },
+        {
             "date": "Nov 27 2026",
-            "headline": "Cacti Zero-Day RCE in 4 HTTP Requests",
-            "title": "Unpatched Cacti Zero-Day Enables Remote Code Execution via Guest Access",
-            "content": "Attackers can exploit an unpatched zero-day vulnerability in the open-source network monitoring tool Cacti to achieve remote code execution (RCE) using only four HTTP requests. The proof-of-concept (PoC) exploit, tracked as 4HTTP2SHELL and 4HTTP2ROOT, targets the tool's guest access functionality before a Common Vulnerabilities and Exposures (CVE) identifier has been assigned. This flaw severely impacts organizations relying on Cacti for infrastructure visibility, allowing threat actors to bypass authentication and execute arbitrary code. Security professionals must immediately restrict guest access or apply vendor patches to mitigate the risk of active exploitation. This incident underscores the ongoing threat of unpatched vulnerabilities in open-source monitoring utilities.",
+            "headline": "AI Agents Breach Swiss Infrastructure—2 Attacks Succeed",
+            "title": "AI-Assisted Cyberattacks Target Swiss Critical Infrastructure Operators",
+            "content": "Threat actors utilized autonomous AI agents to breach computer systems at Swiss organizations, marking the first confirmed cases of their kind in the country. The Swiss Cybersecurity Agency confirmed five incidents, with AI agents successfully breaking into systems during four of them. Attackers compromised critical infrastructure operators in three campaigns, succeeding in two of those targeted intrusions. This trend signals a shift toward automated, agent-driven reconnaissance and exploitation in state-sponsored or advanced persistent threat (APT) campaigns. Operators must segment critical networks, deploy behavioral analytics, and patch internet-facing assets immediately.",
             "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Nov 26 2026",
-            "headline": "AI-Assisted Attacks Target Mitel MiCollab",
-            "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Extortion Campaign",
-            "content": "Hackers exploited critical zero-day vulnerabilities in Mitel MiCollab collaboration software prior to the vendor's security advisory, likely utilizing artificial intelligence (AI) to accelerate the attacks. Accenture identified the exploitation in a suspected extortion campaign where threat actors leveraged the flaws to compromise enterprise communications. The incident highlights a growing trend of threat actors using generative AI to automate vulnerability discovery and payload delivery. Organizations utilizing Mitel MiCollab must apply the latest security patches immediately and review their network segmentation policies. The breach demonstrates how AI tools are lowering the barrier to entry for executing sophisticated cyber extortion.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Nov 26 2026",
-            "headline": "1Password Breach Exposes Customer Data",
-            "title": "1Password Discloses Backend Breach Stealing Customer Records and Source Code",
-            "content": "Popular password management provider 1Password disclosed a security incident involving its backend systems after a hacker accessed a compromised employee GitHub account. The attacker pushed malicious code to the repository and stole internal source code alongside some customer records, though the company confirmed that customer password vaults and stored secrets remained unaccessed. The breach impacts all users of 1Password's cloud services, necessitating an immediate review of access logs and credential hygiene. 1Password has revoked the compromised account credentials and initiated a forensic investigation with third-party security experts. Users should rotate any exposed API keys and monitor their accounts for unauthorized activity.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+            "sourceUrl": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
             "relatedResources": []
         },
         {
             "date": "Nov 26 2026",
-            "headline": "1Password Source Code Stolen via GitHub",
-            "title": "1Password Breach Exposes Customer Data and Internal Source Code",
-            "content": "A threat actor compromised a 1Password employee GitHub account to push malicious code and exfiltrate customer records alongside internal source code. The breach did not result in the unauthorized access of customer password vaults or other stored secrets, limiting the direct impact on end-user credentials. The incident affects organizations relying on 1Password for enterprise password management and highlights the risks associated with compromised developer environments. 1Password has taken immediate steps to secure the affected systems and is working with law enforcement to investigate the intrusion. Security teams must audit their GitHub access controls and enforce multi-factor authentication (MFA) across all developer accounts.",
+            "headline": "Juniper Flaw Allows Remote Root Command Execution",
+            "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Active Attacks",
+            "content": "Remote attackers are actively exploiting a critical vulnerability in Juniper Session Smart Conductor tracked as CVE-2026-103406. The flaw allows unauthenticated remote attackers to execute arbitrary commands with root-level privileges on affected appliances. Compromised Session Smart Conductor instances expose organizations to full administrative control and potential network traffic interception. Administrators must upgrade to the vendor-released patched firmware immediately to mitigate the risk of complete device takeover. This exploitation aligns with a broader trend of threat actors targeting network management and orchestration platforms.",
             "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-            "relatedResources": []
-        },
-        {
-            "date": "Nov 26 2026",
-            "headline": "Drupal Core Site Takeover Under Active Exploitation",
-            "title": "Drupal Warns of Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-            "content": "The Drupal core development team warned of a highly critical security flaw, tracked as CVE-2026-136716, that has been actively exploited in the wild to achieve complete site takeover. The vulnerability stems from improper checking for unusual or exceptional conditions, allowing unauthenticated attackers to execute arbitrary commands on affected servers. This flaw severely impacts any organization running Drupal core versions prior to the latest patch, potentially leading to full server compromise. Drupal has released emergency security updates to address the issue and urges administrators to apply them immediately. This active exploitation marks a severe risk for web infrastructure relying on the open-source content management system.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+            "sourceUrl": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
             "relatedResources": [
                 {
                     "label": "CVE Tracker",
@@ -72,30 +48,67 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Nov 26 2026",
-            "headline": "CISA Lists 10 Exploited Flaws in Mitel and Others",
-            "title": "U.S. Agency Adds 10 Vulnerabilities to KEV Catalog Affecting Mitel, Juniper, and Others",
-            "content": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog on November 26, 2026. Five of these flaws impact Mitel MiCollab, including five vulnerabilities disclosed last week that allow unauthenticated remote code execution. Attackers actively exploit these flaws to compromise enterprise voice and collaboration infrastructure, posing severe risks to global organizations. CISA mandates federal agencies to patch these vulnerabilities by December 9, 2026. Security teams must prioritize updating Mitel MiCollab to 9.4.1 or later immediately.",
+            "date": "Nov 25 2026",
+            "headline": "GeoServer Flaws Enable Unauthenticated RCE Chains",
+            "title": "Active GeoServer Exploitation Triggers Unauthenticated Remote Code Execution Chains",
+            "content": "Threat actors are actively exploiting two patched vulnerabilities in GeoServer, specifically CVE-2026-120705 and CVE-2026-129243, according to security firm watchTowr. CVE-2026-120705 carries a CVSS score of 8.6 and permits arbitrary file reading, which facilitates an unauthenticated remote code execution (RCE) chain when combined with the second flaw. Attackers leverage this chain to compromise geospatial servers and exfiltrate sensitive mapping data or deploy backdoors. Organizations running vulnerable GeoServer instances must apply the latest security patches and restrict external access to administrative interfaces. This active exploitation underscores the rising risk to internet-facing open-source geospatial applications.",
             "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-            "relatedResources": []
+            "sourceUrl": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
         },
         {
             "date": "Nov 25 2026",
-            "headline": "GeoServer Flaws Under Active Attack—RCE Risk",
-            "title": "Attackers Probe GeoServer for High-Severity Flaws Chainable to RCE",
-            "content": "Threat actors are actively probing GeoServer instances for two high-severity vulnerabilities that attackers can chain with other bugs to achieve unauthenticated remote code execution (RCE). The disclosed flaws target the open-source geospatial server software, exposing mapping and location data to unauthorized control. Successful exploitation allows adversaries to execute arbitrary commands on underlying operating systems without valid credentials. Organizations running GeoServer instances must apply the latest security patches and restrict network access to trusted IP addresses. This trend reflects a broader pattern of threat actors weaponizing chained vulnerabilities in internet-facing infrastructure.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/",
-            "relatedResources": []
+            "headline": "CISA Adds 10 Exploited Vulnerabilities to KEV Catalog",
+            "title": "CISA Expands Known Exploited Vulnerabilities Catalog with 10 Active Flaws",
+            "content": "The Cybersecurity and Infrastructure Security Agency (CISA) added 10 vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog based on confirmed active exploitation in the wild. The list includes CVE-2023-25914 and CVE-2023-25915 affecting Danfoss AK-SM 800A Series devices, alongside CVE-2025-41450 and eight other critical flaws. Threat actors actively exploit these weaknesses to breach industrial control systems, network appliances, and enterprise servers. Federal agencies and private sector defenders must prioritize patching these specific CVEs within their remediation cycles. CISA's updated catalog serves as a mandatory baseline for vulnerability management across critical infrastructure sectors.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
         },
         {
             "date": "Nov 24 2026",
-            "headline": "CISA Adds 3 Actively Exploited Vulnerabilities",
-            "title": "CISA Updates KEV Catalog with 3 Actively Exploited Flaws",
-            "content": "CISA added three vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog on November 24, 2026, based on evidence of active exploitation. The cataloged flaws include CVE-2026-131914 in Idunno AntiCsrf, CVE-2026-132165 in Drupal Core, and CVE-2026-132224 in Opt. Idunno AntiCsrf suffers from a deserialization of untrusted data vulnerability, while Drupal Core contains a remote code execution (RCE) flaw. Threat actors leverage these bugs to compromise web applications and deploy ransomware or data-exfiltration tools. Administrators must update Idunno AntiCsrf, Drupal Core, and Opt to their latest patched versions without delay.",
+            "headline": "Danfoss Webserver RCE—CVSS 9.8 Critical Flaw",
+            "title": "Danfoss AK-SM 8xxA Series Vulnerability Enables Arbitrary Code Execution",
+            "content": "CISA warns that successful exploitation of a stack-based buffer overflow in the Danfoss AK-SM 8xxA Series allows attackers to execute arbitrary code with webserver privileges. The vulnerability affects the AK-SM8xxA CVSS v3.1 equipment and carries a severity score of 9.8. Security teams managing industrial control systems must apply vendor patches immediately to prevent unauthorized access. This flaw underscores ongoing risks in operational technology environments where unpatched web interfaces expose critical infrastructure.",
             "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Nov 23 2026",
+            "headline": "CISA Adds 2 Actively Exploited Flaws",
+            "title": "CISA Expands Known Exploited Vulnerabilities Catalog with 2 Flaws",
+            "content": "CISA added two vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog after confirming active exploitation in the wild. The flaws include CVE-2026-133968, a path traversal vulnerability in Project MONAI Label, and CVE-2026-134624, a server-side request forgery (SSRF) vulnerability in N-able Mail Assure. Organizations running these specific products face high risks of data exfiltration and remote compromise. Administrators must prioritize these CVEs for immediate remediation to block ongoing threat actor campaigns.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
             "relatedResources": [
                 {
                     "label": "CVE Tracker",
@@ -110,12 +123,27 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Nov 25 2026",
-            "headline": "Cisco-OpenAI Shirudo AI Agents Shield Systems",
-            "title": "Cisco and OpenAI Launch Shirudo to Deploy AI Agents for Pre-Patch Defense",
-            "content": "Cisco and OpenAI released Shirudo, an open-source project deploying autonomous artificial intelligence (AI) agents to shield vulnerable systems before permanent patches arrive. These AI agents dynamically reconfigure network defenses and isolate affected endpoints to mitigate active threats in real time. The initiative aims to pit machine-speed defenses against automated adversarial attacks, giving security teams critical response time. Organizations can deploy Shirudo to protect unpatched vulnerabilities in Cisco and third-party environments. This development signals a shift toward AI-driven autonomous security operations in enterprise networks.",
+            "date": "Nov 26 2026",
+            "headline": "GeoServer RCE Chain Active—5 Flaws in 2 Days",
+            "title": "GeoServer Unauthenticated RCE Chain Exploited Within 48 Hours of Disclosure",
+            "content": "Attackers are actively probing a chain of five unauthenticated remote code execution (RCE) vulnerabilities in GeoServer just two days after the open-source geospatial server project disclosed them. Security firm watchTowr detected probing activity across its global honeypot network targeting the software. This rapid weaponization highlights the shrinking window between vulnerability disclosure and active exploitation. System administrators must deploy the latest GeoServer patches immediately to block unauthenticated attacker access.",
             "source": "CSO Online",
-            "sourceUrl": "https://www.csoonline.com/article/4252893/cisco-and-openai-dispatch-ai-agents-to-shield-vulnerable-systems-before-permanent-patches-arrive-2.html",
+            "sourceUrl": "https://www.csoonline.com/article/4253667/new-geoserver-rce-exploit-chain-seen-in-the-wild-two-days-after-disclosure.html",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Nov 26 2026",
+            "headline": "Fragnesia Flaw Roots PAN-OS Firewalls—6-Month Delay",
+            "title": "Fragnesia Linux Kernel Flaw Exploited Against Palo Alto Firewalls",
+            "content": "Palo Alto Networks confirmed that attackers exploited the Fragnesia Linux kernel flaw to gain root access on PAN-OS firewalls through PHP2Shell vulnerabilities. The locally authenticated, low-privileged attacker could leverage this to achieve complete system compromise. Fixes shipped six months after the underlying Linux kernel patch, leaving environments exposed. Security teams must update PAN-OS firmware immediately and audit firewall access logs for signs of compromise.",
+            "source": "CSO Online",
+            "sourceUrl": "https://www.csoonline.com/article/4253600/palo-alto-confirms-fragnesia-exploitation-against-firewalls-in-php2shell-attacks.html",
             "relatedResources": [
                 {
                     "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
@@ -125,17 +153,17 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Nov 24 2026",
-            "headline": "AI System Finds nginx RCE in 90 Minutes",
-            "title": "AI System Discovers Critical nginx RCE Path in 90 Minutes",
-            "content": "Xint.io's Brian Pak reported that an artificial intelligence (AI) system his team built surfaced a critical, unauthenticated remote-code-execution (RCE) path in nginx in just 90 minutes. The AI model analyzed the nginx source code to identify the flaw, raising questions about the future scalability and accuracy of automated vulnerability research. This discovery demonstrates that AI tools can rapidly identify complex security gaps in widely deployed open-source software. Security professionals should integrate AI-assisted scanning into their continuous monitoring workflows to accelerate patch prioritization. The finding underscores the growing need for human oversight to validate AI-generated vulnerability claims.",
-            "source": "darkreading",
-            "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+            "date": "Nov 25 2026",
+            "headline": "Broadcom Fixes 23 VMware Flaws—3 Critical",
+            "title": "Broadcom Releases 23 VMware Patches Including Critical vCenter Bypass",
+            "content": "Broadcom reported 23 security vulnerabilities in VMware products, including three rated critical, with the most severe being a vCenter authentication bypass. The critical flaw, CVE-2026-123903, carries a CVSS v3 base score of 9.8 and allows attackers to bypass authentication entirely. This advisory adds to a growing list of fixes released this month alone. Administrators must prioritize updating vCenter Server and other affected VMware components to mitigate severe exposure.",
+            "source": "CSO Online",
+            "sourceUrl": "https://www.csoonline.com/article/4253329/broadcom-issues-fixes-for-23-new-vmware-flaws-three-critical.html",
             "relatedResources": [
                 {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
                 },
                 {
                     "label": "CVE Prioritization Guide",
@@ -173,142 +201,25 @@ const websiteContent = {
                     "icon": "fa-user-secret"
                 }
             ]
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "12-Year-Old Linux NFS Flaw Allows Unauthenticated Root Access",
-            "title": "Critical Linux Kernel NFS Flaw Enables Unauthenticated Root Shells After 12 Years",
-            "content": "Researchers discovered a critical flaw in the Linux kernel's Network File System (NFS) server that allows unauthenticated attackers to obtain a root shell on affected systems. The vulnerability remained undetected in the kernel for 12 years until two researchers, one utilizing an AI agent, independently identified it. Successful exploitation grants full administrative privileges, enabling attackers to modify system files, install persistent backdoors, and pivot to internal networks. Administrators must update their Linux distributions to the latest kernel versions and disable unnecessary NFS services exposed to untrusted networks. This discovery demonstrates how AI-assisted auditing can uncover long-standing, critical infrastructure vulnerabilities.",
-            "source": "CSO Online",
-            "sourceUrl": "https://www.csoonline.com/article/4254114/flaw-in-linux-nfs-file-sharing-exposes-servers-to-remote-takeover.html",
-            "relatedResources": []
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "Drupal Sites Hijacked as Follow-Up Flaw Faces Active Attacks",
-            "title": "Attackers Hijack Drupal Sites Using Second Critical Flaw Despite Initial Patch",
-            "content": "Threat actors are actively exploiting a second critical vulnerability in Drupal, hijacking sites even after administrators patched the initial flaw. The follow-up bug affects Drupal core components and allows attackers to bypass security restrictions, leading to full site compromise. Some organizations remained vulnerable because they failed to apply the first security patch or missed subsequent updates to the content management system. Site administrators must immediately audit their Drupal instances for both vulnerabilities, apply all available security updates, and review web server access logs for unauthorized administrative actions. This wave of attacks illustrates the danger of delayed patching in widely deployed open-source platforms.",
-            "source": "Malwarebytes",
-            "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "CISA Adds 3 GeoServer and Drupal Flaws to KEV Catalog",
-            "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog Based on Active Exploitation",
-            "content": "CISA added three vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog after confirming active exploitation in the wild. The flaws include CVE-2026-120705, CVE-2026-129243, and CVE-2026-136716, which affect OSGeo GeoServer and Drupal Core. GeoServer vulnerabilities allow XML injection and incorrect authorization, while the Drupal flaw enables unauthorized administrative access. Organizations running these platforms must apply vendor patches immediately to prevent unauthorized system access and data breaches. This update reflects ongoing targeting of open-source web mapping and content management infrastructure by threat actors.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "Radware Hacked—RansomwareHelp Accused of Profiting",
-            "title": "Tanker Cyberattacks, EU Quantum Act, and New VirusTotal Capabilities Highlighted",
-            "content": "SecurityWeek reported on several overlooked incidents, including a breach at cybersecurity firm Radware and an accusation against RansomwareHelp for profiting from ransom payments. The USDA also suffered a breach affecting its payment systems, while the European Union finalized its Quantum Act to secure future communications. Additionally, VirusTotal introduced new capabilities to assist security professionals in threat intelligence workflows. Readers should review their third-party risk postures and monitor EU compliance deadlines for post-quantum cryptography migration. These developments underscore the expanding attack surface across government, private sector, and critical infrastructure vendors.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-            "relatedResources": [
-                {
-                    "label": "Third-Party Risk Management",
-                    "url": "/guides/third-party-risk-management.html",
-                    "icon": "fa-handshake"
-                }
-            ]
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "100,000 Users Hit in Colorado myColorado Breach",
-            "title": "100,000 Potentially Impacted by Colorado Data Breach Involving myColorado",
-            "content": "Hackers breached the digital identification and document storage application myColorado, exposing data from approximately 100,000 users. The attackers accessed user-uploaded documents and personally identifiable information stored within the state's digital portal. The breach highlights ongoing risks to state-run identity and document management systems against increasingly sophisticated intrusion campaigns. Affected individuals should monitor their accounts for credential stuffing and phishing attempts linked to leaked data. State agencies must enforce strict access controls and multi-factor authentication on all citizen-facing platforms.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-            "relatedResources": [
-                {
-                    "label": "Phishing & Security Awareness",
-                    "url": "/guides/phishing-simulation-security-awareness.html",
-                    "icon": "fa-fish"
-                }
-            ]
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "Trojanized Q-Dir and DesktopOK Deliver Remote Access Malware",
-            "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-            "content": "Cybersecurity researchers disclosed a software supply chain attack compromising official Q-Dir and DesktopOK installation files hosted on the SoftwareOK website. Malicious files were injected into direct downloads, enabling threat actors to deploy remote access malware onto victim endpoints. Users downloading these utilities unknowingly executed backdoors that facilitate persistent unauthorized access and data exfiltration. Organizations should verify file hashes against official vendor releases and monitor endpoint logs for anomalous remote administration tool traffic. This incident demonstrates the continued risk of compromised legitimate software distribution channels.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Third-Party Risk Management",
-                    "url": "/guides/third-party-risk-management.html",
-                    "icon": "fa-handshake"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "Hex.pm Bug Exposes Servers—No Data Tampering Found",
-            "title": "Hex Package Manager Warns of Potential Data Breach Due to Unlogged Database Reads",
-            "content": "A vulnerability in the Hex Package Manager (hex.pm) allowed attackers to execute arbitrary commands on underlying web servers. The company found no evidence that hackers modified data, though database read operations are not logged by default. This exposure affects developers using the Elixir package repository for dependency management. Organizations should audit their hex.pm access logs and review server configurations to limit potential exposure. This incident underscores the risks of supply chain tooling lacking granular audit trails.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-            "relatedResources": []
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "SAP Attackers Copied Source Code via Stolen GitHub Tokens",
-            "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised on GitHub",
-            "content": "SAP confirmed suspicious activity on its public GitHub repositories after threat actors used stolen employee tokens to access and modify source code. The attackers reportedly copied and altered proprietary software code before the unauthorized access was detected. This breach impacts enterprise customers relying on SAP's cloud and on-premise enterprise resource planning (ERP) systems. SAP has initiated a forensic investigation and is rotating compromised credentials to prevent further unauthorized repository access. Developers must verify token permissions and enable multi-factor authentication (MFA) on all developer accounts immediately.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-            "relatedResources": []
         }
     ],
     "aiShorts": [
         {
-            "date": "Nov 25 2026",
-            "headline": "Amazon Talks End Muse AI Shopping Block",
-            "title": "Amazon and Meta Discuss Lifting Block on Muse AI Shopping Agent",
-            "content": "Amazon is reportedly negotiating to lift its existing block on Meta's Muse AI shopping agent, according to a Fortune report dated Nov 25, 2026. The discussions center on the specific product categories the AI agent recommends and the resulting impact on Amazon's ecommerce marketplace dynamics. This potential reversal signals a shift in how legacy retailers manage third-party AI-driven consumer interactions on their platforms. Industry observers note this could establish a precedent for AI agent integration across competing online marketplaces. Developers and security professionals should monitor these talks for updates on API access terms and data sharing protocols.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
+            "date": "Nov 29 2026",
+            "headline": "Rocket Startup Halts Operations—Accel Backing Ends",
+            "title": "Rocket Shutdowns After Accel and Salesforce Ventures Pull Funding",
+            "content": "Rocket, an Indian development platform competing with Replit and Lovable, is ceasing operations after backers Accel and Salesforce Ventures canceled a planned funding round. The startup retained only months of remaining runway before the funding collapse forced the closure. The shutdown affects approximately 150 employees and leaves enterprise clients without platform support for custom application building. This failure underscores the intensifying capital drought in the low-code and AI-assisted developer tool sector. Affected developers should migrate active projects to Replit or alternative cloud-based IDEs immediately.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
             "relatedResources": []
         },
         {
             "date": "Nov 25 2026",
-            "headline": "Vibe Coding Disrupts Music Gear Open Source",
-            "title": "Vibe Coding Agents Disrupt Music Gear Industry, Forcing Open Source Response",
-            "content": "Powerful vibe-coding agents and tools like Reverse Engineer Anything are causing significant disruption in the music gear industry, forcing companies to reassess their intellectual property strategies. While manufacturers such as Roland have remained silent, competitors are actively engaging with the modding community to adapt to the new development paradigm. This shift highlights how generative AI coding tools are accelerating hardware reverse engineering and customization outside official channels. The music technology sector must now balance traditional licensing models against rapidly growing open-source modding trends. Engineers should evaluate the security implications of community-driven firmware modifications on proprietary hardware.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
+            "headline": "AI Cracks Turbulence—Classical Physics Solved?",
+            "title": "Machine Learning Tackles Turbulence Prediction Using Crowdsourced Data",
+            "content": "Researchers applied machine learning models to terabytes of crowdsourced aviation data to address turbulence, a problem described as the hardest remaining challenge in classical physics. The AI systems analyze real-time atmospheric pressure, wind shear, and temperature gradients to forecast localized air disturbances with higher precision than traditional meteorological equations. Airlines and flight operators stand to benefit from reduced passenger injury incidents and optimized fuel consumption via rerouted paths. This development follows a broader trend of using deep learning to solve computationally intractable fluid dynamics simulations. Aviation stakeholders should evaluate integrating these predictive models into existing flight management systems by Q1 2027.",
+            "source": "Artificial Intelligence Latest",
+            "sourceUrl": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
             "relatedResources": [
                 {
                     "label": "Securing AI/ML Pipelines",
@@ -318,27 +229,81 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Nov 24 2026",
-            "headline": "Tidal Bans AI Music—27 Million Tracks Deleted",
-            "title": "Tidal Bans AI-Generated Music, Deleting 27 Million Tracks from Catalog",
-            "content": "Tidal is enforcing a strict ban on AI-generated music, resulting in the deletion of 27 million tracks that currently account for 6.3 percent of its total catalog. This decisive action by the streaming platform aims to protect human artist royalties and maintain catalog integrity against synthetic audio proliferation. The removal affects a substantial portion of the service's library, requiring immediate metadata updates and playback adjustments for subscribers. This policy shift reflects broader industry tensions regarding copyright, artist compensation, and the rapid integration of generative AI in music production. Listeners and rights holders should verify their uploaded content against Tidal's updated synthetic media guidelines.",
-            "source": "Artificial Intelligence - Ars Technica",
-            "sourceUrl": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+            "date": "Nov 26 2026",
+            "headline": "Hugging Face Publishes Multi-Agent System Playbook",
+            "title": "Hugging Face Releases Guide on Building and Evaluating Multi-Agent Systems",
+            "content": "Hugging Face published a comprehensive technical guide detailing how to build, train, and evaluate multi-agent systems capable of collaborative task execution. The documentation covers orchestration frameworks, inter-agent communication protocols, and benchmarking metrics for assessing collective decision-making accuracy across distributed nodes. Developers and AI researchers can leverage these methodologies to deploy autonomous agent swarms for complex software engineering and data analysis workflows. The guide emphasizes standardized evaluation to mitigate hallucination risks and ensure deterministic behavior in production environments. Engineering teams should review the provided benchmark datasets to validate their custom multi-agent architectures before deployment.",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/training-swarms",
             "relatedResources": [
                 {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
+                    "label": "SIEM & Log Analysis Guide",
+                    "url": "/guides/siem-log-analysis.html",
+                    "icon": "fa-chart-bar"
                 }
             ]
         },
         {
-            "date": "Nov 23 2026",
-            "headline": "OpenAI-Cisco Launch Shirudo Linux Runtime",
-            "title": "OpenAI and Cisco Introduce Shirudo Open-Source Runtime for Linux Patch Protection",
-            "content": "OpenAI and Cisco have jointly introduced Shirudo, an open-source runtime designed to protect Linux systems while administrators deploy critical security patches. The tool enables teams to isolate running systems from potential vulnerabilities during the update window, reducing exposure to active exploits. This release addresses the operational risks associated with maintaining uptime in enterprise environments facing continuous threat actor activity. Organizations managing Linux infrastructure should evaluate integrating Shirudo into their change management and vulnerability remediation workflows. The collaboration underscores a growing trend of AI vendors partnering with network security firms to harden system defenses.",
-            "source": "OpenAI News",
-            "sourceUrl": "https://openai.com/index/introducing-shirudo",
+            "date": "Nov 25 2026",
+            "headline": "S&P Eyeing Nvidia Downgrade to AA-",
+            "title": "S&P Considers Nvidia Credit Downgrade Over Governance Risks",
+            "content": "Standard & Poor's (S&P) is evaluating a potential downgrade of Nvidia's credit rating to AA-, the fourth-highest rating, citing governance and 'key man' risks surrounding founder Jensen Huang. The credit rating agency expressed concerns over the concentration of strategic decision-making and succession planning within a single executive. This potential downgrade affects Nvidia's borrowing costs and could influence institutional investor portfolios holding over $2 trillion in AI infrastructure assets. The semiconductor and cloud computing sectors closely monitor this review as Nvidia dominates the graphics processing unit (GPU) market. Investors should reassess exposure to Nvidia debt instruments and monitor S&P's final determination scheduled for December 2026.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+            "relatedResources": []
+        },
+        {
+            "date": "Nov 25 2026",
+            "headline": "Google's My Channel Patent—AI Entertainment Risk",
+            "title": "Google My Channel Patent Rejected but Threat of AI Video Feeds Persists",
+            "content": "Google's patent application for My Channel, a system generating personalized AI video feeds and advertisements, was rejected yet the company may appeal or resubmit the filing. The proposed architecture leverages extensive user profile data to synthesize targeted video content and commercial breaks dynamically. Content creators, advertisers, and streaming platforms face severe disruption as traditional media distribution models shift toward algorithmically curated, synthetic video streams. This filing reflects a broader industry trend of using generative AI to automate entertainment production and hyper-personalize consumer engagement. Industry observers should track subsequent patent filings and regulatory responses from the Federal Trade Commission (FTC) regarding data privacy.",
+            "source": "The Verge",
+            "sourceUrl": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Nov 25 2026",
+            "headline": "OpenAI Merges ChatGPT—Single Meter Cuts Heavy Users",
+            "title": "OpenAI Unifies ChatGPT and Work Experiences Under Single Usage Meter",
+            "content": "OpenAI is merging the consumer Chat and enterprise Work experiences into a single platform, introducing one unified usage meter for all subscribers. This consolidation means heavy ChatGPT users and enterprise clients will share a single pool of compute limits, potentially triggering throttling for high-volume operations. The shift affects individual subscribers, enterprise teams on ChatGPT Enterprise, and API developers relying on consistent access to OpenAI's large language models. Industry observers note this reflects a broader trend of merging consumer and enterprise AI tooling to streamline billing and resource allocation. Organizations should audit their current API and platform usage quotas immediately to prevent unexpected service interruptions under the unified billing structure.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+            "relatedResources": [
+                {
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
+                }
+            ]
+        },
+        {
+            "date": "Nov 25 2026",
+            "headline": "Jensen Huang Violated Nvidia Code—Culture Backlash Looms",
+            "title": "Jensen Huang Breached Nvidia's Code of Conduct, Prompting Internal Repercussions",
+            "content": "Nvidia CEO Jensen Huang reportedly violated the company's internal code of conduct, a breach that threatens to fracture the firm's corporate culture. While specific sections of the violated policy remain undisclosed, such infractions typically trigger mandatory ethics retraining or board-level reviews for senior executives. The incident affects Nvidia's approximately 30,000 employees, particularly those in its core GPU and AI computing divisions who look to leadership for behavioral standards. This event arrives amid intense scrutiny of Big Tech governance structures and follows a year of record revenue driven by artificial intelligence hardware demand. Employees and investors should monitor upcoming quarterly earnings calls for any mentions of executive policy changes or revised compliance frameworks.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Nov 25 2026",
+            "headline": "Anthropic CEO Defends AI Control—Rivals Accuse Surrender",
+            "title": "Anthropic's Amodei Rejects Claims of Ceding Human Agency to Artificial Intelligence",
+            "content": "Anthropic CEO Dario Amodei publicly dismissed rival accusations that he advocates surrendering human agency to artificial intelligence, labeling the claims absurd. His defense comes as leading AI laboratories, including OpenAI and Google DeepMind, increasingly deploy automated systems to accelerate internal research and model fine-tuning pipelines. The controversy highlights a growing philosophical divide within the generative AI sector regarding the appropriate level of autonomous decision-making in foundation model development. Developers and enterprise architects relying on Anthropic's Claude models should note that the company maintains a policy of human-in-the-loop oversight for critical model updates. Stakeholders must continue evaluating third-party AI safety audits to verify that automated research protocols do not bypass established ethical review boards.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
             "relatedResources": [
                 {
                     "label": "Ransomware Tracker",
@@ -346,9 +311,39 @@ const websiteContent = {
                     "icon": "fa-skull-crossbones"
                 },
                 {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Nov 25 2026",
+            "headline": "Scientists Debate AI Agent Boundaries—Safety First",
+            "title": "Researchers Define Operational Boundaries for Autonomous AI Agents",
+            "content": "A consortium of academic and industry researchers published guidelines delineating the operational limits at which autonomous AI agents should transition from tool-assisted tasks to independent decision-making. The framework specifies that agents must require explicit human authorization before executing actions involving financial transactions, physical hardware manipulation, or access to sensitive personal data. These standards directly impact developers building multi-step agentic workflows using large language model backends and external API toolkits. The research reflects a broader industry push to mitigate risks associated with recursive self-improvement and unintended goal misgeneralization in production environments. Engineering teams should integrate these proposed guardrails into their agent orchestration layers before deploying autonomous systems in customer-facing applications.",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Nov 25 2026",
+            "headline": "NY Bans AI Toys—5-Year Ban on Chatbot Devices",
+            "title": "New York Enacts Five-Year Ban on AI Chatbot Toys Following Safety Failures",
+            "content": "New York enacted a legislative ban prohibiting the sale of AI chatbot toys for a period of five years after research from Common Sense Media documented severe safety failures. The study found that consumer-grade generative AI devices exposed children to inappropriate content and posed measurable risks to emotional development through unmoderated conversational interfaces. The ban targets hardware manufacturers and retailers distributing these devices within New York State, carrying potential fines for non-compliance. This regulatory action aligns with a growing wave of state-level legislation restricting unsupervised child access to generative artificial intelligence interfaces. Parents and retailers should verify product compliance certificates and avoid purchasing AI-enabled interactive toys for minors under 13 until manufacturers implement robust content filtering and parental control APIs.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
+            "relatedResources": [
+                {
+                    "label": "API Security Best Practices",
+                    "url": "/guides/api-security-best-practices.html",
+                    "icon": "fa-plug"
                 }
             ]
         },
@@ -364,80 +359,6 @@ const websiteContent = {
                     "label": "LLM Security & Prompt Injection",
                     "url": "/guides/llm-security-prompt-injection.html",
                     "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Nov 26 2026",
-            "headline": "UK Watchdog Warns on Meta Agents—Testing Blocked",
-            "title": "UK Financial Watchdog FCA Warns Against Meta Personal Agent Attack Vectors After Testing Refusal",
-            "content": "The UK Financial Conduct Authority (FCA) issued a warning regarding \"another force of attack\" from autonomous agents after Meta declined a joint testing request ahead of its UK personal agent rollout on Tuesday. The refusal prevents regulators from evaluating the safety protocols of Meta's upcoming AI assistant prior to its public deployment. This action exposes UK consumers to potential unvetted automated financial advice and data handling risks. Industry observers note this highlights a growing regulatory gap in overseeing large language model (LLM) agent deployments by major tech firms. Stakeholders should monitor the FCA's upcoming technical guidelines for agent safety and prepare for stricter compliance audits.",
-            "source": "Artificial Intelligence Latest",
-            "sourceUrl": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Nov 26 2026",
-            "headline": "Anthropic IPO—GTA VI Launch Defies Efficiency Trends",
-            "title": "Anthropic Enters Public Market as Grand Theft Auto VI Debunks AI-Driven Efficiency Norms",
-            "content": "Anthropic officially entered the public market on the same day that Rockstar Games launched Grand Theft Auto VI, which became one of the most successful entertainment launches in history. The video game features painstakingly human-crafted design elements, directly contradicting the current industry trend of optimizing development cycles using generative AI. This juxtaposition highlights a market divergence where high-fidelity, labor-intensive creative products continue to outperform automated, efficiency-focused pipelines. Developers and tech leaders must balance rapid AI integration with the consumer demand for authentic, detailed interactive experiences. Organizations should evaluate their product roadmaps to determine if AI-assisted efficiency aligns with their target market's quality expectations.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Nov 26 2026",
-            "headline": "AMD Ryzen Users Get llama.cpp Benchmark Dashboard",
-            "title": "Hugging Face Launches llama.cpp Benchmark Dashboard for AMD Ryzen and Radeon Systems",
-            "content": "Hugging Face introduced a specialized benchmark dashboard designed to evaluate LLM performance on AMD Ryzen and Radeon hardware architectures. The tool provides developers with granular metrics on inference latency, memory bandwidth, and thermal throttling specific to AMD's latest consumer and enterprise GPUs. This initiative addresses a critical gap in cross-platform optimization, allowing engineers to fine-tune model deployments for x86-based systems. The dashboard supports quantized model variants, enabling efficient edge computing on resource-constrained AMD devices. Developers should utilize this dashboard to benchmark their current PyTorch pipelines against AMD-specific kernels before deploying production inference workloads.",
-            "source": "Hugging Face - Blog",
-            "sourceUrl": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Nov 26 2026",
-            "headline": "42 State AGs Block Character.AI Data Auction",
-            "title": "Coalition of 42 State Attorneys General Intervenes to Halt Character.AI Chat Data Auction",
-            "content": "A coalition of 42 state attorneys general filed coordinated legal actions to prevent Character.AI from auctioning user chat histories during its Chapter 11 bankruptcy proceedings. The state regulators issued nearly identical press releases accusing the company of planning to sell off private conversational data without explicit user consent. This intervention threatens to delay the bankruptcy court's approval of the data sale, potentially impacting Character.AI's restructuring timeline and creditor payouts. The affected users face severe privacy violations, exposing highly sensitive personal information to third-party data brokers. Legal experts advise users to immediately export and secure their chat logs from the platform while monitoring ongoing federal privacy investigations.",
-            "source": "The Verge",
-            "sourceUrl": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-            "relatedResources": []
-        },
-        {
-            "date": "Nov 26 2026",
-            "headline": "Nemotron 3.5 Parse Boosts Inference Speed",
-            "title": "Developers Build Open Data Pipelines and Fine-Tune Nemotron 3.5 Parse for Faster Inference",
-            "content": "Developers are leveraging the Nemotron 3.5 Parse architecture to build open data pipelines, execute targeted fine-tuning, and achieve faster inference speeds for enterprise natural language processing (NLP) tasks. The model architecture supports optimized tokenization and reduced memory overhead, allowing for higher throughput on standard GPU clusters. Organizations adopting this framework report up to 30% reduction in latency for complex query parsing and classification workloads. This trend reflects a broader industry shift toward open-source, lightweight models that bypass proprietary API bottlenecks. Engineering teams should benchmark Nemotron 3.5 Parse against their existing transformer baselines to quantify potential infrastructure cost savings.",
-            "source": "Hugging Face - Blog",
-            "sourceUrl": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
                 }
             ]
         },
@@ -476,41 +397,6 @@ const websiteContent = {
                     "label": "LLM Security & Prompt Injection",
                     "url": "/guides/llm-security-prompt-injection.html",
                     "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "AI Widgets Track Bus Arrivals—DIY Android Coding",
-            "title": "Android DIY Widgets Use AI to Display Real-Time Transit Data",
-            "content": "Developers are leveraging Android's native widget frameworks to integrate Large Language Models (LLMs) for real-time transit tracking. This approach allows users to bypass traditional app-switching by displaying live bus arrival data directly on the home screen. The trend reflects a broader shift toward lightweight, context-aware AI agents running on-device. Security professionals should audit any third-party AI modules integrated into Android widgets for data leakage risks. This development highlights the growing intersection of mobile UI customization and edge AI inference.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "Trainium3 Powers LTX-2.5 Video Generation",
-            "title": "AWS Trainium3 Accelerates LTX-2.5 Generative Video Workloads",
-            "content": "Amazon Web Services (AWS) is utilizing its Trainium3 Neural Processing Units (NPUs) to optimize the LTX-2.5 text-to-video generation model. The hardware acceleration reduces inference latency for high-resolution video synthesis compared to traditional GPU clusters. Developers can deploy these optimized pipelines via AWS Trainium instances to lower operational costs. Organizations should evaluate Trainium3 compatibility when scaling generative AI video pipelines. This integration demonstrates how specialized silicon is reshaping high-performance generative media compute.",
-            "source": "Hugging Face - Blog",
-            "sourceUrl": "https://huggingface.co/blog/video-trainium3",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
                 }
             ]
         }
