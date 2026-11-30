@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-11-29T20:27:17.988783+00:00",
-  "last_updated_formatted": "Nov 29, 2026 20:27 UTC",
+  "last_updated": "2026-11-30T08:08:13.008998+00:00",
+  "last_updated_formatted": "Nov 30, 2026 08:08 UTC",
   "period": "Last 7 days",
   "provenance": "Aggregated dark web extortion notices via Ransomware.live telemetry",
   "verification_note": "Disclosures reflect claimed victim notices published by ransomware groups on dark web leak sites and aggregated via Ransomware.live. These notices are not independently verified breaches.",
-  "total_groups": 41,
+  "total_groups": 40,
   "total_victims": 200,
-  "disclosures_24h": 17,
-  "disclosures_today": 16,
+  "disclosures_24h": 24,
+  "disclosures_today": 8,
   "top_threat_actor": "N0N",
   "top_target_sector": "Professional Services",
-  "top_target_sector_sub": "15 disclosures (42% unclassified)",
+  "top_target_sector_sub": "15 disclosures (38% unclassified)",
   "sector_coverage": {
     "total_records": 200,
-    "classified_count": 117,
-    "unclassified_count": 83,
-    "unclassified_percent": 41.5
+    "classified_count": 123,
+    "unclassified_count": 77,
+    "unclassified_percent": 38.5
   },
   "groups": [
     {
@@ -681,28 +681,28 @@
       },
       "daily_counts": [
         0,
-        0,
         39,
+        0,
         0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-25T08:52:24+00:00",
       "last_seen": "2026-11-25T22:39:26+00:00"
     },
     {
       "name": "Qilin",
-      "count": 15,
+      "count": 14,
       "victims": [
         {
           "id": "4a7cd8d89963",
@@ -713,7 +713,7 @@
           "post_url": "https://www.ransomware.live/id/SGlnaCBSaXNlIEZpbmFuY2lhbCBMTENAcWlsaW4",
           "country": "United States",
           "country_code": "US",
-          "sector": null,
+          "sector": "Financial Services",
           "domain": null,
           "status": null,
           "description_snippet": "N/A",
@@ -728,8 +728,8 @@
           "post_url": "https://www.ransomware.live/id/RGlnaXRhbCBTb2Z0d2FyZSAmIFNvbHV0aW9uc0BxaWxpbg",
           "country": "Spain",
           "country_code": "ES",
-          "sector": null,
-          "domain": null,
+          "sector": "Technology",
+          "domain": "dss.es",
           "status": null,
           "description_snippet": "N/A",
           "source": "ransomware.live/rss"
@@ -743,8 +743,8 @@
           "post_url": "https://www.ransomware.live/id/SWxsaW5vaXMgVGVsZXBob25lQHFpbGlu",
           "country": "United States",
           "country_code": "US",
-          "sector": null,
-          "domain": null,
+          "sector": "Energy & Utilities",
+          "domain": "www.illinoistelephone.com",
           "status": null,
           "description_snippet": "N/A",
           "source": "ransomware.live/rss"
@@ -913,34 +913,20 @@
           "status": null,
           "description_snippet": "N/A",
           "source": "ransomware.live/rss"
-        },
-        {
-          "id": "12807e3a4d4c",
-          "group_name": "Qilin",
-          "victim_name": "Mayerhofer Hoch-, Tief- und Ingenieurbau GmbH",
-          "discovered": "2026-11-24T08:39:50+00:00",
-          "discovered_date": "2026-11-24",
-          "post_url": "https://www.ransomware.live/id/TWF5ZXJob2ZlciBIb2NoLSwgVGllZi0gdW5kIEluZ2VuaWV1cmJhdSBHbWJIQHFpbGlu",
-          "country": "Germany",
-          "country_code": "DE",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "N/A",
-          "source": "ransomware.live/rss"
         }
       ],
       "industries": [
         "Education",
+        "Energy & Utilities",
         "Financial Services",
         "Other",
-        "Retail & E-Commerce"
+        "Retail & E-Commerce",
+        "Technology"
       ],
       "countries": [
         "Australia",
         "Belgium",
         "Canada",
-        "Germany",
         "Spain",
         "Switzerland",
         "United States"
@@ -950,35 +936,34 @@
         "BE",
         "CA",
         "CH",
-        "DE",
         "ES",
         "US"
       ],
       "trend": "up",
       "trend_label": "Accelerating",
       "recent_velocity": {
-        "last_3_days": 9,
+        "last_3_days": 8,
         "prior_3_days": 6
       },
       "daily_counts": [
-        0,
-        3,
+        2,
         3,
         1,
         1,
         2,
-        5
+        5,
+        0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "first_seen": "2026-11-24T08:39:50+00:00",
+      "first_seen": "2026-11-24T14:39:43+00:00",
       "last_seen": "2026-11-29T19:21:42+00:00"
     },
     {
@@ -1208,26 +1193,26 @@
       "trend": "up",
       "trend_label": "Accelerating",
       "recent_velocity": {
-        "last_3_days": 11,
-        "prior_3_days": 2
+        "last_3_days": 7,
+        "prior_3_days": 6
       },
       "daily_counts": [
-        0,
         1,
         1,
         4,
         1,
         4,
-        2
+        2,
+        0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-24T21:52:30+00:00",
       "last_seen": "2026-11-29T13:19:04+00:00"
@@ -1458,8 +1443,8 @@
         "prior_3_days": 13
       },
       "daily_counts": [
-        0,
         13,
+        0,
         0,
         0,
         0,
@@ -1467,16 +1452,233 @@
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-24T18:51:57+00:00",
       "last_seen": "2026-11-24T18:56:06+00:00"
+    },
+    {
+      "name": "Incransom",
+      "count": 11,
+      "victims": [
+        {
+          "id": "e21941e6ffa2",
+          "group_name": "Incransom",
+          "victim_name": "NeedThese",
+          "discovered": "2026-11-30T00:56:10+00:00",
+          "discovered_date": "2026-11-30",
+          "post_url": "https://www.ransomware.live/id/TmVlZFRoZXNlQGluY3JhbnNvbQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Not Found",
+          "domain": "needthese.com",
+          "status": null,
+          "description_snippet": "NeedThese is a technology systems integrator specializing in providing innovative technology solutions to school districts across the nation for over 25 years. They offer a wide range of products and ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "f3c4ce1666a3",
+          "group_name": "Incransom",
+          "victim_name": "Koba Kensetsu Co., Ltd.",
+          "discovered": "2026-11-30T00:55:51+00:00",
+          "discovered_date": "2026-11-30",
+          "post_url": "https://www.ransomware.live/id/S29iYSBLZW5zZXRzdSBDby4sIEx0ZC5AaW5jcmFuc29t",
+          "country": "Japan",
+          "country_code": "JP",
+          "sector": "Manufacturing",
+          "domain": null,
+          "status": null,
+          "description_snippet": "\"Koba Kensetsu\" (Koba Construction; in Japanese: 株式会社コバ建設) is a Japanese general contractor based in Tokyo—a family-owned business.\n\nIt was founded in March 1975 as a private firm called \"Kobayashi Ke",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "c59c469d3ee0",
+          "group_name": "Incransom",
+          "victim_name": "Myler & Szczypka",
+          "discovered": "2026-11-30T00:55:32+00:00",
+          "discovered_date": "2026-11-30",
+          "post_url": "https://www.ransomware.live/id/TXlsZXIgJiBTemN6eXBrYUBpbmNyYW5zb20",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Professional Services",
+          "domain": "mspccpa.com",
+          "status": null,
+          "description_snippet": "With over 25 years experience, we can help you with all your accounting needs. We are excited to announce that we have opened an additional office in Downtown Northville, and moved our Ann Arbor offic",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "21a0505f65a3",
+          "group_name": "Incransom",
+          "victim_name": "Sakurai Trading Co., Ltd.",
+          "discovered": "2026-11-30T00:55:13+00:00",
+          "discovered_date": "2026-11-30",
+          "post_url": "https://www.ransomware.live/id/U2FrdXJhaSBUcmFkaW5nIENvLiwgTHRkLkBpbmNyYW5zb20",
+          "country": "Japan",
+          "country_code": "JP",
+          "sector": "Other",
+          "domain": null,
+          "status": null,
+          "description_snippet": "株式会社 桜井製作所 specializes in precision parts processing and machine tool development, aiming to contribute to a prosperous society. They offer a range of products including multi-head 3D printers and cus",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "416b618f3f0b",
+          "group_name": "Incransom",
+          "victim_name": "Arrows Corporation Co., Ltd.",
+          "discovered": "2026-11-30T00:54:54+00:00",
+          "discovered_date": "2026-11-30",
+          "post_url": "https://www.ransomware.live/id/QXJyb3dzIENvcnBvcmF0aW9uIENvLiwgTHRkLkBpbmNyYW5zb20",
+          "country": "Japan",
+          "country_code": "JP",
+          "sector": "Manufacturing",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Arrows Corporation began its operations in July 2006 as an insurance business.\n\nSince then, we have expanded our business to include solar power generation, energy storage systems, Home Energy Managem",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "4b670b157448",
+          "group_name": "Incransom",
+          "victim_name": "Samlut and Company, P.A.",
+          "discovered": "2026-11-27T23:00:19+00:00",
+          "discovered_date": "2026-11-27",
+          "post_url": "https://www.ransomware.live/id/U2FtbHV0IGFuZCBDb21wYW55LCBQLkEuQGluY3JhbnNvbQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Professional Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Samlut & Company, PA is an American accounting and auditing firm founded in 1997.",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "c177a64f1f6f",
+          "group_name": "Incransom",
+          "victim_name": "Cinelandia S.p.A",
+          "discovered": "2026-11-27T21:46:09+00:00",
+          "discovered_date": "2026-11-27",
+          "post_url": "https://www.ransomware.live/id/Q2luZWxhbmRpYSBTLnAuQUBpbmNyYW5zb20",
+          "country": "Italy",
+          "country_code": "IT",
+          "sector": "Hospitality",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Cinelandia S.p.A. is an Italian company that owns a large chain of modern multiplex cinemas and entertainment centers.",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "8f2f278100b1",
+          "group_name": "Incransom",
+          "victim_name": "Brit Ltd / Brit Insurance (britinsurance.com)",
+          "discovered": "2026-11-27T16:10:45+00:00",
+          "discovered_date": "2026-11-27",
+          "post_url": "https://www.ransomware.live/id/QnJpdCBMdGQgLyBCcml0IEluc3VyYW5jZSAoYnJpdGluc3VyYW5jZS5jb20pQGluY3JhbnNvbQ",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "sector": "Financial Services",
+          "domain": "britinsurance.com",
+          "status": null,
+          "description_snippet": "Brit Group Holdings Limited is a large international group operating in the commercial insurance and reinsurance sector, with its headquarters in London, United Kingdom.",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "87dc5d2f1e9a",
+          "group_name": "Incransom",
+          "victim_name": "sunspotsvoices.com",
+          "discovered": "2026-11-24T23:40:10+00:00",
+          "discovered_date": "2026-11-24",
+          "post_url": "https://www.ransomware.live/id/c3Vuc3BvdHN2b2ljZXMuY29tQGluY3JhbnNvbQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "sunspotsvoices.com",
+          "status": null,
+          "description_snippet": "full data corp",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "57efd32cada5",
+          "group_name": "Incransom",
+          "victim_name": "aspiretax.com",
+          "discovered": "2026-11-24T23:39:49+00:00",
+          "discovered_date": "2026-11-24",
+          "post_url": "https://www.ransomware.live/id/YXNwaXJldGF4LmNvbUBpbmNyYW5zb20",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "aspiretax.com",
+          "status": null,
+          "description_snippet": "full data client",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "fa52b6f1dbed",
+          "group_name": "Incransom",
+          "victim_name": "WHI Holdings / Works Human Intelligence",
+          "discovered": "2026-11-24T17:10:18+00:00",
+          "discovered_date": "2026-11-24",
+          "post_url": "https://www.ransomware.live/id/V0hJIEhvbGRpbmdzIC8gV29ya3MgSHVtYW4gSW50ZWxsaWdlbmNlQGluY3JhbnNvbQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Works Human Intelligence (WHI Holdings) is one of Japan’s largest developers of enterprise HR software (ERP systems for human resources management), focusing primarily on large-scale businesses.",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Financial Services",
+        "Hospitality",
+        "Manufacturing",
+        "Not Found",
+        "Other",
+        "Professional Services"
+      ],
+      "countries": [
+        "Italy",
+        "Japan",
+        "United Kingdom",
+        "United States"
+      ],
+      "country_codes": [
+        "GB",
+        "IT",
+        "JP",
+        "US"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 8,
+        "prior_3_days": 3
+      },
+      "daily_counts": [
+        3,
+        0,
+        0,
+        3,
+        0,
+        0,
+        5
+      ],
+      "daily_labels": [
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-24T17:10:18+00:00",
+      "last_seen": "2026-11-30T00:56:10+00:00"
     },
     {
       "name": "Silentransomgroup",
@@ -1666,209 +1868,25 @@
         "prior_3_days": 11
       },
       "daily_counts": [
-        0,
         9,
         2,
         0,
         0,
         0,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-24T14:57:06+00:00",
       "last_seen": "2026-11-25T20:33:22+00:00"
-    },
-    {
-      "name": "Pixelleaks",
-      "count": 9,
-      "victims": [
-        {
-          "id": "7382a0435215",
-          "group_name": "Pixelleaks",
-          "victim_name": "Monolithic Power Systems (NASDAQ: MPWR, mps.com)",
-          "discovered": "2026-11-26T23:32:02+00:00",
-          "discovered_date": "2026-11-26",
-          "post_url": "https://www.ransomware.live/id/TW9ub2xpdGhpYyBQb3dlciBTeXN0ZW1zIChOQVNEQVE6IE1QV1IsIG1wcy5jb20pQFBpeGVsTGVha3M",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Technology",
-          "domain": "mps.com",
-          "status": null,
-          "description_snippet": "This disclosure concerns a verified set of records from an organization in the Power semiconductors (channel sales) sector. The material scheduled for publication comprises a set of business records, ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "ff1688f657be",
-          "group_name": "Pixelleaks",
-          "victim_name": "Keyes Financial Strategies Inc.",
-          "discovered": "2026-11-26T23:31:41+00:00",
-          "discovered_date": "2026-11-26",
-          "post_url": "https://www.ransomware.live/id/S2V5ZXMgRmluYW5jaWFsIFN0cmF0ZWdpZXMgSW5jLkBQaXhlbExlYWtz",
-          "country": null,
-          "country_code": null,
-          "sector": "Financial Services",
-          "domain": null,
-          "status": null,
-          "description_snippet": "This disclosure concerns a verified set of records from an organization in the Financial advisory practice (Manulife Wealth dealer representative) sector. The material scheduled for publication compri",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "4f24cdb3523a",
-          "group_name": "Pixelleaks",
-          "victim_name": "The Law Firm of Kavesh, Minor & Otis, Inc.",
-          "discovered": "2026-11-26T23:31:21+00:00",
-          "discovered_date": "2026-11-26",
-          "post_url": "https://www.ransomware.live/id/VGhlIExhdyBGaXJtIG9mIEthdmVzaCwgTWlub3IgJiBPdGlzLCBJbmMuQFBpeGVsTGVha3M",
-          "country": "Canada",
-          "country_code": "CA",
-          "sector": "Professional Services",
-          "domain": null,
-          "status": null,
-          "description_snippet": "This disclosure concerns a verified set of records from an organization in the Estate planning, trust administration and probate law firm sector. The material scheduled for publication comprises a set",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "d3f91a8f3488",
-          "group_name": "Pixelleaks",
-          "victim_name": "MHC Financial Inc",
-          "discovered": "2026-11-26T23:31:01+00:00",
-          "discovered_date": "2026-11-26",
-          "post_url": "https://www.ransomware.live/id/TUhDIEZpbmFuY2lhbCBJbmNAUGl4ZWxMZWFrcw",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Financial Services",
-          "domain": null,
-          "status": null,
-          "description_snippet": "This disclosure concerns a verified set of records from an organization in the Financial services (independent financial advisory) sector. The material scheduled for publication comprises a set of bus",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "101d267f1396",
-          "group_name": "Pixelleaks",
-          "victim_name": "LockeBridge Capital Partners",
-          "discovered": "2026-11-26T23:30:41+00:00",
-          "discovered_date": "2026-11-26",
-          "post_url": "https://www.ransomware.live/id/TG9ja2VCcmlkZ2UgQ2FwaXRhbCBQYXJ0bmVyc0BQaXhlbExlYWtz",
-          "country": null,
-          "country_code": null,
-          "sector": "Financial Services",
-          "domain": null,
-          "status": null,
-          "description_snippet": "This disclosure concerns a verified set of records from an organization in the Financial services (middle-market M&A investment banking) sector. The material scheduled for publication comprises a set ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "d30f4b123fa9",
-          "group_name": "Pixelleaks",
-          "victim_name": "Reflex Electromechanical & Trade Co. Ltd. (Nablus pumps and elevators engineering house)",
-          "discovered": "2026-11-25T22:46:48+00:00",
-          "discovered_date": "2026-11-25",
-          "post_url": "https://www.ransomware.live/id/UmVmbGV4IEVsZWN0cm9tZWNoYW5pY2FsICYgVHJhZGUgQ28uIEx0ZC4gKE5hYmx1cyBwdW1wcyBhbmQgZWxldmF0b3JzIGVuZ2luZWVyaW5nIGhvdXNlKUBQaXhlbExlYWtz",
-          "country": null,
-          "country_code": "PS",
-          "sector": "Manufacturing",
-          "domain": null,
-          "status": null,
-          "description_snippet": "This disclosure concerns a verified set of records from an organization in the engineering and trading sector. The material scheduled for publication comprises business records, including financial, c",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "fe66d0f63647",
-          "group_name": "Pixelleaks",
-          "victim_name": "Copperstone Clothing Company (Indian garment manufacturer/exporter, SQL Server ERP estate)",
-          "discovered": "2026-11-24T22:34:48+00:00",
-          "discovered_date": "2026-11-24",
-          "post_url": "https://www.ransomware.live/id/Q29wcGVyc3RvbmUgQ2xvdGhpbmcgQ29tcGFueSAoSW5kaWFuIGdhcm1lbnQgbWFudWZhY3R1cmVyL2V4cG9ydGVyLCBTUUwgU2VydmVyIEVSUCBlc3RhdGUpQFBpeGVsTGVha3M",
-          "country": "India",
-          "country_code": "IN",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "This disclosure concerns a verified set of records from an organization in the garment manufacturing and trading sector. The material scheduled for publication comprises a set of business records, inc",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "6c9a29b903b0",
-          "group_name": "Pixelleaks",
-          "victim_name": "IIM Raipur perimeter (Indian Institute of Management)",
-          "discovered": "2026-11-24T06:59:26+00:00",
-          "discovered_date": "2026-11-24",
-          "post_url": "https://www.ransomware.live/id/SUlNIFJhaXB1ciBwZXJpbWV0ZXIgKEluZGlhbiBJbnN0aXR1dGUgb2YgTWFuYWdlbWVudClAUGl4ZWxMZWFrcw",
-          "country": "India",
-          "country_code": "IN",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "This disclosure concerns a verified set of records from an organization in the Government institute (education) sector. The material scheduled for publication comprises a set of business records, incl",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "47c498bd5022",
-          "group_name": "Pixelleaks",
-          "victim_name": "NKN Delhi PoP (National Knowledge Network / NIC / MeitY, India)",
-          "discovered": "2026-11-24T06:59:06+00:00",
-          "discovered_date": "2026-11-24",
-          "post_url": "https://www.ransomware.live/id/TktOIERlbGhpIFBvUCAoTmF0aW9uYWwgS25vd2xlZGdlIE5ldHdvcmsgLyBOSUMgLyBNZWl0WSwgSW5kaWEpQFBpeGVsTGVha3M",
-          "country": "India",
-          "country_code": "IN",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "This disclosure concerns a verified set of records from an organization in the National research-network infrastructure sector. The material scheduled for publication comprises a set of business recor",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Financial Services",
-        "Manufacturing",
-        "Professional Services",
-        "Technology"
-      ],
-      "countries": [
-        "Canada",
-        "India",
-        "United States"
-      ],
-      "country_codes": [
-        "CA",
-        "IN",
-        "PS",
-        "US"
-      ],
-      "trend": "up",
-      "trend_label": "Accelerating",
-      "recent_velocity": {
-        "last_3_days": 5,
-        "prior_3_days": 4
-      },
-      "daily_counts": [
-        0,
-        3,
-        1,
-        5,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-26",
-        "2026-11-27",
-        "2026-11-28",
-        "2026-11-29"
-      ],
-      "first_seen": "2026-11-24T06:59:06+00:00",
-      "last_seen": "2026-11-26T23:32:02+00:00"
     },
     {
       "name": "Aurora",
@@ -2014,181 +2032,336 @@
       "trend": "down",
       "trend_label": "Decelerating",
       "recent_velocity": {
-        "last_3_days": 2,
-        "prior_3_days": 6
+        "last_3_days": 0,
+        "prior_3_days": 8
       },
       "daily_counts": [
-        0,
         2,
         4,
         2,
         0,
         0,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-24T14:58:35+00:00",
       "last_seen": "2026-11-26T15:55:38+00:00"
     },
     {
-      "name": "Incransom",
+      "name": "Inception",
       "count": 7,
       "victims": [
         {
-          "id": "4b670b157448",
-          "group_name": "Incransom",
-          "victim_name": "Samlut and Company, P.A.",
-          "discovered": "2026-11-27T23:00:19+00:00",
-          "discovered_date": "2026-11-27",
-          "post_url": "https://www.ransomware.live/id/U2FtbHV0IGFuZCBDb21wYW55LCBQLkEuQGluY3JhbnNvbQ",
+          "id": "c0194131535b",
+          "group_name": "Inception",
+          "victim_name": "Walmart, Inc.",
+          "discovered": "2026-11-30T05:22:30+00:00",
+          "discovered_date": "2026-11-30",
+          "post_url": "https://www.ransomware.live/id/V2FsbWFydCwgSW5jLkBJbmNlcHRpb24",
           "country": "United States",
           "country_code": "US",
-          "sector": "Professional Services",
+          "sector": null,
           "domain": null,
           "status": null,
-          "description_snippet": "Samlut & Company, PA is an American accounting and auditing firm founded in 1997.",
+          "description_snippet": "21,389 corporate documents (36 GB): HR wage & hour forms, signed labor-relations notices, clinical SOPs, officer strategy memos, supply-chain operating playbooks, realty floor plans. 95,803 media file",
           "source": "ransomware.live/rss"
         },
         {
-          "id": "c177a64f1f6f",
-          "group_name": "Incransom",
-          "victim_name": "Cinelandia S.p.A",
-          "discovered": "2026-11-27T21:46:09+00:00",
-          "discovered_date": "2026-11-27",
-          "post_url": "https://www.ransomware.live/id/Q2luZWxhbmRpYSBTLnAuQUBpbmNyYW5zb20",
-          "country": "Italy",
-          "country_code": "IT",
+          "id": "6efc9021f39d",
+          "group_name": "Inception",
+          "victim_name": "GoDaddy",
+          "discovered": "2026-11-26T18:22:01+00:00",
+          "discovered_date": "2026-11-26",
+          "post_url": "https://www.ransomware.live/id/R29EYWRkeUBJbmNlcHRpb24",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Technology",
+          "domain": null,
+          "status": null,
+          "description_snippet": "~37.5 GB / ~10,800 files, dominated by meeting and all-hands videos (~25 GB), plus Office documents, PDFs, and internal data-lake configs/docs with a small amount of Go/TypeScript code (~570 files). I",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "e12f78113d06",
+          "group_name": "Inception",
+          "victim_name": "Paramount",
+          "discovered": "2026-11-26T15:24:01+00:00",
+          "discovered_date": "2026-11-26",
+          "post_url": "https://www.ransomware.live/id/UGFyYW1vdW50QEluY2VwdGlvbg",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Other",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Contact us via Tox within 24 hours or your data will be available for download. ~5.0 TB of unreleased master key art for the 2026–27 slate (Paramount+, Showtime, BET, MTV), CBS General Ledger transact",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "1f75a53d8322",
+          "group_name": "Inception",
+          "victim_name": "Verisk",
+          "discovered": "2026-11-26T15:23:41+00:00",
+          "discovered_date": "2026-11-26",
+          "post_url": "https://www.ransomware.live/id/VmVyaXNrQEluY2VwdGlvbg",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Financial Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Contact us via Tox within 24 hours or your data will be available for download. (4,062 tables, 854.6 million rows) containing 17.5 million real client insurance contracts across the London-market book",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "91f142b44332",
+          "group_name": "Inception",
+          "victim_name": "McDonald's",
+          "discovered": "2026-11-26T15:23:21+00:00",
+          "discovered_date": "2026-11-26",
+          "post_url": "https://www.ransomware.live/id/TWNEb25hbGQnc0BJbmNlcHRpb24",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Retail & E-Commerce",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Contact us via Tox within 24 hours or your data will be available for download. 293 GB across 605,230 files from McDonald's AWS S3 buckets (109+ accounts, 86 GB), 28 GitHub organizations' source code,",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "abd28491dc93",
+          "group_name": "Inception",
+          "victim_name": "Mattel",
+          "discovered": "2026-11-26T15:23:02+00:00",
+          "discovered_date": "2026-11-26",
+          "post_url": "https://www.ransomware.live/id/TWF0dGVsQEluY2VwdGlvbg",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Manufacturing",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Mattel Vehicles design and product data — 2019–2021 PDR corporate metrics decks, 2021–2028 diecast rollout sheets and new-model/licensing trackers, dev milestone and show videos, RAP embargoed-asset d",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "fb7a87c37251",
+          "group_name": "Inception",
+          "victim_name": "Restaurant Brands International, Inc.",
+          "discovered": "2026-11-26T01:52:28+00:00",
+          "discovered_date": "2026-11-26",
+          "post_url": "https://www.ransomware.live/id/UmVzdGF1cmFudCBCcmFuZHMgSW50ZXJuYXRpb25hbCwgSW5jLkBJbmNlcHRpb24",
+          "country": "Canada",
+          "country_code": "CA",
           "sector": "Hospitality",
           "domain": null,
           "status": null,
-          "description_snippet": "Cinelandia S.p.A. is an Italian company that owns a large chain of modern multiplex cinemas and entertainment centers.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "8f2f278100b1",
-          "group_name": "Incransom",
-          "victim_name": "Brit Ltd / Brit Insurance (britinsurance.com)",
-          "discovered": "2026-11-27T16:10:45+00:00",
-          "discovered_date": "2026-11-27",
-          "post_url": "https://www.ransomware.live/id/QnJpdCBMdGQgLyBCcml0IEluc3VyYW5jZSAoYnJpdGluc3VyYW5jZS5jb20pQGluY3JhbnNvbQ",
-          "country": "United Kingdom",
-          "country_code": "GB",
-          "sector": "Financial Services",
-          "domain": "britinsurance.com",
-          "status": null,
-          "description_snippet": "Brit Group Holdings Limited is a large international group operating in the commercial insurance and reinsurance sector, with its headquarters in London, United Kingdom.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "87dc5d2f1e9a",
-          "group_name": "Incransom",
-          "victim_name": "sunspotsvoices.com",
-          "discovered": "2026-11-24T23:40:10+00:00",
-          "discovered_date": "2026-11-24",
-          "post_url": "https://www.ransomware.live/id/c3Vuc3BvdHN2b2ljZXMuY29tQGluY3JhbnNvbQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "sunspotsvoices.com",
-          "status": null,
-          "description_snippet": "full data corp",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "57efd32cada5",
-          "group_name": "Incransom",
-          "victim_name": "aspiretax.com",
-          "discovered": "2026-11-24T23:39:49+00:00",
-          "discovered_date": "2026-11-24",
-          "post_url": "https://www.ransomware.live/id/YXNwaXJldGF4LmNvbUBpbmNyYW5zb20",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "aspiretax.com",
-          "status": null,
-          "description_snippet": "full data client",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "fa52b6f1dbed",
-          "group_name": "Incransom",
-          "victim_name": "WHI Holdings / Works Human Intelligence",
-          "discovered": "2026-11-24T17:10:18+00:00",
-          "discovered_date": "2026-11-24",
-          "post_url": "https://www.ransomware.live/id/V0hJIEhvbGRpbmdzIC8gV29ya3MgSHVtYW4gSW50ZWxsaWdlbmNlQGluY3JhbnNvbQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Works Human Intelligence (WHI Holdings) is one of Japan’s largest developers of enterprise HR software (ERP systems for human resources management), focusing primarily on large-scale businesses.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "9412bfb76a03",
-          "group_name": "Incransom",
-          "victim_name": "fiwealth.com",
-          "discovered": "2026-11-24T11:39:16+00:00",
-          "discovered_date": "2026-11-24",
-          "post_url": "https://www.ransomware.live/id/Zml3ZWFsdGguY29tQGluY3JhbnNvbQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "fiwealth.com",
-          "status": null,
-          "description_snippet": "Foundations Investment Advisors, LLC is a private American investment advisory firm (registered with the SEC, headquartered in Phoenix, Arizona) that operates as a B2B platform for independent financi",
+          "description_snippet": "Contact us via Tox within 48 hours or your data will be available for download. 126,038 unique Burger King US customers, extracted live from the BK Guest Support Tool GraphQL API (names, contact, DOB,",
           "source": "ransomware.live/rss"
         }
       ],
       "industries": [
         "Financial Services",
         "Hospitality",
-        "Professional Services"
+        "Manufacturing",
+        "Other",
+        "Retail & E-Commerce",
+        "Technology"
       ],
       "countries": [
-        "Italy",
-        "United Kingdom",
+        "Canada",
         "United States"
       ],
       "country_codes": [
-        "GB",
-        "IT",
+        "CA",
         "US"
       ],
       "trend": "down",
       "trend_label": "Decelerating",
       "recent_velocity": {
-        "last_3_days": 3,
-        "prior_3_days": 4
+        "last_3_days": 1,
+        "prior_3_days": 6
       },
       "daily_counts": [
         0,
-        4,
+        0,
+        6,
         0,
         0,
-        3,
         0,
-        0
+        1
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "first_seen": "2026-11-24T11:39:16+00:00",
-      "last_seen": "2026-11-27T23:00:19+00:00"
+      "first_seen": "2026-11-26T01:52:28+00:00",
+      "last_seen": "2026-11-30T05:22:30+00:00"
+    },
+    {
+      "name": "Pixelleaks",
+      "count": 7,
+      "victims": [
+        {
+          "id": "7382a0435215",
+          "group_name": "Pixelleaks",
+          "victim_name": "Monolithic Power Systems (NASDAQ: MPWR, mps.com)",
+          "discovered": "2026-11-26T23:32:02+00:00",
+          "discovered_date": "2026-11-26",
+          "post_url": "https://www.ransomware.live/id/TW9ub2xpdGhpYyBQb3dlciBTeXN0ZW1zIChOQVNEQVE6IE1QV1IsIG1wcy5jb20pQFBpeGVsTGVha3M",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Technology",
+          "domain": "mps.com",
+          "status": null,
+          "description_snippet": "This disclosure concerns a verified set of records from an organization in the Power semiconductors (channel sales) sector. The material scheduled for publication comprises a set of business records, ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "ff1688f657be",
+          "group_name": "Pixelleaks",
+          "victim_name": "Keyes Financial Strategies Inc.",
+          "discovered": "2026-11-26T23:31:41+00:00",
+          "discovered_date": "2026-11-26",
+          "post_url": "https://www.ransomware.live/id/S2V5ZXMgRmluYW5jaWFsIFN0cmF0ZWdpZXMgSW5jLkBQaXhlbExlYWtz",
+          "country": null,
+          "country_code": null,
+          "sector": "Financial Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "This disclosure concerns a verified set of records from an organization in the Financial advisory practice (Manulife Wealth dealer representative) sector. The material scheduled for publication compri",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "4f24cdb3523a",
+          "group_name": "Pixelleaks",
+          "victim_name": "The Law Firm of Kavesh, Minor & Otis, Inc.",
+          "discovered": "2026-11-26T23:31:21+00:00",
+          "discovered_date": "2026-11-26",
+          "post_url": "https://www.ransomware.live/id/VGhlIExhdyBGaXJtIG9mIEthdmVzaCwgTWlub3IgJiBPdGlzLCBJbmMuQFBpeGVsTGVha3M",
+          "country": "Canada",
+          "country_code": "CA",
+          "sector": "Professional Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "This disclosure concerns a verified set of records from an organization in the Estate planning, trust administration and probate law firm sector. The material scheduled for publication comprises a set",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "d3f91a8f3488",
+          "group_name": "Pixelleaks",
+          "victim_name": "MHC Financial Inc",
+          "discovered": "2026-11-26T23:31:01+00:00",
+          "discovered_date": "2026-11-26",
+          "post_url": "https://www.ransomware.live/id/TUhDIEZpbmFuY2lhbCBJbmNAUGl4ZWxMZWFrcw",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Financial Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "This disclosure concerns a verified set of records from an organization in the Financial services (independent financial advisory) sector. The material scheduled for publication comprises a set of bus",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "101d267f1396",
+          "group_name": "Pixelleaks",
+          "victim_name": "LockeBridge Capital Partners",
+          "discovered": "2026-11-26T23:30:41+00:00",
+          "discovered_date": "2026-11-26",
+          "post_url": "https://www.ransomware.live/id/TG9ja2VCcmlkZ2UgQ2FwaXRhbCBQYXJ0bmVyc0BQaXhlbExlYWtz",
+          "country": null,
+          "country_code": null,
+          "sector": "Financial Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "This disclosure concerns a verified set of records from an organization in the Financial services (middle-market M&A investment banking) sector. The material scheduled for publication comprises a set ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "d30f4b123fa9",
+          "group_name": "Pixelleaks",
+          "victim_name": "Reflex Electromechanical & Trade Co. Ltd. (Nablus pumps and elevators engineering house)",
+          "discovered": "2026-11-25T22:46:48+00:00",
+          "discovered_date": "2026-11-25",
+          "post_url": "https://www.ransomware.live/id/UmVmbGV4IEVsZWN0cm9tZWNoYW5pY2FsICYgVHJhZGUgQ28uIEx0ZC4gKE5hYmx1cyBwdW1wcyBhbmQgZWxldmF0b3JzIGVuZ2luZWVyaW5nIGhvdXNlKUBQaXhlbExlYWtz",
+          "country": null,
+          "country_code": "PS",
+          "sector": "Manufacturing",
+          "domain": null,
+          "status": null,
+          "description_snippet": "This disclosure concerns a verified set of records from an organization in the engineering and trading sector. The material scheduled for publication comprises business records, including financial, c",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "fe66d0f63647",
+          "group_name": "Pixelleaks",
+          "victim_name": "Copperstone Clothing Company (Indian garment manufacturer/exporter, SQL Server ERP estate)",
+          "discovered": "2026-11-24T22:34:48+00:00",
+          "discovered_date": "2026-11-24",
+          "post_url": "https://www.ransomware.live/id/Q29wcGVyc3RvbmUgQ2xvdGhpbmcgQ29tcGFueSAoSW5kaWFuIGdhcm1lbnQgbWFudWZhY3R1cmVyL2V4cG9ydGVyLCBTUUwgU2VydmVyIEVSUCBlc3RhdGUpQFBpeGVsTGVha3M",
+          "country": "India",
+          "country_code": "IN",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "This disclosure concerns a verified set of records from an organization in the garment manufacturing and trading sector. The material scheduled for publication comprises a set of business records, inc",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Financial Services",
+        "Manufacturing",
+        "Professional Services",
+        "Technology"
+      ],
+      "countries": [
+        "Canada",
+        "India",
+        "United States"
+      ],
+      "country_codes": [
+        "CA",
+        "IN",
+        "PS",
+        "US"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 5,
+        "prior_3_days": 2
+      },
+      "daily_counts": [
+        1,
+        1,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "daily_labels": [
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-24T22:34:48+00:00",
+      "last_seen": "2026-11-26T23:32:02+00:00"
     },
     {
       "name": "Silentvault",
@@ -2315,21 +2488,21 @@
       },
       "daily_counts": [
         0,
-        0,
         7,
+        0,
         0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-25T14:57:34+00:00",
       "last_seen": "2026-11-25T17:34:29+00:00"
@@ -2454,160 +2627,22 @@
         0,
         0,
         0,
-        0,
         6,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-27T08:43:28+00:00",
       "last_seen": "2026-11-27T15:09:03+00:00"
-    },
-    {
-      "name": "Inception",
-      "count": 6,
-      "victims": [
-        {
-          "id": "6efc9021f39d",
-          "group_name": "Inception",
-          "victim_name": "GoDaddy",
-          "discovered": "2026-11-26T18:22:01+00:00",
-          "discovered_date": "2026-11-26",
-          "post_url": "https://www.ransomware.live/id/R29EYWRkeUBJbmNlcHRpb24",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Technology",
-          "domain": null,
-          "status": null,
-          "description_snippet": "~37.5 GB / ~10,800 files, dominated by meeting and all-hands videos (~25 GB), plus Office documents, PDFs, and internal data-lake configs/docs with a small amount of Go/TypeScript code (~570 files). I",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "e12f78113d06",
-          "group_name": "Inception",
-          "victim_name": "Paramount",
-          "discovered": "2026-11-26T15:24:01+00:00",
-          "discovered_date": "2026-11-26",
-          "post_url": "https://www.ransomware.live/id/UGFyYW1vdW50QEluY2VwdGlvbg",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Other",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Contact us via Tox within 24 hours or your data will be available for download. ~5.0 TB of unreleased master key art for the 2026–27 slate (Paramount+, Showtime, BET, MTV), CBS General Ledger transact",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "1f75a53d8322",
-          "group_name": "Inception",
-          "victim_name": "Verisk",
-          "discovered": "2026-11-26T15:23:41+00:00",
-          "discovered_date": "2026-11-26",
-          "post_url": "https://www.ransomware.live/id/VmVyaXNrQEluY2VwdGlvbg",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Financial Services",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Contact us via Tox within 24 hours or your data will be available for download. (4,062 tables, 854.6 million rows) containing 17.5 million real client insurance contracts across the London-market book",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "91f142b44332",
-          "group_name": "Inception",
-          "victim_name": "McDonald's",
-          "discovered": "2026-11-26T15:23:21+00:00",
-          "discovered_date": "2026-11-26",
-          "post_url": "https://www.ransomware.live/id/TWNEb25hbGQnc0BJbmNlcHRpb24",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Retail & E-Commerce",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Contact us via Tox within 24 hours or your data will be available for download. 293 GB across 605,230 files from McDonald's AWS S3 buckets (109+ accounts, 86 GB), 28 GitHub organizations' source code,",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "abd28491dc93",
-          "group_name": "Inception",
-          "victim_name": "Mattel",
-          "discovered": "2026-11-26T15:23:02+00:00",
-          "discovered_date": "2026-11-26",
-          "post_url": "https://www.ransomware.live/id/TWF0dGVsQEluY2VwdGlvbg",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Manufacturing",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Mattel Vehicles design and product data — 2019–2021 PDR corporate metrics decks, 2021–2028 diecast rollout sheets and new-model/licensing trackers, dev milestone and show videos, RAP embargoed-asset d",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "fb7a87c37251",
-          "group_name": "Inception",
-          "victim_name": "Restaurant Brands International, Inc.",
-          "discovered": "2026-11-26T01:52:28+00:00",
-          "discovered_date": "2026-11-26",
-          "post_url": "https://www.ransomware.live/id/UmVzdGF1cmFudCBCcmFuZHMgSW50ZXJuYXRpb25hbCwgSW5jLkBJbmNlcHRpb24",
-          "country": "Canada",
-          "country_code": "CA",
-          "sector": "Hospitality",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Contact us via Tox within 48 hours or your data will be available for download. 126,038 unique Burger King US customers, extracted live from the BK Guest Support Tool GraphQL API (names, contact, DOB,",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Financial Services",
-        "Hospitality",
-        "Manufacturing",
-        "Other",
-        "Retail & E-Commerce",
-        "Technology"
-      ],
-      "countries": [
-        "Canada",
-        "United States"
-      ],
-      "country_codes": [
-        "CA",
-        "US"
-      ],
-      "trend": "up",
-      "trend_label": "Accelerating",
-      "recent_velocity": {
-        "last_3_days": 5,
-        "prior_3_days": 1
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        6,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-26",
-        "2026-11-27",
-        "2026-11-28",
-        "2026-11-29"
-      ],
-      "first_seen": "2026-11-26T01:52:28+00:00",
-      "last_seen": "2026-11-26T18:22:01+00:00"
     },
     {
       "name": "Spacebears",
@@ -2637,8 +2672,8 @@
           "post_url": "https://www.ransomware.live/id/QWxzYW5ldEBzcGFjZWJlYXJz",
           "country": "North Macedonia",
           "country_code": "MK",
-          "sector": "Technology",
-          "domain": "alsanet.com.mk",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "ALSANET is an IT solutions provider based in Skopje, North Macedonia, specializing in comprehensive IT support, infrastructure management, and hardware repair.The company offers managed IT services, c",
           "source": "ransomware.live/rss"
@@ -2652,8 +2687,8 @@
           "post_url": "https://www.ransomware.live/id/QklVUk8gUkFDSFVOS09XRSBSQUNIRVhQRVJUIFNQw5PFgUtBIFogT0dSQU5JQ1pPTsSEIE9EUE9XSUVEWklBTE5PxZpDScSEQHNwYWNlYmVhcnM",
           "country": "Poland",
           "country_code": "PL",
-          "sector": "Professional Services",
-          "domain": "www.rachexpert.pl",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "Wrocław accounting firm. Provides full bookkeeping and simplified accounting (ryczałt, KPiR) for companies and sole traders, payroll and HR, VAT, JPK, PIT and CIT returns, and files reports with the t",
           "source": "ransomware.live/rss"
@@ -2667,8 +2702,8 @@
           "post_url": "https://www.ransomware.live/id/Q2Ftc29ucyBQdHkgTHRkQHNwYWNlYmVhcnM",
           "country": "Australia",
           "country_code": "AU",
-          "sector": "Other",
-          "domain": "camsons.com.au",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "Camsons Pty Ltd is a 100% family-owned Australian bulk tipper transport company founded in the early 1950s. It specialises in the supply, delivery, and transport of quarry products, raw materials, fee",
           "source": "ransomware.live/rss"
@@ -2690,10 +2725,7 @@
         }
       ],
       "industries": [
-        "Healthcare",
-        "Other",
-        "Professional Services",
-        "Technology"
+        "Healthcare"
       ],
       "countries": [
         "Australia",
@@ -2717,21 +2749,21 @@
       },
       "daily_counts": [
         0,
-        0,
         4,
         0,
         1,
         0,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-25T02:43:21+00:00",
       "last_seen": "2026-11-27T03:51:24+00:00"
@@ -2836,29 +2868,29 @@
         "SG",
         "VN"
       ],
-      "trend": "up",
-      "trend_label": "Accelerating",
+      "trend": "down",
+      "trend_label": "Decelerating",
       "recent_velocity": {
-        "last_3_days": 5,
-        "prior_3_days": 0
+        "last_3_days": 0,
+        "prior_3_days": 5
       },
       "daily_counts": [
-        0,
         0,
         0,
         5,
         0,
         0,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-26T13:52:08+00:00",
       "last_seen": "2026-11-26T13:54:51+00:00"
@@ -2961,8 +2993,8 @@
         "prior_3_days": 5
       },
       "daily_counts": [
-        0,
         5,
+        0,
         0,
         0,
         0,
@@ -2970,13 +3002,13 @@
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-24T19:45:52+00:00",
       "last_seen": "2026-11-24T19:48:08+00:00"
@@ -2994,7 +3026,7 @@
           "post_url": "https://www.ransomware.live/id/d3d3LmxhYWxhYWxrdXdhaXQuY29tQEVjbGlwc2U",
           "country": "Kuwait",
           "country_code": "KW",
-          "sector": null,
+          "sector": "Retail & E-Commerce",
           "domain": "www.laalaalkuwait.com",
           "status": null,
           "description_snippet": "[AI generated] N/A\n\nI do not have reliable, verifiable information about a company associated with this specific website domain. Without confirmed details about its business activities, industry class",
@@ -3009,7 +3041,7 @@
           "post_url": "https://www.ransomware.live/id/Y2ZtLmNvbS5teEBFY2xpcHNl",
           "country": "Mexico",
           "country_code": "MX",
-          "sector": null,
+          "sector": "Energy & Utilities",
           "domain": "cfm.com.mx",
           "status": null,
           "description_snippet": "[AI generated] N/A",
@@ -3047,7 +3079,9 @@
         }
       ],
       "industries": [
-        "Government & Defense"
+        "Energy & Utilities",
+        "Government & Defense",
+        "Retail & E-Commerce"
       ],
       "countries": [
         "Ghana",
@@ -3068,22 +3102,22 @@
         "prior_3_days": 1
       },
       "daily_counts": [
-        0,
         1,
         0,
         0,
         0,
         0,
-        3
+        3,
+        0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-24T14:51:33+00:00",
       "last_seen": "2026-11-29T19:51:32+00:00"
@@ -3178,17 +3212,17 @@
         0,
         0,
         0,
-        0,
-        4
+        4,
+        0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-29T10:04:29+00:00",
       "last_seen": "2026-11-29T10:05:29+00:00"
@@ -3277,25 +3311,114 @@
         "prior_3_days": 3
       },
       "daily_counts": [
-        0,
         2,
         1,
         1,
         0,
         0,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-24T22:52:57+00:00",
       "last_seen": "2026-11-26T22:54:41+00:00"
+    },
+    {
+      "name": "Whitearmor",
+      "count": 3,
+      "victims": [
+        {
+          "id": "2fc2271a51c1",
+          "group_name": "Whitearmor",
+          "victim_name": "Foxconn",
+          "discovered": "2026-11-30T00:39:28+00:00",
+          "discovered_date": "2026-11-30",
+          "post_url": "https://www.ransomware.live/id/Rm94Y29ubkBXaGl0ZWFybW9y",
+          "country": "Taiwan",
+          "country_code": "TW",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Greetings,\n\nFoxconn (Hon Hai Precision Industry) is the world's largest contract electronics manufacturer, assembling devices for Apple and others, and a major AI server maker. Its 2025 annual revenue",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "c752f21fbd57",
+          "group_name": "Whitearmor",
+          "victim_name": "Foxxcon",
+          "discovered": "2026-11-29T12:58:39+00:00",
+          "discovered_date": "2026-11-29",
+          "post_url": "https://www.ransomware.live/id/Rm94eGNvbkBXaGl0ZWFybW9y",
+          "country": null,
+          "country_code": null,
+          "sector": "Technology",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Greetings,\n\nFoxconn (Hon Hai Precision Industry) is the world's largest contract electronics manufacturer, assembling devices for Apple and others, and a major AI server maker. Its 2025 annual revenue",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "c7e1b3f033f3",
+          "group_name": "Whitearmor",
+          "victim_name": "Eversource",
+          "discovered": "2026-11-26T23:33:19+00:00",
+          "discovered_date": "2026-11-26",
+          "post_url": "https://www.ransomware.live/id/RXZlcnNvdXJjZUBXaGl0ZWFybW9y",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Energy & Utilities",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Greetings,\n\nEversource is a regulated electric, natural gas, and water utility serving Connecticut, Massachusetts, and New Hampshire. Its 2025 annual revenue was $13.55 billion, a 13.8% year-over-year",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Energy & Utilities",
+        "Technology"
+      ],
+      "countries": [
+        "Taiwan",
+        "United States"
+      ],
+      "country_codes": [
+        "TW",
+        "US"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 3,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "daily_labels": [
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-26T23:33:19+00:00",
+      "last_seen": "2026-11-30T00:39:28+00:00"
     },
     {
       "name": "Puppeteer",
@@ -3371,19 +3494,19 @@
         0,
         0,
         0,
-        0,
         2,
         1,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-27T07:05:28+00:00",
       "last_seen": "2026-11-28T16:54:55+00:00"
@@ -3456,109 +3579,21 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-28T09:50:31+00:00",
       "last_seen": "2026-11-28T09:51:37+00:00"
-    },
-    {
-      "name": "Soulgroup",
-      "count": 3,
-      "victims": [
-        {
-          "id": "fc3c63c0f8d9",
-          "group_name": "Soulgroup",
-          "victim_name": "Ferrometalco (FMC)",
-          "discovered": "2026-11-27T14:58:55+00:00",
-          "discovered_date": "2026-11-27",
-          "post_url": "https://www.ransomware.live/id/RmVycm9tZXRhbGNvIChGTUMpQFNvdWxHcm91cA",
-          "country": "Colombia",
-          "country_code": "CO",
-          "sector": "Manufacturing",
-          "domain": "ferrometalco.com",
-          "status": null,
-          "description_snippet": "Established in 1979, Ferrometalco is an Egyptian industrial engineering and manufacturing company specializing in structural steel fabrication, pressure vessels, storage tanks, industrial equipment, a",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "7b71c5dc6e42",
-          "group_name": "Soulgroup",
-          "victim_name": "US CNC Machine Company",
-          "discovered": "2026-11-27T14:58:16+00:00",
-          "discovered_date": "2026-11-27",
-          "post_url": "https://www.ransomware.live/id/VVMgQ05DIE1hY2hpbmUgQ29tcGFueUBTb3VsR3JvdXA",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Manufacturing",
-          "domain": null,
-          "status": null,
-          "description_snippet": "HESQUANDOR presents itself as a precision manufacturing company specializing in CNC milling, CNC turning, and custom metal component production. The company claims to provide precision-machined parts ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "50d663690db0",
-          "group_name": "Soulgroup",
-          "victim_name": "A government website for a county in a U.S. state",
-          "discovered": "2026-11-24T02:56:45+00:00",
-          "discovered_date": "2026-11-24",
-          "post_url": "https://www.ransomware.live/id/QSBnb3Zlcm5tZW50IHdlYnNpdGUgZm9yIGEgY291bnR5IGluIGEgVS5TLiBzdGF0ZUBTb3VsR3JvdXA",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Official website of county, providing access to county government services, department information, public records, tax resources, and community updates. Sector: County Government. Location: United St",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Manufacturing"
-      ],
-      "countries": [
-        "Colombia",
-        "United States"
-      ],
-      "country_codes": [
-        "CO",
-        "US"
-      ],
-      "trend": "up",
-      "trend_label": "Accelerating",
-      "recent_velocity": {
-        "last_3_days": 2,
-        "prior_3_days": 1
-      },
-      "daily_counts": [
-        0,
-        1,
-        0,
-        0,
-        2,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-26",
-        "2026-11-27",
-        "2026-11-28",
-        "2026-11-29"
-      ],
-      "first_seen": "2026-11-24T02:56:45+00:00",
-      "last_seen": "2026-11-27T14:58:55+00:00"
     },
     {
       "name": "Dark Project",
@@ -3630,96 +3665,24 @@
       },
       "daily_counts": [
         0,
-        0,
         2,
         1,
+        0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-25T14:51:13+00:00",
       "last_seen": "2026-11-26T00:50:57+00:00"
-    },
-    {
-      "name": "Whitearmor",
-      "count": 2,
-      "victims": [
-        {
-          "id": "c752f21fbd57",
-          "group_name": "Whitearmor",
-          "victim_name": "Foxxcon",
-          "discovered": "2026-11-29T12:58:39+00:00",
-          "discovered_date": "2026-11-29",
-          "post_url": "https://www.ransomware.live/id/Rm94eGNvbkBXaGl0ZWFybW9y",
-          "country": null,
-          "country_code": null,
-          "sector": "Technology",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Greetings,\n\nFoxconn (Hon Hai Precision Industry) is the world's largest contract electronics manufacturer, assembling devices for Apple and others, and a major AI server maker. Its 2025 annual revenue",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "c7e1b3f033f3",
-          "group_name": "Whitearmor",
-          "victim_name": "Eversource",
-          "discovered": "2026-11-26T23:33:19+00:00",
-          "discovered_date": "2026-11-26",
-          "post_url": "https://www.ransomware.live/id/RXZlcnNvdXJjZUBXaGl0ZWFybW9y",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Energy & Utilities",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Greetings,\n\nEversource is a regulated electric, natural gas, and water utility serving Connecticut, Massachusetts, and New Hampshire. Its 2025 annual revenue was $13.55 billion, a 13.8% year-over-year",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Energy & Utilities",
-        "Technology"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "country_codes": [
-        "US"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 2,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        1
-      ],
-      "daily_labels": [
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-26",
-        "2026-11-27",
-        "2026-11-28",
-        "2026-11-29"
-      ],
-      "first_seen": "2026-11-26T23:33:19+00:00",
-      "last_seen": "2026-11-29T12:58:39+00:00"
     },
     {
       "name": "Hyflock",
@@ -3768,6 +3731,79 @@
       "trend": "insufficient_data",
       "trend_label": "Limited Data",
       "recent_velocity": {
+        "last_3_days": 1,
+        "prior_3_days": 1
+      },
+      "daily_counts": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "daily_labels": [
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-26T08:53:07+00:00",
+      "last_seen": "2026-11-28T14:52:10+00:00"
+    },
+    {
+      "name": "Soulgroup",
+      "count": 2,
+      "victims": [
+        {
+          "id": "fc3c63c0f8d9",
+          "group_name": "Soulgroup",
+          "victim_name": "Ferrometalco (FMC)",
+          "discovered": "2026-11-27T14:58:55+00:00",
+          "discovered_date": "2026-11-27",
+          "post_url": "https://www.ransomware.live/id/RmVycm9tZXRhbGNvIChGTUMpQFNvdWxHcm91cA",
+          "country": "Colombia",
+          "country_code": "CO",
+          "sector": "Manufacturing",
+          "domain": "ferrometalco.com",
+          "status": null,
+          "description_snippet": "Established in 1979, Ferrometalco is an Egyptian industrial engineering and manufacturing company specializing in structural steel fabrication, pressure vessels, storage tanks, industrial equipment, a",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "7b71c5dc6e42",
+          "group_name": "Soulgroup",
+          "victim_name": "US CNC Machine Company",
+          "discovered": "2026-11-27T14:58:16+00:00",
+          "discovered_date": "2026-11-27",
+          "post_url": "https://www.ransomware.live/id/VVMgQ05DIE1hY2hpbmUgQ29tcGFueUBTb3VsR3JvdXA",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Manufacturing",
+          "domain": null,
+          "status": null,
+          "description_snippet": "HESQUANDOR presents itself as a precision manufacturing company specializing in CNC milling, CNC turning, and custom metal component production. The company claims to provide precision-machined parts ",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Manufacturing"
+      ],
+      "countries": [
+        "Colombia",
+        "United States"
+      ],
+      "country_codes": [
+        "CO",
+        "US"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
         "last_3_days": 2,
         "prior_3_days": 0
       },
@@ -3775,22 +3811,22 @@
         0,
         0,
         0,
-        1,
+        2,
         0,
-        1,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "first_seen": "2026-11-26T08:53:07+00:00",
-      "last_seen": "2026-11-28T14:52:10+00:00"
+      "first_seen": "2026-11-27T14:58:16+00:00",
+      "last_seen": "2026-11-27T14:58:55+00:00"
     },
     {
       "name": "Anubis",
@@ -3845,21 +3881,21 @@
       },
       "daily_counts": [
         0,
+        1,
+        1,
         0,
-        1,
-        1,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-25T18:31:40+00:00",
       "last_seen": "2026-11-26T21:22:20+00:00"
@@ -3918,96 +3954,23 @@
       "daily_counts": [
         0,
         0,
-        0,
         2,
         0,
         0,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-26T02:05:56+00:00",
       "last_seen": "2026-11-26T02:06:32+00:00"
-    },
-    {
-      "name": "Scarlettgroup",
-      "count": 2,
-      "victims": [
-        {
-          "id": "226912af28ed",
-          "group_name": "Scarlettgroup",
-          "victim_name": "liverpool.ac.uk",
-          "discovered": "2026-11-25T18:30:00+00:00",
-          "discovered_date": "2026-11-25",
-          "post_url": "https://www.ransomware.live/id/bGl2ZXJwb29sLmFjLnVrQFNjYXJsZXR0Z3JvdXA",
-          "country": "United Kingdom",
-          "country_code": "GB",
-          "sector": "Education",
-          "domain": "liverpool.ac.uk",
-          "status": null,
-          "description_snippet": "The University of Liverpool is a leading Russell Group university in the UK, renowned for academic excellence, innovative research, and global education.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "1b26f2fc5831",
-          "group_name": "Scarlettgroup",
-          "victim_name": "knox.edu",
-          "discovered": "2026-11-24T03:59:27+00:00",
-          "discovered_date": "2026-11-24",
-          "post_url": "https://www.ransomware.live/id/a25veC5lZHVAU2NhcmxldHRncm91cA",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "knox.edu",
-          "status": null,
-          "description_snippet": "Knox College is a private liberal arts college founded in 1837 in Galesburg, Illinois, offering 42 majors, small class sizes, and hands-on learning opportunities such as research and internships.",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Education"
-      ],
-      "countries": [
-        "United Kingdom",
-        "United States"
-      ],
-      "country_codes": [
-        "GB",
-        "US"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 0,
-        "prior_3_days": 2
-      },
-      "daily_counts": [
-        0,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-26",
-        "2026-11-27",
-        "2026-11-28",
-        "2026-11-29"
-      ],
-      "first_seen": "2026-11-24T03:59:27+00:00",
-      "last_seen": "2026-11-25T18:30:00+00:00"
     },
     {
       "name": "Climax Inc",
@@ -4061,21 +4024,21 @@
       },
       "daily_counts": [
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-25T01:22:54+00:00",
       "last_seen": "2026-11-25T01:23:29+00:00"
@@ -4129,8 +4092,8 @@
         "prior_3_days": 2
       },
       "daily_counts": [
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -4138,16 +4101,70 @@
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-24T21:21:52+00:00",
       "last_seen": "2026-11-24T21:22:14+00:00"
+    },
+    {
+      "name": "Nightspire",
+      "count": 1,
+      "victims": [
+        {
+          "id": "d5860a6c62a3",
+          "group_name": "Nightspire",
+          "victim_name": "Servertize",
+          "discovered": "2026-11-30T05:44:51+00:00",
+          "discovered_date": "2026-11-30",
+          "post_url": "https://www.ransomware.live/id/U2VydmVydGl6ZUBuaWdodHNwaXJl",
+          "country": "Turkey",
+          "country_code": "TR",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Data is not available now.",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [],
+      "countries": [
+        "Turkey"
+      ],
+      "country_codes": [
+        "TR"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 1,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "daily_labels": [
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30T05:44:51+00:00",
+      "last_seen": "2026-11-30T05:44:51+00:00"
     },
     {
       "name": "Beast",
@@ -4188,17 +4205,17 @@
         0,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-29T12:15:25+00:00",
       "last_seen": "2026-11-29T12:15:25+00:00"
@@ -4243,18 +4260,18 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-28T12:27:40+00:00",
       "last_seen": "2026-11-28T12:27:40+00:00"
@@ -4294,19 +4311,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-27T13:50:52+00:00",
       "last_seen": "2026-11-27T13:50:52+00:00"
@@ -4350,19 +4367,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-27T01:02:46+00:00",
       "last_seen": "2026-11-27T01:02:46+00:00"
@@ -4406,19 +4423,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-27T00:58:27+00:00",
       "last_seen": "2026-11-27T00:58:27+00:00"
@@ -4455,26 +4472,26 @@
       "trend": "insufficient_data",
       "trend_label": "Limited Data",
       "recent_velocity": {
-        "last_3_days": 1,
-        "prior_3_days": 0
+        "last_3_days": 0,
+        "prior_3_days": 1
       },
       "daily_counts": [
-        0,
         0,
         0,
         1,
         0,
         0,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-26T14:47:48+00:00",
       "last_seen": "2026-11-26T14:47:48+00:00"
@@ -4507,26 +4524,26 @@
       "trend": "insufficient_data",
       "trend_label": "Limited Data",
       "recent_velocity": {
-        "last_3_days": 1,
-        "prior_3_days": 0
+        "last_3_days": 0,
+        "prior_3_days": 1
       },
       "daily_counts": [
-        0,
         0,
         0,
         1,
         0,
         0,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-26T10:17:09+00:00",
       "last_seen": "2026-11-26T10:17:09+00:00"
@@ -4566,21 +4583,21 @@
       },
       "daily_counts": [
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-25T22:21:01+00:00",
       "last_seen": "2026-11-25T22:21:01+00:00"
@@ -4622,24 +4639,78 @@
       },
       "daily_counts": [
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-25T20:45:02+00:00",
       "last_seen": "2026-11-25T20:45:02+00:00"
+    },
+    {
+      "name": "Scarlettgroup",
+      "count": 1,
+      "victims": [
+        {
+          "id": "226912af28ed",
+          "group_name": "Scarlettgroup",
+          "victim_name": "liverpool.ac.uk",
+          "discovered": "2026-11-25T18:30:00+00:00",
+          "discovered_date": "2026-11-25",
+          "post_url": "https://www.ransomware.live/id/bGl2ZXJwb29sLmFjLnVrQFNjYXJsZXR0Z3JvdXA",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "sector": null,
+          "domain": "liverpool.ac.uk",
+          "status": null,
+          "description_snippet": "The University of Liverpool is a leading Russell Group university in the UK, renowned for academic excellence, innovative research, and global education.",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [],
+      "countries": [
+        "United Kingdom"
+      ],
+      "country_codes": [
+        "GB"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 0,
+        "prior_3_days": 1
+      },
+      "daily_counts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "daily_labels": [
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-25T18:30:00+00:00",
+      "last_seen": "2026-11-25T18:30:00+00:00"
     },
     {
       "name": "Black X",
@@ -4675,8 +4746,8 @@
         "prior_3_days": 1
       },
       "daily_counts": [
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -4684,13 +4755,13 @@
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-24T19:46:11+00:00",
       "last_seen": "2026-11-24T19:46:11+00:00"
@@ -4729,8 +4800,8 @@
         "prior_3_days": 1
       },
       "daily_counts": [
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -4738,127 +4809,139 @@
         0
       ],
       "daily_labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "first_seen": "2026-11-24T14:41:05+00:00",
       "last_seen": "2026-11-24T14:41:05+00:00"
-    },
-    {
-      "name": "Aoqin",
-      "count": 1,
-      "victims": [
-        {
-          "id": "b0c4f75cbd53",
-          "group_name": "Aoqin",
-          "victim_name": "Coneco Engineers & Scientists",
-          "discovered": "2026-11-24T07:50:30+00:00",
-          "discovered_date": "2026-11-24",
-          "post_url": "https://www.ransomware.live/id/Q29uZWNvIEVuZ2luZWVycyAmIFNjaWVudGlzdHNAQW9xaW4",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Coneco Engineers & Scientists is a firm based in the Northeast that has been delivering innovative, practical, and cost-effective engineering and scientific solutions for over 30 years. They cater to ",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [],
-      "countries": [
-        "United States"
-      ],
-      "country_codes": [
-        "US"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 0,
-        "prior_3_days": 1
-      },
-      "daily_counts": [
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-26",
-        "2026-11-27",
-        "2026-11-28",
-        "2026-11-29"
-      ],
-      "first_seen": "2026-11-24T07:50:30+00:00",
-      "last_seen": "2026-11-24T07:50:30+00:00"
-    },
-    {
-      "name": "Safepay",
-      "count": 1,
-      "victims": [
-        {
-          "id": "687581e68667",
-          "group_name": "Safepay",
-          "victim_name": "kneron.com",
-          "discovered": "2026-11-24T06:24:21+00:00",
-          "discovered_date": "2026-11-24",
-          "post_url": "https://www.ransomware.live/id/a25lcm9uLmNvbUBzYWZlcGF5",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "kneron.com",
-          "status": null,
-          "description_snippet": "Founded in October 2015 by Albert Liu, the company is headquartered in San Diego, California, United States. Kneron focuses on …",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [],
-      "countries": [
-        "United States"
-      ],
-      "country_codes": [
-        "US"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 0,
-        "prior_3_days": 1
-      },
-      "daily_counts": [
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-26",
-        "2026-11-27",
-        "2026-11-28",
-        "2026-11-29"
-      ],
-      "first_seen": "2026-11-24T06:24:21+00:00",
-      "last_seen": "2026-11-24T06:24:21+00:00"
     }
   ],
   "victims": [
+    {
+      "id": "d5860a6c62a3",
+      "group_name": "Nightspire",
+      "victim_name": "Servertize",
+      "discovered": "2026-11-30T05:44:51+00:00",
+      "discovered_date": "2026-11-30",
+      "post_url": "https://www.ransomware.live/id/U2VydmVydGl6ZUBuaWdodHNwaXJl",
+      "country": "Turkey",
+      "country_code": "TR",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Data is not available now.",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "c0194131535b",
+      "group_name": "Inception",
+      "victim_name": "Walmart, Inc.",
+      "discovered": "2026-11-30T05:22:30+00:00",
+      "discovered_date": "2026-11-30",
+      "post_url": "https://www.ransomware.live/id/V2FsbWFydCwgSW5jLkBJbmNlcHRpb24",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "21,389 corporate documents (36 GB): HR wage & hour forms, signed labor-relations notices, clinical SOPs, officer strategy memos, supply-chain operating playbooks, realty floor plans. 95,803 media file",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "e21941e6ffa2",
+      "group_name": "Incransom",
+      "victim_name": "NeedThese",
+      "discovered": "2026-11-30T00:56:10+00:00",
+      "discovered_date": "2026-11-30",
+      "post_url": "https://www.ransomware.live/id/TmVlZFRoZXNlQGluY3JhbnNvbQ",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Not Found",
+      "domain": "needthese.com",
+      "status": null,
+      "description_snippet": "NeedThese is a technology systems integrator specializing in providing innovative technology solutions to school districts across the nation for over 25 years. They offer a wide range of products and ",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "f3c4ce1666a3",
+      "group_name": "Incransom",
+      "victim_name": "Koba Kensetsu Co., Ltd.",
+      "discovered": "2026-11-30T00:55:51+00:00",
+      "discovered_date": "2026-11-30",
+      "post_url": "https://www.ransomware.live/id/S29iYSBLZW5zZXRzdSBDby4sIEx0ZC5AaW5jcmFuc29t",
+      "country": "Japan",
+      "country_code": "JP",
+      "sector": "Manufacturing",
+      "domain": null,
+      "status": null,
+      "description_snippet": "\"Koba Kensetsu\" (Koba Construction; in Japanese: 株式会社コバ建設) is a Japanese general contractor based in Tokyo—a family-owned business.\n\nIt was founded in March 1975 as a private firm called \"Kobayashi Ke",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "c59c469d3ee0",
+      "group_name": "Incransom",
+      "victim_name": "Myler & Szczypka",
+      "discovered": "2026-11-30T00:55:32+00:00",
+      "discovered_date": "2026-11-30",
+      "post_url": "https://www.ransomware.live/id/TXlsZXIgJiBTemN6eXBrYUBpbmNyYW5zb20",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Professional Services",
+      "domain": "mspccpa.com",
+      "status": null,
+      "description_snippet": "With over 25 years experience, we can help you with all your accounting needs. We are excited to announce that we have opened an additional office in Downtown Northville, and moved our Ann Arbor offic",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "21a0505f65a3",
+      "group_name": "Incransom",
+      "victim_name": "Sakurai Trading Co., Ltd.",
+      "discovered": "2026-11-30T00:55:13+00:00",
+      "discovered_date": "2026-11-30",
+      "post_url": "https://www.ransomware.live/id/U2FrdXJhaSBUcmFkaW5nIENvLiwgTHRkLkBpbmNyYW5zb20",
+      "country": "Japan",
+      "country_code": "JP",
+      "sector": "Other",
+      "domain": null,
+      "status": null,
+      "description_snippet": "株式会社 桜井製作所 specializes in precision parts processing and machine tool development, aiming to contribute to a prosperous society. They offer a range of products including multi-head 3D printers and cus",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "416b618f3f0b",
+      "group_name": "Incransom",
+      "victim_name": "Arrows Corporation Co., Ltd.",
+      "discovered": "2026-11-30T00:54:54+00:00",
+      "discovered_date": "2026-11-30",
+      "post_url": "https://www.ransomware.live/id/QXJyb3dzIENvcnBvcmF0aW9uIENvLiwgTHRkLkBpbmNyYW5zb20",
+      "country": "Japan",
+      "country_code": "JP",
+      "sector": "Manufacturing",
+      "domain": null,
+      "status": null,
+      "description_snippet": "Arrows Corporation began its operations in July 2006 as an insurance business.\n\nSince then, we have expanded our business to include solar power generation, energy storage systems, Home Energy Managem",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "2fc2271a51c1",
+      "group_name": "Whitearmor",
+      "victim_name": "Foxconn",
+      "discovered": "2026-11-30T00:39:28+00:00",
+      "discovered_date": "2026-11-30",
+      "post_url": "https://www.ransomware.live/id/Rm94Y29ubkBXaGl0ZWFybW9y",
+      "country": "Taiwan",
+      "country_code": "TW",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Greetings,\n\nFoxconn (Hon Hai Precision Industry) is the world's largest contract electronics manufacturer, assembling devices for Apple and others, and a major AI server maker. Its 2025 annual revenue",
+      "source": "ransomware.live/rss"
+    },
     {
       "id": "bdd5d62bb061",
       "group_name": "Eclipse",
@@ -4868,7 +4951,7 @@
       "post_url": "https://www.ransomware.live/id/d3d3LmxhYWxhYWxrdXdhaXQuY29tQEVjbGlwc2U",
       "country": "Kuwait",
       "country_code": "KW",
-      "sector": null,
+      "sector": "Retail & E-Commerce",
       "domain": "www.laalaalkuwait.com",
       "status": null,
       "description_snippet": "[AI generated] N/A\n\nI do not have reliable, verifiable information about a company associated with this specific website domain. Without confirmed details about its business activities, industry class",
@@ -4883,7 +4966,7 @@
       "post_url": "https://www.ransomware.live/id/SGlnaCBSaXNlIEZpbmFuY2lhbCBMTENAcWlsaW4",
       "country": "United States",
       "country_code": "US",
-      "sector": null,
+      "sector": "Financial Services",
       "domain": null,
       "status": null,
       "description_snippet": "N/A",
@@ -4898,8 +4981,8 @@
       "post_url": "https://www.ransomware.live/id/RGlnaXRhbCBTb2Z0d2FyZSAmIFNvbHV0aW9uc0BxaWxpbg",
       "country": "Spain",
       "country_code": "ES",
-      "sector": null,
-      "domain": null,
+      "sector": "Technology",
+      "domain": "dss.es",
       "status": null,
       "description_snippet": "N/A",
       "source": "ransomware.live/rss"
@@ -4913,8 +4996,8 @@
       "post_url": "https://www.ransomware.live/id/SWxsaW5vaXMgVGVsZXBob25lQHFpbGlu",
       "country": "United States",
       "country_code": "US",
-      "sector": null,
-      "domain": null,
+      "sector": "Energy & Utilities",
+      "domain": "www.illinoistelephone.com",
       "status": null,
       "description_snippet": "N/A",
       "source": "ransomware.live/rss"
@@ -4928,7 +5011,7 @@
       "post_url": "https://www.ransomware.live/id/Y2ZtLmNvbS5teEBFY2xpcHNl",
       "country": "Mexico",
       "country_code": "MX",
-      "sector": null,
+      "sector": "Energy & Utilities",
       "domain": "cfm.com.mx",
       "status": null,
       "description_snippet": "[AI generated] N/A",
@@ -6503,7 +6586,7 @@
       "post_url": "https://www.ransomware.live/id/bGl2ZXJwb29sLmFjLnVrQFNjYXJsZXR0Z3JvdXA",
       "country": "United Kingdom",
       "country_code": "GB",
-      "sector": "Education",
+      "sector": null,
       "domain": "liverpool.ac.uk",
       "status": null,
       "description_snippet": "The University of Liverpool is a leading Russell Group university in the UK, renowned for academic excellence, innovative research, and global education.",
@@ -7013,8 +7096,8 @@
       "post_url": "https://www.ransomware.live/id/QWxzYW5ldEBzcGFjZWJlYXJz",
       "country": "North Macedonia",
       "country_code": "MK",
-      "sector": "Technology",
-      "domain": "alsanet.com.mk",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "ALSANET is an IT solutions provider based in Skopje, North Macedonia, specializing in comprehensive IT support, infrastructure management, and hardware repair.The company offers managed IT services, c",
       "source": "ransomware.live/rss"
@@ -7028,8 +7111,8 @@
       "post_url": "https://www.ransomware.live/id/QklVUk8gUkFDSFVOS09XRSBSQUNIRVhQRVJUIFNQw5PFgUtBIFogT0dSQU5JQ1pPTsSEIE9EUE9XSUVEWklBTE5PxZpDScSEQHNwYWNlYmVhcnM",
       "country": "Poland",
       "country_code": "PL",
-      "sector": "Professional Services",
-      "domain": "www.rachexpert.pl",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "Wrocław accounting firm. Provides full bookkeeping and simplified accounting (ryczałt, KPiR) for companies and sole traders, payroll and HR, VAT, JPK, PIT and CIT returns, and files reports with the t",
       "source": "ransomware.live/rss"
@@ -7043,8 +7126,8 @@
       "post_url": "https://www.ransomware.live/id/Q2Ftc29ucyBQdHkgTHRkQHNwYWNlYmVhcnM",
       "country": "Australia",
       "country_code": "AU",
-      "sector": "Other",
-      "domain": "camsons.com.au",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "Camsons Pty Ltd is a 100% family-owned Australian bulk tipper transport company founded in the early 1950s. It specialises in the supply, delivery, and transport of quarry products, raw materials, fee",
       "source": "ransomware.live/rss"
@@ -7737,126 +7820,6 @@
       "domain": null,
       "status": null,
       "description_snippet": "N/A",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "9412bfb76a03",
-      "group_name": "Incransom",
-      "victim_name": "fiwealth.com",
-      "discovered": "2026-11-24T11:39:16+00:00",
-      "discovered_date": "2026-11-24",
-      "post_url": "https://www.ransomware.live/id/Zml3ZWFsdGguY29tQGluY3JhbnNvbQ",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": "fiwealth.com",
-      "status": null,
-      "description_snippet": "Foundations Investment Advisors, LLC is a private American investment advisory firm (registered with the SEC, headquartered in Phoenix, Arizona) that operates as a B2B platform for independent financi",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "12807e3a4d4c",
-      "group_name": "Qilin",
-      "victim_name": "Mayerhofer Hoch-, Tief- und Ingenieurbau GmbH",
-      "discovered": "2026-11-24T08:39:50+00:00",
-      "discovered_date": "2026-11-24",
-      "post_url": "https://www.ransomware.live/id/TWF5ZXJob2ZlciBIb2NoLSwgVGllZi0gdW5kIEluZ2VuaWV1cmJhdSBHbWJIQHFpbGlu",
-      "country": "Germany",
-      "country_code": "DE",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "N/A",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "b0c4f75cbd53",
-      "group_name": "Aoqin",
-      "victim_name": "Coneco Engineers & Scientists",
-      "discovered": "2026-11-24T07:50:30+00:00",
-      "discovered_date": "2026-11-24",
-      "post_url": "https://www.ransomware.live/id/Q29uZWNvIEVuZ2luZWVycyAmIFNjaWVudGlzdHNAQW9xaW4",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Coneco Engineers & Scientists is a firm based in the Northeast that has been delivering innovative, practical, and cost-effective engineering and scientific solutions for over 30 years. They cater to ",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "6c9a29b903b0",
-      "group_name": "Pixelleaks",
-      "victim_name": "IIM Raipur perimeter (Indian Institute of Management)",
-      "discovered": "2026-11-24T06:59:26+00:00",
-      "discovered_date": "2026-11-24",
-      "post_url": "https://www.ransomware.live/id/SUlNIFJhaXB1ciBwZXJpbWV0ZXIgKEluZGlhbiBJbnN0aXR1dGUgb2YgTWFuYWdlbWVudClAUGl4ZWxMZWFrcw",
-      "country": "India",
-      "country_code": "IN",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "This disclosure concerns a verified set of records from an organization in the Government institute (education) sector. The material scheduled for publication comprises a set of business records, incl",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "47c498bd5022",
-      "group_name": "Pixelleaks",
-      "victim_name": "NKN Delhi PoP (National Knowledge Network / NIC / MeitY, India)",
-      "discovered": "2026-11-24T06:59:06+00:00",
-      "discovered_date": "2026-11-24",
-      "post_url": "https://www.ransomware.live/id/TktOIERlbGhpIFBvUCAoTmF0aW9uYWwgS25vd2xlZGdlIE5ldHdvcmsgLyBOSUMgLyBNZWl0WSwgSW5kaWEpQFBpeGVsTGVha3M",
-      "country": "India",
-      "country_code": "IN",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "This disclosure concerns a verified set of records from an organization in the National research-network infrastructure sector. The material scheduled for publication comprises a set of business recor",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "687581e68667",
-      "group_name": "Safepay",
-      "victim_name": "kneron.com",
-      "discovered": "2026-11-24T06:24:21+00:00",
-      "discovered_date": "2026-11-24",
-      "post_url": "https://www.ransomware.live/id/a25lcm9uLmNvbUBzYWZlcGF5",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": "kneron.com",
-      "status": null,
-      "description_snippet": "Founded in October 2015 by Albert Liu, the company is headquartered in San Diego, California, United States. Kneron focuses on …",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "1b26f2fc5831",
-      "group_name": "Scarlettgroup",
-      "victim_name": "knox.edu",
-      "discovered": "2026-11-24T03:59:27+00:00",
-      "discovered_date": "2026-11-24",
-      "post_url": "https://www.ransomware.live/id/a25veC5lZHVAU2NhcmxldHRncm91cA",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": "knox.edu",
-      "status": null,
-      "description_snippet": "Knox College is a private liberal arts college founded in 1837 in Galesburg, Illinois, offering 42 majors, small class sizes, and hands-on learning opportunities such as research and internships.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "50d663690db0",
-      "group_name": "Soulgroup",
-      "victim_name": "A government website for a county in a U.S. state",
-      "discovered": "2026-11-24T02:56:45+00:00",
-      "discovered_date": "2026-11-24",
-      "post_url": "https://www.ransomware.live/id/QSBnb3Zlcm5tZW50IHdlYnNpdGUgZm9yIGEgY291bnR5IGluIGEgVS5TLiBzdGF0ZUBTb3VsR3JvdXA",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Official website of county, providing access to county government services, department information, public records, tax resources, and community updates. Sector: County Government. Location: United St",
       "source": "ransomware.live/rss"
     }
   ]
