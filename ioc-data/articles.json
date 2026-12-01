@@ -1,6 +1,29 @@
 {
     "articles": [
         {
+            "id": "no-sleep-november-2026-cybersecurity-retrospective",
+            "date": "December 01, 2026",
+            "category": "Threat Analysis",
+            "badge": "RETROSPECTIVE",
+            "title": "NO SLEEP NOVEMBER 2026: The Breaches, the Breakdowns, and the People Left Watching the Alerts",
+            "excerpt": "Evidence-based November 2026 cybersecurity retrospective covering Microsoft 365, DigiCert, SAP, 1Password, 44 CISA KEVs, comparable ransomware trends, and operational lessons for defense teams.",
+            "tags": [
+                "Cybersecurity Retrospective",
+                "Threat Analysis",
+                "Data Breaches",
+                "Supply Chain Security",
+                "CISA KEV",
+                "Ransomware Trends",
+                "SOC Operations",
+                "Identity Security"
+            ],
+            "author": "Harish G",
+            "featured": true,
+            "readTime": "12 min read",
+            "image": "/images/articles/no-sleep-november-2026-cybersecurity-retrospective.jpg",
+            "externalUrl": "/articles/no-sleep-november-2026-cybersecurity-retrospective.html"
+        },
+        {
             "id": "report-20261109",
             "title": "Weekly Threat Report: November 09, 2026",
             "date": "November 09, 2026",
