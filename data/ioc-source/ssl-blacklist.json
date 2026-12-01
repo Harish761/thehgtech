@@ -1,12 +1,12 @@
 {
   "vendor": "SSL Blacklist",
-  "lastUpdated": "2026-12-01T14:09:25.996892+05:30",
+  "lastUpdated": "2026-12-01T21:22:52.279583+05:30",
   "totalCount": 10852,
   "displayedCount": 10852,
   "isCapped": false,
   "cappingStrategy": null,
-  "isStale": false,
-  "feedStatus": "active",
+  "isStale": true,
+  "feedStatus": "stale",
   "iocs": [
     {
       "type": "ssl-cert",
