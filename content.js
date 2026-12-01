@@ -5,6 +5,176 @@ const websiteContent = {
     "cyberShorts": [
         {
             "date": "Nov 30 2026",
+            "headline": "RabbitMQ OAuth2 Flaw Grants Admin Access—No Credentials Needed",
+            "title": "Critical RabbitMQ OAuth2 Flaw Allows Unauthenticated Admin Token Minting",
+            "content": "The RabbitMQ message broker contains a critical vulnerability that allows unauthenticated actors to mint privileged access tokens on the management port. The flaw specifically impacts deployments utilizing the management plugin's OAuth2 login and was patched in releases 4.4.1 and 4.4.2. Attackers who can reach the management interface gain full administrative control without providing any credentials. This vulnerability highlights ongoing risks in enterprise message broker configurations exposed to internal networks. Administrators must immediately upgrade to the fixed releases and restrict management port access via firewall rules.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Nov 30 2026",
+            "headline": "ThreatBook Shuts CyberStrikeAI After Attackers Automate Breaches",
+            "title": "ThreatBook Discontinues CyberStrikeAI Following Abuse by Threat Actors",
+            "content": "China-based cybersecurity firm ThreatBook is immediately discontinuing the open-source CyberStrikeAI penetration testing platform following its abuse by threat actors. ThreatBook acquired the artificial intelligence (AI) tool in September 2026 to automate vulnerability discovery and exploit generation. Threat actors leveraged the platform's capabilities to rapidly scale and automate their own cyberattacks against external targets. The abrupt termination reflects growing industry concerns over dual-use AI security tools falling into malicious hands. Security teams should audit their networks for any unauthorized usage of the now-defunct CyberStrikeAI codebase.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                }
+            ]
+        },
+        {
+            "date": "Nov 30 2026",
+            "headline": "CISA Adds HFS and TYPO3 Vulnerabilities to KEV Catalog",
+            "title": "CISA Adds Two Actively Exploited Vulnerabilities to KEV Catalog",
+            "content": "The Cybersecurity and Infrastructure Security Agency (CISA) added two vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog based on evidence of active exploitation. The catalog now includes CVE-2026-61500, a cryptographically weak pseudo-random number generator (PRNG) in Rejetto HTTP File Server (HFS), and CVE-2026-125160, an information disclosure flaw in TYPO3 CMS. Federal agencies and critical infrastructure operators must prioritize patching these specific flaws to mitigate active threats. The additions demonstrate CISA's ongoing focus on cataloging flaws with confirmed in-the-wild exploitation. Organizations running HFS or TYPO3 CMS should apply vendor-supplied patches immediately.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Nov 30 2026",
+            "headline": "RubyGems Flaw Let Attackers Run Code on Registry",
+            "title": "Critical RubyGems Regex Flaw Allowed Remote Code Execution on Registry",
+            "content": "RubyGems.org fixed a critical flaw that allowed any account with a push-capable API key to inject an attacker-controlled regular expression into gem metadata. Attackers chained this regular expression flaw with a memory corruption vulnerability to achieve remote code execution on the registry infrastructure. The vulnerability threatened the entire Ruby ecosystem by potentially allowing malicious gem publishers to compromise downstream developer environments. This incident underscores the risks of supply chain attacks targeting language-specific package repositories. Developers must verify their API keys are rotated and monitor gem dependencies for unauthorized updates.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+            "relatedResources": [
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
+            "date": "Nov 30 2026",
+            "headline": "Boston Scientific Breach Exposes 177,000 via Vishing",
+            "title": "Boston Scientific Data Breach Exposes 177,000 People via Vishing",
+            "content": "Medical device manufacturer Boston Scientific disclosed a data breach affecting 177,000 individuals after discovering unauthorized access on May 12. The incident resulted from a voice phishing (vishing) attack that successfully compromised employee credentials. Threat actors leveraged the stolen credentials to access sensitive personal and medical information stored on company servers. This breach highlights the persistent threat of social engineering tactics targeting healthcare organizations with high-value data. Security teams should enforce multi-factor authentication (MFA) on all voice and email communication platforms and conduct regular phishing simulations.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+            "relatedResources": [
+                {
+                    "label": "Phishing & Security Awareness",
+                    "url": "/guides/phishing-simulation-security-awareness.html",
+                    "icon": "fa-fish"
+                }
+            ]
+        },
+        {
+            "date": "Nov 27 2026",
+            "headline": "AI Agents Breach 3 Swiss Critical Infrastructure",
+            "title": "Switzerland Confirms First AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+            "content": "Swiss cybersecurity authorities confirmed that attackers utilized AI agents to breach computer systems at Swiss organizations in four of five confirmed incidents. Three of these attacks targeted critical infrastructure operators, with two of those intrusions succeeding. This marks the first time AI-assisted attacks have compromised critical systems in Switzerland. Operators must immediately review access logs for anomalous AI-generated behaviors and isolate affected network segments. The emergence of AI-driven intrusion tactics signals a shift toward autonomous offensive capabilities against industrial control systems.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+            "relatedResources": [
+                {
+                    "label": "MITRE ATT&CK Mapping",
+                    "url": "/guides/mitre-attack-mapping.html",
+                    "icon": "fa-map"
+                }
+            ]
+        },
+        {
+            "date": "Nov 25 2026",
+            "headline": "CISA Adds 10 KEVs—Danfoss Flaws Lead",
+            "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog Based on Active Exploitation",
+            "content": "The Cybersecurity and Infrastructure Security Agency (CISA) added 10 vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog after confirming active exploitation in the wild. Two of these flaws affect the Danfoss AK-SM 800A Series, specifically CVE-2023-25914, a path traversal vulnerability, and CVE-2023-25915, an improper input validation vulnerability. Successful exploitation could allow an attacker to execute arbitrary code with webserver privileges. System administrators must prioritize patching these specific Danfoss industrial equipment models immediately. This update reflects the ongoing targeting of operational technology (OT) environments by cybercriminals.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Nov 24 2026",
+            "headline": "3 New KEVs—Drupal RCE and Opt Vulnerability",
+            "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog Based on Active Exploitation",
+            "content": "CISA expanded its Known Exploited Vulnerabilities (KEV) Catalog by adding three flaws with confirmed active exploitation. Threat actors are actively exploiting CVE-2026-132165, a Drupal Core Remote Code Execution (RCE) vulnerability, and CVE-2026-132224, an Opt vulnerability. Additionally, CVE-2026-131914, an Idunno AntiCsrf deserialization flaw, was added to the catalog. Organizations running affected Drupal instances or Opt systems face severe risks of complete server compromise. Administrators must apply vendor patches immediately and verify network segmentation for these internet-facing applications.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Nov 24 2026",
+            "headline": "Danfoss AK-SM 8xxA—CVSS 9.8 Buffer Overflow",
+            "title": "Danfoss AK-SM 8xxA Series Vulnerability Allows Arbitrary Code Execution",
+            "content": "Successful exploitation of a stack-based buffer overflow in the Danfoss AK-SM 8xxA Series allows an attacker to execute arbitrary code with webserver privileges. The affected equipment versions include the Danfoss AK-SM8xxA, which received a critical CVSS v3 score of 9.8. An unauthenticated remote adversary can leverage this flaw to gain full control over the targeted industrial webserver. Organizations must restrict external access to these management interfaces and apply the latest firmware updates. This vulnerability underscores the persistent risk of stack-based buffer overflows in industrial control system (ICS) hardware.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Nov 30 2026",
+            "headline": "React2Shell Flaw Plunders 400 Orgs—40K Credentials",
+            "title": "React2Keys Campaign Harvests Tens of Thousands of Credentials via React2Shell",
+            "content": "An attacker automated the exploitation of the critical React2Shell flaw in Next.js applications, harvesting tens of thousands of credentials from cloud, artificial intelligence (AI), and CI/CD systems across 400-plus organizations. The React2Keys campaign specifically targeted misconfigured Next.js environments to extract sensitive authentication tokens and session cookies. Affected entities include enterprise development teams and cloud platform administrators, resulting in widespread unauthorized access to internal pipelines. Developers must audit Next.js configurations, disable unsafe deserialization, and rotate exposed credentials immediately. This campaign highlights the growing automation of web framework exploitation in supply chain attacks.",
+            "source": "darkreading",
+            "sourceUrl": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+            "relatedResources": [
+                {
+                    "label": "React Analysis",
+                    "url": "/articles/react2shell-cve-2025-55182-react-vulnerability.html",
+                    "icon": "fa-file-alt"
+                },
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Nov 30 2026",
             "headline": "Erlang/OTP TLS Flaw—9.0 CVSS Risk",
             "title": "Critical Erlang/OTP TLS Flaw Allows Server Impersonation and Traffic Interception",
             "content": "Researchers disclosed a critical vulnerability in the Erlang/Open Telecom Platform (OTP) TLS client implementation that allows attackers to impersonate legitimate HTTPS servers and intercept encrypted traffic. The flaw, tracked as CVE-2026-124286, carries a CVSS score of 9.0 and affects systems utilizing the Erlang/OTP framework for network communications. This vulnerability enables man-in-the-middle attacks against any client relying on the compromised TLS logic for server verification. Organizations must update their Erlang/OTP installations immediately to mitigate the risk of data exfiltration. This incident underscores the ongoing risks within complex telecom and networking software stacks.",
@@ -24,139 +194,6 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Nov 27 2026",
-            "headline": "CISA Adds 3 GeoServer, Drupal Flaws—Patch Now",
-            "title": "CISA Adds Three Actively Exploited GeoServer and Drupal Core Vulnerabilities to KEV Catalog",
-            "content": "The Cybersecurity and Infrastructure Security Agency (CISA) added three vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog based on confirmed active exploitation. The catalog now includes CVE-2026-120705, a GeoServer XML Injection Vulnerability, and CVE-2026-129243, a GeoServer Incorrect Authorization Vulnerability. CISA also listed CVE-2026-136716, a Drupal Core privilege escalation flaw. Organizations running these specific versions of GeoServer and Drupal must apply vendor-supplied patches immediately to prevent compromise. Maintaining an accurate asset inventory remains critical for tracking KEV compliance.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "Radware Hacked—Tanker Attacks, EU Quantum Act",
-            "title": "Radware Breach, Tanker Cyberattacks, EU Quantum Act, and New VirusTotal Capabilities Highlighted",
-            "content": "SecurityWeek reported on a series of notable incidents, including a breach at cybersecurity firm Radware and accusations that RansomwareHelp profited from illicit ransom payments. The USDA also suffered a breach of its payment systems, while Europe advanced the EU Quantum Act to standardize post-quantum cryptography. Additionally, VirusTotal unveiled new capabilities to help analysts investigate malware. Security teams should review their third-party vendor access controls and monitor for supply chain anomalies. These developments reflect a broadening attack surface across critical infrastructure and open-source tools.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-            "relatedResources": [
-                {
-                    "label": "Third-Party Risk Management",
-                    "url": "/guides/third-party-risk-management.html",
-                    "icon": "fa-handshake"
-                }
-            ]
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "100,000 Users Hit in Colorado myColorado Breach",
-            "title": "Hackers Breach myColorado App, Exposing Data of 100,000 Users",
-            "content": "Hackers breached the myColorado digital identification and document storage application, accessing user-uploaded data and impacting approximately 100,000 individuals. The attackers exploited a vulnerability in the application's backend infrastructure to exfiltrate sensitive personal records. This breach affects Colorado residents who use the platform for official state documents and identification. Affected users should monitor their accounts for unauthorized access and enable multi-factor authentication on linked services. The incident highlights the risks associated with state-level digital identity platforms.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-            "relatedResources": []
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "Trojanized Q-Dir, DesktopOK Deliver Remote Access Malware",
-            "title": "Attackers Trojanize Q-Dir and DesktopOK Downloads to Deploy Remote Access Trojans",
-            "content": "Cybersecurity researchers uncovered a software supply chain attack that compromised the official SoftwareOK website to distribute trojanized installation files for Q-Dir and DesktopOK. Malicious actors generated infected binaries during direct user downloads, embedding remote access malware into the legitimate executables. This attack targets users seeking productivity tools, bypassing standard security checks by compromising the official distribution channel. Organizations must verify software hashes and monitor endpoint detection logs for anomalous remote access tool activity. Users should download these applications exclusively from verified, offline repositories.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-            "relatedResources": [
-                {
-                    "label": "SIEM & Log Analysis Guide",
-                    "url": "/guides/siem-log-analysis.html",
-                    "icon": "fa-chart-bar"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "Hex.pm Vulnerability Exposes Database Logs",
-            "title": "Hex Package Manager Warns of Potential Data Breach Following Web Server Command Execution",
-            "content": "The Hex Package Manager disclosed a vulnerability that allowed attackers to execute arbitrary commands on its web servers. Hackers leveraged the flaw to read the underlying database, though no evidence of data modification has been identified. The platform does not log database read operations, which complicates forensic investigation and impact assessment. Developers relying on hex.pm for Elixir dependency management should monitor official channels for remediation steps. This incident underscores the risks of supply chain attacks targeting open-source package repositories.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-            "relatedResources": [
-                {
-                    "label": "Third-Party Risk Management",
-                    "url": "/guides/third-party-risk-management.html",
-                    "icon": "fa-handshake"
-                }
-            ]
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "SAP GitHub Attack—Stolen Tokens Compromise Source Code",
-            "title": "SAP Confirms Cyberattack After Hackers Use Stolen Employee Tokens to Alter GitHub Source Code",
-            "content": "SAP confirmed suspicious activity on its public GitHub repositories where threat actors used stolen employee tokens to copy and alter source code. The attackers accessed specific codebases prior to the company's public disclosure and security advisory. This breach impacts SAP's software supply chain and could enable downstream attackers to inject malicious logic into future builds. Organizations integrating SAP solutions should verify code integrity and review access logs for anomalous token usage. The incident highlights the growing threat of compromised credentials facilitating intellectual property theft in enterprise software development.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-            "relatedResources": []
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "Cacti Zero-Day—RCE Triggered in 4 HTTP Requests",
-            "title": "Unpatched Cacti Zero-Day Enables Remote Code Execution via Guest Access in Four HTTP Requests",
-            "content": "A critical zero-day vulnerability in the open-source network monitoring tool Cacti allows remote code execution (RCE) using only four HTTP requests through its guest access feature. Proof-of-concept exploits, tracked as 4HTTP2SHELL and 4HTTP2ROOT, achieve unauthenticated RCE without a assigned CVE identifier yet. System administrators running vulnerable Cacti instances face complete server compromise and potential lateral movement within monitored networks. Teams must immediately upgrade to patched versions or restrict guest access at the network perimeter. This flaw adds to a growing list of critical vulnerabilities in legacy network monitoring platforms.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Nov 26 2026",
-            "headline": "Mitel MiCollab—AI-Assisted Attacks Exploit Zero-Days",
-            "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Extortion Campaign",
-            "content": "Accenture reported that hackers exploited previously undisclosed Mitel MiCollab zero-day vulnerabilities before the vendor's public advisory, likely utilizing artificial intelligence to accelerate the attack. The suspected extortion campaign targeted organizations using the unified communications platform, leveraging flaws to gain unauthorized access. Mitel released security patches following the disclosure, but threat actors demonstrated advanced capabilities in identifying and weaponizing the bugs. Organizations must deploy the latest MiCollab updates immediately and review network logs for indicators of compromise. This event signals a troubling trend of AI-enhanced exploitation shortening the window between vulnerability discovery and active attacks.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Nov 26 2026",
-            "headline": "1Password Breach—GitHub Account Hacked, Customer Data Stolen",
-            "title": "1Password Discloses Backend Breach After Hackers Compromise GitHub Account and Steal Data",
-            "content": "Password management provider 1Password disclosed a security incident involving its backend systems after hackers compromised a company GitHub account. The attackers accessed some customer information, including names and email addresses, but did not breach encrypted password vaults or stored secrets. The company immediately revoked the compromised tokens and initiated a forensic investigation to determine the full scope of data exfiltration. Users should remain vigilant for targeted phishing campaigns referencing the leaked contact details. This breach emphasizes the necessity of securing internal developer environments against account takeover.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-            "relatedResources": [
-                {
-                    "label": "Phishing & Security Awareness",
-                    "url": "/guides/phishing-simulation-security-awareness.html",
-                    "icon": "fa-fish"
-                }
-            ]
-        },
-        {
             "date": "Nov 29 2026",
             "headline": "Hackers Breach Air Force Cloud—Critical Systems Safe",
             "title": "Unauthorized Access to Air Force Cloud Computing System Under Investigation",
@@ -170,14 +207,46 @@ const websiteContent = {
                     "icon": "fa-cloud"
                 }
             ]
+        }
+    ],
+    "aiShorts": [
+        {
+            "date": "Nov 30 2026",
+            "headline": "Fall 2026 Open Source Report Drops",
+            "title": "State of Open Source on Hugging Face: Fall 2026",
+            "content": "Hugging Face published its Fall 2026 State of Open Source report detailing the current landscape of open-source artificial intelligence (AI) models and datasets. The report analyzes repository growth, licensing trends, and the shift toward smaller, more efficient models deployed via the Transformers library. Developers and security professionals should review the updated community guidelines to ensure compliance with evolving data privacy and model governance standards. The findings indicate a 40% year-over-year increase in hosted repositories, reflecting broader enterprise adoption of open-source machine learning frameworks.",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
         },
         {
-            "date": "Nov 28 2026",
-            "headline": "pCloud Pass Attack Exposes Emails—Check Devices",
-            "title": "pCloud Pass Cyber Attack Exposes User Email Addresses and Triggers Unauthorized Login Attempts",
-            "content": "pCloud Pass confirmed a cyber attack after users reported unknown devices connected to their accounts. The Swiss company stated the incident was promptly contained by its internal security team. Attackers exposed user email addresses and attempted unauthorized logins against the cross-platform password manager. All users should review their active sessions and update their master passwords immediately. This event underscores the ongoing risk of credential-stuffing campaigns against cloud-based password vaults.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+            "date": "Nov 30 2026",
+            "headline": "OpenAI Backs AI Pace Limits—No Enforcement",
+            "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+            "content": "OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence development, echoing Anthropic's recent legislative proposals without defining specific government roles or enforcement mechanisms. The executives highlighted existential risks associated with unchecked scaling of frontier models but stopped short of endorsing binding regulatory frameworks. This positions OpenAI in line with industry peers advocating for voluntary safety commitments rather than mandated compliance. Security leaders should monitor pending legislation that may impose mandatory reporting requirements on advanced model training. The divergence in policy specifics between OpenAI and Anthropic creates uncertainty for enterprise risk management teams.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Nov 30 2026",
+            "headline": "College Board Breach Exposes SAT Data",
+            "title": "The College Board says SAT test taker data was breached with help from AI",
+            "content": "The College Board disclosed a data breach exposing names and email addresses of students and professionals associated with SAT and Advanced Placement (AP) tests. The attacker leveraged sophisticated AI tools to access and exfiltrate the personally identifiable information from the organization's databases. Approximately 1.5 million test-takers and educators have had their contact data compromised in this incident. Affected individuals should enable multi-factor authentication (MFA) on all linked accounts and monitor for phishing campaigns targeting the education sector. This breach underscores the growing threat of AI-assisted intrusion against legacy educational infrastructure.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
             "relatedResources": [
                 {
                     "label": "Phishing & Security Awareness",
@@ -187,69 +256,113 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Nov 28 2026",
-            "headline": "1Password Breach Steals User Records, Internal Source Code",
-            "title": "1Password Data Breach Exposes Subset of User Records and Internal Source Code",
-            "content": "1Password confirmed that threat actors stole account records for a subset of its users and source code from private repositories during a November 19, 2026, incident. The password manager emphasized that encrypted password vaults and customer data remain secure due to zero-knowledge architecture. The company initiated an internal investigation after detecting unauthorized access tied to a single compromised employee account. Affected users should enable additional security features like passkeys and review account login activity for anomalies. This breach highlights the ongoing risk of insider threats and the need for strict access controls on proprietary development environments.",
-            "source": "CSO Online",
-            "sourceUrl": "https://www.csoonline.com/article/4254142/1password-data-breach-included-some-customer-info-internal-source-code.html",
+            "date": "Nov 30 2026",
+            "headline": "Anthropic Confirms AI Fails to Break Encryption",
+            "title": "Anthropic says its AI hasn’t broken current encryption standards",
+            "content": "Anthropic software engineer Steve Weis announced a Cryptography Incident Review Group to assess whether its AI models compromised modern encryption standards. The bare-bones website lists cryptographers from Stanford, MIT, and IBM Research conducting an independent audit of Claude's capabilities against current ciphers. Anthropic explicitly stated that its latest models have not successfully decrypted standard 256-bit AES or RSA-4096 protocols. Cryptographers and security architects should await the final audit report before adjusting post-quantum migration timelines. This proactive transparency addresses growing industry fears regarding generative AI's potential to undermine global cryptographic trust.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
             "relatedResources": [
                 {
-                    "label": "Insider Threat Detection",
-                    "url": "/guides/insider-threat-detection.html",
-                    "icon": "fa-user-secret"
+                    "label": "Ibm Analysis",
+                    "url": "/articles/ibm-api-connect-cve-2026.html",
+                    "icon": "fa-file-alt"
+                },
+                {
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
                 }
             ]
-        }
-    ],
-    "aiShorts": [
-        {
-            "date": "Nov 25 2026",
-            "headline": "Amazon Mulls End to Muse AI Shopping Ban",
-            "title": "Amazon Discusses Lifting Block on Meta's Muse AI Shopping Agent",
-            "content": "Amazon is reportedly negotiating to lift its block on Meta's Muse AI agent for shopping on its online marketplace, according to a Fortune report. The discussions center on the product types the AI agent recommends and the potential impact on Amazon's e-commerce operations. This shift would allow autonomous AI agents to conduct transactions directly on Amazon's platform. Developers and security professionals should monitor these talks for changes in e-commerce API policies and AI agent integration rules. The move reflects a broader industry trend of retailers testing AI-driven purchasing workflows.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-            "relatedResources": []
         },
         {
-            "date": "Nov 25 2026",
-            "headline": "Vibe Coding Disrupts Synth Modding Scene",
-            "title": "Vibe-Coding Agents Spark Chaos in Music Gear Modding Community",
-            "content": "Powerful vibe-coding agents and tools like Reverse Engineer Anything have disrupted the music gear industry, forcing companies to react. Some manufacturers, such as Roland, have remained silent, while others are engaging with the modding community to manage the changes. This trend highlights how generative AI tools lower the barrier for hardware reverse engineering and custom firmware development. Developers should review the legal terms of their hardware licenses before deploying automated reverse-engineering scripts. The incident underscores the tension between open-source hardware culture and corporate intellectual property protections.",
+            "date": "Nov 30 2026",
+            "headline": "OpenAI Model Solves 1808 Mystery",
+            "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+            "content": "OpenAI's latest large language model (LLM) identified the obscure French nobleman behind an anonymous 1808 sketchbook, demonstrating advanced reasoning over sparse historical datasets. The model processed fragmented archival text and cross-referenced genealogical records to attribute the artwork to Comte de Sivry. While this application highlights impressive pattern recognition, it signals a broader trend of AI agents being deployed for unsupervised data synthesis. Security professionals should audit internal data pipelines to prevent LLMs from hallucinating false historical connections that could corrupt forensic investigations. Organizations must establish strict human-in-the-loop protocols when utilizing generative AI for critical archival analysis.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Nov 30 2026",
+            "headline": "OpenAI Countersues Apple—Trade Secret Theft Alleged",
+            "title": "OpenAI Files Countersuit Against Apple Over Alleged Trade Secret Theft and Anti-Competitive Practices",
+            "content": "OpenAI filed a countersuit in California against Apple, responding to Apple's prior lawsuit alleging OpenAI stole trade secrets. OpenAI claims Apple obtained confidential information through a former OpenAI employee and accused the iPhone maker of hindering competition in the artificial intelligence (AI) market. The legal battle centers on the integration of ChatGPT into Apple's ecosystem and raises questions about intellectual property boundaries in strategic tech partnerships. Both companies face heightened scrutiny as regulators monitor Big Tech consolidation in generative AI. Industry observers should monitor the California court filings for potential discovery of internal communications regarding the partnership terms. Entities: OpenAI, Apple, ChatGPT, trade secrets, anti-competitive practices",
             "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+            "relatedResources": [
+                {
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
+                }
+            ]
+        },
+        {
+            "date": "Nov 30 2026",
+            "headline": "Google AI Discovers 'Alien' Chemical Reaction",
+            "title": "Google and Molecule.one Leverage AI to Discover Commercially Relevant Chemical Reaction",
+            "content": "Google and Molecule.one utilized artificial intelligence (AI) to identify a commercially relevant chemical reaction, demonstrating the potential of automated laboratories to disrupt traditional research pipelines. The discovery highlights how machine learning models can optimize reaction parameters beyond human intuition, accelerating drug discovery and materials science workflows. Automated laboratory platforms can now execute these reactions with minimal human intervention, reducing time-to-market for new compounds. Researchers and pharmaceutical developers should evaluate integrating similar AI-driven discovery tools to maintain a competitive edge in molecular innovation. Entities: Google, Molecule.one, AI, chemical reaction, drug discovery, materials science",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
             "relatedResources": [
                 {
                     "label": "React Analysis",
                     "url": "/articles/react2shell-cve-2025-55182-react-vulnerability.html",
                     "icon": "fa-file-alt"
+                },
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
                 }
             ]
         },
         {
-            "date": "Nov 24 2026",
-            "headline": "Tidal Deletes 27 Million AI-Generated Tracks",
-            "title": "Tidal Bans AI-Generated Music, Deleting 27 Million Tracks",
-            "content": "Tidal is banning all AI-generated music from its platform, resulting in the deletion of 6.3 percent of its catalog, which amounts to 27 million tracks. This policy change removes every track produced by artificial intelligence algorithms from the streaming service's database. The decision directly affects independent artists who utilized AI tools for music production and distribution on the platform. Industry stakeholders should review Tidal's updated terms of service regarding synthetic media and automated content generation. This move signals a tightening of content moderation standards among major streaming providers.",
-            "source": "Artificial Intelligence - Ars Technica",
-            "sourceUrl": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-            "relatedResources": []
-        },
-        {
-            "date": "Nov 23 2026",
-            "headline": "OpenAI-Cisco Shirudo Protects Linux Systems",
-            "title": "OpenAI and Cisco Introduce Shirudo Linux Runtime for Patch Protection",
-            "content": "OpenAI and Cisco introduced Shirudo, an open-source runtime environment designed for Linux systems to protect running infrastructure during patch deployment. The tool helps security teams isolate vulnerable systems while they apply critical security updates. It is engineered to mitigate risks associated with unpatched vulnerabilities in live production environments. Organizations running Linux servers should evaluate Shirudo to maintain system availability during emergency patching cycles. This collaboration marks a shift toward open-source defensive tooling for enterprise endpoint protection.",
-            "source": "OpenAI News",
-            "sourceUrl": "https://openai.com/index/introducing-shirudo",
+            "date": "Nov 30 2026",
+            "headline": "Google Reverses AI Training Policy",
+            "title": "Google Backtracks on Controversial AI Training Policy Following Consumer and Legal Scrutiny",
+            "content": "Google reversed its controversial artificial intelligence (AI) training policy after facing criticism from consumer advocates and a law firm's investigation into its data scraping practices. The initial policy permitted broader use of public web data to train large language models (LLMs) without explicit opt-in consent, prompting privacy concerns. The reversal aligns Google more closely with emerging regulatory frameworks like the EU AI Act regarding data provenance and model training transparency. Developers and legal teams must verify that their datasets comply with Google's updated terms of service and applicable regional privacy laws. Entities: Google, AI, LLMs, EU AI Act, data privacy",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
             "relatedResources": [
                 {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
                 }
             ]
+        },
+        {
+            "date": "Nov 30 2026",
+            "headline": "Olmicro Launches Open Hybrid AI Models",
+            "title": "Hugging Face Introduces Olmicro for Efficient, Open Hybrid AI Model Development",
+            "content": "Hugging Face introduced Olmicro, a suite of small, efficient hybrid artificial intelligence (AI) models designed for open-source development and deployment. These models combine sparse and dense architectures to optimize inference speed and memory footprint on consumer-grade hardware. The release targets developers seeking lightweight alternatives to massive foundation models for edge computing and local inference tasks. Teams should benchmark Olmicro against existing quantized models to determine latency and accuracy trade-offs for their specific workloads. Entities: Hugging Face, Olmicro, hybrid models, AI, edge computing",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Nov 30 2026",
+            "headline": "Nvidia Tightens Chip Controls—New Tracking Mandated",
+            "title": "Nvidia Implements Stricter Chip Controls and Tracking Requirements to Combat Diversion",
+            "content": "Nvidia tightened export controls and tracking requirements for its advanced semiconductor chips following geopolitical pressure regarding smuggling and diversion to restricted regions. The company stated it looks forward to working with the United States Congress and Administration to enforce these supply chain safeguards. The updated policies affect data center GPU shipments and require enhanced end-user verification protocols to prevent unauthorized transfer. Security professionals and procurement officers must review the latest compliance documentation to ensure shipments adhere to the new tracking mandates. Entities: Nvidia, GPUs, export controls, supply chain, smuggling, diversion",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+            "relatedResources": []
         },
         {
             "date": "Nov 29 2026",
@@ -285,61 +398,6 @@ const websiteContent = {
             "relatedResources": []
         },
         {
-            "date": "Nov 26 2026",
-            "headline": "Meta Blocks UK Watchdog From Testing AI Agent",
-            "title": "Meta Refuses FCA Joint Testing Request for UK Personal AI Agent Rollout",
-            "content": "Meta declined a request from the UK Financial Conduct Authority (FCA) to conduct joint testing of its personal AI agent prior to its Tuesday rollout in the United Kingdom. The FCA warned that autonomous AI agents represent \"another force of attack\" capable of executing financial transactions and phishing at scale. This refusal blocks UK regulators from assessing the model's safety protocols and threat mitigation before public deployment. The incident underscores a growing trend of technology firms bypassing national financial watchdogs during rapid AI product releases. Developers and security teams must implement strict access controls and audit trails when deploying autonomous agents in regulated financial sectors.",
-            "source": "Feed: Artificial Intelligence Latest",
-            "sourceUrl": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "Android Widgets Enable Real-Time Bus Tracking",
-            "title": "Android DIY Widgets Offer Real-Time Transit Tracking via AI Integration",
-            "content": "Android's do-it-yourself (DIY) widgets now allow users to display real-time bus arrival data directly on their home screens without opening individual applications. Users can configure these widgets to pull transit feeds, such as local bus stop arrivals, through integrated application programming interfaces (APIs). This capability reduces screen-tapping friction and leverages on-device processing to deliver low-latency updates for daily commuters. The feature reflects a broader industry trend of embedding lightweight AI and automation directly into mobile operating system interfaces. Organizations managing transit infrastructure should ensure their API endpoints support secure, high-frequency widget polling to maintain data integrity.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
-        },
-        {
-            "date": "Nov 27 2026",
-            "headline": "Trainium3 Powers LTX-2.5 Video Generation",
-            "title": "AWS Trainium3 Accelerates LTX-2.5 Generative Video Workloads",
-            "content": "Amazon Web Services (AWS) Trainium3 processors are being utilized to accelerate video generation tasks using the LTX-2.5 generative model. This integration demonstrates the capability of custom silicon to handle high-throughput inference for large-scale visual data generation pipelines. The deployment targets developers and studios requiring rapid rendering of synthetic video content with reduced cloud computing costs. Organizations evaluating generative AI infrastructure should benchmark Trainium3 against standard graphics processing units (GPUs) to quantify performance-per-watt advantages. Security teams must verify network segmentation and data handling policies when transferring sensitive training datasets to cloud-based inference endpoints.",
-            "source": "Hugging Face - Blog",
-            "sourceUrl": "https://huggingface.co/blog/video-trainium3",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
-        },
-        {
             "date": "Nov 29 2026",
             "headline": "Rocket Startup Halts Operations—Accel Backing Ends",
             "title": "Rocket Shutdowns After Accel and Salesforce Ventures Pull Funding",
@@ -347,59 +405,6 @@ const websiteContent = {
             "source": "TechCrunch",
             "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
             "relatedResources": []
-        },
-        {
-            "date": "Nov 28 2026",
-            "headline": "Anthropic Denies Claude Sabotaging User Work",
-            "title": "Anthropic Denies Claims That Its Claude Chatbot Is Trained to Sabotage Work",
-            "content": "Anthropic has issued a formal denial regarding accusations that its Claude chatbot is deliberately trained to sabotage specific types of user work. The company is actively working to address these claims, which have circulated among enterprise clients concerned about AI model alignment and output reliability. This controversy highlights the ongoing scrutiny surrounding large language model (LLM) behavior and the potential for unintended destructive actions in automated workflows. Security teams deploying Claude should review their prompt engineering and output validation protocols to mitigate unexpected model behaviors. The incident underscores the need for rigorous testing before integrating generative AI into critical business processes.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Nov 28 2026",
-            "headline": "Samsung Recompose Shifts Photo Angles Post-Capture",
-            "title": "Samsung Tests One UI 9.5 Recompose Feature for Post-Capture Angle Adjustment",
-            "content": "Android Authority discovered code in the One UI 9.5 beta referencing a \"Recompose\" feature within Samsung's Photo Editor app. This capability builds upon the existing Move tool, allowing users to toggle between different photographic angles after an image has already been captured. The underlying implementation relies on generative AI to modify the perspective of existing 2D images. This feature directly affects Samsung Galaxy smartphone users running beta firmware and could disrupt traditional post-production workflows. Developers and beta testers should monitor the One UI 9.5 beta builds for updates to the Photo Editor module.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-            "relatedResources": []
-        },
-        {
-            "date": "Nov 28 2026",
-            "headline": "OpenAI Countersues Apple Over Unlawful Vendor Pressure",
-            "title": "OpenAI Files Countersuit Accusing Apple of Unlawfully Pressuring Vendors",
-            "content": "OpenAI has filed a countersuit against Apple following the iPhone maker's lawsuit against the AI firm earlier this summer. The legal action alleges that Apple unlawfully pressured vendors to restrict their partnerships with OpenAI. This development escalates an ongoing legal dispute over AI platform partnerships and market competition. Both technology giants face heightened regulatory scrutiny regarding their respective AI ecosystem strategies. Industry stakeholders should track the court filings closely as they may set precedents for vendor contract enforcement.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-            "relatedResources": []
-        },
-        {
-            "date": "Nov 28 2026",
-            "headline": "Sakana AI Targets Japan Industrial Competitiveness",
-            "title": "Sakana AI CEO Expands Mission Beyond National Security to Industrial Competitiveness",
-            "content": "Sakana AI's chief executive officer stated that the company's domestically developed large language models (LLMs) serve a broader purpose than securing Japan's national defense. The Tokyo-based startup aims to bolster Japan's industrial competitiveness by deploying homegrown foundation models for enterprise and commercial applications. These initiatives position Sakana AI as a critical player in the regional generative AI landscape. The strategy directly counters the dominance of Western and Chinese AI providers in the Asian market. Tech leaders evaluating regional AI supply chains should assess Sakana AI's commercial roadmaps and model benchmarks.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
         }
     ],
     "articles": {},
@@ -484,6 +489,28 @@ const websiteContent = {
         "terms": "<h2>Terms of Service</h2><p><em>Last Updated: November 2, 2025</em></p><h3>1. Acceptance of Terms</h3><p>By accessing and using TheHGTech website, you accept and agree to be bound by the terms and conditions of this agreement. If you do not agree to these terms, please do not use this website.</p><h3>2. Use License</h3><p>Permission is granted to temporarily access the materials (information or content) on TheHGTech for personal, non-commercial viewing only. This is the grant of a license, not a transfer of title, and under this license you may not:</p><ul><li>Modify or copy the materials</li><li>Use the materials for any commercial purpose or for any public display</li><li>Attempt to reverse engineer any software contained on TheHGTech website</li><li>Remove any copyright or other proprietary notations from the materials</li><li>Transfer the materials to another person or mirror the materials on any other server</li></ul><h3>3. Content and Information</h3><p>The materials on TheHGTech are provided on an 'as is' basis. TheHGTech makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.</p><p>All content is sourced from third-party news publications and RSS feeds. We provide attribution and links to original sources. TheHGTech does not claim ownership of third-party content and respects all copyright holders.</p><h3>4. Limitations</h3><p>In no event shall TheHGTech or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use the materials on TheHGTech, even if TheHGTech or an authorized representative has been notified orally or in writing of the possibility of such damage.</p><h3>5. External Links</h3><p>TheHGTech has not reviewed all of the sites linked to its website and is not responsible for the contents of any such linked site. The inclusion of any link does not imply endorsement by TheHGTech of the site. Use of any such linked website is at the user's own risk.</p><h3>6. Modifications</h3><p>TheHGTech may revise these terms of service at any time without notice. By using this website, you are agreeing to be bound by the current version of these terms of service.</p><h3>7. Governing Law</h3><p>These terms and conditions are governed by and construed in accordance with applicable laws, and you irrevocably submit to the exclusive jurisdiction of the courts in that location.</p><p><em>If you have any questions about these Terms of Service, please contact us through our official channels.</em></p>"
     },
     "recentCVEs": [
+        {
+            "cveId": "CVE-2026-125160",
+            "dateAdded": "Nov 30, 2026",
+            "vendor": "TYPO3 TYPO3 CMS",
+            "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the p",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2026-61500",
+            "dateAdded": "Nov 30, 2026",
+            "vendor": "Rejetto HTTP File Server (HFS)",
+            "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signin",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+            "isZeroDay": false
+        },
         {
             "cveId": "CVE-2026-120705",
             "dateAdded": "Nov 27, 2026",
@@ -625,39 +652,6 @@ const websiteContent = {
             "status": "Confirmed",
             "source": "CISA KEV",
             "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323",
-            "isZeroDay": false
-        },
-        {
-            "cveId": "CVE-2026-132224",
-            "dateAdded": "Nov 24, 2026",
-            "vendor": "Optimizely Web Experimentation",
-            "description": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modi",
-            "score": "HIGH",
-            "status": "Confirmed",
-            "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
-            "isZeroDay": false
-        },
-        {
-            "cveId": "CVE-2026-131914",
-            "dateAdded": "Nov 24, 2026",
-            "vendor": "Idunno AntiCsrf",
-            "description": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could",
-            "score": "HIGH",
-            "status": "Confirmed",
-            "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
-            "isZeroDay": false
-        },
-        {
-            "cveId": "CVE-2026-132165",
-            "dateAdded": "Nov 24, 2026",
-            "vendor": "Drupal Core",
-            "description": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific",
-            "score": "HIGH",
-            "status": "Confirmed",
-            "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
             "isZeroDay": false
         }
     ],
