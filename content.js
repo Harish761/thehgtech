@@ -5,6 +5,164 @@ const websiteContent = {
     "cyberShorts": [
         {
             "date": "Dec 02 2026",
+            "headline": "Android 3 Flaws Enable Silent RCE Without User Action",
+            "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+            "content": "Google disclosed three security flaws in Android 17 QPR2 that enable remote code execution (RCE) without requiring any user interaction. The vulnerabilities reside alongside 85 other flaws addressed in the company's latest quarterly security release. An attacker could exploit these bugs to execute arbitrary code on affected devices silently. Security professionals should deploy the latest Android 17 QPR2 patches immediately to mitigate the risk. This release highlights the ongoing pressure on mobile operating systems from sophisticated threat actors.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "Lawmakers Probe ID Verification Firms After 153M Breach",
+            "title": "Lawmakers Probe Data Security at ID Verification Firms",
+            "content": "Lawmakers in the House and Senate are investigating the data security practices of leading ID verification companies following a massive breach at IDScan.net. The incident exposed digital scans of 153 million drivers licenses from individuals in the United States and Canada. Investigators are scrutinizing how these firms store and protect sensitive personally identifiable information. Organizations relying on third-party identity verification should audit their vendor security controls immediately. This probe signals increased regulatory scrutiny of identity data brokers in North America.",
+            "source": "Krebs on Security",
+            "sourceUrl": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+            "relatedResources": [
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "HPE Fixes 10.0 Flaws Allowing Full Appliance Takeover",
+            "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+            "content": "Hewlett Packard Enterprise (HPE) released security updates for two maximum-severity flaws in Networking Central On-Premises (COP). Successful exploitation of these vulnerabilities grants an attacker full administrative control of the appliance and unauthorized access to sensitive data. Both flaws carry a CVSS score of 10.0, representing the highest possible severity rating. Network administrators must apply the latest patches to all deployed HPE COP instances without delay. This incident underscores the critical risks associated with unpatched enterprise networking infrastructure.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "Chrome 158 Patches 229 Bugs Including 14 Critical",
+            "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+            "content": "Google released Chrome 158 to address 229 security vulnerabilities, including 14 rated critical and 101 use-after-free bugs. The update resolves memory corruption issues that could allow an attacker to execute arbitrary code or cause denial-of-service crashes. All users should upgrade to Chrome 158 immediately to protect against active exploitation in the wild. This quarterly patch cycle demonstrates the browser's continued exposure to memory-safety vulnerabilities. Enterprise environments should enforce automatic updates to ensure rapid deployment across endpoints.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
+                }
+            ]
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "Django4Shell Enables RCE via GeoDjango Form Validation",
+            "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+            "content": "The Django maintainers released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security flaws, including critical remote code execution (RCE) tracked as CVE-2026-124827. The Django4Shell vulnerability (CVSS score: 9.0) allows attackers to execute arbitrary code by exploiting the GeoDjango form validation module. Developers running affected versions must upgrade to the patched releases immediately to prevent exploitation. This flaw highlights ongoing risks in popular open-source web frameworks handling geospatial data. Organizations should verify their dependency trees for vulnerable Django instances in production environments.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "2 Breaches Expose 3.18M Records",
+            "title": "Proliance Surgeons and Omni Insurance Report Data Breaches Affecting Over 1 Million People Each",
+            "content": "Payouts King claimed a breach at Proliance Surgeons affecting 1.69 million individuals, while Omni Insurance separately reported 1.49 million impacted records. These incidents highlight the ongoing risk of unauthorized access to sensitive healthcare and financial data. Both organizations are currently investigating the root causes of the exposure. Affected individuals should monitor their credit reports and account statements for unauthorized activity. Organizations must enforce strict access controls and encryption protocols to mitigate future data exposure risks.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "Army Releases Critical Infrastructure Coordination Guide",
+            "title": "U.S. Army Releases Defense Critical Infrastructure Community Coordination Guide for Military Installations",
+            "content": "The U.S. Army developed a coordination guide to address critical infrastructure dependencies at military installations, which rely on private utilities for electricity, water, and fuel. The guide outlines protocols for commercial partners and local governments to secure essential services against disruption. It emphasizes proactive risk management for privately owned systems supporting national defense operations. Defense contractors and utility providers should review the guide to align their operational continuity plans. This initiative reflects a broader trend of integrating civilian infrastructure security into military defense strategies.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                }
+            ]
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "AI Finds Linux Kernel Flaws",
+            "title": "AI-Assisted Research Uncovers Linux Kernel Vulnerabilities and New Exploitation Vectors",
+            "content": "AI-assisted research recently identified previously unknown vulnerabilities in the Linux kernel and novel exploitation vectors for existing flaws. These automated discoveries demonstrate how machine learning models can accelerate complex vulnerability analysis beyond traditional human-led efforts. The findings expand the attack surface for threat actors targeting Linux-based servers and embedded systems. Developers and system administrators must apply kernel patches and harden system configurations immediately. This trend signals a shift toward AI-driven offensive and defensive cybersecurity operations.",
+            "source": "SANS Internet Storm Center, InfoCON: green",
+            "sourceUrl": "https://isc.sans.edu/diary/rss/33562",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "21 Critical Flaws in Latest Chrome Update",
+            "title": "Google Patches 229 Security Flaws in Chrome, Including 21 Rated Critical",
+            "content": "Google resolved 229 security flaws in the latest Chrome browser update, 21 of which carry a critical severity rating. The critical vulnerabilities include memory safety bugs that could enable remote code execution if exploited through malicious web content. All users should update to the latest Chrome build immediately to mitigate active exploitation risks. This release continues a pattern of high-volume patching as threat actors actively target browser attack surfaces. Organizations must enforce automatic browser updates to maintain endpoint security.",
+            "source": "Malwarebytes",
+            "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
+                }
+            ]
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "Docker Sandbox Flaw Exposes AI API Keys",
+            "title": "Docker Patch Addresses High-Severity Sandbox Flaw Allowing AI Agent Credential Theft",
+            "content": "Docker patched a high-severity vulnerability in Docker Sandboxes, tracked as CVE-2026-136998, which allows malicious third-party AI agent kits to steal developers' API credentials. The flaw exploits how Docker Sandboxes handles software updates to bypass isolation and access sensitive environment variables. Developers using Anthropic, OpenAI, and GitHub integrations are at risk of unauthorized credential exfiltration. Teams should update Docker to the latest patched version and rotate exposed API keys immediately. This incident underscores the emerging security challenges of integrating third-party AI agents into development workflows.",
+            "source": "CSO Online",
+            "sourceUrl": "https://www.csoonline.com/article/4255670/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes.html",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 02 2026",
             "headline": "Osaic Wealth Breach Exposes 3.3 Million SSNs",
             "title": "Wealth Management Firm Osaic Wealth Reports Data Breach Affecting 3.3 Million Individuals",
             "content": "Hackers compromised the systems of wealth management company Osaic Wealth, exposing personal data belonging to 3.3 million individuals. The attackers accessed names, Social Security Numbers (SSNs), account numbers, and other sensitive financial information stored in the company's databases. This breach severely impacts affected clients by increasing their risk of identity theft and financial fraud. SecurityWeek reported the incident on December 2, 2026, highlighting ongoing vulnerabilities in financial sector data protection. Affected individuals should monitor their credit reports and account statements for unauthorized activity.",
@@ -134,119 +292,96 @@ const websiteContent = {
             "source": "The Hacker News",
             "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
             "relatedResources": []
-        },
+        }
+    ],
+    "aiShorts": [
         {
-            "date": "Nov 27 2026",
-            "headline": "CISA Adds 3 GeoServer and Drupal Flaws",
-            "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-            "content": "CISA expanded its Known Exploited Vulnerabilities (KEV) Catalog by adding three flaws based on evidence of active exploitation in the wild. The newly listed vulnerabilities include CVE-2026-120705, CVE-2026-129243, and CVE-2026-136716, affecting OSGeo GeoServer and Drupal Core. GeoServer vulnerabilities enable XML injection and incorrect authorization bypasses, while the Drupal Core flaw allows privilege escalation. Administrators must prioritize patching these specific CVEs to defend against confirmed active threats.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+            "date": "Dec 02 2026",
+            "headline": "Autonomous AI Hacker Targets Perplexity",
+            "title": "Perplexity Discovers Autonomous AI Hacker Using Open-Source Cairn Harness",
+            "content": "Perplexity detected an autonomous AI-driven cyberattack attempting to steal access tokens from its platform. The intrusion utilized an open-source harness named Cairn, which functions similarly to the widely deployed Artex hacking tool. This incident exposes critical risks to API security and automated application layers as threat actors integrate generative AI into offensive operations. Security teams must audit their token management protocols and monitor for anomalous AI-driven traffic patterns immediately. The development signals a growing trend of self-directed hacking agents targeting enterprise endpoints.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
             "relatedResources": [
                 {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
                 }
             ]
         },
         {
-            "date": "Nov 30 2026",
-            "headline": "RabbitMQ OAuth2 Flaw Grants Admin Access—No Credentials Needed",
-            "title": "Critical RabbitMQ OAuth2 Flaw Allows Unauthenticated Admin Token Minting",
-            "content": "The RabbitMQ message broker contains a critical vulnerability that allows unauthenticated actors to mint privileged access tokens on the management port. The flaw specifically impacts deployments utilizing the management plugin's OAuth2 login and was patched in releases 4.4.1 and 4.4.2. Attackers who can reach the management interface gain full administrative control without providing any credentials. This vulnerability highlights ongoing risks in enterprise message broker configurations exposed to internal networks. Administrators must immediately upgrade to the fixed releases and restrict management port access via firewall rules.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+            "date": "Dec 02 2026",
+            "headline": "MolmoWeb 2 Boosts Visual Web Agents",
+            "title": "Hugging Face Introduces MolmoWeb 2 to Advance Open Visual Web Agents via Reinforcement Learning",
+            "content": "Hugging Face released MolmoWeb 2, an updated benchmark designed to advance the capabilities of open visual web agents through reinforcement learning. The platform evaluates how AI models interpret and execute complex browser-based tasks using visual inputs and automated feedback loops. Developers and researchers use this tool to measure reasoning accuracy and task completion rates across diverse web environments. Organizations building autonomous agents should integrate MolmoWeb 2 into their validation pipelines to benchmark visual understanding and action-planning performance. This release underscores the industry's shift toward open-source evaluation frameworks for multimodal AI.",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
             "relatedResources": [
                 {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
                 }
             ]
         },
         {
-            "date": "Nov 30 2026",
-            "headline": "ThreatBook Shuts CyberStrikeAI After Attackers Automate Breaches",
-            "title": "ThreatBook Discontinues CyberStrikeAI Following Abuse by Threat Actors",
-            "content": "China-based cybersecurity firm ThreatBook is immediately discontinuing the open-source CyberStrikeAI penetration testing platform following its abuse by threat actors. ThreatBook acquired the artificial intelligence (AI) tool in September 2026 to automate vulnerability discovery and exploit generation. Threat actors leveraged the platform's capabilities to rapidly scale and automate their own cyberattacks against external targets. The abrupt termination reflects growing industry concerns over dual-use AI security tools falling into malicious hands. Security teams should audit their networks for any unauthorized usage of the now-defunct CyberStrikeAI codebase.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+            "date": "Dec 02 2026",
+            "headline": "OpenAI-Salesforce Partnership Expands to ChatGPT",
+            "title": "OpenAI and Salesforce Expand Partnership to Integrate Workflows into ChatGPT",
+            "content": "OpenAI and Salesforce expanded their strategic partnership to integrate sales, marketing, and revenue operations workflows directly into ChatGPT via an updated plugin. The collaboration allows enterprise users to automate customer relationship management tasks and generate pipeline insights through natural language prompts. This integration targets business professionals seeking to reduce manual data entry and accelerate deal closures within a unified interface. Developers should review the updated plugin documentation to ensure compatibility with existing Salesforce APIs and authentication protocols. The expansion reflects a broader trend of embedding vertical-specific enterprise software directly into large language model ecosystems.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership",
+            "relatedResources": [
+                {
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
+                }
+            ]
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "Sanders Declares AI National Emergency",
+            "title": "Senator Bernie Sanders Declares AI a National Emergency Ahead of Jensen Huang Testimony",
+            "content": "Senator Bernie Sanders declared artificial intelligence a national emergency and urged Congress to prevent an existential catastrophe for humanity. His warning arrives as Nvidia CEO Jensen Huang testifies before various legislators on Capitol Hill, amplifying AI's prominence in current policy debates. The declaration pressures lawmakers to establish stringent safety guardrails and oversight mechanisms for frontier model deployment. Policymakers and industry stakeholders must prepare for accelerated regulatory scrutiny and potential legislative mandates affecting model training and inference. This political escalation highlights the urgent need for cross-sector alignment on AI risk mitigation.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "Frontier Reasoning Model Usage Grows",
+            "title": "OpenAI Economic Research Examines Growing Business Demand for Frontier Reasoning Models",
+            "content": "OpenAI Economic Research published findings showing that business utilization of frontier reasoning models is accelerating, with usage varying significantly across job roles and technical capabilities. The report highlights that developers and data scientists exhibit the highest adoption rates for complex problem-solving tasks compared to general administrative staff. Organizations leveraging these models report faster resolution times for technical queries but face increased compute costs and latency constraints. Engineering leaders should assess their specific workflow requirements to determine if frontier model inference justifies the associated infrastructure expenditure. This data indicates a maturing enterprise market segmenting AI deployment by task complexity and return on compute.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "Gemini 4 Live Cuts AI Latency 3x—Developers Gain",
+            "title": "Google Rolls Out Gemini 4 Live Models with 3x Speed Boost and Proactive Video",
+            "content": "Google launched Gemini 4 Live, upgrading its voice AI models to respond three times faster than the previous generation. The update introduces a \"proactive video\" option for developers, enabling the AI chatbot to analyze live camera feeds in real time. This speed improvement directly impacts interactive voice applications and reduces conversational latency for end users. Developers integrating these models must adapt their workflows to leverage the new proactive camera analysis capabilities. The release signals Google's continued push to close the gap with low-latency conversational AI in enterprise environments.",
+            "source": "Artificial Intelligence - Ars Technica",
+            "sourceUrl": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
             "relatedResources": [
                 {
                     "label": "Ransomware Tracker",
                     "url": "/ransomware-tracker.html",
                     "icon": "fa-skull-crossbones"
-                }
-            ]
-        },
-        {
-            "date": "Nov 30 2026",
-            "headline": "CISA Adds HFS and TYPO3 Vulnerabilities to KEV Catalog",
-            "title": "CISA Adds Two Actively Exploited Vulnerabilities to KEV Catalog",
-            "content": "The Cybersecurity and Infrastructure Security Agency (CISA) added two vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog based on evidence of active exploitation. The catalog now includes CVE-2026-61500, a cryptographically weak pseudo-random number generator (PRNG) in Rejetto HTTP File Server (HFS), and CVE-2026-125160, an information disclosure flaw in TYPO3 CMS. Federal agencies and critical infrastructure operators must prioritize patching these specific flaws to mitigate active threats. The additions demonstrate CISA's ongoing focus on cataloging flaws with confirmed in-the-wild exploitation. Organizations running HFS or TYPO3 CMS should apply vendor-supplied patches immediately.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Nov 30 2026",
-            "headline": "RubyGems Flaw Let Attackers Run Code on Registry",
-            "title": "Critical RubyGems Regex Flaw Allowed Remote Code Execution on Registry",
-            "content": "RubyGems.org fixed a critical flaw that allowed any account with a push-capable API key to inject an attacker-controlled regular expression into gem metadata. Attackers chained this regular expression flaw with a memory corruption vulnerability to achieve remote code execution on the registry infrastructure. The vulnerability threatened the entire Ruby ecosystem by potentially allowing malicious gem publishers to compromise downstream developer environments. This incident underscores the risks of supply chain attacks targeting language-specific package repositories. Developers must verify their API keys are rotated and monitor gem dependencies for unauthorized updates.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-            "relatedResources": [
-                {
-                    "label": "Third-Party Risk Management",
-                    "url": "/guides/third-party-risk-management.html",
-                    "icon": "fa-handshake"
-                }
-            ]
-        },
-        {
-            "date": "Nov 30 2026",
-            "headline": "Boston Scientific Breach Exposes 177,000 via Vishing",
-            "title": "Boston Scientific Data Breach Exposes 177,000 People via Vishing",
-            "content": "Medical device manufacturer Boston Scientific disclosed a data breach affecting 177,000 individuals after discovering unauthorized access on May 12. The incident resulted from a voice phishing (vishing) attack that successfully compromised employee credentials. Threat actors leveraged the stolen credentials to access sensitive personal and medical information stored on company servers. This breach highlights the persistent threat of social engineering tactics targeting healthcare organizations with high-value data. Security teams should enforce multi-factor authentication (MFA) on all voice and email communication platforms and conduct regular phishing simulations.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-            "relatedResources": [
-                {
-                    "label": "Phishing & Security Awareness",
-                    "url": "/guides/phishing-simulation-security-awareness.html",
-                    "icon": "fa-fish"
-                }
-            ]
-        },
-        {
-            "date": "Nov 30 2026",
-            "headline": "React2Shell Flaw Plunders 400 Orgs—40K Credentials",
-            "title": "React2Keys Campaign Harvests Tens of Thousands of Credentials via React2Shell",
-            "content": "An attacker automated the exploitation of the critical React2Shell flaw in Next.js applications, harvesting tens of thousands of credentials from cloud, artificial intelligence (AI), and CI/CD systems across 400-plus organizations. The React2Keys campaign specifically targeted misconfigured Next.js environments to extract sensitive authentication tokens and session cookies. Affected entities include enterprise development teams and cloud platform administrators, resulting in widespread unauthorized access to internal pipelines. Developers must audit Next.js configurations, disable unsafe deserialization, and rotate exposed credentials immediately. This campaign highlights the growing automation of web framework exploitation in supply chain attacks.",
-            "source": "darkreading",
-            "sourceUrl": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
-            "relatedResources": [
-                {
-                    "label": "React Analysis",
-                    "url": "/articles/react2shell-cve-2025-55182-react-vulnerability.html",
-                    "icon": "fa-file-alt"
                 },
                 {
                     "label": "Securing AI/ML Pipelines",
@@ -256,27 +391,59 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Nov 30 2026",
-            "headline": "Erlang/OTP TLS Flaw—9.0 CVSS Risk",
-            "title": "Critical Erlang/OTP TLS Flaw Allows Server Impersonation and Traffic Interception",
-            "content": "Researchers disclosed a critical vulnerability in the Erlang/Open Telecom Platform (OTP) TLS client implementation that allows attackers to impersonate legitimate HTTPS servers and intercept encrypted traffic. The flaw, tracked as CVE-2026-124286, carries a CVSS score of 9.0 and affects systems utilizing the Erlang/OTP framework for network communications. This vulnerability enables man-in-the-middle attacks against any client relying on the compromised TLS logic for server verification. Organizations must update their Erlang/OTP installations immediately to mitigate the risk of data exfiltration. This incident underscores the ongoing risks within complex telecom and networking software stacks.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+            "date": "Dec 02 2026",
+            "headline": "Gemini 4 Live Speaks First—3x Faster Than Gen 3",
+            "title": "Google's Gemini 4 Voice Model Responds 3x Faster and Can Interrupt Users",
+            "content": "Google's Gemini 4 Live voice model processes and responds to user prompts three times faster than its previous generation. The system features a \"proactive video\" mode that allows the AI chatbot to analyze live camera feeds while simultaneously processing audio input. This architecture enables the AI to speak before the user finishes their sentence, reducing conversational friction. Developers can now integrate these capabilities into applications requiring real-time multimodal interaction. Organizations evaluating voice AI should assess the latency improvements against their specific integration requirements.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
             "relatedResources": [
                 {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
                 }
             ]
-        }
-    ],
-    "aiShorts": [
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "Sonar CEO: AI Coding Agents Still Need Humans",
+            "title": "Sonar CEO Emphasizes Critical Human Role in AI Software Factory Operations",
+            "content": "Sonar CEO Tariq Shaukat stated that human oversight remains essential for AI coding agents to function correctly. At least for the foreseeable future, human operators must ensure the coding agent receives the right information and context. This highlights the limitations of fully autonomous software development pipelines in complex enterprise environments. Engineering teams deploying AI-assisted coding should maintain rigorous human review processes for critical code generation. The statement reflects broader industry trends acknowledging that current generative AI lacks the contextual awareness for independent software deployment.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "Nvidia CEO Huang Admits Chip Diversion—12-Hour Testimony",
+            "title": "Nvidia CEO Huang Admits Chip Diversion to China During 12-Hour Closed-Door Testimony",
+            "content": "Nvidia CEO Jensen Huang testified in a 12-hour closed-door session, admitting to chip diversion to China. He also revealed that JD Vance pressured Nvidia's board to reinstate him during the proceedings. These disclosures expose critical vulnerabilities in global semiconductor supply chain governance and export compliance. Stakeholders in the artificial intelligence hardware sector must monitor regulatory developments affecting chip distribution. The testimony underscores escalating geopolitical tensions surrounding advanced computing resource allocation.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "Instagram Mandates AI Disclosures for Realistic Content",
+            "title": "Instagram Requires AI Disclosure Labels for Realistic Synthetic Media",
+            "content": "Instagram now mandates that AI-generated content capable of being mistaken for authentic photography must carry an AI disclosure label. The policy targets realistic synthetic media to prevent user deception and maintain platform integrity. Content creators and marketers generating photorealistic images using generative AI tools must tag their posts accordingly. Failure to comply risks content removal or account restriction under the updated community guidelines. Organizations utilizing AI-generated visuals for marketing should audit their publishing workflows to ensure mandatory labeling compliance.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+            "relatedResources": [
+                {
+                    "label": "SOC 2 Compliance Checklist",
+                    "url": "/guides/soc2-compliance-checklist.html",
+                    "icon": "fa-clipboard-check"
+                }
+            ]
+        },
         {
             "date": "Dec 01 2026",
             "headline": "13,000 Bloom Fuel Cells Power Starmind",
@@ -418,160 +585,6 @@ const websiteContent = {
                     "icon": "fa-brain"
                 }
             ]
-        },
-        {
-            "date": "Nov 30 2026",
-            "headline": "Fall 2026 Open Source Report Drops",
-            "title": "State of Open Source on Hugging Face: Fall 2026",
-            "content": "Hugging Face published its Fall 2026 State of Open Source report detailing the current landscape of open-source artificial intelligence (AI) models and datasets. The report analyzes repository growth, licensing trends, and the shift toward smaller, more efficient models deployed via the Transformers library. Developers and security professionals should review the updated community guidelines to ensure compliance with evolving data privacy and model governance standards. The findings indicate a 40% year-over-year increase in hosted repositories, reflecting broader enterprise adoption of open-source machine learning frameworks.",
-            "source": "Hugging Face - Blog",
-            "sourceUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Nov 30 2026",
-            "headline": "OpenAI Backs AI Pace Limits—No Enforcement",
-            "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-            "content": "OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence development, echoing Anthropic's recent legislative proposals without defining specific government roles or enforcement mechanisms. The executives highlighted existential risks associated with unchecked scaling of frontier models but stopped short of endorsing binding regulatory frameworks. This positions OpenAI in line with industry peers advocating for voluntary safety commitments rather than mandated compliance. Security leaders should monitor pending legislation that may impose mandatory reporting requirements on advanced model training. The divergence in policy specifics between OpenAI and Anthropic creates uncertainty for enterprise risk management teams.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Nov 30 2026",
-            "headline": "College Board Breach Exposes SAT Data",
-            "title": "The College Board says SAT test taker data was breached with help from AI",
-            "content": "The College Board disclosed a data breach exposing names and email addresses of students and professionals associated with SAT and Advanced Placement (AP) tests. The attacker leveraged sophisticated AI tools to access and exfiltrate the personally identifiable information from the organization's databases. Approximately 1.5 million test-takers and educators have had their contact data compromised in this incident. Affected individuals should enable multi-factor authentication (MFA) on all linked accounts and monitor for phishing campaigns targeting the education sector. This breach underscores the growing threat of AI-assisted intrusion against legacy educational infrastructure.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-            "relatedResources": [
-                {
-                    "label": "Phishing & Security Awareness",
-                    "url": "/guides/phishing-simulation-security-awareness.html",
-                    "icon": "fa-fish"
-                }
-            ]
-        },
-        {
-            "date": "Nov 30 2026",
-            "headline": "Anthropic Confirms AI Fails to Break Encryption",
-            "title": "Anthropic says its AI hasn’t broken current encryption standards",
-            "content": "Anthropic software engineer Steve Weis announced a Cryptography Incident Review Group to assess whether its AI models compromised modern encryption standards. The bare-bones website lists cryptographers from Stanford, MIT, and IBM Research conducting an independent audit of Claude's capabilities against current ciphers. Anthropic explicitly stated that its latest models have not successfully decrypted standard 256-bit AES or RSA-4096 protocols. Cryptographers and security architects should await the final audit report before adjusting post-quantum migration timelines. This proactive transparency addresses growing industry fears regarding generative AI's potential to undermine global cryptographic trust.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-            "relatedResources": [
-                {
-                    "label": "Ibm Analysis",
-                    "url": "/articles/ibm-api-connect-cve-2026.html",
-                    "icon": "fa-file-alt"
-                },
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Nov 30 2026",
-            "headline": "OpenAI Model Solves 1808 Mystery",
-            "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-            "content": "OpenAI's latest large language model (LLM) identified the obscure French nobleman behind an anonymous 1808 sketchbook, demonstrating advanced reasoning over sparse historical datasets. The model processed fragmented archival text and cross-referenced genealogical records to attribute the artwork to Comte de Sivry. While this application highlights impressive pattern recognition, it signals a broader trend of AI agents being deployed for unsupervised data synthesis. Security professionals should audit internal data pipelines to prevent LLMs from hallucinating false historical connections that could corrupt forensic investigations. Organizations must establish strict human-in-the-loop protocols when utilizing generative AI for critical archival analysis.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Nov 30 2026",
-            "headline": "OpenAI Countersues Apple—Trade Secret Theft Alleged",
-            "title": "OpenAI Files Countersuit Against Apple Over Alleged Trade Secret Theft and Anti-Competitive Practices",
-            "content": "OpenAI filed a countersuit in California against Apple, responding to Apple's prior lawsuit alleging OpenAI stole trade secrets. OpenAI claims Apple obtained confidential information through a former OpenAI employee and accused the iPhone maker of hindering competition in the artificial intelligence (AI) market. The legal battle centers on the integration of ChatGPT into Apple's ecosystem and raises questions about intellectual property boundaries in strategic tech partnerships. Both companies face heightened scrutiny as regulators monitor Big Tech consolidation in generative AI. Industry observers should monitor the California court filings for potential discovery of internal communications regarding the partnership terms. Entities: OpenAI, Apple, ChatGPT, trade secrets, anti-competitive practices",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Nov 30 2026",
-            "headline": "Google AI Discovers 'Alien' Chemical Reaction",
-            "title": "Google and Molecule.one Leverage AI to Discover Commercially Relevant Chemical Reaction",
-            "content": "Google and Molecule.one utilized artificial intelligence (AI) to identify a commercially relevant chemical reaction, demonstrating the potential of automated laboratories to disrupt traditional research pipelines. The discovery highlights how machine learning models can optimize reaction parameters beyond human intuition, accelerating drug discovery and materials science workflows. Automated laboratory platforms can now execute these reactions with minimal human intervention, reducing time-to-market for new compounds. Researchers and pharmaceutical developers should evaluate integrating similar AI-driven discovery tools to maintain a competitive edge in molecular innovation. Entities: Google, Molecule.one, AI, chemical reaction, drug discovery, materials science",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-            "relatedResources": [
-                {
-                    "label": "React Analysis",
-                    "url": "/articles/react2shell-cve-2025-55182-react-vulnerability.html",
-                    "icon": "fa-file-alt"
-                },
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Nov 30 2026",
-            "headline": "Google Reverses AI Training Policy",
-            "title": "Google Backtracks on Controversial AI Training Policy Following Consumer and Legal Scrutiny",
-            "content": "Google reversed its controversial artificial intelligence (AI) training policy after facing criticism from consumer advocates and a law firm's investigation into its data scraping practices. The initial policy permitted broader use of public web data to train large language models (LLMs) without explicit opt-in consent, prompting privacy concerns. The reversal aligns Google more closely with emerging regulatory frameworks like the EU AI Act regarding data provenance and model training transparency. Developers and legal teams must verify that their datasets comply with Google's updated terms of service and applicable regional privacy laws. Entities: Google, AI, LLMs, EU AI Act, data privacy",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Nov 30 2026",
-            "headline": "Olmicro Launches Open Hybrid AI Models",
-            "title": "Hugging Face Introduces Olmicro for Efficient, Open Hybrid AI Model Development",
-            "content": "Hugging Face introduced Olmicro, a suite of small, efficient hybrid artificial intelligence (AI) models designed for open-source development and deployment. These models combine sparse and dense architectures to optimize inference speed and memory footprint on consumer-grade hardware. The release targets developers seeking lightweight alternatives to massive foundation models for edge computing and local inference tasks. Teams should benchmark Olmicro against existing quantized models to determine latency and accuracy trade-offs for their specific workloads. Entities: Hugging Face, Olmicro, hybrid models, AI, edge computing",
-            "source": "Hugging Face - Blog",
-            "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Nov 30 2026",
-            "headline": "Nvidia Tightens Chip Controls—New Tracking Mandated",
-            "title": "Nvidia Implements Stricter Chip Controls and Tracking Requirements to Combat Diversion",
-            "content": "Nvidia tightened export controls and tracking requirements for its advanced semiconductor chips following geopolitical pressure regarding smuggling and diversion to restricted regions. The company stated it looks forward to working with the United States Congress and Administration to enforce these supply chain safeguards. The updated policies affect data center GPU shipments and require enhanced end-user verification protocols to prevent unauthorized transfer. Security professionals and procurement officers must review the latest compliance documentation to ensure shipments adhere to the new tracking mandates. Entities: Nvidia, GPUs, export controls, supply chain, smuggling, diversion",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-            "relatedResources": []
         }
     ],
     "articles": {},
