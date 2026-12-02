@@ -1347,6 +1347,22 @@
       "Description": "In May 2016, the online gaming site <a href=\"http://armyforceonline.com\" target=\"_blank\" rel=\"noopener\">Army Force Online</a> suffered a data breach that exposed 1.5M accounts. The breached data was found being regularly traded online and included usernames, email and IP addresses and MD5 passwords."
     }
   ],
+  "arte.tv": [
+    {
+      "Name": "ARTE",
+      "Title": "ARTE",
+      "BreachDate": "2026-11-11",
+      "AddedDate": "2026-12-02T05:03:09Z",
+      "PwnCount": 576724,
+      "DataClasses": [
+        "Email addresses",
+        "Names"
+      ],
+      "IsVerified": true,
+      "IsFabricated": false,
+      "Description": "In November 2026, <a href=\"https://frenchbreaches.com/alertes/arte-tv-fuite-donnees-membres-inscrits-emails-comptes-mwci00v7k0eq5jt966i\" target=\"_blank\" rel=\"noopener\">data from several services operated by the French-German broadcaster ARTE was published to a public hacking forum</a>. The data included 577k unique email addresses, with approximately 20% of the addresses appearing alongside the owner's name. <a href=\"https://faq.arte.tv/hc/en-gb/articles/31899590576924-Cyberattack-information-as-of-17-November-2026-and-recommendations\" target=\"_blank\" rel=\"noopener\">ARTE confirmed the attack</a> and advised it affected users of services including ARTE VOD, Médiathèque Numérique and the Educ'ARTE education platform, but that its main ARTE.tv platform was unaffected."
+    }
+  ],
   "artistsnclients.com": [
     {
       "Name": "ArtistsNClients",
@@ -2710,6 +2726,25 @@
       "IsVerified": true,
       "IsFabricated": false,
       "Description": "In October 2025, <a href=\"https://therecord.media/breachforums-fbi-france-takedown-banner-scattered-spider-salesforce-leak\" target=\"_blank\" rel=\"noopener\">a reincarnation of the hacking forum BreachForums, which had previously been shut down multiple times, was taken offline by a coalition of law enforcement agencies</a>. In the months leading up to the takedown, the site itself suffered a data breach that exposed a total of 672k unique email addresses across all tables, including within forum posts and private messages. The users table alone contained 324k unique email addresses, usernames, and Argon2 password hashes."
+    }
+  ],
+  "bf.st": [
+    {
+      "Name": "BreachForums2026",
+      "Title": "BreachForums (2026)",
+      "BreachDate": "2026-12-01",
+      "AddedDate": "2026-12-02T06:50:23Z",
+      "PwnCount": 711462,
+      "DataClasses": [
+        "Email addresses",
+        "Forum posts",
+        "Passwords",
+        "Private messages",
+        "Usernames"
+      ],
+      "IsVerified": true,
+      "IsFabricated": false,
+      "Description": "In December 2026, <a href=\"https://x.com/darkwebinformer/status/2127793739280076808\" target=\"_blank\" rel=\"noopener\">a recent incarnation of the BreachForums hacking forum was breached by a rival forum and its data published publicly</a>. The data included 711k unique email addresses belonging to both registered users and individuals whose data appeared in forum posts and private messages. Registered user records also included usernames and Argon2 password hashes."
     }
   ],
   "breachforums.vc": [
@@ -16737,7 +16772,7 @@
       ],
       "IsVerified": true,
       "IsFabricated": false,
-      "Description": "In November 2026, an unauthorised party claimed to have obtained data from the music distributor for independent artists, Too Lost. The data contained 724k unique email addresses belonging to artists, their collaborators and fans. Some records also contained bcrypt password hashes, while a small subset included partial credit card data (last 4 digits and card type), identity verification information (in some cases, passport, driver's licence or national ID numbers), and payouts made to artists. Too Lost advised that its investigation remains ongoing, external forensic specialists have been engaged, and measures have been taken to secure affected systems and credentials. The company is also working with advisors to coordinate communications and support for affected individuals."
+      "Description": "In November 2026, an unauthorised party claimed to have obtained data from the music distributor for independent artists, Too Lost. The data contained 724k unique email addresses belonging to artists, their collaborators and fans. Some records also contained bcrypt password hashes, while a small subset included partial credit card data (last 4 digits and card type), identity verification information (including dates of birth and, in some cases, passport, driver's licence or national ID numbers), and payouts made to artists. Not all data classes were present in every record. Too Lost advised that its investigation remains ongoing, external forensic specialists have been engaged, and measures have been taken to secure affected systems and credentials. The company is also working with advisors to coordinate communications and support for affected individuals."
     }
   ],
   "toondoo.com": [
