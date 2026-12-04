@@ -9778,6 +9778,29 @@
       "Description": "In January 2016, the Minecraft community known as Lifeboat <a href=\"https://motherboard.vice.com/read/another-day-another-hack-7-million-emails-and-hashed-passwords-for-minecraft\" target=\"_blank\" rel=\"noopener\">was hacked and more than 7 million accounts leaked</a>. Lifeboat knew of the incident for three months before the breach was made public but elected not to advise customers. The leaked data included usernames, email addresses and passwords stored as straight MD5 hashes."
     }
   ],
+  "lifestance.com": [
+    {
+      "Name": "LifeStance",
+      "Title": "LifeStance",
+      "BreachDate": "2026-12-01",
+      "AddedDate": "2026-12-02T20:04:17Z",
+      "PwnCount": 1683676,
+      "DataClasses": [
+        "Appointments",
+        "Customer feedback",
+        "Email addresses",
+        "Health insurance information",
+        "Names",
+        "Personal health data",
+        "Phone numbers",
+        "Support tickets",
+        "Survey results"
+      ],
+      "IsVerified": true,
+      "IsFabricated": false,
+      "Description": "In December 2026, <a href=\"https://cybernews.com/security/lifestance-data-leak-claims/\" target=\"_blank\" rel=\"noopener\">the Redwire ransomware group published data they claimed to have obtained from LifeStance Health</a>. The group sent emails directly to patients of the mental and behavioural health services provider, claiming the company had not paid a ransom and directing recipients to a website where the data had been published. The data contained 1.7M unique email addresses belonging to patients and staff, alongside names, phone numbers, healthcare providers, insurance carriers and appointment dates. The leak also included hundreds of thousands of survey responses, patient reviews and support tickets, some containing sensitive personal information."
+    }
+  ],
   "lightshope.org": [
     {
       "Name": "LightsHope",
