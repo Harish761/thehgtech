@@ -1,8 +1,8 @@
 {
   "vendor": "OpenPhish",
-  "lastUpdated": "2026-12-06T07:07:04.593767+05:30",
-  "totalCount": 3553,
-  "displayedCount": 3553,
+  "lastUpdated": "2026-12-06T18:46:02.780482+05:30",
+  "totalCount": 3780,
+  "displayedCount": 3780,
   "isCapped": false,
   "cappingStrategy": null,
   "isStale": false,
@@ -10,17 +10,3649 @@
   "iocs": [
     {
       "type": "url",
-      "indicator": "hxxp://admin[.]foroshgahma[.]com/rfp/proposal/shared/microsoft_passwordless_1787664630667[.]html",
+      "indicator": "hxxp://rivaldi-21[.]github[.]io/Gallery-With-Netflix-style",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://ar3it-2[.]alanachampagne614336gw2bt4xa[.]workers[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://checkpoins-16[.]coralbraswell614340gwzj3xpn-899[.]workers[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://ar3it-20[.]alanachampagne614336gw2bt4xa[.]workers[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://vmi3799558[.]contaboserver[.]net/fix/sen/rena/msg[.]php",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://tr[.]ee/l9sDCJ",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://e3rtgb-7[.]sigmundmaggie4x0909ieg9[.]workers[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://checkpoins-8[.]evonnemoss614337gwsswx5l[.]workers[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://ar3it-19[.]alanachampagne614336gw2bt4xa[.]workers[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]477819[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://skm8f-rzi-6wdx-3t465-05122026-hh[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://egh9n-ztp-bcdp-7rank-05122026-hh[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://ifps62-4x6kjfij0-arcadawebapps2[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://yeqyo-aiu-g912-vr9um-05122026-hh[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://instagram5[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://instagramloginsignup[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://instagram3[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://vcixr-wor-eu5n-1pmyc-05122026-hh[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://5tn75-epk-af9g-46t62-05122026-hh[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://0x9bc-djc-3plm-6ayiu-05122026-hh[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://9edvi-ngm-qmp1-rgi37-05122026-hh[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]messenger-clone-phi[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://9lxnw-yec-0q3k-xsdyr-05122026-hh[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://messenger-clone-phi[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://extpaypalupdatenonqs[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Financial Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://u[.]gy/www-roblox-uiser-users-5932582505-profile",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://frolicking-fox-af13b9[.]netlify[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]ydtrsdedert[.]weebly[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]servxflnity435[.]weebly[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://auramarbeachresort[.]hoteltodoincluido[.]org/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://s[.]teaqwt[.]homes/p/ehv-efz/jmencser/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://nightmirror[.]app/app",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://apps-suiitecdn[.]systeme[.]io/en-us",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://briopl[.]cc/#/login",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://demo-bancaria-astro[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://gebyar-shopee41[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://sangam941[.]github[.]io/netflix/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://connectdappspro[.]live/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://iostarts-trexorscdn[.]systeme[.]io/enus",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://plazapelicanosclubbeach[.]hoteltodoincluido[.]org/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]google[.]nextstepweb[.]org/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://standardization-architecture-c277[.]s3388[.]workers[.]dev/analysis_workspace/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://normalization-framework-5dbc[.]s3385[.]workers[.]dev/analysis_workspace/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://falsification-trial-67ed[.]s3383[.]workers[.]dev/analysis_workspace/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://rakshya-khadgi[.]github[.]io/netflix/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://standardization-process-1016[.]s3388[.]workers[.]dev/analysis_workspace/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://falsification-hypothesis-6381[.]s3384[.]workers[.]dev/analysis_workspace/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://apekshyapuri[.]github[.]io/netflix/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://normalization-matrix-32de[.]s3386[.]workers[.]dev/analysis_workspace/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://customer-sp-opwincouresilvia[.]pages[.]dev/help/contact/116479291539690appeals/submit-appeal-formappeals/submit-appeal-form/return/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://ar3it-5[.]alanachampagne614336gw2bt4xa[.]workers[.]dev/facebook[.]com-1024553743",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://falsification-audit-a92f[.]s3383[.]workers[.]dev/analysis_workspace/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://kaushila-magar[.]github[.]io/netflix-clone/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://normalization-process-6015[.]s3385[.]workers[.]dev/analysis_workspace/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://ar3it-19[.]alanachampagne614336gw2bt4xa[.]workers[.]dev/facebook[.]com-1024553743",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://customer-sp-opwincouresilvia[.]pages[.]dev/help/contact/116479291539690appealsappeals/submit-appeal-form/return/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://interface-instagram[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://process[.]can1[.]intiveo[.]com:443/short_link/v2/nvioge7xbh",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://c1[.]intv[.]io/v2/nvioge7xbh",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://basar-saint-ave[.]fr/ar",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]l2w5e7r9t0y3u6i8[.]com/downapp",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://zany-koala-755254[.]framer[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://ldger-live-enq[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://brainy-advantage-365597[.]framer[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://iglarchiv[.]de/passionbake",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://uzzs5-wmk-swi2-b9cvu-05122026-hh[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://us-trezr-start[.]pages[.]dev/robots[.]txt/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://amaaaannnnn[.]github[.]io/insta",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://web-ledger-crypto-wallet--us[.]typedream[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://u[.]gy/roblox-com-users-1229424-profile",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://acceder-ahora-anular[.]lxi[.]be/index[.]html",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://ibuypostoffices[.]com:443/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]accounts[.]webuypostoffices[.]net/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://orrofunlive[.]pro/landings/ro-cloudgaming-01p/error[.]html",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://claimrobux100kfree[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://robiox[.]com[.]gr/communities/738137960/Bradcube2%23%21/about",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]coinbaseupdate[.]weebly[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]roblox[.]rw/games/139410450104051/Chat-with-AI-Emiko?privateServerLinkCode=54309798212129910462769500112451",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://sites[.]google[.]com/view/bacoutreseune/accueil/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://ledgrliive[.]weeblysite[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://qkshare[.]whatsappbusinesscloud[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://cz-facebook[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]cz-facebook[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://uditinani2667[.]github[.]io/Spotify-Clone---By-Udit-Inani",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://abhijitroy893[.]github[.]io/spotify-clone",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]ucsg365[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://securite-lbp[.]netlify[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://g5[.]lu/epqmc",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://kucoim-login[.]gitbook[.]io/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://fuzzyasteroid[.]xyz/hcx78lc-18752/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://121ae2[.]rialona[.]at:443/stakings/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://rss2[.]rasmes[.]at/go/13c413/y274x274#Ucororlab@2214475387eaabb1d887249bd7f5fa8a0a69[.]com",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]roblox[.]com[.]ss/games/110351569067280/DO-NOT-JOIN?privateServerLinkCode=67183796542490337439021010211511",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://id1003[.]business-manage-agency[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://rt[.]peoplehello[.]ru/instagram/index[.]html?session_id=de59a661-e80d-49ae-89a6-d6d5c214fe89",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]roblox[.]com[.]ss/communities/2798320180/ACE-CLAN-WAR",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://customer-sp-opwincouresilvia[.]pages[.]dev/help/contact/116479291539690appeals/submit-appeal-form/returnappeals/submit-appeal-form/return/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://standardization-baseline-4429[.]s3387[.]workers[.]dev/analysis_workspace/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://lhttps-www--roblox[.]com/users/128589311/profile",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://wtransfertfichier[.]netlify[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://imtokendly[.]top/p7f3k9q2",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://imtokendly[.]top/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://roblox[.]com[.]kz/users/205525624/profile",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://free-5453212[.]webadorsite[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]free-5453212[.]webadorsite[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://yl345-orq-nup0-dfigl-22-11-2026-aa[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://sp5ct12-rulzari-biz[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://ladggre-live[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://skavund-biz-yulmarn-plostex[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://ktp3ze-2[.]innapreston544306gwtjh64s[.]workers[.]dev/facebook[.]com-1024553743[.]html?hl=en/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://gamini-log-login[.]gitbook[.]io/is",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://gamini-log-login[.]gitbook[.]io/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://baikadideepthika-crypto[.]github[.]io/phising-awareness-simulator",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]wap[.]amorevip[.]vip/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://ayz97-bfy-hqmf-f9flm-21-11-2026-aa[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]pestahadiahshopeeid[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://itilupdates[.]com[.]au/?r=c899c351-bffc-4599-bc0f-23f0ed7d86a4&rg=us",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://certyis[.]help/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://page--trzrlog-devs[.]pages[.]dev/ilniuaox",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]hadiah-shopeetbk9[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://facebook-landing-page-clone[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]facebook-landing-page-clone[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://campina-campange[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://p452v-08b-la8m-j6kbo-02122026-aa[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]roblox[.]com[.]kz/users/2101599463/profile/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]5157444[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://bet365bonus[.]it/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://bet365-giochi[.]it/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://bet365online[.]it/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://kie3ei-7[.]lulitagood544305gw10tr7g[.]workers[.]dev/facebook[.]com-1024553743[.]html?hl=en/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://kie3ei-3[.]lulitagood544305gw10tr7g[.]workers[.]dev/facebook[.]com-1024553743?hl=en/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://en-us-start-trez[.]pages[.]dev/robots[.]txt",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://us-trezr-start[.]pages[.]dev/robots[.]txt",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]bet365win[.]online/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://pemenanghadiahundian[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]pemenanghadiahundian[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://robiox[.]com[.]gr/communities/738137960/Bradcube2#!/about",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://ahga4-1o7-j3tq-5h5jv-01122026-aa[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://43acr-eo8-o89t-gk9pz-05122026-aa[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://chtme[.]com/guru",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://xfinityser67789[.]weebly[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://comcastbhdj[.]weebly[.]com/authorization[.]html/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://standardization-format-c18e[.]s3390[.]workers[.]dev/Authenticate_Certificate_Holders/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://admin1972-netizen[.]github[.]io/-Can-I-have-an-Invoices-/QUOTE",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://liveledgre-us[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://sites[.]google[.]com/view/trzr-iostart-en/home",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://tr[.]ee/MP_01YUdm7",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]robloxrobuxnewupdssv2[.]blogspot[.]com/?m=1",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://brown-wealth-565041[.]framer[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://adored-author-977698[.]framer[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://customer-sp-opwincouresilvia[.]pages[.]dev/help/appeals/appeals/submit-appeal-form/return/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://whatsappzoeiras[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]whatsappzoeiras[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://attmailerupdate-108544[.]square[.]site/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://bet365-slots[.]it/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]roblox[.]com[.]ss/users/2201766045/profile",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]netfix-clone[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://subtle-starship-976afd[.]netlify[.]app/iindexx[.]html",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://hklogin[.]uat[.]mizuhoscfglobal[.]com/oauth2/authorize?response_type=code&client_id=bca4f495-a205-4cb4-8b0a-07f4d88a7584&scope=openid%20email%20profile&state=6XZns-2_g1MpMc1la-RhRBPmXXaKesoZxyYLr5tKlwQ%3D&redirect_uri=hxxps://hk[.]uat[.]mizuhoscfglobal[.]com/scf/login/oauth2/code/fusionauth&nonce=DzL6APLLG396W7xhHVAx5xpfBprnBaRtNrF1RIyX0ZI&code_challenge=HrvN2EzIr_efk35tlpxFy0Dqb_g8FgTwkbFVX_fRFlU&code_challenge_method=S256",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://hk[.]uat[.]mizuhoscfglobal[.]com/scf/login/oauth2/code/fusionauth",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://midas-cz[.]eventzones[.]de/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://sharpeitntett[.]weebly[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://insurance-dev[.]codeandcanvas[.]io/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://bright-elf-874be3[.]netlify[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://nmdf[.]in/dsert/22[.]htm#toren@7be7fe9fc88a21be790b9ddcdd82de29a628[.]com",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://nmdf[.]in/dsert/22[.]htm#elalx@a47819eca0fbaf90b99fc9856a623cc9b9d3[.]net",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://ws-xzhatpp[.]my/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://imaginative-bonbon-57d3cd[.]netlify[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://attservicemail-105055[.]square[.]site/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://g5[.]lu/px5hy",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://coinbaseupdate[.]weebly[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://99n-oc7l-lwnj5u-ag72-7ndf6b[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://spectrum-account-verification-107082[.]square[.]site/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://booking-ledger-phi[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Booking.com Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://free-5494303[.]webadorsite[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]free-5494303[.]webadorsite[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://w-obayed[.]github[.]io/netflix-obeyad/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://sescalante-debug[.]github[.]io/Netflix/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://old-sea-973b[.]todd-oberholtz[.]workers[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://w-obayed[.]github[.]io/shop-page/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://meta-activities[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://customer-sp-opwincouresilvia[.]pages[.]dev/help/appeals/submit-appeal-form/appeals/submit-appeal-form/return/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://lhttps-www--roblox[.]com/users/544931469/profile",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://customer-sp-opwincouresilvia[.]pages[.]dev/help/contact/appeals/appeals/submit-appeal-form/return/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://roblox[.]ly/users/728250758/profile",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://falsification-experiment-4356[.]s3384[.]workers[.]dev/analysis_workspace/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://yellow-disk-6212[.]06a8a063[.]workers[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://telstraadminsupport[.]framer[.]website/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://telstrarectification[.]framer[.]website/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://customer-sp-opwincouresilvia[.]pages[.]dev/help/contact/193298167221653appeals/submit-appeal-form/appeals/submit-appeal-form/return/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://customer-sp-opwincouresilvia[.]pages[.]dev/help/contact/116479291539690appeals/appeals/submit-appeal-form/appeals/submit-appeal-form/return/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]info-pemenang72[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://statusbuidertzolan[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://holatokio[.]bonoshub[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://zynthevarion[.]pro/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://coinbase-help[.]onrender[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]info-pemenang88[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]coinbase-supportdesk[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://cerboti[.]top/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://ceruos[.]top/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://websuites[.]io/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://main[.]d1udl0crqut35d[.]amplifyapp[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://help-netcoins-page[.]square[.]site/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://shopee-002[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://5l5on-r5o-9izm-sqcbw-01122026-hh[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://glendost-bizz-plarvum-skrelvix[.]pages[.]dev/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]v0-amzxmasgift[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]undianresmi899[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]shopeeid524[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]whatsappwebtop[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]undian-whatsapp58[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]shopee-jkt588[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]ptshopee969[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]ptshopee222[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]ptshopee949[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]profil-facebook-saya[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://usbank[.]verifyfdicbank[.]us[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Financial Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://kleinenzegen[.]de/m-passwort-erneuern[.]html",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]kejutanwhatsappakhirtahun2018[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://www[.]info-pemenangmidyear88[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]instagramchatsview999[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://ws-saosaofapp[.]icu/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://barcelona-facebook[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://www[.]barcelona-facebook[.]blogspot[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://aramex[.]qn-track-au[.]com/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxps://att-106724-106104[.]square[.]site/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://netfix-clone[.]vercel[.]app/",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
+      "campaign": "Generic Phishing",
+      "confidence": "High (Active Feed)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://admin[.]foroshgahma[.]com/rfp/proposal/shared/microsoft_passwordless_1787664630667[.]html",
+      "description": "Active phishing URL",
+      "timestamp": "2026-12-06 18:45 UTC",
+      "source": "OpenPhish",
+      "sourceUrl": "https://openphish.com/",
+      "analysisTime": "2026-12-06 18:45 IST",
+      "tags": [
+        "phishing",
+        "live"
+      ],
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -28,15 +3660,15 @@
       "type": "url",
       "indicator": "hxxps://errrnda403-emc0hxhhekb9amgw[.]australiacentral-01[.]azurewebsites[.]net/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -44,15 +3676,15 @@
       "type": "url",
       "indicator": "hxxp://www[.]nepbe[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -60,15 +3692,15 @@
       "type": "url",
       "indicator": "hxxp://adfccc[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -76,15 +3708,15 @@
       "type": "url",
       "indicator": "hxxp://www[.]adfccc[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -92,15 +3724,15 @@
       "type": "url",
       "indicator": "hxxps://www[.]binance-news[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -108,15 +3740,15 @@
       "type": "url",
       "indicator": "hxxp://www[.]cek-profil-facebook-com1fgv234vdxytr6[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -124,15 +3756,15 @@
       "type": "url",
       "indicator": "hxxps://www[.]bigshopee597[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -140,15 +3772,15 @@
       "type": "url",
       "indicator": "hxxp://www[.]facebooksocialpage[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -156,15 +3788,15 @@
       "type": "url",
       "indicator": "hxxp://www[.]facebooklinksk[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -172,15 +3804,15 @@
       "type": "url",
       "indicator": "hxxps://www[.]facebookmz[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -188,15 +3820,15 @@
       "type": "url",
       "indicator": "hxxps://www[.]facebook-reward[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -204,15 +3836,15 @@
       "type": "url",
       "indicator": "hxxp://www[.]facebooklende[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -220,15 +3852,15 @@
       "type": "url",
       "indicator": "hxxps://956473coinbase[.]com/pages/coinbase/load/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -236,15 +3868,15 @@
       "type": "url",
       "indicator": "hxxps://www[.]booking-ledger-phi[.]vercel[.]app/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Booking.com Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -252,15 +3884,15 @@
       "type": "url",
       "indicator": "hxxps://control-found-rocky-llp[.]trycloudflare[.]com/public/index?ref=business-support-center-DASDFDSYUYEE43FJDSHFSDFsetting%25popup%3Fclient_id=889943718806-ual26tplnot2ea8b7n5t4p77keo8eb",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -268,15 +3900,15 @@
       "type": "url",
       "indicator": "hxxps://facebooklogin9902[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -284,15 +3916,15 @@
       "type": "url",
       "indicator": "hxxps://customer-sp-opwincouresilvia[.]pages[.]dev/help/contact/116479291539690appeals/appeals/appeals/submit-appeal-form/return/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -300,15 +3932,15 @@
       "type": "url",
       "indicator": "hxxps://glittery-dodol-d87481[.]netlify[.]app/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -316,15 +3948,15 @@
       "type": "url",
       "indicator": "hxxp://shopee1799[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -332,15 +3964,15 @@
       "type": "url",
       "indicator": "hxxps://irarities[.]com/__//eqpuwogtu/qcwvj2/x2[.]0/cwvjqtkbg?tgurqpug_varg=eqfg&ueqrg=Ugetgvu[.]TgcfYtkvg[.]EtgcvgfDaCrr[.]Ugewtg%2520qhhnkpg_ceeguu&enkgpv_kf=229h4f61-07gd-454c-9453-f27ddc7ee95d&tgfktgev_wtk=jvvru%253C%252H%252Hnqikp[.]oketquqhvqpnkpg[.]eqo%252Heqooqp%252Hqcwvj2%252Hpcvkxgenkgpv&tgurqpug_oqfg=swgta&uvcvg=%257D%2522kf%2522%253C%2522hkgfdhiengffndeoifkilifheiilekqp%2522%257F",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -348,15 +3980,15 @@
       "type": "url",
       "indicator": "hxxps://irarities[.]com/?fmmohahp",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -364,15 +3996,15 @@
       "type": "url",
       "indicator": "hxxps://savicafile-masscom[.]wasmer[.]app/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -380,15 +4012,15 @@
       "type": "url",
       "indicator": "hxxps://xcjkw3ehuidc-sdjgdv8wejhzxcwa21xz[.]vercel[.]app/careers[.]html/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -396,15 +4028,15 @@
       "type": "url",
       "indicator": "hxxps://phantom-eight-nu[.]vercel[.]app/signin",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -412,15 +4044,15 @@
       "type": "url",
       "indicator": "hxxps://consultaserasa[.]online/chat/index[.]html",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -428,15 +4060,15 @@
       "type": "url",
       "indicator": "hxxps://atomisscwallet[.]gitbook[.]io/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -444,15 +4076,15 @@
       "type": "url",
       "indicator": "hxxp://lighthouse[.]traxx[.]top/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -460,15 +4092,15 @@
       "type": "url",
       "indicator": "hxxps://www[.]roblox[.]rw/users/229919960003/profile",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -476,15 +4108,15 @@
       "type": "url",
       "indicator": "hxxps://g5[.]lu/7thpb",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -492,15 +4124,15 @@
       "type": "url",
       "indicator": "hxxps://mmetomsxkloggnioo[.]gitbook[.]io/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -508,15 +4140,15 @@
       "type": "url",
       "indicator": "hxxps://sjdd[.]gitbook[.]io/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -524,15 +4156,15 @@
       "type": "url",
       "indicator": "hxxps://ldeger-lave[.]pages[.]dev/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -540,15 +4172,15 @@
       "type": "url",
       "indicator": "hxxps://abc45-2[.]colemancarlo418htj2[.]workers[.]dev/facebook[.]com-1024553743[.]html?hl=en/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -556,15 +4188,15 @@
       "type": "url",
       "indicator": "hxxp://web-web-embed-iframe-test-harness-uniswap[.]vercel[.]app/explore/tokens/ethereum/0x4c9edd5852cd905f086c759e8383e09bff1e68b3?chain=multichain",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -572,15 +4204,15 @@
       "type": "url",
       "indicator": "hxxps://www[.]netflix-clone-ten-bice[.]vercel[.]app/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -588,15 +4220,15 @@
       "type": "url",
       "indicator": "hxxps://ehay[.]item[.]almasar-ksa[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -604,15 +4236,15 @@
       "type": "url",
       "indicator": "hxxps://kgh59l-8[.]mirnasalina544308gwfrpk3z[.]workers[.]dev/?naps",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -620,15 +4252,15 @@
       "type": "url",
       "indicator": "hxxp://shopee0109[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -636,15 +4268,15 @@
       "type": "url",
       "indicator": "hxxps://clone-project-hazel[.]vercel[.]app/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -652,15 +4284,15 @@
       "type": "url",
       "indicator": "hxxp://www[.]clone-project-hazel[.]vercel[.]app/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -668,15 +4300,15 @@
       "type": "url",
       "indicator": "hxxp://tsb-login[.]onrender[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -684,15 +4316,15 @@
       "type": "url",
       "indicator": "hxxp://shopee7668[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -700,15 +4332,15 @@
       "type": "url",
       "indicator": "hxxp://shopee3899[.]blogspot[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -716,15 +4348,15 @@
       "type": "url",
       "indicator": "hxxp://future-fleet-ledger[.]pages[.]dev/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -732,15 +4364,15 @@
       "type": "url",
       "indicator": "hxxp://bytrade[.]finance/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -748,15 +4380,15 @@
       "type": "url",
       "indicator": "hxxp://live-strt-ledger[.]pages[.]dev/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -764,15 +4396,15 @@
       "type": "url",
       "indicator": "hxxp://ledfer-desktop[.]pages[.]dev/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -780,15 +4412,15 @@
       "type": "url",
       "indicator": "hxxps://fontv[.]cc/dpd/ch?sRbjy=maRn31Kz",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -796,15 +4428,15 @@
       "type": "url",
       "indicator": "hxxps://mydpd[.]zooxy[.]top/track-ch",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -812,15 +4444,15 @@
       "type": "url",
       "indicator": "hxxps://gktechguvenlik[.]com/fonts/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -828,15 +4460,15 @@
       "type": "url",
       "indicator": "hxxps://track[.]pstmrk[.]it/3s/gktechguvenlik[.]com%2Ffonts%2F/BCtFAQ/v6nJAQ/AQ/0841375c-118a-4e97-991c-bd56f918daae/7/LCv9Fwsqho",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -844,15 +4476,15 @@
       "type": "url",
       "indicator": "hxxp://mihugsub[.]shop/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -860,15 +4492,15 @@
       "type": "url",
       "indicator": "hxxps://www[.]roblox[.]com[.]ss/users/105307386/profile",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -876,15 +4508,15 @@
       "type": "url",
       "indicator": "hxxps://cautious-takeaways-967320[.]framer[.]app/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -892,15 +4524,15 @@
       "type": "url",
       "indicator": "hxxps://www[.]basewalletsupport[.]vercel[.]app/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -908,15 +4540,15 @@
       "type": "url",
       "indicator": "hxxps://home--trez-io-start[.]pages[.]dev/robots[.]txt",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -924,15 +4556,15 @@
       "type": "url",
       "indicator": "hxxps://spotify-clone-psi-seven-85[.]vercel[.]app/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -940,15 +4572,15 @@
       "type": "url",
       "indicator": "hxxps://late-sky-61c4[.]robbiewatkins31[.]workers[.]dev/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -956,15 +4588,15 @@
       "type": "url",
       "indicator": "hxxps://sandhya312[.]github[.]io/AMAZON2[.]0/cart[.]html",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -972,15 +4604,15 @@
       "type": "url",
       "indicator": "hxxps://adarsh000087[.]github[.]io/Netflix-clone/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -988,15 +4620,15 @@
       "type": "url",
       "indicator": "hxxps://roblox[.]ly/users/5936977656/profile",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -1004,15 +4636,15 @@
       "type": "url",
       "indicator": "hxxps://flywinlucky[.]github[.]io/Test-Contract/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -1020,15 +4652,15 @@
       "type": "url",
       "indicator": "hxxp://pov[.]echalla[.]men/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -1036,15 +4668,15 @@
       "type": "url",
       "indicator": "hxxps://trezos-uite-apps[.]pages[.]dev/robots[.]txt",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -1052,15 +4684,15 @@
       "type": "url",
       "indicator": "hxxp://roblox[.]com[.]kz/users/1007122706/profile",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -1068,15 +4700,15 @@
       "type": "url",
       "indicator": "hxxps://sp26ct-lunor-biz-vameq-zotek[.]pages[.]dev/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -1084,15 +4716,15 @@
       "type": "url",
       "indicator": "hxxps://www[.]pagina-inicial-instagram-anesoledar[.]vercel[.]app/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -1100,15 +4732,15 @@
       "type": "url",
       "indicator": "hxxps://2060thenewton[.]hostel[.]town/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -1116,15 +4748,15 @@
       "type": "url",
       "indicator": "hxxp://www[.]xfinity-account-access[.]weebly[.]com/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -1132,15 +4764,15 @@
       "type": "url",
       "indicator": "hxxps://ldgrlive-login-app[.]wasmer[.]app/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -1148,15 +4780,15 @@
       "type": "url",
       "indicator": "hxxp://www[.]miked[.]vercel[.]app/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
@@ -1164,15 +4796,15 @@
       "type": "url",
       "indicator": "hxxp://bofn-105761[.]square[.]site/",
       "description": "Active phishing URL",
-      "timestamp": "2026-12-06 07:06 UTC",
+      "timestamp": "2026-12-06 18:45 UTC",
       "source": "OpenPhish",
       "sourceUrl": "https://openphish.com/",
-      "analysisTime": "2026-12-06 07:06 IST",
+      "analysisTime": "2026-12-06 18:45 IST",
       "tags": [
         "phishing",
         "live"
       ],
-      "addedAt": "2026-12-06T07:06:55.710244+05:30",
+      "addedAt": "2026-12-06T18:45:53.815429+05:30",
       "campaign": "Generic Phishing",
       "confidence": "High (Active Feed)"
     },
