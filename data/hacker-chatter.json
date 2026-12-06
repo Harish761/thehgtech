@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-05T21:58:19.129214",
-  "total_incidents": 33995,
+  "last_updated": "2026-12-06T10:42:17.310775",
+  "total_incidents": 33998,
   "incidents": [
+    {
+      "id": "redwire_mount_sinai_health_system",
+      "victim_name": "Mount Sinai Health System",
+      "threat_actor": "Redwire",
+      "date_discovered": "2026-12-06T04:30:59.747528+00:00",
+      "industry": "Healthcare",
+      "website": "",
+      "claim": "Status: Pending | Leak date: 2026-12-08 13:00 UTC\nMount Sinai Health System is a US academic medical system in New York (mountsinai.org, $12.8B+ revenue)\nWe hold ≈2,400,000 research and survey records across 141 medical research projects with patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment, and clinical trial data\nA sample is available at:\nhttp://pgapyhd5dvytvaxjvfpjmzoroeha6j3h4jn6c67ssmwvqnl2lroubfad.onion/8AqrTfB4q5SSaSkm/Mount_Sinai_Samples.7z\nPublication deadline:\n2026-12-08 13:00 UTC\n·\nTime remaining: 2d 09h 11m 20s.",
+      "screenshot": "https://images.ransomware.live/victims/3a2768bbfda752e54441b5f596497b4b.png",
+      "url": "http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/pending.html#Mount%20Sinai%20Health%20System",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "emperador_estes_express_lines",
+      "victim_name": "Estes Express Lines",
+      "threat_actor": "emperador",
+      "date_discovered": "2026-12-06T01:51:22.013132+00:00",
+      "industry": "Transportation",
+      "website": "",
+      "claim": "The dataset contains a substantial amount of personal and operational information related to drivers, terminals, and shipping operations.\n\nThe records contain 50,000 entries of sensitive personal, contact, and operational information relating to drivers, customers, and shipping facilities.\n\nThe personal information includes driver names, personal email addresses, phone numbers, associated with drivers, terminals, shippers, and consignees.\n\nThe operational data includes terminal information, facility addresses, gate access details, door codes, padlock codes, and rail yard access information.\n\nWe also have a large archive of dispatch messages covering multiple years, providing additional insight into shipping and dispatch operations. An account mapping file is also included, identifying confirmed existing accounts.\n\nWhat we want: $100,000 in bitcoin or monero.\n\nThe moment that timer hits zero the whole file goes public for free. [Sector: Transportation]",
+      "screenshot": "https://images.ransomware.live/victims/00d37964ed23f65355e6ecb23d8733c2.png",
+      "url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/estes-express-lines/",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "lamashtu_mudajaya_group_berhad",
+      "victim_name": "Mudajaya Group Berhad",
+      "threat_actor": "lamashtu",
+      "date_discovered": "2026-12-05T19:40:31.122171+00:00",
+      "industry": "Manufacturing",
+      "website": "",
+      "claim": "Mudajaya Group Berhad is a Malaysian company engaged in construction, infrastructure development, property development, power generation, and the manufacturing and trading of building materials, including cement and construction products.\r\n",
+      "screenshot": "https://images.ransomware.live/victims/7d6177176a5bab25c42b4b0ad9d41a27.png",
+      "url": "http://lamashtux5j74mcm7lwwgn5yrvuwtrpxjoyendif3v3hrztjesfoyayd.onion/post/bf63a8747f54f7126ff2903995219a6b",
+      "source": "Ransomware.live OSINT API"
+    },
     {
       "id": "vexy_ransomware_unknown_-_united_states",
       "victim_name": "UNKNOWN - United States",
