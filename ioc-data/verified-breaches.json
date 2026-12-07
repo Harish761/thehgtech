@@ -5014,6 +5014,22 @@
       "IsVerified": true,
       "IsFabricated": false,
       "Description": "In August 2022, the food ordering and delivery service <a href=\"https://mashable.com/article/doordash-hack-customer-details-exposed\" target=\"_blank\" rel=\"noopener\">DoorDash disclosed a data breach that impacted a portion of their customers</a>. DoorDash attributed the breach to an unnamed \"third-party vendor\" they stated was the victim of a phishing campaign. The incident exposed 367k unique personal email addresses alongside names, post codes and partial card data, namely the brand, expiry data and last four digits of the card."
+    },
+    {
+      "Name": "DoorDash2026",
+      "Title": "DoorDash (2026)",
+      "BreachDate": "2026-10-22",
+      "AddedDate": "2026-12-07T06:46:10Z",
+      "PwnCount": 273905108,
+      "DataClasses": [
+        "Email addresses",
+        "Names",
+        "Phone numbers",
+        "Physical addresses"
+      ],
+      "IsVerified": true,
+      "IsFabricated": false,
+      "Description": "In November 2026, <a href=\"https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/\" target=\"_blank\" rel=\"noopener\">DoorDash identified an AI-powered cyberattack and subsequent data breach they believe commenced in October</a>. A group calling themselves \"The Cabal\" later claimed responsibility for the breach and published a sample of 6.9M consumer rows containing email addresses, names, phone numbers and physical addresses, which they claimed formed part of a \"300M+ row corpus\". A collection of 274M unique email addresses allegedly obtained in the breach was subsequently provided to HIBP. <a href=\"https://help.doordash.com/en-us/consumers/article/november-2026-security-incident\" target=\"_blank\" rel=\"noopener\">In their disclosure notice</a>, DoorDash advised that they had shut down the unauthorised access and had \"directly notified affected users as required\"."
     }
   ],
   "dev.dota2.com": [
