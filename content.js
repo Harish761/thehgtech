@@ -4,6 +4,159 @@
 const websiteContent = {
     "cyberShorts": [
         {
+            "date": "Dec 08 2026",
+            "headline": "DoorDash Breach Exposes 274M Emails",
+            "title": "Threat Actor Publishes 6.9 Million Records from DoorDash, Potentially Impacting 274 Million Emails",
+            "content": "A threat actor published a sample containing 6.9 million records allegedly stolen from DoorDash, indicating a massive data breach affecting 274 million email addresses. The stolen data includes customer information and delivery logs extracted from the company's internal systems. This breach exposes millions of consumers and business partners to potential phishing and identity theft campaigns. Security professionals should verify their email domains against the leaked sample and enforce strict email authentication protocols. The incident underscores the ongoing risks associated with third-party logistics and food delivery platforms handling sensitive user data.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+            "relatedResources": [
+                {
+                    "label": "Phishing & Security Awareness",
+                    "url": "/guides/phishing-simulation-security-awareness.html",
+                    "icon": "fa-fish"
+                }
+            ]
+        },
+        {
+            "date": "Dec 08 2026",
+            "headline": "Critical Exchange Flaw—CISA Adds CVE-2026-145693 to KEV",
+            "title": "CISA Warns of Actively Exploited Critical Microsoft Exchange Flaw CVE-2026-145693",
+            "content": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a critical vulnerability in Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog due to active exploitation. Tracked as CVE-2026-145693, the flaw carries a CVSS score of 9.3 and impacts specific Microsoft Exchange server versions. Threat actors are leveraging this vulnerability to compromise email accounts within targeted organizations. Administrators must apply the latest security patches immediately to prevent unauthorized access to mail servers. This addition highlights the persistent threat of Exchange server compromises in enterprise environments.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 05 2026",
+            "headline": "FBI: Hackers Use Autonomous AI Against Infrastructure",
+            "title": "FBI Warns Hackers Deploy Autonomous AI Frameworks Against Government and Critical Infrastructure",
+            "content": "The U.S. Federal Bureau of Investigation (FBI) warned that hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations globally. These campaigns have been running since at least October, utilizing AI tools capable of automating reconnaissance and exploitation. The autonomous systems reduce the time required for initial access and lateral movement within targeted networks. Critical infrastructure sectors must enhance their network segmentation and deploy advanced threat detection to counter these automated attacks. This trend marks a dangerous evolution in how threat actors leverage generative AI for offensive cyber operations.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+            "relatedResources": [
+                {
+                    "label": "Threat Hunting Guide",
+                    "url": "/guides/threat-hunting-techniques.html",
+                    "icon": "fa-crosshairs"
+                }
+            ]
+        },
+        {
+            "date": "Dec 03 2026",
+            "headline": "CISA Adds Acronis Backup Flaw to KEV",
+            "title": "CISA Adds Acronis Backup Incorrect Authorization Vulnerability to Known Exploited Vulnerabilities Catalog",
+            "content": "CISA added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog based on evidence of active exploitation. The flaw, CVE-2026-87887, is an incorrect authorization vulnerability in Acronis Backup and Acronis Cyber Backup products. Malicious cyber actors frequently exploit this type of vulnerability to gain unauthorized administrative access to backup environments. Organizations running affected Acronis versions must update to the latest patches to prevent data exfiltration or ransomware deployment. Maintaining strict patch management for backup infrastructure remains critical to overall enterprise resilience.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "Ransomware Response Playbook",
+                    "url": "/guides/ransomware-response-playbook.html",
+                    "icon": "fa-biohazard"
+                }
+            ]
+        },
+        {
+            "date": "Dec 02 2026",
+            "headline": "Lawmakers Probe ID Verification Firms After 153M Breach",
+            "title": "House and Senate Lawmakers Investigate ID Verification Firms Following IDScan.net Breach",
+            "content": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies after a breach at IDScan.net exposed digital scans of 153 million drivers licenses. The exposed data belongs to individuals in the United States and Canada, raising severe identity theft risks. This incident follows a broader trend of credential and identity document leaks targeting verification vendors. Organizations relying on third-party ID verification should audit vendor security controls and enforce strict data minimization policies. Users should monitor their identities for fraudulent activity and limit the sharing of sensitive identification documents online.",
+            "source": "Krebs on Security",
+            "sourceUrl": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+            "relatedResources": [
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
+            "date": "Dec 01 2026",
+            "headline": "2 Flaws in Nextgen Mirth Enable Server Impersonation",
+            "title": "CISA Flags Critical Vulnerabilities in Nextgen Healthcare Mirth Connect BridgeLink",
+            "content": "CISA published advisories warning that Nextgen Healthcare Mirth Connect BridgeLink contains vulnerabilities allowing arbitrary script execution, credential theft, and server impersonation leading to man-in-the-middle attacks. Successful exploitation lets an attacker execute arbitrary scripts and obtain credentials on affected systems. This impacts healthcare organizations relying on Mirth Connect for data integration and exchange. Security teams must apply vendor patches immediately to mitigate active exploitation risks. This advisory underscores the ongoing threat to healthcare infrastructure from vulnerable integration middleware.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+            "relatedResources": [
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
+            "date": "Dec 01 2026",
+            "headline": "OFFIS DCMTK Flaws Risk DICOM Data Integrity",
+            "title": "CISA Warns of Unauthorized Change Vulnerabilities in OFFIS DCMTK DICOM Toolkit",
+            "content": "CISA highlighted vulnerabilities in OFFIS DCMTK (DICOM Toolkit) version 3.5.4 and earlier that allow unauthorized changes impacting product integrity and availability. The flaw carries a CVSS v3.1 base score of 9.1, indicating a critical severity level. Healthcare and medical imaging environments utilizing the DICOM Toolkit for handling medical images face severe disruption risks. Administrators should update to OFFIS DCMTK versions below 3.5.4 or apply vendor-supplied patches immediately. This incident reflects broader supply chain risks within medical imaging software dependencies.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+            "relatedResources": [
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
+            "date": "Dec 08 2026",
+            "headline": "LG Energy Solution Resumes Production After Cyberattack",
+            "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following External Cyberattack",
+            "content": "LG Energy Solution resumed production at its South Korean facilities after proactively taking systems offline upon detecting an external cyberattack. The company supplies major automakers including Tesla and General Motors, making operational stability critical for the global electric vehicle supply chain. The specific attack vector and threat actor remain undisclosed in the public summary. Industry observers should monitor the company's communications for further details on compromised systems and remediation steps. This event highlights the growing targeting of critical manufacturing infrastructure by advanced persistent threats.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 08 2026",
+            "headline": "Researcher Finds $75K Google.com Template Injection Bug",
+            "title": "Security Researcher Earns $75,000 Bounty for Google.com Server-Side Template Injection",
+            "content": "A security researcher earned a $75,000 bug bounty after discovering a server-side template injection (SSTI) vulnerability on Google.com that allowed arbitrary code execution. The flaw potentially enabled access to internal Google services, posing severe risks to the company's internal network security. Google's vulnerability reward program paid the full bounty after validating the critical impact of the reported flaw. Organizations should audit their web application frameworks for SSTI vulnerabilities to prevent similar remote code execution paths. This payout underscores the high value placed on critical path vulnerabilities within large-scale technology environments.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 08 2026",
+            "headline": "HashiCorp Pauses Terraform Vault Upgrades After CI Attack",
+            "title": "HashiCorp Halts Automated Upgrades for Terraform and Vault Following CI Compromise",
+            "content": "HashiCorp restricted new software releases and advised users to pause automated upgrades for Terraform, Vault, and other products following a late-week compromise of its own automation accounts. Attackers leveraged the compromised infrastructure to run credential-stealing code during the build and release pipeline. This incident directly threatens the integrity of the software supply chain for infrastructure-as-code and secrets management tools. Users must disable automated update mechanisms and manually verify binary hashes until HashiCorp issues further guidance. This breach highlights the critical risks of compromised continuous integration (CI) environments in software development.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
             "date": "Dec 07 2026",
             "headline": "Fake MCP Servers—AI Tools Under Active Attack",
             "title": "Recap Details Exchange 0-Day, iPhone Exploit Kits, and AI-Driven Threats",
@@ -134,26 +287,6 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Dec 04 2026",
-            "headline": "CISA Expands KEV Catalog by 3 Vulnerabilities",
-            "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-            "content": "CISA expanded its Known Exploited Vulnerabilities (KEV) Catalog on December 4, 2026, adding three vulnerabilities based on evidence of active exploitation. The newly listed flaws include CVE-2026-80325 and CVE-2026-80326, both affecting Ping Identity's PingIDM platform. These issues stem from incorrect permission assignments for critical resources and improper preservation of security settings, enabling local privilege escalation. Organizations must integrate these CVEs into their vulnerability management programs and prioritize remediation to reduce exposure. This update underscores CISA's ongoing effort to catalog flaws with confirmed in-the-wild activity.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
             "date": "Dec 08 2026",
             "headline": "TeamViewer Critical RCE—Enterprise Keys at Risk",
             "title": "TeamViewer's Critical RCE Flaw Could Give Attackers the Keys to the Enterprise",
@@ -202,69 +335,135 @@ const websiteContent = {
                     "icon": "fa-bug"
                 }
             ]
-        },
+        }
+    ],
+    "aiShorts": [
         {
-            "date": "Dec 07 2026",
-            "headline": "Active Attack Targets Outlook Web Access",
-            "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-            "content": "Attackers actively exploit a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server. A specially crafted email executes malicious JavaScript in the victim's webmail session upon opening, bypassing certain security restrictions. This flaw poses a critical risk to enterprise environments relying on on-premises Exchange infrastructure. Microsoft has not yet released a patch, leaving defenders to rely on workarounds and email filtering. Organizations must disable preview panes and enforce strict email attachment policies to block the malicious payloads.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 07 2026",
-            "headline": "Apache Submarine 9.8 Flaw—API Bypass Unpatched",
-            "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-            "content": "Apache disclosed a critical unpatched flaw in Submarine, an end-to-end machine learning (ML) platform, that allows attackers to sidestep API access restrictions. Tracked as CVE-2026-129817, the vulnerability carries a Common Vulnerability Scoring System (CVSS) score of 9.8 due to improper authentication mechanisms. Threat actors can leverage this flaw to intercept sensitive model data or execute unauthorized commands across the ML pipeline. Apache has no patch planned, forcing users to implement strict network segmentation and API gateway controls. Teams must audit Submarine access logs and restrict external exposure to mitigate exploitation risks.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 07 2026",
-            "headline": "Patchwork Targets 123 Orgs—BADNEWS Backdoor Active",
-            "title": "India-Nexus Patchwork Group Conducts Espionage Against 123 Organizations Using BADNEWS",
-            "content": "Cybersecurity researchers disclosed multiple cyber espionage campaigns orchestrated by the India-nexus threat actor Patchwork targeting 123 organizations. The actor, also known as Chinastrats and Quilted Tiger, deployed the BADNEWS backdoor against targets in Pakistan, China, and Sri Lanka. Successful exploitation allows persistent remote access and data exfiltration from compromised networks. Security teams should hunt for BADNEWS indicators of compromise and enforce strict network segmentation to limit lateral movement. This activity demonstrates the continued use of custom backdoors by state-aligned groups for targeted intelligence gathering.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+            "date": "Dec 05 2026",
+            "headline": "Palantir Party Sparks Artist Backlash—Pioneer Works Apologizes",
+            "title": "Brooklyn Arts Venue Faces Severe Backlash Over Hosting Palantir Holiday Event",
+            "content": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, issued an apology after hosting Palantir's holiday party. Dozens of artists, including resident DJ Haram, publicly condemned the collaboration. The venue was forced to cancel its Press Play event due to the intense community pressure. This incident highlights the growing friction between the tech industry and the local creative community. Readers should monitor the venue's upcoming programming for potential policy shifts regarding corporate partnerships.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
             "relatedResources": [
                 {
                     "label": "Ransomware Tracker",
                     "url": "/ransomware-tracker.html",
                     "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Network Segmentation & Zero Trust",
-                    "url": "/guides/network-segmentation-zero-trust.html",
-                    "icon": "fa-project-diagram"
                 }
             ]
-        }
-    ],
-    "aiShorts": [
+        },
+        {
+            "date": "Dec 08 2026",
+            "headline": "Hub Now Supports Post-Quantum SSH Encryption",
+            "title": "Hugging Face Hub Integrates Post-Quantum Cryptography for Secure SSH Connections",
+            "content": "The Hugging Face Hub has introduced post-quantum Secure Shell (SSH) capabilities to secure infrastructure communications against future quantum computing threats. This update protects repository cloning and authentication processes from potential decryption by quantum adversaries. Developers managing large model repositories should migrate their deployment pipelines to utilize these updated SSH protocols. The integration addresses the looming risk of current encryption standards becoming obsolete. Organizations must audit their existing SSH key management practices to ensure compatibility with the new cryptographic standards.",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 01 2026",
+            "headline": "Agentic AI Drives 450% Network Traffic Surge",
+            "title": "Enterprise Networks Strain Under AI Demand as Agentic Systems Generate 450% More Traffic",
+            "content": "Enterprise networks are experiencing severe capacity constraints as artificial intelligence (AI) deployment accelerates across corporate infrastructures. Agentic AI systems, which autonomously execute complex tasks, generate an estimated 450% more network traffic than traditional AI workloads. IT and network security teams must now provision significantly higher bandwidth and storage to prevent latency and packet loss. This trend indicates a fundamental shift in how corporate bandwidth is consumed by automated decision-making tools. Network architects should conduct immediate traffic audits and implement quality-of-service (QoS) policies to prioritize critical business data.",
+            "source": "Artificial intelligence – MIT Technology Review",
+            "sourceUrl": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 07 2026",
+            "headline": "Instinct—DoorDash Launch Agent-Led Food Deliveries",
+            "title": "Instinct Partners with DoorDash to Automate Food Delivery Using Autonomous Agents",
+            "content": "Instinct has partnered with DoorDash to deploy autonomous AI agents that can independently place and manage food orders for users. This integration automates the entire purchasing workflow, from selecting menu items to executing payment and delivery tracking. Consumers seeking hands-off convenience can now utilize these agent-led systems to automate daily meal procurement. The collaboration represents a broader industry trend of embedding agentic automation into consumer logistics. Users should review their DoorDash account settings and payment methods to ensure seamless interaction with the new automated ordering interfaces.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 07 2026",
+            "headline": "Hugging Adapters Now Universal—Harness Release",
+            "title": "Hugging Face Releases Universal Adapters via Harness for Cross-Model Fine-Tuning",
+            "content": "Hugging Face has released universal adapter implementations through the Harness framework, enabling efficient parameter-efficient fine-tuning across multiple large language models (LLMs). These adapters allow developers to customize model behaviors without retraining the entire base architecture, significantly reducing computational overhead. The release supports rapid deployment of domain-specific models in enterprise environments. Organizations looking to optimize their AI inference pipelines should evaluate these adapters to lower GPU memory requirements. This development streamlines the MLOps workflow for teams managing diverse model portfolios.",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/harness-adapters-for-all",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 05 2026",
+            "headline": "OpenAI Anthropic Cryptography Flaws—No Immediate Threat",
+            "title": "OpenAI and Anthropic Jointly Disclose Deep Mathematical Weaknesses in Internet Cryptography",
+            "content": "OpenAI and Anthropic released a joint statement addressing recent research that alarmed federal security agencies regarding fundamental weaknesses in internet cryptography. These flaws are embedded directly into the mathematics of current cryptographic systems, though the companies clarified they do not represent an immediate threat. The joint disclosure protocol ensures coordinated vulnerability reporting to federal agencies and affected technology vendors. Security professionals should audit their public key infrastructure (PKI) and transition to post-quantum cryptographic algorithms as outlined in NIST guidelines. This development signals a growing industry focus on proactively identifying mathematical vulnerabilities before malicious actors exploit them.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 05 2026",
+            "headline": "Internet Cryptography Weaknesses—OpenAI Anthropic Disclose",
+            "title": "OpenAI and Anthropic Identify Baked-In Weaknesses in Internet Cryptography Mathematics",
+            "content": "OpenAI and Anthropic separately identified weaknesses in the cryptography that underpins internet security, prompting an immediate joint disclosure to federal agencies. The flaws are baked into the foundational mathematics of current cryptographic systems, potentially undermining secure communications across global networks. Affected systems include any infrastructure relying on standard public-key encryption for data-in-transit protection. Organizations must review their cryptographic lifecycles and prepare migration strategies to mitigate future exposure. This joint action establishes a precedent for AI labs collaborating on systemic security vulnerabilities.",
+            "source": "The Verge",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 05 2026",
+            "headline": "YouTube Halts AI Music Payouts—No Demonetization",
+            "title": "YouTube Adjusts Subscription Payouts for Fully AI-Generated Music Tracks",
+            "content": "YouTube is cutting off fully AI-generated tracks from its subscription payouts, though the platform stopped short of removing or fully demonetizing the content. This policy adjustment targets AI-generated music to address copyright and revenue-sharing disputes with rights holders. Creators producing entirely synthetic audio tracks will no longer earn revenue from YouTube Premium subscriptions. Developers and content creators must label AI-generated material to comply with the platform's updated terms of service. This shift reflects broader industry pressure to regulate synthetic media monetization on streaming platforms.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 05 2026",
+            "headline": "Huang Recalls Nothing—138 Times—122 Unknowns",
+            "title": "Nvidia CEO Jensen Huang Testifies Before Congress—138 \"I Do Not Recall\" Responses",
+            "content": "Nvidia CEO Jensen Huang testified in a closed-door congressional hearing, stating \"I do not recall\" 138 times and \"I don't know\" 122 times. The testimony focused on antitrust concerns and the company's dominance in the artificial intelligence (AI) hardware market. Lawmakers scrutinized Nvidia's market share in graphics processing units (GPUs) used for training large language models. Investors and competitors are monitoring the regulatory outcome for potential impacts on Nvidia's supply chain and export controls. Stakeholders should track subsequent legislative filings for specific compliance requirements affecting AI chip exports.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 05 2026",
+            "headline": "Odyssey CEO Cameron Builds Robot World Models",
+            "title": "Odyssey CEO Oliver Cameron Discusses Training Robots With World Models at AWS re:Invent",
+            "content": "Odyssey CEO Oliver Cameron discussed building world models that enable robots and mechanical devices to operate in the real world during a live taping at the AWS re:Invent conference. These AI models simulate physical environments to improve robotic control and decision-making without relying solely on real-world trial and error. The technology targets industrial automation and complex mechanical tasks requiring spatial reasoning. Developers integrating these models must ensure robust sensor fusion and real-time processing pipelines. This approach aligns with the broader trend of using generative simulation to accelerate physical AI training.",
+            "source": "The Verge",
+            "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
         {
             "date": "Dec 07 2026",
             "headline": "Cohere Drops Nano Transcription Model for Dictation",
@@ -277,21 +476,6 @@ const websiteContent = {
                     "label": "Securing AI/ML Pipelines",
                     "url": "/guides/securing-ai-ml-pipelines.html",
                     "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 04 2026",
-            "headline": "DoorDash Breach: AI Tools Accessed User Data",
-            "title": "DoorDash Systems Hacked Using Automated AI Tools",
-            "content": "DoorDash disclosed a November 2026 data breach in which threat actors accessed user address and contact information by exploiting its systems with automated AI tools. The attackers bypassed standard security controls using generative scripts to scan for vulnerabilities and exfiltrate data without triggering traditional anomaly detection. The breach impacts all users who registered an account on the platform prior to November 2026, exposing personally identifiable information (PII). DoorDash has reset affected account passwords and notified impacted users via email, though the specific AI toolchain remains unidentified. Security teams should audit their cloud environments for automated reconnaissance activity and enforce multi-factor authentication (MFA) on all administrative interfaces.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-            "relatedResources": [
-                {
-                    "label": "Zero-Day Detection Guide",
-                    "url": "/guides/zero-day-detection.html",
-                    "icon": "fa-exclamation-triangle"
                 }
             ]
         },
@@ -352,21 +536,6 @@ const websiteContent = {
             "content": "A federal judge rejected OpenAI's bid to keep excerpts of ChatGPT conversations under seal, allowing the Tumbler Ridge school shooting lawsuits to proceed. OpenAI subsequently filed motions to dismiss the litigation, denying legal responsibility for the AI model's outputs. The cases center on whether the company is liable for harmful content generated by its conversational AI. This legal challenge highlights the broader industry trend of facing strict liability claims for generative AI outputs. Developers and security professionals should monitor these rulings as they establish precedent for AI provider liability.",
             "source": "TechCrunch",
             "sourceUrl": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Dec 02 2026",
-            "headline": "Salesforce Expands Plugin—ChatGPT Gains Revenue Workflows",
-            "title": "OpenAI and Salesforce Expand Partnership to Integrate Sales and Marketing Workflows into ChatGPT",
-            "content": "OpenAI and Salesforce expanded their strategic partnership to integrate sales, marketing, and revenue operations (RevOps) workflows directly into ChatGPT via an updated plugin. The integration allows enterprise users to execute customer relationship management (CRM) tasks natively within the AI assistant's interface. This update targets business professionals seeking to automate repetitive pipeline and campaign management tasks. The collaboration reflects the accelerating trend of embedding large language models (LLMs) into core enterprise software stacks. Organizations should evaluate plugin compatibility and data governance policies before deploying these automated workflows.",
-            "source": "OpenAI News",
-            "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership",
             "relatedResources": [
                 {
                     "label": "LLM Security & Prompt Injection",
@@ -440,53 +609,6 @@ const websiteContent = {
                     "label": "Securing AI/ML Pipelines",
                     "url": "/guides/securing-ai-ml-pipelines.html",
                     "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 06 2026",
-            "headline": "US AG Defends Nvidia Against Antitrust Allegations",
-            "title": "U.S. Attorney General Todd Blanche Defends Nvidia Against Antitrust Allegations",
-            "content": "U.S. Attorney General Todd Blanche appeared on multiple Sunday news programs to publicly defend Nvidia against potential antitrust violations. He argued that the company's market dominance in graphics processing units (GPUs) and artificial intelligence (AI) chips does not constitute illegal monopolistic behavior. The defense comes amid ongoing Department of Justice (DoJ) scrutiny into Nvidia's $13.5 billion acquisition of Run:ai. This stance signals a potential slowdown in aggressive regulatory actions against semiconductor manufacturers this quarter. Tech leaders should monitor the DoJ's final ruling for implications on future M&A in the AI hardware sector.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 06 2026",
-            "headline": "Apple Plans App Store for AI Agents",
-            "title": "Apple Developing Dedicated App Store Section for Third-Party AI Agents",
-            "content": "Apple is reportedly developing a dedicated App Store section to distribute third-party extensions for its upcoming agentic artificial intelligence (AI) chatbot, Siri. Bloomberg's Mark Gurman states the company aims to integrate these autonomous agents with external services to expand functionality beyond native Apple applications. This move positions Apple to compete directly with standalone AI agent marketplaces currently operated by Google and Microsoft. The initiative targets developers building custom workflows for enterprise and consumer users on iOS and macOS. Developers should prepare to optimize their application programming interfaces (APIs) for Siri's new agentic framework upon release.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 06 2026",
-            "headline": "Pangram CEO Warns Against Infallible AI Detection",
-            "title": "Pangram CEO Max Spero Warns Against Treating AI Detection as Infallible",
-            "content": "Pangram CEO Max Spero cautioned that treating the startup's AI detection tool as infallible represents a critical security and operational mistake. The detection system analyzes text patterns to distinguish between human-generated and machine-generated content but carries a measurable false positive rate. Enterprise clients relying on the tool for content moderation or academic integrity risk flagging legitimate human-authored text incorrectly. Spero emphasized that human review remains mandatory before taking punitive action based on automated outputs. Security professionals should treat all AI classifiers as probabilistic aids rather than definitive arbiters of authorship.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 06 2026",
-            "headline": "YouTube Bans AI Music—Royalty Pools Tighten",
-            "title": "YouTube Demonetizes AI-Generated Music and Deploys Likeness Detection Tool",
-            "content": "YouTube is demonetizing AI-generated music across its platforms, aligning with recent actions by streaming services Tidal and Deezer to remove fully AI-generated tracks from their royalty pools. The platform is concurrently launching a new likeness detection tool designed to flag AI imitators and unauthorized synthetic voice clones. This shift directly impacts independent musicians and content creators who rely on automated revenue streams from algorithmic music. Industry observers note this trend reflects growing regulatory pressure on generative AI (GAI) outputs within digital media distribution. Creators must audit their uploaded audio assets to ensure compliance with the updated monetization policies.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "SOC 2 Compliance Checklist",
-                    "url": "/guides/soc2-compliance-checklist.html",
-                    "icon": "fa-clipboard-check"
                 }
             ]
         }
