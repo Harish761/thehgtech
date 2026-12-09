@@ -3,15 +3,17 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="color-scheme" content="dark light">
     <link rel="manifest" href="/manifest.json">
 
     <!-- ========== PRIMARY META TAGS (SEO OPTIMIZED) ========== -->
-    <title>TheHGTech — Cybersecurity Research, Daily News Shorts &amp; Live Threat Intelligence</title>
-    <meta name="title" content="TheHGTech — Cybersecurity Research, Daily News Shorts &amp; Live Threat Intelligence">
+    <title>Live Threat Intel, CVE Tracker &amp; Security Research | TheHGTech</title>
+    <meta name="title" content="Live Threat Intel, CVE Tracker &amp; Security Research | TheHGTech">
     <meta name="description"
-        content="Independent cybersecurity research monographs, twice-daily executive security news shorts, practitioner field guides, and live CVE, IOC, ransomware, OSINT, and GRC workbenches.">
+        content="Independent cybersecurity research monographs, daily security news shorts, 70+ technical guides, and live CISA KEV, IOC, ransomware, and ISO 27001 tools.">
     <meta name="keywords"
         content="threat intelligence dashboard, cybersecurity research, daily news shorts, live IOCs, CISA KEV, zero-day exploits, CVE triage, ISO 27001 GRC, ransomware leak monitor, dark web chatter, SOAR playbooks">
     <meta name="author" content="TheHGTech Editorial Team">
@@ -61,28 +63,48 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "NewsMediaOrganization",
-      "@id": "https://thehgtech.com/#organization",
-      "name": "TheHGTech",
-      "url": "https://thehgtech.com/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://thehgtech.com/logo-dark.png",
-        "width": 600,
-        "height": 60
-      },
-      "sameAs": [
-        "https://x.com/thehgtech",
-        "https://linkedin.com/company/thehgtech"
+      "@graph": [
+        {
+          "@type": "NewsMediaOrganization",
+          "@id": "https://thehgtech.com/#organization",
+          "name": "TheHGTech",
+          "alternateName": ["TheHGTech Cybersecurity", "thehgtech.com"],
+          "url": "https://thehgtech.com/",
+          "description": "Independent cybersecurity research publication, practitioner field manuals, and real-time threat intelligence platform covering CISA KEV vulnerabilities, IOCs, ransomware, and ISO 27001 GRC.",
+          "disambiguatingDescription": "Independent cybersecurity research and threat intelligence platform founded by Harish G at thehgtech.com; not affiliated with Huagong Tech (HGTECH).",
+          "founder": {
+            "@type": "Person",
+            "@id": "https://thehgtech.com/about.html#harish-g",
+            "name": "Harish G",
+            "url": "https://thehgtech.com/about.html"
+          },
+          "publishingPrinciples": "https://thehgtech.com/editorial-standards.html",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://thehgtech.com/logo-dark.png",
+            "width": 600,
+            "height": 60
+          },
+          "sameAs": [
+            "https://x.com/thehgtech",
+            "https://linkedin.com/company/thehgtech",
+            "https://www.reddit.com/user/thehgtech",
+            "https://youtube.com/@thehgtech",
+            "https://harishg.com"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://thehgtech.com/#website",
+          "name": "TheHGTech",
+          "alternateName": "TheHGTech Cybersecurity",
+          "url": "https://thehgtech.com/",
+          "publisher": {
+            "@id": "https://thehgtech.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
       ]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "TheHGTech",
-      "url": "https://thehgtech.com/"
     }
     </script>
 
@@ -90,7 +112,7 @@
     <link rel="stylesheet" href="fonts.css">
 
     <!-- Font Awesome (for shared global navigation header icons) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
 
     <!-- Shared Site Navigation & Chrome Stylesheets -->
     <link rel="stylesheet" href="header.css">
@@ -495,7 +517,7 @@
                             <a id="heroCoverMediaLink" href="articles/no-sleep-november-2026-cybersecurity-retrospective.html" class="lg-cover-media-link">
                                 <img id="heroCoverImg"
                                     class="lg-cover-img"
-                                    src="images/articles/no-sleep-november-2026-cybersecurity-retrospective.jpg"
+                                    src="images/articles/no-sleep-november-2026-cybersecurity-retrospective.webp"
                                     alt="NO SLEEP NOVEMBER 2026: The Breaches, the Breakdowns, and the People Left Watching the Alerts"
                                     fetchpriority="high"
                                     width="880"

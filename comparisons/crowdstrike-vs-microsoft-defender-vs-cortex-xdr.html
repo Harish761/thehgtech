@@ -3,6 +3,8 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO Meta Tags -->
@@ -15,7 +17,7 @@
         content="Hands-on production comparison: CrowdStrike Falcon &amp; Defender in daily use, plus a 2025 Cortex XDR POC evaluation. Detection, false positives, the July 2024 outage, and when Cortex makes sense over CrowdStrike.">
     <meta name="keywords"
         content="CrowdStrike vs Microsoft Defender, Cortex XDR comparison, EDR pricing 2025, endpoint security comparison, CrowdStrike Falcon cost, Microsoft Defender E5 features">
-    <meta name="author" content="TheHGTech">
+    <meta name="author" content="Harish G">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://thehgtech.com/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html">
 
@@ -44,17 +46,40 @@
       "@type": "Article",
       "headline": "CrowdStrike vs Defender vs Cortex XDR: Real POC Comparison [2025]",
       "description": "Comprehensive hands-on comparison of leading EDR/XDR platforms",
-      "image": "https://thehgtech.com/images/comparisons/crowdstrike-vs-microsoft-vs-cortex-xdr.png",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://thehgtech.com/images/comparisons/crowdstrike-vs-microsoft-vs-cortex-xdr.png",
+        "width": 1200,
+        "height": 630
+      },
       "author": {
-        "@type": "Organization",
-        "@id": "https://thehgtech.com/#organization",
-        "name": "TheHGTech",
-        "url": "https://thehgtech.com/"
+        "@type": "Person",
+        "@id": "https://thehgtech.com/about.html#harish-g",
+        "name": "Harish G",
+        "url": "https://thehgtech.com/about.html",
+        "sameAs": [
+          "https://www.linkedin.com/in/harish-g-2216955b/",
+          "https://harishg.com",
+          "https://x.com/thehgtech"
+        ]
       },
       "publisher": {
-        "@type": "Organization",
-        "name": "TheHGTech"
+        "@type": "NewsMediaOrganization",
+        "@id": "https://thehgtech.com/#organization",
+        "name": "TheHGTech",
+        "url": "https://thehgtech.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://thehgtech.com/logo-dark.png",
+          "width": 512,
+          "height": 512
+        }
       },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://thehgtech.com/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html"
+      },
+      "wordCount": 2894,
       "datePublished": "2025-12-13",
       "dateModified": "2026-07-05"
     }
@@ -66,7 +91,7 @@
     <!-- Fonts -->
     <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/fonts.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="/header.css">
     <link rel="stylesheet" href="/header-dropdown.min.css?v=1">
     <link rel="stylesheet" href="/light-mode.css">
@@ -893,7 +918,7 @@
         </header>
 
         <div class="content">
-            <img src="/images/comparisons/crowdstrike-vs-microsoft-vs-cortex-xdr.png"
+            <img src="/images/comparisons/crowdstrike-vs-microsoft-vs-cortex-xdr.webp"
                 alt="CrowdStrike vs Microsoft Defender vs Cortex XDR Comparison" class="featured-image" loading="lazy">
 
             <!-- Methodology -->

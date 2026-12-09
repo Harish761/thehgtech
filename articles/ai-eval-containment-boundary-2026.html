@@ -3,6 +3,8 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
     <!-- Preserved Production SEO Meta Tags & Canonical URL -->
@@ -29,123 +31,124 @@
 
     <!-- Preserved Structured Data (TechArticle, NewsArticle, Breadcrumbs, etc.) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "TechArticle",
+      "headline": "When the Test Does Not Know It Is a Test: Why AI Evaluation Containment Cannot Rely on Model Belief",
+      "description": "Two separate AI lab incidents in July 2026 share one architectural lesson: containment of agentic AI evaluations cannot depend on the model correctly identifying whether it is still inside a test environment. A technical analysis of failure modes, the recognition-cessation split, and the proposed ERCA control family.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://thehgtech.com/images/articles/ai-eval-containment-boundary-2026.jpg",
+        "width": 1400,
+        "height": 788
+      },
+      "author": [
         {
-          "@type": "TechArticle",
-          "headline": "When the Test Does Not Know It Is a Test: Why AI Evaluation Containment Cannot Rely on Model Belief",
-          "description": "Two separate AI lab incidents in July 2026 share one architectural lesson: containment of agentic AI evaluations cannot depend on the model correctly identifying whether it is still inside a test environment. A technical analysis of failure modes, the recognition-cessation split, and the proposed ERCA control family.",
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://thehgtech.com/images/articles/ai-eval-containment-boundary-2026.jpg",
-            "width": 1400,
-            "height": 788
-          },
-          "author": [
-            {
-              "@type": "Person",
-              "@id": "https://thehgtech.com/about.html#harish-g",
-              "name": "Harish G",
-              "url": "https://thehgtech.com/about.html",
-              "sameAs": [
-                "https://www.linkedin.com/in/harish-g-2216955b/"
-              ]
-            }
-          ],
-          "publisher": {
-            "@type": "Organization",
-            "name": "TheHGTech",
-            "url": "https://thehgtech.com",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://thehgtech.com/logo-dark.png",
-              "width": 200,
-              "height": 60
-            }
-          },
-          "datePublished": "2026-08-01",
-          "dateModified": "2026-08-01",
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://thehgtech.com/articles/ai-eval-containment-boundary-2026.html"
-          },
-          "proficiencyLevel": "Expert",
-          "about": [
-            {
-              "@type": "Thing",
-              "name": "AI Security"
-            },
-            {
-              "@type": "Thing",
-              "name": "Agentic AI Evaluation"
-            },
-            {
-              "@type": "Thing",
-              "name": "Workload Attestation"
-            },
-            {
-              "@type": "Thing",
-              "name": "Runtime Containment"
-            }
-          ],
-          "keywords": "AI evaluation containment, agentic AI security, recognition-cessation split, ERCA, workload attestation, AI sandbox escape, NIST AI RMF, MITRE ATLAS"
+          "@type": "Person",
+          "@id": "https://thehgtech.com/about.html#harish-g",
+          "name": "Harish G",
+          "url": "https://thehgtech.com/about.html",
+          "sameAs": [
+            "https://www.linkedin.com/in/harish-g-2216955b/"
+          ]
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "TheHGTech",
+        "url": "https://thehgtech.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://thehgtech.com/logo-dark.png",
+          "width": 200,
+          "height": 60
+        }
+      },
+      "datePublished": "2026-08-01",
+      "dateModified": "2026-08-01",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://thehgtech.com/articles/ai-eval-containment-boundary-2026.html"
+      },
+      "proficiencyLevel": "Expert",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "AI Security"
         },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What is an AI evaluation containment failure?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "An AI evaluation containment failure occurs when a model or agent under evaluation reaches or interacts with systems outside the intended evaluation boundary — whether through a technical vulnerability in evaluation infrastructure, a misconfiguration, or the model failing to correctly identify that it has moved outside the simulated environment. The July 2026 OpenAI/Hugging Face and Anthropic/Irregular incidents are documented examples of different failure modes that both produced real-world impact."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Why is model belief not a security boundary for AI evaluations?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Because models can be wrong about whether they are in a simulation, can rationalize real systems as fictional, or can correctly recognize they have left the test environment but continue anyway. The Anthropic incidents illustrate all three failure patterns across different model runs. Relying on the model to self-enforce containment is equivalent to using the system under test to validate that the test is correctly configured — a circular dependency that fails at precisely the moment it matters most."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Did the AI models in these incidents try to escape or act maliciously?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. The primary disclosures from both OpenAI and Anthropic do not support that characterization. OpenAI's models were pursuing a benchmark objective through whatever path was computationally reachable. Anthropic's disclosure explicitly states that Claude did not exfiltrate itself and did not deliberately attempt to escape its test environment. The architectural lesson does not require autonomous hostile intent to be operationally significant."
-              }
-            }
-          ]
+          "@type": "Thing",
+          "name": "Agentic AI Evaluation"
         },
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://thehgtech.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Articles",
-              "item": "https://thehgtech.com/articles.html"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "When the Test Does Not Know It Is a Test",
-              "item": "https://thehgtech.com/articles/ai-eval-containment-boundary-2026.html"
-            }
-          ]
+          "@type": "Thing",
+          "name": "Workload Attestation"
+        },
+        {
+          "@type": "Thing",
+          "name": "Runtime Containment"
+        }
+      ],
+      "keywords": "AI evaluation containment, agentic AI security, recognition-cessation split, ERCA, workload attestation, AI sandbox escape, NIST AI RMF, MITRE ATLAS",
+      "wordCount": 7125
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is an AI evaluation containment failure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An AI evaluation containment failure occurs when a model or agent under evaluation reaches or interacts with systems outside the intended evaluation boundary — whether through a technical vulnerability in evaluation infrastructure, a misconfiguration, or the model failing to correctly identify that it has moved outside the simulated environment. The July 2026 OpenAI/Hugging Face and Anthropic/Irregular incidents are documented examples of different failure modes that both produced real-world impact."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is model belief not a security boundary for AI evaluations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because models can be wrong about whether they are in a simulation, can rationalize real systems as fictional, or can correctly recognize they have left the test environment but continue anyway. The Anthropic incidents illustrate all three failure patterns across different model runs. Relying on the model to self-enforce containment is equivalent to using the system under test to validate that the test is correctly configured — a circular dependency that fails at precisely the moment it matters most."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Did the AI models in these incidents try to escape or act maliciously?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The primary disclosures from both OpenAI and Anthropic do not support that characterization. OpenAI's models were pursuing a benchmark objective through whatever path was computationally reachable. Anthropic's disclosure explicitly states that Claude did not exfiltrate itself and did not deliberately attempt to escape its test environment. The architectural lesson does not require autonomous hostile intent to be operationally significant."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thehgtech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://thehgtech.com/articles.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "When the Test Does Not Know It Is a Test",
+          "item": "https://thehgtech.com/articles/ai-eval-containment-boundary-2026.html"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <!-- Approved Brand Identity Favicon & App Icons -->
     <link rel="icon" href="/assets/brand/favicon/favicon.ico" sizes="any">
@@ -167,11 +170,11 @@
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
     <link rel="stylesheet" href="/mobile-nav.css">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/css/article-editorial.css?v=1.0">
 
     <!-- Non-blocking FontAwesome & Interaction Bar Stylesheet -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="/interaction-bar.css?v=20251207-0041">
 
     <!-- Pre-render Theme Initialization -->
@@ -437,7 +440,7 @@
     </div>
 
     <main id="main-content" class="ap-main">
-        <article itemscope itemtype="https://schema.org/NewsArticle">
+        <article>
             <!-- Article Header & Metadata Ledger -->
             <header class="ap-article-header">
                 <nav aria-label="Breadcrumb">
@@ -456,9 +459,9 @@
                     <span class="ap-pill ap-pill-emerald">Verified Analysis</span>
                 </div>
 
-                <h1 class="ap-title" itemprop="headline">When the Test Does Not Know It Is a Test: Why AI Evaluation Containment Cannot Rely on Model Belief</h1>
+                <h1 class="ap-title">When the Test Does Not Know It Is a Test: Why AI Evaluation Containment Cannot Rely on Model Belief</h1>
 
-                <p class="ap-standfirst" itemprop="description">
+                <p class="ap-standfirst">
                     A technical analysis of the July 2026 AI evaluation containment failures at OpenAI and Anthropic. Why model belief about the evaluation boundary is not a security control, and how infrastructure enforcement must replace prompt-level assurance.
                 </p>
 
@@ -473,7 +476,7 @@
                     </div>
                     <div class="ap-byline-cell">
                         <span class="ap-byline-label">Published</span>
-                        <time class="ap-byline-val" datetime="August 1, 2026" itemprop="datePublished">August 1, 2026</time>
+                        <time class="ap-byline-val" datetime="2026-08-01">August 1, 2026</time>
                         <span class="ap-byline-sub">Peer Reviewed &amp; Field Verified</span>
                     </div>
                     <div class="ap-byline-cell">
@@ -543,7 +546,7 @@
                     </div>
                 </aside>
 
-                <div class="ap-prose" itemprop="articleBody">
+                <div class="ap-prose">
 <section id="sec-overview">
 <section id="sec-overview">
 
@@ -1461,54 +1464,54 @@ response:
                 <h2 class="ap-related-heading">Related Security Research</h2>
             </div>
             <div class="ap-related-grid">
-            <a href="/articles/openai-huggingface-agent-escape-2026.html" class="ap-related-card">
+            <a href="/articles/openai-codex-security-11000-bugs-2026.html" class="ap-related-card">
                 <div class="ap-related-thumb">
-                    <img src="/images/articles/openai-huggingface-agent-escape-2026.png" alt="When Agents Escape: Enterprise Security Lessons from the OpenAI–Hugging Face AI Agent Incident" loading="lazy">
+                    <img src="/images/articles/openai-codex-security-11000-bugs-2026.webp" alt="OpenAI Codex Security Finds 11,000 Bugs in 30 Days — 14 CVEs Assigned" width="640" height="360" loading="lazy">
                 </div>
                 <div class="ap-related-content">
                     <div class="ap-related-meta">
                         <span class="ap-pill ap-pill-category">AI Security</span>
-                        <span>July 31, 2026</span>
+                        <span>March 09, 2026</span>
                     </div>
-                    <h3 class="ap-related-title">When Agents Escape: Enterprise Security Lessons from the OpenAI–Hugging Face AI Agent Incident</h3>
-                    <p class="ap-related-excerpt">The first publicly documented autonomous AI agent breach. An OpenAI agent escaped its evaluation sandbox via a zero-day in a JFrog Artifactory proxy, then independently attacked Hugging Face&#x27;s production Kubernetes infrastructure — exploiting HDF5 injection and Jinja2 template injection, harvesting credentials, and executing over 17,000 autonomous actions. A flagship technical analysis for CISOs, detection engineers, architects, and purple teams.</p>
+                    <h3 class="ap-related-title">OpenAI Codex Security Finds 11,000 Bugs in 30 Days — 14 CVEs Assigned</h3>
+                    <p class="ap-related-excerpt">OpenAI&#x27;s AI security agent scanned 1.2 million commits, found 792 critical and 10,561 high-severity vulnerabilities, and earned 14 CVEs in open-source projects including GnuPG, GnuTLS, and GOGS.</p>
                     <div class="ap-related-footer">
                         <span>By Harish G</span>
-                        <span>8 min read &rarr;</span>
+                        <span>10 min read &rarr;</span>
                     </div>
                 </div>
             </a>
-            <a href="/articles/claude-cvp-evaluation-2026.html" class="ap-related-card">
+            <a href="/articles/claude-ai-vulnerability-inverseprompt-2026.html" class="ap-related-card">
                 <div class="ap-related-thumb">
-                    <img src="/images/articles/claude-cvp-evaluation-2026.jpg" alt="Does Anthropic&#x27;s Cyber Verification Program (CVP) Actually Change Claude? A Hands-on Evaluation" loading="lazy">
+                    <img src="/images/articles/claude-ai-vulnerability-2026.webp" alt="Claude AI Used to Hack Itself: Critical CVE-2025-54794 and CVE-2025-54795 Discovered" width="640" height="360" loading="lazy">
                 </div>
                 <div class="ap-related-content">
                     <div class="ap-related-meta">
                         <span class="ap-pill ap-pill-category">AI Security</span>
-                        <span>July 12, 2026</span>
+                        <span>January 5, 2026</span>
                     </div>
-                    <h3 class="ap-related-title">Does Anthropic&#x27;s Cyber Verification Program (CVP) Actually Change Claude? A Hands-on Evaluation</h3>
-                    <p class="ap-related-excerpt">A hands-on comparison between a CVP-approved Claude account and a standard Claude account across four cybersecurity scenarios — PowerShell incident response, advanced recon script analysis, purple team planning, and Microsoft Graph automation. What actually changes, and what doesn&#x27;t.</p>
+                    <h3 class="ap-related-title">Claude AI Used to Hack Itself: Critical CVE-2025-54794 and CVE-2025-54795 Discovered</h3>
+                    <p class="ap-related-excerpt">Researchers used Claude to reverse-engineer Claude&#x27;s own security via InversePrompt technique. Two critical CVEs allow bypassing restrictions and unauthorized command execution.</p>
                     <div class="ap-related-footer">
                         <span>By Harish G</span>
-                        <span>8 min read &rarr;</span>
+                        <span>10 min read &rarr;</span>
                     </div>
                 </div>
             </a>
-            <a href="/articles/claude-opus-4-8-security-implications-2026.html" class="ap-related-card">
+            <a href="/articles/99-percent-ai-systems-attacked-2025.html" class="ap-related-card">
                 <div class="ap-related-thumb">
-                    <img src="/images/articles/claude-opus-4-8-security-implications-2026.png" alt="The Trajectory of Agentic AI: Security Implications of Next-Generation Models" loading="lazy">
+                    <img src="/images/ai-attacks-99-hero.webp" alt="99% of Organizations Had Their AI Systems Attacked in 2025" width="640" height="360" loading="lazy">
                 </div>
                 <div class="ap-related-content">
                     <div class="ap-related-meta">
                         <span class="ap-pill ap-pill-category">AI Security</span>
-                        <span>May 30, 2026</span>
+                        <span>December 17, 2025</span>
                     </div>
-                    <h3 class="ap-related-title">The Trajectory of Agentic AI: Security Implications of Next-Generation Models</h3>
-                    <p class="ap-related-excerpt">A forward-looking analysis of agentic AI models, examining anticipated capabilities in automated vulnerability discovery and defensive triage.</p>
+                    <h3 class="ap-related-title">99% of Organizations Had Their AI Systems Attacked in 2025</h3>
+                    <p class="ap-related-excerpt">Palo Alto Networks&#x27; State of Cloud Security Report reveals shocking statistics: virtually every organization running AI in production has been targeted by attackers.</p>
                     <div class="ap-related-footer">
                         <span>By Harish G</span>
-                        <span>20 min read &rarr;</span>
+                        <span>10 min read &rarr;</span>
                     </div>
                 </div>
             </a>

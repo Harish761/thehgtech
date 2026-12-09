@@ -5,7 +5,7 @@
     <link>https://thehgtech.com</link>
     <description>Expert cybersecurity analysis, threat intelligence briefings, ransomware forensics, and zero-day research.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 13:41:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:51:12 GMT</lastBuildDate>
     <atom:link href="https://thehgtech.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>No Sleep November 2026: Major Breaches, Trends &amp; Defender Lessons</title>
@@ -24,7 +24,7 @@
       <content:encoded><![CDATA[<p>The visibility gaps that slow vulnerability remediation also weaken incident response. How CMDB, identity and dependency context support both in the AI era.</p><p><a href="https://thehgtech.com/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.html">Read the full analysis at TheHGTech</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Deep Dive: The BAT-BMS Controversy Isn&#x27;t a Bluetooth Hack</title>
+      <title>BAT-BMS Controversy: IoT Security Design Failure</title>
       <link>https://thehgtech.com/articles/bat-bms-security-design-failure-2026.html</link>
       <guid isPermaLink="true">https://thehgtech.com/articles/bat-bms-security-design-failure-2026.html</guid>
       <pubDate>Sun, 25 Oct 2026 11:00:00 +0000</pubDate>
@@ -32,7 +32,7 @@
       <content:encoded><![CDATA[<p>Technical analysis of the BAT-BMS Bluetooth security controversy. Understand why this is an IoT security design and provisioning failure, not a protocol flaw. Research-grade intel.</p><p><a href="https://thehgtech.com/articles/bat-bms-security-design-failure-2026.html">Read the full analysis at TheHGTech</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Deconstructing the Agentic SOC: What Actually Changes When AI Agents Enter Security Operations</title>
+      <title>Agentic SOC vs SIEM &amp; SOAR: Architecture Analysis</title>
       <link>https://thehgtech.com/articles/agentic-soc-architecture-vs-siem-soar.html</link>
       <guid isPermaLink="true">https://thehgtech.com/articles/agentic-soc-architecture-vs-siem-soar.html</guid>
       <pubDate>Sat, 24 Oct 2026 09:00:00 +0000</pubDate>
@@ -64,7 +64,7 @@
       <content:encoded><![CDATA[<p>Technical analysis of the eMudhra Certificate Authority weak private-key incident. Eight P-384 intermediate CAs possessed single-byte scalar keys. Details on CRLSets, OneCRL, cross-signing chains, CT limitations, and server remediation.</p><p><a href="https://thehgtech.com/articles/emudhra-ca-weak-key-incident-2026.html">Read the full analysis at TheHGTech</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>FalconFlank: Technical Analysis of CrowdStrike Falcon Sensor Local Privilege Escalation PoC</title>
+      <title>FalconFlank: CrowdStrike Falcon LPE PoC Analysis</title>
       <link>https://thehgtech.com/articles/falconflank-crowdstrike-falcon-lpe-analysis.html</link>
       <guid isPermaLink="true">https://thehgtech.com/articles/falconflank-crowdstrike-falcon-lpe-analysis.html</guid>
       <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
@@ -72,7 +72,7 @@
       <content:encoded><![CDATA[<p>FalconFlank technical analysis: local privilege escalation PoC targeting CrowdStrike Falcon Sensor macro remediation feature. Enterprise mitigation, detection, and architectural review.</p><p><a href="https://thehgtech.com/articles/falconflank-crowdstrike-falcon-lpe-analysis.html">Read the full analysis at TheHGTech</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Apple&#x27;s Engineering Legacy: Tim Cook, Privacy-First Philosophy, and What John Ternus Means for the Future</title>
+      <title>Apple Security Legacy: Tim Cook to John Ternus</title>
       <link>https://thehgtech.com/articles/apple-tim-cook-john-ternus-leadership-legacy-2026.html</link>
       <guid isPermaLink="true">https://thehgtech.com/articles/apple-tim-cook-john-ternus-leadership-legacy-2026.html</guid>
       <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
@@ -104,7 +104,7 @@
       <content:encoded><![CDATA[<p>A technical analysis of the July 2026 AI evaluation containment failures at OpenAI and Anthropic. Why model belief about the evaluation boundary is not a security control, and how infrastructure enforcement must replace prompt-level assurance.</p><p><a href="https://thehgtech.com/articles/ai-eval-containment-boundary-2026.html">Read the full analysis at TheHGTech</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>When Agents Escape: Enterprise Security Lessons from the OpenAI–Hugging Face AI Agent Incident</title>
+      <title>OpenAI–Hugging Face AI Agent Escape: Security Lessons</title>
       <link>https://thehgtech.com/articles/openai-huggingface-agent-escape-2026.html</link>
       <guid isPermaLink="true">https://thehgtech.com/articles/openai-huggingface-agent-escape-2026.html</guid>
       <pubDate>Fri, 31 Jul 2026 00:00:00 +0000</pubDate>
@@ -128,7 +128,7 @@
       <content:encoded><![CDATA[<p>A critical GitLab RCE (the Oj Spill) was silently patched six weeks before public disclosure with no CVE, no advisory, and no CVSS score. Deep technical analysis of the vulnerability chain and what it reveals about enterprise vulnerability management blind spots.</p><p><a href="https://thehgtech.com/articles/gitlab-rce-invisible-patch-2026.html">Read the full analysis at TheHGTech</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Hardware-Backed Trust in the Enterprise: How Windows and macOS Protect Identity, Credentials, and Corporate Data</title>
+      <title>Hardware-Backed Trust: Windows TPM vs macOS Enclave</title>
       <link>https://thehgtech.com/articles/hardware-backed-trust-enterprise-2026.html</link>
       <guid isPermaLink="true">https://thehgtech.com/articles/hardware-backed-trust-enterprise-2026.html</guid>
       <pubDate>Sun, 19 Jul 2026 16:29:00 +0000</pubDate>
@@ -144,7 +144,7 @@
       <content:encoded><![CDATA[<p>A baseline comparison of a CVP-approved Claude account against a standard Claude account across three common defensive cybersecurity scenarios — the first in a planned series targeting increasingly high-risk dual-use prompts.</p><p><a href="https://thehgtech.com/articles/claude-cvp-evaluation-2026.html">Read the full analysis at TheHGTech</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Deep Dive: The Accenture Breach Claim Isn&#x27;t About Source Code</title>
+      <title>Accenture Breach Claim: .env File Risk Analysis</title>
       <link>https://thehgtech.com/articles/accenture-breach-env-file-2026.html</link>
       <guid isPermaLink="true">https://thehgtech.com/articles/accenture-breach-env-file-2026.html</guid>
       <pubDate>Fri, 10 Jul 2026 05:30:00 +0000</pubDate>
@@ -176,7 +176,7 @@
       <content:encoded><![CDATA[<p>A technical analysis of the 2026 Tata Electronics ransomware incident by World Leaks. Explore the impact on manufacturing supply chains and key security lessons.</p><p><a href="https://thehgtech.com/articles/tata-electronics-ransomware-analysis-2026.html">Read the full analysis at TheHGTech</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>The Patch Was Installed. The Risk Wasn’t Removed: The Hidden Security Debt Behind VPN and Edge Device Breaches</title>
+      <title>Hidden Security Debt Behind VPN &amp; Edge Breaches</title>
       <link>https://thehgtech.com/articles/hidden-debt-vpn-breaches-2026.html</link>
       <guid isPermaLink="true">https://thehgtech.com/articles/hidden-debt-vpn-breaches-2026.html</guid>
       <pubDate>Mon, 22 Jun 2026 00:00:00 +0000</pubDate>
@@ -232,7 +232,7 @@
       <content:encoded><![CDATA[<p>Technical analysis of why EDRs flag genuine developer tools and scanners. Discover vendor-specific tuning strategies for CrowdStrike, SentinelOne, and Defender to combat SOC alert fatigue.</p><p><a href="https://thehgtech.com/articles/edr-false-positives-soc-panic-2026.html">Read the full analysis at TheHGTech</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>The May 2026 Git Leaks: From Malicious VS Code Extensions to CISA&#x27;s Exposed Secrets</title>
+      <title>May 2026 Git Leaks: Malicious VS Code &amp; CISA Secrets</title>
       <link>https://thehgtech.com/articles/article-github-cisa-leaks-2026.html</link>
       <guid isPermaLink="true">https://thehgtech.com/articles/article-github-cisa-leaks-2026.html</guid>
       <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>

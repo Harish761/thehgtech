@@ -31,7 +31,9 @@ jobs:
 
       - name: Fetch ransomware data
         id: fetch_ransomware
-        run: python3 scripts/legacy_tasks/fetch_ransomware.py
+        run: |
+          python3 scripts/legacy_tasks/fetch_ransomware.py
+          python3 scripts/generate_tracker_snapshots.py
 
       - name: Commit changes
         id: commit
@@ -41,7 +43,8 @@ jobs:
             --email "41898282+github-actions[bot]@users.noreply.github.com" \
             --message "🔐 Update ransomware data - $(date -u '+%Y-%m-%d %H:%M UTC')" \
             -- \
-            ransomware-data.json
+            ransomware-data.json \
+            ransomware-tracker.html
 
       - name: Summary
         if: always()

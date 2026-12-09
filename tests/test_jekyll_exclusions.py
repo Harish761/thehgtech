@@ -21,6 +21,9 @@ CRITICAL_PUBLIC_FILES = [
     ".well-known/security.txt",
     "CNAME",
     "robots.txt",
+    "llms.txt",
+    "llms-full.txt",
+    "c7e4a9b2f1084d638e52a19c4b7f03e8.txt",
     "sitemap.xml",
     "rss.xml",
     "index.html",
@@ -255,9 +258,18 @@ class TestJekyllExclusions(unittest.TestCase):
         leaked_dirs = [p for p in published if p.startswith(forbidden_prefixes)]
         self.assertEqual(leaked_dirs, [], f"Forbidden directories published: {leaked_dirs}")
 
-        # Verify only robots.txt and .well-known/security.txt are published as .txt files
+        # Verify only intentional public .txt files are published
         published_txt = sorted(p for p in published if p.lower().endswith(".txt"))
-        self.assertEqual(published_txt, [".well-known/security.txt", "robots.txt"])
+        self.assertEqual(
+            published_txt,
+            [
+                ".well-known/security.txt",
+                "c7e4a9b2f1084d638e52a19c4b7f03e8.txt",
+                "llms-full.txt",
+                "llms.txt",
+                "robots.txt",
+            ],
+        )
 
     def test_05_index_html_has_zero_homepage_mockup_links(self):
         index_html = (self.repo_root / "index.html").read_text(encoding="utf-8")

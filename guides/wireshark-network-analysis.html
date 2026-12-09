@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wireshark Network Analysis Guide: Packet Capture &amp; Filters | TheHGTech</title>
     <meta name="description" content="Master packet analysis for security investigations. Display filters, protocol analysis, malware traffic detection, and SOC analyst techniques.">
@@ -41,12 +43,12 @@
 
     <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/fonts.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
 
     <!-- Core Site Chrome & Navigation Stylesheets -->
     <link rel="stylesheet" href="/header.css">
     <link rel="stylesheet" href="/header-dropdown.min.css?v=1">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/m-core.min.css?v=4.4">
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
@@ -91,48 +93,50 @@
     </script>
 
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "Wireshark Network Analysis Guide: Packet Capture & Protocol Analysis",
-      "description": "Master Wireshark for network security analysis. Learn display filters, protocol analysis, traffic patterns, and investigation techniques.",
-      "image": {
-        "@type": "ImageObject",
-        "url": "https://thehgtech.com/images/guides/wireshark-network-analysis.png",
-        "width": 1200,
-        "height": 630
-      },
-      "author": {
-        "@type": "Person",
-        "@id": "https://thehgtech.com/about.html#harish-g",
-        "name": "Harish G",
-        "url": "https://thehgtech.com/about.html",
-        "sameAs": [
-          "https://www.linkedin.com/in/harish-g-2216955b/"
-        ]
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "TheHGTech",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://thehgtech.com/logo-dark.png"
-        },
-        "@id": "https://thehgtech.com/#organization"
-      },
-      "datePublished": "2026-01-17",
-      "dateModified": "2026-01-17",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://thehgtech.com/guides/wireshark-network-analysis.html"
-      },
-      "keywords": "Wireshark, packet analysis, network security, protocol analysis, pcap, SOC",
-      "articleSection": "Security Guides",
-      "inLanguage": "en-US",
-      "proficiencyLevel": "Beginner to Intermediate",
-      "wordCount": 4500
-    }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Wireshark Network Analysis Guide: Packet Capture & Protocol Analysis",
+  "description": "Master Wireshark for network security analysis. Learn display filters, protocol analysis, traffic patterns, and investigation techniques.",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://thehgtech.com/images/guides/wireshark-network-analysis.png",
+    "width": 1200,
+    "height": 630
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://thehgtech.com/about.html#harish-g",
+    "name": "Harish G",
+    "url": "https://thehgtech.com/about.html",
+    "sameAs": [
+      "https://www.linkedin.com/in/harish-g-2216955b/",
+      "https://harishg.com",
+      "https://x.com/thehgtech"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TheHGTech",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://thehgtech.com/logo-dark.png"
+    },
+    "@id": "https://thehgtech.com/#organization"
+  },
+  "datePublished": "2026-01-17",
+  "dateModified": "2026-01-17",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://thehgtech.com/guides/wireshark-network-analysis.html"
+  },
+  "keywords": "Wireshark, packet analysis, network security, protocol analysis, pcap, SOC",
+  "articleSection": "Security Guides",
+  "inLanguage": "en-US",
+  "proficiencyLevel": "Beginner to Intermediate",
+  "wordCount": 4500
+}
+</script>
 
     <script type="application/ld+json">
 {
@@ -159,7 +163,7 @@
     }
   ]
 }
-    </script>
+</script>
     <style>
 50% { opacity: 0.8;
                 transform: scale(1.05); }
@@ -512,7 +516,7 @@
 
         <!-- FEATURED TECHNICAL FIGURE -->
         <figure class="ed-monograph-figure">
-            <img src="/images/guides/wireshark-network-analysis.png"
+            <img src="/images/guides/wireshark-network-analysis.webp"
                  alt="Wireshark Network Analysis — Enterprise Security Architecture &amp; Implementation"
                  width="1200" height="630" loading="eager">
             <figcaption class="ed-monograph-figcaption">
@@ -708,7 +712,7 @@ sudo usermod -aG wireshark $USER</code></pre>
             <p>Display filters use Wireshark's own syntax and <strong>filter the view of already-captured
                     packets</strong>. This is the most common filtering method for analysis.</p>
 
-            <img src="/images/guides/wireshark-filters.png" alt="Wireshark Display Filters Reference"
+            <img src="/images/guides/wireshark-filters.webp" alt="Wireshark Display Filters Reference"
                 class="inline-image" loading="lazy">
 
             <h3>IP Address Filters</h3>
@@ -1099,6 +1103,20 @@ export SSLKEYLOGFILE=~/sslkeys.log
                             <span class="ed-rail-link-type">Live Workbench // Intelligence</span>
                             <span class="ed-rail-link-name">CISA KEV & Zero-Day Vulnerability Tracker</span>
                         </a>
+                        <!-- RELATED-ARTICLES-START -->
+                        <a href="/articles/doj-atm-jackpotting-ploutus-2025.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Law Enforcement</span>
+                            <span class="ed-rail-link-name">DOJ Charges 54 in Massive ATM Jackpotting Scheme Using Ploutus Malware</span>
+                        </a>
+                        <a href="/articles/claude-ai-vulnerability-inverseprompt-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // AI Security</span>
+                            <span class="ed-rail-link-name">Claude AI Used to Hack Itself: Critical CVE-2025-54794 and CVE-2025-54795 Discovered</span>
+                        </a>
+                        <a href="/articles/covenant-health-qilin-ransomware-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Healthcare Security</span>
+                            <span class="ed-rail-link-name">Covenant Health Ransomware: Qilin Steals 850GB from 478,000 Patients</span>
+                        </a>
+                        <!-- RELATED-ARTICLES-END -->
                     </nav>
                 </div>
             </aside>

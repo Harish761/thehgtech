@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NIST CSF 2.0 Implementation Guide: Complete Framework (2026) | TheHGTech</title>
     <meta name="description" content="Complete roadmap for implementing NIST Cybersecurity Framework 2.0. Master the new GOVERN function and all 6 pillars.">
@@ -41,12 +43,12 @@
 
     <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/fonts.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
 
     <!-- Core Site Chrome & Navigation Stylesheets -->
     <link rel="stylesheet" href="/header.css">
     <link rel="stylesheet" href="/header-dropdown.min.css?v=1">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/m-core.min.css?v=4.4">
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
@@ -91,37 +93,44 @@
     </script>
 
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "NIST CSF 2.0 Implementation Guide 2025",
-      "description": "Complete guide to implementing NIST Cybersecurity Framework 2.0 covering all 6 functions",
-      "image": "https://thehgtech.com/images/guides/nist-csf-2-implementation.png",
-      "author": {
-        "@type": "Person",
-        "@id": "https://thehgtech.com/about.html#harish-g",
-        "name": "Harish G",
-        "url": "https://thehgtech.com/about.html",
-        "sameAs": [
-          "https://www.linkedin.com/in/harish-g-2216955b/"
-        ]
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "TheHGTech",
-        "url": "https://thehgtech.com",
-        "@id": "https://thehgtech.com/#organization",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://thehgtech.com/logo-dark.png"
-        }
-      },
-      "datePublished": "2025-12-23",
-      "dateModified": "2025-12-23",
-      "proficiencyLevel": "Intermediate",
-      "wordCount": 4500
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "NIST CSF 2.0 Implementation Guide 2025",
+  "description": "Complete guide to implementing NIST Cybersecurity Framework 2.0 covering all 6 functions",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://thehgtech.com/images/guides/nist-csf-2-implementation.png",
+    "width": 1200,
+    "height": 630
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://thehgtech.com/about.html#harish-g",
+    "name": "Harish G",
+    "url": "https://thehgtech.com/about.html",
+    "sameAs": [
+      "https://www.linkedin.com/in/harish-g-2216955b/",
+      "https://harishg.com",
+      "https://x.com/thehgtech"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TheHGTech",
+    "url": "https://thehgtech.com",
+    "@id": "https://thehgtech.com/#organization",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://thehgtech.com/logo-dark.png"
     }
-    </script>
+  },
+  "datePublished": "2025-12-23",
+  "dateModified": "2025-12-23",
+  "proficiencyLevel": "Intermediate",
+  "wordCount": 4500
+}
+</script>
 
     <script type="application/ld+json">
 {
@@ -148,7 +157,7 @@
     }
   ]
 }
-    </script>
+</script>
     <style>
 50% { opacity: 0.8; }
         .function-box { background: var(--bg-card);
@@ -508,7 +517,7 @@
 
         <!-- FEATURED TECHNICAL FIGURE -->
         <figure class="ed-monograph-figure">
-            <img src="/images/guides/nist-csf-2-implementation.png"
+            <img src="/images/guides/nist-csf-2-implementation.webp"
                  alt="NIST CSF 2.0 Implementation Guide — Enterprise Security Architecture &amp; Implementation"
                  width="1200" height="630" loading="eager">
             <figcaption class="ed-monograph-figcaption">
@@ -1091,6 +1100,20 @@
                             <span class="ed-rail-link-type">Live Workbench // Intelligence</span>
                             <span class="ed-rail-link-name">CISA KEV & Zero-Day Vulnerability Tracker</span>
                         </a>
+                        <!-- RELATED-ARTICLES-START -->
+                        <a href="/articles/ai-eval-containment-boundary-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // AI Security</span>
+                            <span class="ed-rail-link-name">When the Test Does Not Know It Is a Test: Why AI Evaluation Containment Cannot Rely on Model…</span>
+                        </a>
+                        <a href="/articles/which-ai-race-measuring-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Editorial Analysis</span>
+                            <span class="ed-rail-link-name">Which AI Race Are We Actually Measuring?</span>
+                        </a>
+                        <a href="/articles/react2shell-cve-2025-55182-react-vulnerability.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Critical Zero-Day</span>
+                            <span class="ed-rail-link-name">React2Shell CVE-2025-55182: The CVSS 10.0 Vulnerability That Turned React Into a Weapon</span>
+                        </a>
+                        <!-- RELATED-ARTICLES-END -->
                     </nav>
                 </div>
             </aside>

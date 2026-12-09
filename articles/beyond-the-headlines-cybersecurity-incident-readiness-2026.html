@@ -3,6 +3,8 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
     <!-- Preserved Production SEO Meta Tags & Canonical URL -->
@@ -29,51 +31,59 @@
 
     <!-- Preserved Structured Data (TechArticle, NewsArticle, Breadcrumbs, etc.) -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "NewsArticle",
-      "headline": "Beyond the Headlines: How Security Teams Can Prepare for the Next Cybersecurity Incident",
-      "description": "A news-driven technical analysis and enterprise defensive readiness playbook. Deconstructing the October 22 vulnerability surge (PHP, Node.js, NGINX, Go, GitLab, eMudhra) and SBI data exposure into actionable detection, exposure management, and compliance controls.",
-      "author": {
-        "@type": "Person",
-        "@id": "https://thehgtech.com/about.html#harish-g",
-        "name": "Harish G",
-        "url": "https://thehgtech.com/about.html",
-        "sameAs": [
-          "https://www.linkedin.com/in/harish-g-2216955b/"
-        ]
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://thehgtech.com/#organization",
-        "name": "TheHGTech",
-        "url": "https://thehgtech.com"
-      },
-      "datePublished": "2026-10-22",
-      "dateModified": "2026-10-22",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://thehgtech.com/articles/beyond-the-headlines-cybersecurity-incident-readiness-2026.html"
-      },
-      "image": "https://thehgtech.com/images/articles/beyond-the-headlines-cybersecurity-incident-readiness-2026.png",
-      "articleSection": "Cybersecurity",
-      "keywords": [
-        "Cybersecurity Readiness",
-        "Vulnerability Management",
-        "PHP2Shell",
-        "Node.js",
-        "NGINX",
-        "Go",
-        "GitLab",
-        "eMudhra",
-        "SBI Data Exposure",
-        "CERT-In",
-        "DPDP Act",
-        "ISO 27001",
-        "Detection Engineering"
-      ]
-    }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Beyond the Headlines: How Security Teams Can Prepare for the Next Cybersecurity Incident",
+  "description": "A news-driven technical analysis and enterprise defensive readiness playbook. Deconstructing the October 22 vulnerability surge (PHP, Node.js, NGINX, Go, GitLab, eMudhra) and SBI data exposure into actionable detection, exposure management, and compliance controls.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://thehgtech.com/about.html#harish-g",
+    "name": "Harish G",
+    "url": "https://thehgtech.com/about.html",
+    "sameAs": [
+      "https://www.linkedin.com/in/harish-g-2216955b/",
+      "https://harishg.com",
+      "https://x.com/thehgtech"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://thehgtech.com/#organization",
+    "name": "TheHGTech",
+    "url": "https://thehgtech.com"
+  },
+  "datePublished": "2026-10-22",
+  "dateModified": "2026-10-22",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://thehgtech.com/articles/beyond-the-headlines-cybersecurity-incident-readiness-2026.html"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://thehgtech.com/images/articles/beyond-the-headlines-cybersecurity-incident-readiness-2026.png",
+    "width": 1200,
+    "height": 675
+  },
+  "articleSection": "Cybersecurity",
+  "keywords": [
+    "Cybersecurity Readiness",
+    "Vulnerability Management",
+    "PHP2Shell",
+    "Node.js",
+    "NGINX",
+    "Go",
+    "GitLab",
+    "eMudhra",
+    "SBI Data Exposure",
+    "CERT-In",
+    "DPDP Act",
+    "ISO 27001",
+    "Detection Engineering"
+  ],
+  "wordCount": 6195
+}
+</script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -99,7 +109,7 @@
     }
   ]
 }
-    </script>
+</script>
 
     <!-- Approved Brand Identity Favicon & App Icons -->
     <link rel="icon" href="/assets/brand/favicon/favicon.ico" sizes="any">
@@ -121,11 +131,11 @@
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
     <link rel="stylesheet" href="/mobile-nav.css">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/css/article-editorial.css?v=1.0">
 
     <!-- Non-blocking FontAwesome & Interaction Bar Stylesheet -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="/interaction-bar.css?v=20251207-0041">
 
     <!-- Pre-render Theme Initialization -->
@@ -391,7 +401,7 @@
     </div>
 
     <main id="main-content" class="ap-main">
-        <article itemscope itemtype="https://schema.org/NewsArticle">
+        <article>
             <!-- Article Header & Metadata Ledger -->
             <header class="ap-article-header">
                 <nav aria-label="Breadcrumb">
@@ -410,9 +420,9 @@
                     <span class="ap-pill ap-pill-emerald">Verified Analysis</span>
                 </div>
 
-                <h1 class="ap-title" itemprop="headline">Beyond the Headlines: How Security Teams Can Prepare for the Next Cybersecurity Incident</h1>
+                <h1 class="ap-title">Beyond the Headlines: How Security Teams Can Prepare for the Next Cybersecurity Incident</h1>
 
-                <p class="ap-standfirst" itemprop="description">
+                <p class="ap-standfirst">
                     Technical analysis and readiness playbook deconstructing the Oct 22 vulnerability surge (PHP, Node.js, NGINX, Go, GitLab, eMudhra) and SBI data exposure.
                 </p>
 
@@ -427,7 +437,7 @@
                     </div>
                     <div class="ap-byline-cell">
                         <span class="ap-byline-label">Published</span>
-                        <time class="ap-byline-val" datetime="October 22, 2026" itemprop="datePublished">October 22, 2026</time>
+                        <time class="ap-byline-val" datetime="2026-10-22">October 22, 2026</time>
                         <span class="ap-byline-sub">Peer Reviewed &amp; Field Verified</span>
                     </div>
                     <div class="ap-byline-cell">
@@ -497,7 +507,7 @@
                     </div>
                 </aside>
 
-                <div class="ap-prose" itemprop="articleBody">
+                <div class="ap-prose">
 <section id="sec-overview">
 <section id="sec-overview">
 
@@ -1438,7 +1448,7 @@ AzureDiagnostics
             <div class="ap-related-grid">
             <a href="/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.html" class="ap-related-card">
                 <div class="ap-related-thumb">
-                    <img src="/images/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.png" alt="The Exposure Blind Spot: Why Enterprise Vulnerability Management Is Struggling in the AI Era" loading="lazy">
+                    <img src="/images/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.png" alt="The Exposure Blind Spot: Why Enterprise Vulnerability Management Is Struggling in the AI Era" width="640" height="360" loading="lazy">
                 </div>
                 <div class="ap-related-content">
                     <div class="ap-related-meta">
@@ -1446,44 +1456,44 @@ AzureDiagnostics
                         <span>October 30, 2026</span>
                     </div>
                     <h3 class="ap-related-title">The Exposure Blind Spot: Why Enterprise Vulnerability Management Is Struggling in the AI Era</h3>
-                    <p class="ap-related-excerpt">Enterprise security isn&#x27;t just struggling to patch. It&#x27;s struggling to understand its own environment. This analysis examines how gaps in asset, identity and dependency visibility slow both vulnerability remediation and incident response, and how one shared context foundation supports both.</p>
+                    <p class="ap-related-excerpt">Enterprise security isn&#x27;t just struggling to patch. It&#x27;s struggling to understand its own environment. This analysis examines how gaps in asset, identity and dependency visibility slow both vulnerability…</p>
                     <div class="ap-related-footer">
                         <span>By Harish G</span>
                         <span>14 min read &rarr;</span>
                     </div>
                 </div>
             </a>
-            <a href="/articles/sbi-customer-data-exposure-2026.html" class="ap-related-card">
+            <a href="/articles/harvard-shinyhunters-breach-2026.html" class="ap-related-card">
                 <div class="ap-related-thumb">
-                    <img src="/images/articles/sbi-customer-data-exposure-2026.jpg" alt="The SBI Data Exposure: What 3,897 PII Records on the Dark Web Reveal About Data Security and Breach Response" loading="lazy">
+                    <img src="/images/articles/harvard-shinyhunters-breach-2026.png" alt="Harvard Breach: ShinyHunters Expose 115,000 Donor Records via Vishing Attack" width="640" height="360" loading="lazy">
                 </div>
                 <div class="ap-related-content">
                     <div class="ap-related-meta">
                         <span class="ap-pill ap-pill-category">Data Breach</span>
-                        <span>October 22, 2026</span>
+                        <span>February 05, 2026</span>
                     </div>
-                    <h3 class="ap-related-title">The SBI Data Exposure: What 3,897 PII Records on the Dark Web Reveal About Data Security and Breach Response</h3>
-                    <p class="ap-related-excerpt">SBI disclosed that a preliminary review of ~375,000 dark-web records found 3,897 customer records with PII. What is confirmed, what is alleged, what the counts mean, and what defenders should investigate.</p>
+                    <h3 class="ap-related-title">Harvard Breach: ShinyHunters Expose 115,000 Donor Records via Vishing Attack</h3>
+                    <p class="ap-related-excerpt">ShinyHunters breach Harvard University via sophisticated vishing campaign, exposing 115,000 donor records including financial profiles of Zuckerberg, Bloomberg, and Ballmer.</p>
                     <div class="ap-related-footer">
                         <span>By Harish G</span>
-                        <span>8 min read &rarr;</span>
+                        <span>10 min read &rarr;</span>
                     </div>
                 </div>
             </a>
-            <a href="/articles/emudhra-ca-weak-key-incident-2026.html" class="ap-related-card">
+            <a href="/articles/totalenergies-data-breach-2026.html" class="ap-related-card">
                 <div class="ap-related-thumb">
-                    <img src="/images/articles/emudhra-ca-weak-key-incident-2026.png" alt="The eMudhra CA Key Failure: How Weak Cryptographic Entropy Threatened HTTPS Trust" loading="lazy">
+                    <img src="/images/articles/totalenergies-data-breach-2026.webp" alt="TotalEnergies Breach: 183 Million Customer Records Allegedly Stolen" width="640" height="360" loading="lazy">
                 </div>
                 <div class="ap-related-content">
                     <div class="ap-related-meta">
-                        <span class="ap-pill ap-pill-category">PKI &amp; Cryptography</span>
-                        <span>October 21, 2026</span>
+                        <span class="ap-pill ap-pill-category">Data Breach</span>
+                        <span>January 16, 2026</span>
                     </div>
-                    <h3 class="ap-related-title">The eMudhra CA Key Failure: How Weak Cryptographic Entropy Threatened HTTPS Trust</h3>
-                    <p class="ap-related-excerpt">Technical analysis of the eMudhra Certificate Authority weak private-key incident. Eight P-384 intermediate CAs possessed single-byte scalar keys. Details on CRLSets, OneCRL, cross-signing chains, CT limitations, and server remediation.</p>
+                    <h3 class="ap-related-title">TotalEnergies Breach: 183 Million Customer Records Allegedly Stolen</h3>
+                    <p class="ap-related-excerpt">French energy giant TotalEnergies targeted in massive data breach. Attackers claim 183 million customer records stolen including bank accounts, emails, and phone numbers.</p>
                     <div class="ap-related-footer">
                         <span>By Harish G</span>
-                        <span>8 min read &rarr;</span>
+                        <span>10 min read &rarr;</span>
                     </div>
                 </div>
             </a>

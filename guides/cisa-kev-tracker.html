@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CISA KEV Tracker: Actively Exploited Vulnerabilities Guide | TheHGTech</title>
     <meta name="description" content="Learn how to effectively track and respond to CISA Known Exploited Vulnerabilities (KEV) catalog with automated monitoring and risk-based patching.">
@@ -41,12 +43,12 @@
 
     <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/fonts.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
 
     <!-- Core Site Chrome & Navigation Stylesheets -->
     <link rel="stylesheet" href="/header.css">
     <link rel="stylesheet" href="/header-dropdown.min.css?v=1">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/m-core.min.css?v=4.4">
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
@@ -91,49 +93,50 @@
     </script>
 
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "CISA KEV Tracker: Actively Exploited Vulnerabilities Guide",
+  "description": "Learn how to effectively track and respond to CISA Known Exploited Vulnerabilities (KEV) catalog with automated monitoring and risk-based patching.",
+  "image": [
+    "https://thehgtech.com/images/guides/default-guide.png"
+  ],
+  "datePublished": "2025-01-15",
+  "dateModified": "2026-05-01",
+  "author": [
     {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "CISA KEV Tracker: Actively Exploited Vulnerabilities Guide",
-      "description": "Learn how to effectively track and respond to CISA Known Exploited Vulnerabilities (KEV) catalog with automated monitoring and risk-based patching.",
-      "image": [
-        "https://thehgtech.com/images/guides/default-guide.png"
+      "@type": "Person",
+      "name": "Harish G",
+      "url": "https://thehgtech.com/about.html",
+      "sameAs": [
+        "https://www.linkedin.com/in/harish-g-2216955b/"
       ],
-      "datePublished": "2025-01-15",
-      "dateModified": "2026-05-01",
-      "author": [
-        {
-          "@type": "Person",
-          "name": "Harish G",
-          "url": "https://thehgtech.com/about.html",
-          "sameAs": [
-            "https://www.linkedin.com/in/harish-g-2216955b/"
-          ],
-          "@id": "https://thehgtech.com/about.html#harish-g"
-        }
-      ],
-      "publisher": {
-        "@type": "Organization",
-        "name": "TheHGTech",
-        "url": "https://thehgtech.com",
-        "@id": "https://thehgtech.com/#organization",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://thehgtech.com/logo-dark.png"
-        }
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://thehgtech.com/guides/cisa-kev-tracker.html"
-      },
-      "articleSection": "Vulnerability Management",
-      "keywords": [
-        "Vulnerability Management",
-        "Cybersecurity",
-        "Hardening Guide"
-      ]
+      "@id": "https://thehgtech.com/about.html#harish-g"
     }
-    </script>
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "TheHGTech",
+    "url": "https://thehgtech.com",
+    "@id": "https://thehgtech.com/#organization",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://thehgtech.com/logo-dark.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://thehgtech.com/guides/cisa-kev-tracker.html"
+  },
+  "articleSection": "Vulnerability Management",
+  "keywords": [
+    "Vulnerability Management",
+    "Cybersecurity",
+    "Hardening Guide"
+  ],
+  "wordCount": 978
+}
+</script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -173,7 +176,7 @@
     }
   ]
 }
-    </script>
+</script>
 
     <script type="application/ld+json">
 {
@@ -200,7 +203,7 @@
     }
   ]
 }
-    </script>
+</script>
     <style>
 /* Header */
         header { padding: 2rem 0;
@@ -580,7 +583,7 @@
 
         <!-- FEATURED TECHNICAL FIGURE -->
         <figure class="ed-monograph-figure">
-            <img src="/images/guides/default-guide.png"
+            <img src="/images/guides/default-guide.webp"
                  alt="CISA KEV Tracker: Actively Exploited Vulnerabilities Guide — Enterprise Security Architecture &amp; Implementation"
                  width="1200" height="630" loading="eager">
             <figcaption class="ed-monograph-figcaption">
@@ -878,6 +881,20 @@
                             <span class="ed-rail-link-type">Live Workbench // Intelligence</span>
                             <span class="ed-rail-link-name">CISA KEV & Zero-Day Vulnerability Tracker</span>
                         </a>
+                        <!-- RELATED-ARTICLES-START -->
+                        <a href="/articles/microsoft-patch-tuesday-january-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Vulnerability</span>
+                            <span class="ed-rail-link-name">Microsoft Patch Tuesday January 2026: 114 CVEs, 3 Zero-Days, and One Actively Exploited</span>
+                        </a>
+                        <a href="/articles/ms-office-zero-day-cve-2026-21509.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Vulnerability</span>
+                            <span class="ed-rail-link-name">Microsoft Office Zero-Day CVE-2026-21509 Actively Exploited - Emergency Patch Released</span>
+                        </a>
+                        <a href="/articles/forticlient-ems-zero-day-cve-2026-35616.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Zero-Day Vulnerability</span>
+                            <span class="ed-rail-link-name">FortiClient EMS Zero-Day CVE-2026-35616: Actively Exploited RCE – Patch Now + Full Mitigatio…</span>
+                        </a>
+                        <!-- RELATED-ARTICLES-END -->
                     </nav>
                 </div>
             </aside>

@@ -3,17 +3,19 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO Meta Tags -->
-    <title>Live Threat Intelligence + AI Security Dashboard | MITRE ATLAS, AIID, OWASP LLM | TheHGTech</title>
+    <title>Free Live Threat Intelligence &amp; IOC Dashboard | TheHGTech</title>
 
     <!-- Open Graph -->
     <meta property="og:site_name" content="TheHGTech">
     <meta name="title"
-        content="Live Threat Intelligence + AI Security Dashboard | MITRE ATLAS, AIID, OWASP LLM | TheHGTech">
+        content="Free Live Threat Intelligence &amp; IOC Dashboard | TheHGTech">
     <meta name="description"
-        content="Unified cybersecurity and AI security dashboard. Real-time Indicators of Compromise (IOCs), MITRE ATLAS AI attack techniques, and OWASP LLM security monitoring. Live updates every 4 hours.">
+        content="Free real-time threat intelligence and AI security workbench: live IOCs from 9 open feeds, MITRE ATLAS techniques, and OWASP LLM risks updated every 4h.">
     <meta name="keywords"
         content="threat intelligence, live IOCs, AI security, MITRE ATLAS, AI Incident Database, OWASP LLM Top 10, prompt injection, deepfake detection, LLM vulnerabilities, AI attack techniques, OpenPhish, URLhaus, ThreatFox, malware feeds, security dashboard, AI threat analysis">
     <meta name="author" content="TheHGTech">
@@ -60,13 +62,13 @@
         "name": "TheHGTech",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://thehgtech.com/logo.png",
+          "url": "https://thehgtech.com/logo-dark.png",
           "width": 600,
           "height": 60
         }
       },
       "datePublished": "2024-01-01",
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-09",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://thehgtech.com/threat-intel.html"
@@ -103,7 +105,7 @@
         {
           "@type": "DataDownload",
           "encodingFormat": "application/json",
-          "contentUrl": "https://thehgtech.com/threat-intel.js"
+          "contentUrl": "https://thehgtech.com/ioc-data/manifest.json"
         }
       ],
       "temporalCoverage": "2024/..",
@@ -148,14 +150,7 @@
     <link rel="stylesheet" href="/fonts.css">
 
     <!-- Non-blocking FontAwesome (with SRI) -->
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" as="style"
-        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript>
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-            integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
-            crossorigin="anonymous" referrerpolicy="no-referrer">
-    </noscript>
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
 
     <!-- HG-THREAT-INTEL-V1: UI | APPLE_DESIGN_SYSTEM_STYLESHEET | 2026-10-18 -->
     <!-- Modern Threat Intelligence Workbench Stylesheet (Apple HIG inspired) -->
@@ -915,8 +910,93 @@
                                     </tr>
                                 </thead>
                                 <tbody id="tiSocRecentBody">
-                                    <!-- Populated dynamically -->
-                                </tbody>
+                            <!-- STATIC-IOC-SNAPSHOT-START -->
+                                    <tr>
+                                        <td>DOMAIN</td>
+                                        <td><code>108[[.]]199[[.]]58[[.]]34[[.]]bc[[.]]googleusercontent[[.]]com</code></td>
+                                        <td>verified</td>
+                                        <td>ThreatFox</td>
+                                        <td>50%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>DOMAIN</td>
+                                        <td><code>amazonmyworld[[.]]com</code></td>
+                                        <td>verified</td>
+                                        <td>ThreatFox</td>
+                                        <td>75%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>URL</td>
+                                        <td><code>hxxps://raw[[.]]githubusercontent[[.]]com/salman-rafii/amazon_clone_flutter/refs/heads/main/</code></td>
+                                        <td>malware, url, github</td>
+                                        <td>URLhaus</td>
+                                        <td>High</td>
+                                    </tr>
+                                    <tr>
+                                        <td>URL</td>
+                                        <td><code>hxxps://raw[[.]]githubusercontent[[.]]com/muurder/aluno-conecta-aigoogle/refs/heads/main/lay</code></td>
+                                        <td>malware, url, github</td>
+                                        <td>URLhaus</td>
+                                        <td>High</td>
+                                    </tr>
+                                    <tr>
+                                        <td>IP</td>
+                                        <td><code>162[[.]]243[[.]]103[[.]]246</code></td>
+                                        <td>botnet, c2, banking-trojan</td>
+                                        <td>Feodo Tracker</td>
+                                        <td>High (Active C2)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>IP</td>
+                                        <td><code>178[[.]]62[[.]]3[[.]]223</code></td>
+                                        <td>botnet, c2, banking-trojan</td>
+                                        <td>Feodo Tracker</td>
+                                        <td>High (Active C2)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>HASH</td>
+                                        <td><code>02414b05a19c9ff826c3cfca15849c0a32a26dd5593ce6165f01e883a6fc6ae2</code></td>
+                                        <td>malware, hash, exe</td>
+                                        <td>MalwareBazaar</td>
+                                        <td>High (Community Verified)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>HASH</td>
+                                        <td><code>f3e50b8e9f28213c52ad0001a3fd251075bc79583d80d433b4e47d95a238bebd</code></td>
+                                        <td>malware, hash, exe</td>
+                                        <td>MalwareBazaar</td>
+                                        <td>High (Community Verified)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>URL</td>
+                                        <td><code>hxxps://zh[[.]]bian-binance[[.]]cn/zh-hans/cn/index[[.]]html</code></td>
+                                        <td>phishing, live</td>
+                                        <td>OpenPhish</td>
+                                        <td>High (Active Feed)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>URL</td>
+                                        <td><code>hxxps://bombaygoldanddiamonds[[.]]com/homepage/drctpadobe[[.]]html</code></td>
+                                        <td>phishing, live</td>
+                                        <td>OpenPhish</td>
+                                        <td>High (Active Feed)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>IP</td>
+                                        <td><code>1[[.]]14[[.]]3[[.]]170</code></td>
+                                        <td>malicious-ip, attacker</td>
+                                        <td>CINS Army</td>
+                                        <td>High</td>
+                                    </tr>
+                                    <tr>
+                                        <td>IP</td>
+                                        <td><code>1[[.]]145[[.]]6[[.]]181</code></td>
+                                        <td>malicious-ip, attacker</td>
+                                        <td>CINS Army</td>
+                                        <td>High</td>
+                                    </tr>
+                            <!-- STATIC-IOC-SNAPSHOT-END -->
+                        </tbody>
                             </table>
                         </div>
                     </div>

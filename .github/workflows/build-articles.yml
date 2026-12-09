@@ -14,6 +14,7 @@ on:
       - 'scripts/generate_pagination.py'
       - 'scripts/generate_cve_map.py'
       - 'scripts/generate_sitemaps_and_rss.py'
+      - 'scripts/generate_llms_txt.py'
   schedule:
     # Run daily at 03:17 UTC (jittered off top-of-hour; separated from hacker-chatter at 02:30)
     - cron: '17 3 * * *'
@@ -55,6 +56,10 @@ jobs:
         id: sitemaps
         run: python3 scripts/generate_sitemaps_and_rss.py
 
+      - name: Generate llms.txt & llms-full.txt
+        id: llms_txt
+        run: python3 scripts/generate_llms_txt.py
+
       - name: Commit and push changes
         id: commit
         run: |
@@ -72,7 +77,14 @@ jobs:
             data/cve-mentions.json \
             sitemap.xml \
             news-sitemap.xml \
-            rss.xml
+            rss.xml \
+            llms.txt \
+            llms-full.txt
+
+      - name: Notify IndexNow (Bing / Copilot / ChatGPT Search)
+        id: indexnow
+        continue-on-error: true
+        run: python3 scripts/ping_indexnow.py --days 14
 
       - name: Workflow Summary
         if: always()

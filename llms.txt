@@ -1,0 +1,68 @@
+# TheHGTech
+
+> Independent cybersecurity research publication, practitioner field manuals, and free live threat intelligence & ISO 27001 GRC workbenches founded by Harish G (thehgtech.com).
+
+## Live Threat Intelligence & Security Tools
+
+- [CVE & CISA KEV Triage Workbench](https://thehgtech.com/cve-tracker.html): Real-time CISA Known Exploited Vulnerabilities (KEV), NIST NVD critical CVEs, and FIRST.org 30-day EPSS exploit probabilities.
+- [Live Threat Intelligence & AI Security Workbench](https://thehgtech.com/threat-intel.html): Automated IOC aggregation updated every 4 hours across 9 open feeds (URLhaus, ThreatFox, OpenPhish, Feodo Tracker, MalwareBazaar) plus MITRE ATLAS and OWASP LLM tracking.
+- [Live Ransomware Intelligence Workbench](https://thehgtech.com/ransomware-tracker.html): Twice-daily tracking of 200+ ransomware victim disclosures and 30+ active extortion syndicates (LockBit, Akira, Qilin, Rhysida).
+- [ISO 27001 & NIST CSF 2.0 GRC Gap Analysis Engine](https://thehgtech.com/tools/grc-assessment/): Free, 100% client-side compliance readiness tool covering ISO/IEC 27001:2022, NIST CSF 2.0, CIS Controls v8, SOC 2, and GDPR with offline support and PDF/Excel export.
+- [ISO 27001:2022 Clauses & Annex A Controls Glossary](https://thehgtech.com/tools/grc-assessment/controls/): Reference directory mapping all 105 ISO/IEC 27001:2022 clauses and Annex A controls to auditor evidence requirements.
+- [Hacker Chatter OSINT Search Engine](https://thehgtech.com/hacker-chatter.html): Safe searchable OSINT ledger of dark web data leak claims, threat actor chatter, and confirmed security incidents.
+- [n8n Security Automation Workflows](https://thehgtech.com/workflows/): Ready-to-import open-source n8n JSON playbooks for CVE Slack alerting, IOC enrichment, and SOC triage.
+
+## Core Content Hubs
+
+- [TheHGTech Homepage](https://thehgtech.com/): Latest security research monographs, twice-daily executive cybersecurity news shorts, and live telemetry summaries.
+- [Security Research Library (128 Monographs)](https://thehgtech.com/articles.html): Full index of long-form zero-day analyses, breach post-mortems, and AI security investigations with Sigma, YARA, and KQL detection artifacts.
+- [Practitioner Security Guides (70 Field Manuals)](https://thehgtech.com/guides/): Technical implementation guides covering SIEM/SOC engineering, AI/LLM defense, Active Directory/Entra ID, Kubernetes, Cloud, and ISO 27001 compliance.
+- [Enterprise Security Tool Comparisons](https://thehgtech.com/comparisons/): Side-by-side technical matrices for EDR/XDR (CrowdStrike vs Defender vs Cortex), SIEM (Splunk vs Elastic vs LogRhythm), and Email Security (Proofpoint vs Mimecast vs Defender O365).
+
+## Flagship Technical Guides
+
+- [ISO 27001:2022 Gap Analysis Guide & Assessment Framework](https://thehgtech.com/guides/iso-27001-gap-analysis.html): Complete assessment framework with 93 control checklist, scoring methodology, and remediation templates.
+- [Active Directory vs Entra ID Security 2026: The Great Identity Paradigm Shift](https://thehgtech.com/guides/active-directory-vs-entra-id-security-2026.html): How security controls move from the Enterprise Admin to the Cloud Provider, the real risk of single points of failure, and the ultimate migration playbook for.
+- [SBOM & Software Supply Chain Security: The Complete Guide](https://thehgtech.com/guides/sbom-software-supply-chain-security.html): Deep technical guide to SBOM generation with Syft, Trivy, and cdxgen. CycloneDX vs SPDX comparison, SLSA framework levels, VEX vulnerability triage, CI/CD pipeline integration, and EO.
+- [Sigma Rules for SIEM Detection: Complete Writing Guide](https://thehgtech.com/guides/sigma-rules-siem-detection.html): Write once, detect everywhere. Universal detection rules for Splunk, Elastic, Sentinel, QRadar, and 40+ SIEM platforms.
+- [LLM Jailbreak Defense Guide: Attacks & What Works (2026)](https://thehgtech.com/guides/llm-jailbreaking-defense.html): Understanding and defending against DAN prompts, roleplay exploits, token smuggling, and multi-turn attacks.
+- [OWASP LLM Top 10: Exploitation & Defense Guide (2026)](https://thehgtech.com/guides/owasp-llm-top-10.html): Complete breakdown of the 10 most critical LLM security risks. Prompt injection, data poisoning, model theft & more.
+- [CISA KEV Tracker: Actively Exploited Vulnerabilities Guide](https://thehgtech.com/guides/cisa-kev-tracker.html): Learn how to effectively track and respond to CISA Known Exploited Vulnerabilities (KEV) catalog with automated monitoring and risk-based patching.
+- [Ransomware Response Playbook (2026): Incident Response Guide](https://thehgtech.com/guides/ransomware-response-playbook.html): Complete incident response guide for ransomware attacks. Containment, negotiation decisions, recovery procedures, and post-incident hardening.
+
+## Recent Security Research Monographs
+
+- [NO SLEEP NOVEMBER 2026: The Breaches, the Breakdowns, and the People Left Watching the Alerts](https://thehgtech.com/articles/no-sleep-november-2026-cybersecurity-retrospective.html): Evidence-based November 2026 cybersecurity retrospective covering Microsoft 365, DigiCert, SAP, 1Password, 44 CISA KEVs, comparable ransomware trends, and operational lessons for defense teams.
+- [The Exposure Blind Spot: Why Enterprise Vulnerability Management Is Struggling in the AI Era](https://thehgtech.com/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.html): Enterprise security isn't just struggling to patch. It's struggling to understand its own environment. This analysis examines how gaps in asset, identity and dependency visibility slow.
+- [Beyond the Headlines: How Security Teams Can Prepare for the Next Cybersecurity Incident](https://thehgtech.com/articles/beyond-the-headlines-cybersecurity-incident-readiness-2026.html): A news-driven technical security analysis and defensive readiness playbook. Deconstructing the October 22 vulnerability surge across PHP, Node.js, NGINX, Go, GitLab, and eMudhra alongside the SBI.
+- [The SBI Data Exposure: What 3,897 PII Records on the Dark Web Reveal About Data Security and Breach Response](https://thehgtech.com/articles/sbi-customer-data-exposure-2026.html): SBI disclosed that a preliminary review of ~375,000 dark-web records found 3,897 customer records with PII. What is confirmed, what is alleged, what the counts mean.
+- [The eMudhra CA Key Failure: How Weak Cryptographic Entropy Threatened HTTPS Trust](https://thehgtech.com/articles/emudhra-ca-weak-key-incident-2026.html): Technical analysis of the eMudhra Certificate Authority weak private-key incident. Eight P-384 intermediate CAs possessed single-byte scalar keys. Details on CRLSets, OneCRL, cross-signing chains, CT limitations.
+- [Deconstructing the Agentic SOC: What Actually Changes When AI Agents Enter Security Operations](https://thehgtech.com/articles/agentic-soc-architecture-vs-siem-soar.html): A technical architectural analysis of the Agentic SOC. What happens to SIEM and SOAR functions when AI agents take over reasoning, and what new governance risks.
+- [FalconFlank: Technical Analysis of CrowdStrike Falcon Sensor Local Privilege Escalation Proof-of-Concept](https://thehgtech.com/articles/falconflank-crowdstrike-falcon-lpe-analysis.html): A security researcher known as Chaotic Eclipse published FalconFlank, a proof-of-concept exploit targeting the Microsoft Office malicious macro removal feature in CrowdStrike Falcon Sensor. TheHGTech provides.
+- [Apple's Engineering Legacy: Tim Cook, Privacy-First Philosophy, and What John Ternus Means for the Future](https://thehgtech.com/articles/apple-tim-cook-john-ternus-leadership-legacy-2026.html): Tim Cook's 15-year tenure transformed Apple into the world's most valuable company. This is not about a CEO retirement — it is about Apple's privacy-first culture.
+- [TCS Digital Tracking Controversy: DEM vs Employee Surveillance](https://thehgtech.com/articles/tcs-digital-experience-monitoring-controversy.html): Explore the TCS digital tracking controversy. What is Digital Experience Monitoring (DEM), why enterprises use it, and where security crosses into surveillance.
+- [CVE-2026-69836: Microsoft Entra ID CVSS 10.0 RCE — Corrected Exploitation Status, No Action Required](https://thehgtech.com/articles/microsoft-entra-id-rce-cve-2026-69836.html): A CVSS 10.0 deserialization RCE in Microsoft Entra ID (CWE-502). Microsoft fully mitigated it server-side. An initial exploitation flag was corrected from Yes to No within.
+
+## Key Facts
+
+- Publisher: TheHGTech (thehgtech.com) — independent cybersecurity research and threat intelligence platform (not affiliated with Huagong Tech / HGTECH).
+- Founder & Lead Author: Harish G — cybersecurity architect with 10+ years in enterprise security, detection engineering, AI/LLM defense, and GRC (https://thehgtech.com/about.html, https://harishg.com).
+- Published Corpus: 128 deep technical monographs, 70 practitioner security guides, 3 enterprise comparison matrices, and 5 free interactive security/GRC tools.
+- Access Model: 100% free, open-access, zero login wall; GRC assessment data stays strictly local in the user's browser.
+- Update Cadence: IOC feeds refresh every 4 hours; ransomware disclosures refresh twice daily; news shorts and monographs publish continuously.
+
+## Optional
+
+- [About Harish G & TheHGTech](https://thehgtech.com/about.html): Founder credentials, domain expertise, and mission.
+- [Editorial Standards & Verification Methodology](https://thehgtech.com/editorial-standards.html): Primary-source verification, disclosure ethics, and corrections policy.
+- [Extended Catalog (llms-full.txt)](https://thehgtech.com/llms-full.txt): Complete index of all 70 guides and 128 research monographs.
+- [RSS Feed](https://thehgtech.com/rss.xml): Latest 30 published security research monographs in RSS 2.0 format.
+- [XML Sitemap](https://thehgtech.com/sitemap.xml): Canonical index of all public pages.
+
+## Contact
+
+- Website: https://thehgtech.com
+- Editorial & Security Contact: harish@thehgtech.com
+- X: https://x.com/thehgtech
+- LinkedIn: https://linkedin.com/company/thehgtech
+- Reddit: https://www.reddit.com/user/thehgtech

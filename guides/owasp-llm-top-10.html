@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OWASP LLM Top 10: Exploitation &amp; Defense Guide (2026) | TheHGTech</title>
     <meta name="description" content="Complete breakdown of the 10 most critical LLM security risks. Prompt injection, data poisoning, model theft & more.">
@@ -41,12 +43,12 @@
 
     <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/fonts.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
 
     <!-- Core Site Chrome & Navigation Stylesheets -->
     <link rel="stylesheet" href="/header.css">
     <link rel="stylesheet" href="/header-dropdown.min.css?v=1">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/m-core.min.css?v=4.4">
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
@@ -91,49 +93,50 @@
     </script>
 
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "OWASP Top 10 for LLM Applications",
+  "description": "Complete breakdown of the 10 most critical LLM security risks. Prompt injection, data poisoning, model theft & more.",
+  "image": [
+    "https://thehgtech.com/images/guides/owasp-llm-top-10.png"
+  ],
+  "datePublished": "2026-01-13",
+  "dateModified": "2026-05-01",
+  "author": [
     {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "OWASP Top 10 for LLM Applications",
-      "description": "Complete breakdown of the 10 most critical LLM security risks. Prompt injection, data poisoning, model theft & more.",
-      "image": [
-        "https://thehgtech.com/images/guides/owasp-llm-top-10.png"
+      "@type": "Person",
+      "name": "Harish G",
+      "url": "https://thehgtech.com/about.html",
+      "sameAs": [
+        "https://www.linkedin.com/in/harish-g-2216955b/"
       ],
-      "datePublished": "2026-01-13",
-      "dateModified": "2026-05-01",
-      "author": [
-        {
-          "@type": "Person",
-          "name": "Harish G",
-          "url": "https://thehgtech.com/about.html",
-          "sameAs": [
-            "https://www.linkedin.com/in/harish-g-2216955b/"
-          ],
-          "@id": "https://thehgtech.com/about.html#harish-g"
-        }
-      ],
-      "publisher": {
-        "@type": "Organization",
-        "name": "TheHGTech",
-        "url": "https://thehgtech.com",
-        "@id": "https://thehgtech.com/#organization",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://thehgtech.com/logo-dark.png"
-        }
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://thehgtech.com/guides/owasp-llm-top-10.html"
-      },
-      "articleSection": "AI Security",
-      "keywords": [
-        "AI Security",
-        "Cybersecurity",
-        "Hardening Guide"
-      ]
+      "@id": "https://thehgtech.com/about.html#harish-g"
     }
-    </script>
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "TheHGTech",
+    "url": "https://thehgtech.com",
+    "@id": "https://thehgtech.com/#organization",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://thehgtech.com/logo-dark.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://thehgtech.com/guides/owasp-llm-top-10.html"
+  },
+  "articleSection": "AI Security",
+  "keywords": [
+    "AI Security",
+    "Cybersecurity",
+    "Hardening Guide"
+  ],
+  "wordCount": 943
+}
+</script>
 
     <script type="application/ld+json">
 {
@@ -160,7 +163,7 @@
     }
   ]
 }
-    </script>
+</script>
     <style>
 /* Hero */
         .guide-header { padding-bottom: 3rem;
@@ -564,7 +567,7 @@
 
         <!-- FEATURED TECHNICAL FIGURE -->
         <figure class="ed-monograph-figure">
-            <img src="/images/guides/owasp-llm-top-10.png"
+            <img src="/images/guides/owasp-llm-top-10.webp"
                  alt="OWASP Top 10 for LLM Applications — Enterprise Security Architecture &amp; Implementation"
                  width="1200" height="630" loading="eager">
             <figcaption class="ed-monograph-figcaption">
@@ -817,6 +820,20 @@ confidential revenue Q3: $50M..."</code></pre>
                             <span class="ed-rail-link-type">Live Workbench // Intelligence</span>
                             <span class="ed-rail-link-name">CISA KEV & Zero-Day Vulnerability Tracker</span>
                         </a>
+                        <!-- RELATED-ARTICLES-START -->
+                        <a href="/articles/fortinet-auth-bypass-cve-2026-24858.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Zero-Day Vulnerability</span>
+                            <span class="ed-rail-link-name">Critical Fortinet Auth Bypass (CVE-2026-24858): FortiCloud SSO Exploitation Under Active Att…</span>
+                        </a>
+                        <a href="/articles/fortinet-fortigate-critical-exploit-2025.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Critical Vulnerability</span>
+                            <span class="ed-rail-link-name">Fortinet FortiGate Critical Vulnerabilities Under Active Exploitation</span>
+                        </a>
+                        <a href="/articles/kimwolf-botnet-android-ddos-2025.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // IoT Threat</span>
+                            <span class="ed-rail-link-name">Kimwolf Botnet Hijacks 1.8 Million Android Devices for DDoS Attacks</span>
+                        </a>
+                        <!-- RELATED-ARTICLES-END -->
                     </nav>
                 </div>
             </aside>

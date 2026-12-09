@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Container Security Guide: Docker &amp; Kubernetes Hardening | TheHGTech</title>
     <meta name="description" content="Secure Docker and Kubernetes deployments. Image scanning, runtime security, network policies, and secrets management.">
@@ -41,12 +43,12 @@
 
     <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/fonts.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
 
     <!-- Core Site Chrome & Navigation Stylesheets -->
     <link rel="stylesheet" href="/header.css">
     <link rel="stylesheet" href="/header-dropdown.min.css?v=1">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/m-core.min.css?v=4.4">
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
@@ -91,49 +93,50 @@
     </script>
 
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Container Security Guide",
+  "description": "Secure Docker and Kubernetes deployments. Image scanning, runtime security, network policies, and secrets management.",
+  "image": [
+    "https://thehgtech.com/images/guides/default-guide.png"
+  ],
+  "datePublished": "2025-11-25",
+  "dateModified": "2026-05-01",
+  "author": [
     {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "Container Security Guide",
-      "description": "Secure Docker and Kubernetes deployments. Image scanning, runtime security, network policies, and secrets management.",
-      "image": [
-        "https://thehgtech.com/images/guides/default-guide.png"
+      "@type": "Person",
+      "name": "Harish G",
+      "url": "https://thehgtech.com/about.html",
+      "sameAs": [
+        "https://www.linkedin.com/in/harish-g-2216955b/"
       ],
-      "datePublished": "2025-11-25",
-      "dateModified": "2026-05-01",
-      "author": [
-        {
-          "@type": "Person",
-          "name": "Harish G",
-          "url": "https://thehgtech.com/about.html",
-          "sameAs": [
-            "https://www.linkedin.com/in/harish-g-2216955b/"
-          ],
-          "@id": "https://thehgtech.com/about.html#harish-g"
-        }
-      ],
-      "publisher": {
-        "@type": "Organization",
-        "name": "TheHGTech",
-        "url": "https://thehgtech.com",
-        "@id": "https://thehgtech.com/#organization",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://thehgtech.com/logo-dark.png"
-        }
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://thehgtech.com/guides/container-security.html"
-      },
-      "articleSection": "DevSecOps",
-      "keywords": [
-        "DevSecOps",
-        "Cybersecurity",
-        "Hardening Guide"
-      ]
+      "@id": "https://thehgtech.com/about.html#harish-g"
     }
-    </script>
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "TheHGTech",
+    "url": "https://thehgtech.com",
+    "@id": "https://thehgtech.com/#organization",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://thehgtech.com/logo-dark.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://thehgtech.com/guides/container-security.html"
+  },
+  "articleSection": "DevSecOps",
+  "keywords": [
+    "DevSecOps",
+    "Cybersecurity",
+    "Hardening Guide"
+  ],
+  "wordCount": 2002
+}
+</script>
 
     <script type="application/ld+json">
 {
@@ -160,7 +163,7 @@
     }
   ]
 }
-    </script>
+</script>
     <link rel="stylesheet" href="/css/footer.css">
 </head>
 
@@ -487,7 +490,7 @@
 
         <!-- FEATURED TECHNICAL FIGURE -->
         <figure class="ed-monograph-figure">
-            <img src="/images/guides/default-guide.png"
+            <img src="/images/guides/default-guide.webp"
                  alt="Container Security Guide — Enterprise Security Architecture &amp; Implementation"
                  width="1200" height="630" loading="eager">
             <figcaption class="ed-monograph-figcaption">
@@ -555,7 +558,7 @@
       traditional VMs, containers share the host kernel, making isolation critical. A compromised container can
       potentially escape to the host or attack other containers.</p>
 
-    <img src="/images/container_security_architecture.png" alt="Container Security Architecture"
+    <img src="/images/container_security_architecture.webp" alt="Container Security Architecture"
       style="width:100%; border-radius:8px; margin:2rem 0; border: 1px solid var(--border);" loading="lazy">
 
     <h3>The Container Security Stack</h3>
@@ -1206,6 +1209,20 @@ grype sbom:./sbom.json</code></pre>
                             <span class="ed-rail-link-type">Live Workbench // Intelligence</span>
                             <span class="ed-rail-link-name">CISA KEV & Zero-Day Vulnerability Tracker</span>
                         </a>
+                        <!-- RELATED-ARTICLES-START -->
+                        <a href="/articles/copy-fail-cve-2026-31431.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Vulnerability Research</span>
+                            <span class="ed-rail-link-name">Copy Fail (CVE-2026-31431): The Most Dangerous Linux Kernel LPE Since Dirty COW</span>
+                        </a>
+                        <a href="/articles/bat-bms-security-design-failure-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // IoT Security &amp; Embedded Systems</span>
+                            <span class="ed-rail-link-name">The BAT-BMS Controversy Isn&#x27;t a Bluetooth Hack — It&#x27;s an IoT Security Design Failure</span>
+                        </a>
+                        <a href="/articles/openai-huggingface-agent-escape-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // AI Security</span>
+                            <span class="ed-rail-link-name">When Agents Escape: Enterprise Security Lessons from the OpenAI–Hugging Face AI Agent Incide…</span>
+                        </a>
+                        <!-- RELATED-ARTICLES-END -->
                     </nav>
                 </div>
             </aside>

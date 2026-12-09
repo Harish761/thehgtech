@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevSecOps Pipeline Security: SAST, DAST &amp; SCA Guide | TheHGTech</title>
     <meta name="description" content="Integrate security into CI/CD with SAST, DAST, SCA, and secrets scanning. Shift-left practices with complete GitHub Actions examples.">
@@ -41,12 +43,12 @@
 
     <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/fonts.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
 
     <!-- Core Site Chrome & Navigation Stylesheets -->
     <link rel="stylesheet" href="/header.css">
     <link rel="stylesheet" href="/header-dropdown.min.css?v=1">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/m-core.min.css?v=4.4">
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
@@ -91,46 +93,49 @@
     </script>
 
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "DevSecOps Pipeline Security: Integrating Security into CI/CD",
-      "description": "Learn to integrate SAST, DAST, SCA, and secrets scanning into your CI/CD pipelines.",
-      "image": {
-        "@type": "ImageObject",
-        "url": "https://thehgtech.com/images/guides/devsecops-pipeline-security.png",
-        "width": 1200,
-        "height": 630
-      },
-      "author": {
-        "@type": "Person",
-        "@id": "https://thehgtech.com/about.html#harish-g",
-        "name": "Harish G",
-        "url": "https://thehgtech.com/about.html",
-        "sameAs": [
-          "https://www.linkedin.com/in/harish-g-2216955b/"
-        ]
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "TheHGTech",
-        "@id": "https://thehgtech.com/#organization",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://thehgtech.com/logo-dark.png"
-        }
-      },
-      "datePublished": "2026-01-17",
-      "dateModified": "2026-01-17",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://thehgtech.com/guides/devsecops-pipeline-security.html"
-      },
-      "keywords": "DevSecOps, SAST, DAST, SCA, CI/CD security",
-      "articleSection": "Security Guides",
-      "proficiencyLevel": "Intermediate"
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "DevSecOps Pipeline Security: Integrating Security into CI/CD",
+  "description": "Learn to integrate SAST, DAST, SCA, and secrets scanning into your CI/CD pipelines.",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://thehgtech.com/images/guides/devsecops-pipeline-security.png",
+    "width": 1200,
+    "height": 630
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://thehgtech.com/about.html#harish-g",
+    "name": "Harish G",
+    "url": "https://thehgtech.com/about.html",
+    "sameAs": [
+      "https://www.linkedin.com/in/harish-g-2216955b/",
+      "https://harishg.com",
+      "https://x.com/thehgtech"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TheHGTech",
+    "@id": "https://thehgtech.com/#organization",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://thehgtech.com/logo-dark.png"
     }
-    </script>
+  },
+  "datePublished": "2026-01-17",
+  "dateModified": "2026-01-17",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://thehgtech.com/guides/devsecops-pipeline-security.html"
+  },
+  "keywords": "DevSecOps, SAST, DAST, SCA, CI/CD security",
+  "articleSection": "Security Guides",
+  "proficiencyLevel": "Intermediate",
+  "wordCount": 937
+}
+</script>
 
     <script type="application/ld+json">
 {
@@ -157,7 +162,7 @@
     }
   ]
 }
-    </script>
+</script>
     <style>
 .yaml-key { color: var(--accent-purple); }
         .yaml-value { color: var(--accent-green); }
@@ -500,7 +505,7 @@
 
         <!-- FEATURED TECHNICAL FIGURE -->
         <figure class="ed-monograph-figure">
-            <img src="/images/guides/devsecops-pipeline-security.png"
+            <img src="/images/guides/devsecops-pipeline-security.webp"
                  alt="DevSecOps Pipeline Security — Enterprise Security Architecture &amp; Implementation"
                  width="1200" height="630" loading="eager">
             <figcaption class="ed-monograph-figcaption">
@@ -940,6 +945,20 @@
                             <span class="ed-rail-link-type">Live Workbench // Intelligence</span>
                             <span class="ed-rail-link-name">CISA KEV & Zero-Day Vulnerability Tracker</span>
                         </a>
+                        <!-- RELATED-ARTICLES-START -->
+                        <a href="/articles/langflow-ai-rce-cve-2025-3248.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // AI Security</span>
+                            <span class="ed-rail-link-name">Langflow AI RCE (CVE-2025-3248): Unauthenticated Code Execution in AI Pipeline Platform</span>
+                        </a>
+                        <a href="/articles/article-github-cisa-leaks-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Data Breach &amp; Supply Chain</span>
+                            <span class="ed-rail-link-name">The May 2026 Git Leaks: Malicious VS Code Extensions and CISA&#x27;s Exposed Secrets</span>
+                        </a>
+                        <a href="/articles/accenture-breach-env-file-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Threat Analysis</span>
+                            <span class="ed-rail-link-name">The Accenture Breach Claim Isn&#x27;t About Source Code — It&#x27;s About .env Files</span>
+                        </a>
+                        <!-- RELATED-ARTICLES-END -->
                     </nav>
                 </div>
             </aside>

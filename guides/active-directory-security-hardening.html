@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Active Directory Security Hardening Guide: AD Best Practices | TheHGTech</title>
     <meta name="description" content="Defend the #1 enterprise attack target. Tiered admin model, Kerberos hardening, and detecting AD-based attacks like Kerberoasting and DCSync.">
@@ -41,12 +43,12 @@
 
     <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/fonts.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
 
     <!-- Core Site Chrome & Navigation Stylesheets -->
     <link rel="stylesheet" href="/header.css">
     <link rel="stylesheet" href="/header-dropdown.min.css?v=1">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/m-core.min.css?v=4.4">
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
@@ -91,43 +93,46 @@
     </script>
 
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "Active Directory Security Hardening Guide 2026",
-      "description": "Complete Active Directory security hardening guide covering tiered admin model, GPO security, Kerberos hardening, and detecting AD-based attacks.",
-      "author": {
-        "@type": "Person",
-        "@id": "https://thehgtech.com/about.html#harish-g",
-        "name": "Harish G",
-        "url": "https://thehgtech.com/about.html",
-        "sameAs": [
-          "https://www.linkedin.com/in/harish-g-2216955b/"
-        ]
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "TheHGTech",
-        "url": "https://thehgtech.com",
-        "@id": "https://thehgtech.com/#organization",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://thehgtech.com/logo-dark.png"
-        }
-      },
-      "datePublished": "2026-01-14",
-      "dateModified": "2026-01-14",
-      "mainEntityOfPage": "https://thehgtech.com/guides/active-directory-security-hardening.html",
-      "articleSection": "Enterprise Security Guides",
-      "keywords": [
-        "Active Directory",
-        "AD Security",
-        "Kerberos",
-        "Windows Security",
-        "Enterprise Security"
-      ]
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Active Directory Security Hardening Guide 2026",
+  "description": "Complete Active Directory security hardening guide covering tiered admin model, GPO security, Kerberos hardening, and detecting AD-based attacks.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://thehgtech.com/about.html#harish-g",
+    "name": "Harish G",
+    "url": "https://thehgtech.com/about.html",
+    "sameAs": [
+      "https://www.linkedin.com/in/harish-g-2216955b/",
+      "https://harishg.com",
+      "https://x.com/thehgtech"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TheHGTech",
+    "url": "https://thehgtech.com",
+    "@id": "https://thehgtech.com/#organization",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://thehgtech.com/logo-dark.png"
     }
-    </script>
+  },
+  "datePublished": "2026-01-14",
+  "dateModified": "2026-01-14",
+  "mainEntityOfPage": "https://thehgtech.com/guides/active-directory-security-hardening.html",
+  "articleSection": "Enterprise Security Guides",
+  "keywords": [
+    "Active Directory",
+    "AD Security",
+    "Kerberos",
+    "Windows Security",
+    "Enterprise Security"
+  ],
+  "wordCount": 1375
+}
+</script>
 
     <script type="application/ld+json">
 {
@@ -154,7 +159,7 @@
     }
   ]
 }
-    </script>
+</script>
     <style>
 .attack-box { background: rgba(255, 61, 61, 0.1);
             border: 1px solid rgba(255, 61, 61, 0.3);
@@ -515,7 +520,7 @@
 
         <!-- FEATURED TECHNICAL FIGURE -->
         <figure class="ed-monograph-figure">
-            <img src="/images/guides/active-directory-security-hardening.png"
+            <img src="/images/guides/active-directory-security-hardening.webp"
                  alt="Active Directory Security Hardening — Enterprise Security Architecture &amp; Implementation"
                  width="1200" height="630" loading="eager">
             <figcaption class="ed-monograph-figcaption">
@@ -1050,6 +1055,20 @@ Get-ADUser krbtgt -Properties PasswordLastSet | Select-Object PasswordLastSet</c
                             <span class="ed-rail-link-type">Live Workbench // Intelligence</span>
                             <span class="ed-rail-link-name">CISA KEV & Zero-Day Vulnerability Tracker</span>
                         </a>
+                        <!-- RELATED-ARTICLES-START -->
+                        <a href="/articles/axios-supply-chain-attack-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Supply Chain</span>
+                            <span class="ed-rail-link-name">The Axios npm Supply Chain Attack: Full Technical Breakdown, Detection IOCs, and Production …</span>
+                        </a>
+                        <a href="/articles/ai-hacker-fortigate-600-devices-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Threat Intelligence</span>
+                            <span class="ed-rail-link-name">AI-Powered Hacker Breaches 600+ FortiGate Firewalls Across 55 Countries</span>
+                        </a>
+                        <a href="/articles/dirty-frag-page-cache-curse-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Vulnerability Research</span>
+                            <span class="ed-rail-link-name">The Page Cache Curse: Why Linux Keeps Getting Rooted by the Same Bug Class [2026]</span>
+                        </a>
+                        <!-- RELATED-ARTICLES-END -->
                     </nav>
                 </div>
             </aside>

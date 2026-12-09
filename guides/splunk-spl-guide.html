@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Splunk SPL Query Guide: SIEM Search Examples &amp; Cheat Sheet | TheHGTech</title>
     <meta name="description" content="Master Search Processing Language for security monitoring. Commands, filters, stats, security use cases, and SPL cheatsheet.">
@@ -41,12 +43,12 @@
 
     <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/fonts.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
 
     <!-- Core Site Chrome & Navigation Stylesheets -->
     <link rel="stylesheet" href="/header.css">
     <link rel="stylesheet" href="/header-dropdown.min.css?v=1">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/m-core.min.css?v=4.4">
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
@@ -91,49 +93,50 @@
     </script>
 
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Splunk SPL Query Guide",
+  "description": "Master Search Processing Language for security monitoring. Commands, filters, stats, security use cases, and SPL cheatsheet.",
+  "image": [
+    "https://thehgtech.com/images/guides/splunk-spl-guide.png"
+  ],
+  "datePublished": "2025-12-23",
+  "dateModified": "2026-05-01",
+  "author": [
     {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "Splunk SPL Query Guide",
-      "description": "Master Search Processing Language for security monitoring. Commands, filters, stats, security use cases, and SPL cheatsheet.",
-      "image": [
-        "https://thehgtech.com/images/guides/splunk-spl-guide.png"
+      "@type": "Person",
+      "name": "Harish G",
+      "url": "https://thehgtech.com/about.html",
+      "sameAs": [
+        "https://www.linkedin.com/in/harish-g-2216955b/"
       ],
-      "datePublished": "2025-12-23",
-      "dateModified": "2026-05-01",
-      "author": [
-        {
-          "@type": "Person",
-          "name": "Harish G",
-          "url": "https://thehgtech.com/about.html",
-          "sameAs": [
-            "https://www.linkedin.com/in/harish-g-2216955b/"
-          ],
-          "@id": "https://thehgtech.com/about.html#harish-g"
-        }
-      ],
-      "publisher": {
-        "@type": "Organization",
-        "name": "TheHGTech",
-        "url": "https://thehgtech.com",
-        "@id": "https://thehgtech.com/#organization",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://thehgtech.com/logo-dark.png"
-        }
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://thehgtech.com/guides/splunk-spl-guide.html"
-      },
-      "articleSection": "Security Operations",
-      "keywords": [
-        "Security Operations",
-        "Cybersecurity",
-        "Hardening Guide"
-      ]
+      "@id": "https://thehgtech.com/about.html#harish-g"
     }
-    </script>
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "TheHGTech",
+    "url": "https://thehgtech.com",
+    "@id": "https://thehgtech.com/#organization",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://thehgtech.com/logo-dark.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://thehgtech.com/guides/splunk-spl-guide.html"
+  },
+  "articleSection": "Security Operations",
+  "keywords": [
+    "Security Operations",
+    "Cybersecurity",
+    "Hardening Guide"
+  ],
+  "wordCount": 1374
+}
+</script>
 
     <script type="application/ld+json">
 {
@@ -160,7 +163,7 @@
     }
   ]
 }
-    </script>
+</script>
     <style>
 .command-table { width: 100%;
             border-collapse: collapse;
@@ -501,7 +504,7 @@
 
         <!-- FEATURED TECHNICAL FIGURE -->
         <figure class="ed-monograph-figure">
-            <img src="/images/guides/splunk-spl-guide.png"
+            <img src="/images/guides/splunk-spl-guide.webp"
                  alt="Splunk SPL Query Guide — Enterprise Security Architecture &amp; Implementation"
                  width="1200" height="630" loading="eager">
             <figcaption class="ed-monograph-figcaption">
@@ -982,6 +985,20 @@ index=security action=blocked
                             <span class="ed-rail-link-type">Live Workbench // Intelligence</span>
                             <span class="ed-rail-link-name">CISA KEV & Zero-Day Vulnerability Tracker</span>
                         </a>
+                        <!-- RELATED-ARTICLES-START -->
+                        <a href="/articles/chrome-zero-day-cve-2026-2441.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Zero-Day Vulnerability</span>
+                            <span class="ed-rail-link-name">Chrome Zero-Day CVE-2026-2441: CSS Use-After-Free Exploit Weaponized in Drive-By Attacks</span>
+                        </a>
+                        <a href="/articles/anthropic-openai-privacy-ultimatum-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Privacy &amp; Enterprise Security</span>
+                            <span class="ed-rail-link-name">The Pentagon&#x27;s AI Ultimatum: Why Anthropic Was Blacklisted While OpenAI Secured Classified N…</span>
+                        </a>
+                        <a href="/articles/anthropic-project-glasswing-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // AI Security</span>
+                            <span class="ed-rail-link-name">Anthropic Project Glasswing: AI-Powered Zero-Day Hunting Is Here – What It Means for Defende…</span>
+                        </a>
+                        <!-- RELATED-ARTICLES-END -->
                     </nav>
                 </div>
             </aside>

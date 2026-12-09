@@ -22,7 +22,7 @@ import re
 from html.parser import HTMLParser
 from pathlib import Path
 
-WORKSPACE = Path("/Volumes/Data-Personal/Webpage/thehgtech")
+WORKSPACE = Path(__file__).resolve().parent.parent
 ARTICLES_DIR = WORKSPACE / "articles"
 ARTICLES_JSON_PATH = WORKSPACE / "ioc-data" / "articles.json"
 
@@ -202,11 +202,11 @@ def build_common_head_assets(use_mermaid: bool = False) -> str:
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
     <link rel="stylesheet" href="/mobile-nav.css">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/css/article-editorial.css?v=1.0">
 
-    <!-- Non-blocking FontAwesome & Interaction Bar Stylesheet -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- Self-Hosted FontAwesome & Interaction Bar Stylesheet -->
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="/interaction-bar.css?v=20251207-0041">
 {mermaid_tag}
     <!-- Pre-render Theme Initialization -->
@@ -828,9 +828,19 @@ def process_single_article(file_path: Path) -> dict:
     if not date_str:
         date_str = "Recent Research"
 
-    # Author
-    author = meta_db.get("author", "Harish G")
+    # Author (canonical person entity matching JSON-LD #harish-g)
+    author = "Harish G"
     read_time = meta_db.get("readTime", "8 min read")
+
+    # Compute ISO 8601 date for <time datetime="...">
+    iso_date_str = date_str
+    from datetime import datetime as _dt
+    for _fmt in ("%Y-%m-%d", "%B %d, %Y", "%b %d, %Y"):
+        try:
+            iso_date_str = _dt.strptime(date_str.strip(), _fmt).strftime("%Y-%m-%d")
+            break
+        except ValueError:
+            continue
 
     # Clean the article tree
     # 1. Remove all inline <style> tags
@@ -1031,7 +1041,7 @@ def process_single_article(file_path: Path) -> dict:
 {build_site_header_and_subnav("THEHGTECH // SECURITY RESEARCH MONOGRAPH")}
 
     <main id="main-content" class="ap-main">
-        <article itemscope itemtype="https://schema.org/NewsArticle">
+        <article>
             <!-- Article Header & Metadata Ledger -->
             <header class="ap-article-header">
                 <nav aria-label="Breadcrumb">
@@ -1050,9 +1060,9 @@ def process_single_article(file_path: Path) -> dict:
                     <span class="ap-pill ap-pill-emerald">Verified Analysis</span>
                 </div>
 
-                <h1 class="ap-title" itemprop="headline">{html.escape(article_h1)}</h1>
+                <h1 class="ap-title">{html.escape(article_h1)}</h1>
 
-                <p class="ap-standfirst" itemprop="description">
+                <p class="ap-standfirst">
                     {html.escape(standfirst_text)}
                 </p>
 
@@ -1067,7 +1077,7 @@ def process_single_article(file_path: Path) -> dict:
                     </div>
                     <div class="ap-byline-cell">
                         <span class="ap-byline-label">Published</span>
-                        <time class="ap-byline-val" datetime="{html.escape(date_str)}" itemprop="datePublished">{html.escape(date_str)}</time>
+                        <time class="ap-byline-val" datetime="{html.escape(iso_date_str)}">{html.escape(date_str)}</time>
                         <span class="ap-byline-sub">Peer Reviewed &amp; Field Verified</span>
                     </div>
                     <div class="ap-byline-cell">
@@ -1124,7 +1134,7 @@ def process_single_article(file_path: Path) -> dict:
                     </div>
                 </aside>
 
-                <div class="ap-prose" itemprop="articleBody">
+                <div class="ap-prose">
 {prose_body_html}
 
                     <div class="ap-article-footer-bar">

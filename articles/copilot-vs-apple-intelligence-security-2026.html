@@ -3,6 +3,8 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
     <!-- Preserved Production SEO Meta Tags & Canonical URL -->
@@ -29,81 +31,96 @@
 
     <!-- Preserved Structured Data (TechArticle, NewsArticle, Breadcrumbs, etc.) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "NewsArticle",
+      "headline": "Microsoft Copilot vs Apple Intelligence on Enterprise Endpoints (2026): Security, Privacy, Architecture & Enterprise Reality",
+      "description": "An architectural and cybersecurity analysis comparing Microsoft Copilot and Apple Intelligence on enterprise endpoints. Explore AI data flows, EDR visibility, and governance.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://thehgtech.com/about.html#harish-g",
+        "name": "Harish G",
+        "url": "https://thehgtech.com/about.html",
+        "sameAs": [
+          "https://www.linkedin.com/in/harish-g-2216955b/",
+          "https://harishg.com",
+          "https://x.com/thehgtech"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TheHGTech",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://thehgtech.com/logo-dark.png"
+        }
+      },
+      "datePublished": "2026-06-11T12:00:00Z",
+      "dateModified": "2026-06-11T12:00:00Z",
+      "mainEntityOfPage": "https://thehgtech.com/articles/copilot-vs-apple-intelligence-security-2026.html",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://thehgtech.com/images/articles/copilot-vs-apple-intelligence-security-2026.jpg",
+        "width": 1200,
+        "height": 675
+      },
+      "wordCount": 3656
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
         {
-          "@type": "NewsArticle",
-          "headline": "Microsoft Copilot vs Apple Intelligence on Enterprise Endpoints (2026): Security, Privacy, Architecture & Enterprise Reality",
-          "description": "An architectural and cybersecurity analysis comparing Microsoft Copilot and Apple Intelligence on enterprise endpoints. Explore AI data flows, EDR visibility, and governance.",
-          "author": {
-            "@type": "Person",
-            "@id": "https://thehgtech.com/about.html#harish-g",
-            "name": "Harish G",
-            "url": "https://thehgtech.com/about.html",
-            "sameAs": [
-              "https://www.linkedin.com/in/harish-g-2216955b/"
-            ]
-          },
-          "publisher": {
-            "@type": "Organization",
-            "name": "TheHGTech",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://thehgtech.com/logo-dark.png"
-            }
-          },
-          "datePublished": "2026-06-11T12:00:00Z",
-          "dateModified": "2026-06-11T12:00:00Z",
-          "mainEntityOfPage": "https://thehgtech.com/articles/copilot-vs-apple-intelligence-security-2026.html",
-          "image": "https://thehgtech.com/images/articles/copilot-vs-apple-intelligence-security-2026.jpg"
+          "@type": "Question",
+          "name": "What is the main architectural difference between Microsoft Copilot and Apple Intelligence?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Microsoft Copilot is architected to connect deeply with enterprise knowledge via the Microsoft Graph, relying on cloud processing to synthesize vast amounts of organizational data. Apple Intelligence is designed around data minimization, performing most inferences on-device via Apple Silicon, and only utilizing its Private Cloud Compute (PCC) for complex requests without retaining user data."
+          }
         },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What is the main architectural difference between Microsoft Copilot and Apple Intelligence?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Microsoft Copilot is architected to connect deeply with enterprise knowledge via the Microsoft Graph, relying on cloud processing to synthesize vast amounts of organizational data. Apple Intelligence is designed around data minimization, performing most inferences on-device via Apple Silicon, and only utilizing its Private Cloud Compute (PCC) for complex requests without retaining user data."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How does EDR visibility differ between Copilot and Apple Intelligence?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Microsoft offers extensive integration with Defender for Endpoint and Microsoft Purview, providing SOC analysts with deep auditability of Copilot interactions, prompt histories, and data access logs. Apple Intelligence limits visibility by design; its on-device processing and end-to-end encrypted PCC offloading mean SOC teams have minimal insight into specific prompts or AI-generated outputs."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can Apple Intelligence access corporate data?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, Apple Intelligence creates a local Semantic Index of data available on the device (emails, messages, files). However, it does not aggregate this data into a central enterprise graph. It accesses corporate data that the user has synced to their local device, bounded by local MDM containerization policies."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "How does EDR visibility differ between Copilot and Apple Intelligence?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Microsoft offers extensive integration with Defender for Endpoint and Microsoft Purview, providing SOC analysts with deep auditability of Copilot interactions, prompt histories, and data access logs. Apple Intelligence limits visibility by design; its on-device processing and end-to-end encrypted PCC offloading mean SOC teams have minimal insight into specific prompts or AI-generated outputs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Apple Intelligence access corporate data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, Apple Intelligence creates a local Semantic Index of data available on the device (emails, messages, files). However, it does not aggregate this data into a central enterprise graph. It accesses corporate data that the user has synced to their local device, bounded by local MDM containerization policies."
+          }
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Microsoft Copilot vs Apple Intelligence Security on Enterprise Endpoints | TheHGTech",
   "description": "An architectural and cybersecurity analysis comparing Microsoft Copilot and Apple Intelligence on enterprise endpoints. Explore AI data flows, EDR visibility, and governance.",
-  "image": "https://thehgtech.com/images/og-image.jpg",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://thehgtech.com/images/og-image.jpg",
+    "width": 1200,
+    "height": 675
+  },
   "author": {
     "@type": "Person",
-    "name": "Harish G",
     "@id": "https://thehgtech.com/about.html#harish-g",
+    "name": "Harish G",
     "url": "https://thehgtech.com/about.html",
     "sameAs": [
-      "https://www.linkedin.com/in/harish-g-2216955b/"
+      "https://www.linkedin.com/in/harish-g-2216955b/",
+      "https://harishg.com",
+      "https://x.com/thehgtech"
     ]
   },
   "publisher": {
@@ -116,7 +133,8 @@
     "@id": "https://thehgtech.com/#organization"
   },
   "datePublished": "2026-06-28T19:48:26+05:30",
-  "dateModified": "2026-06-28T19:48:26+05:30"
+  "dateModified": "2026-06-28T19:48:26+05:30",
+  "wordCount": 3656
 }
 </script>
     <script type="application/ld+json">
@@ -144,7 +162,7 @@
     }
   ]
 }
-    </script>
+</script>
 
     <!-- Approved Brand Identity Favicon & App Icons -->
     <link rel="icon" href="/assets/brand/favicon/favicon.ico" sizes="any">
@@ -166,11 +184,11 @@
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
     <link rel="stylesheet" href="/mobile-nav.css">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/css/article-editorial.css?v=1.0">
 
     <!-- Non-blocking FontAwesome & Interaction Bar Stylesheet -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="/interaction-bar.css?v=20251207-0041">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.0/mermaid.min.js" defer></script>
 
@@ -437,7 +455,7 @@
     </div>
 
     <main id="main-content" class="ap-main">
-        <article itemscope itemtype="https://schema.org/NewsArticle">
+        <article>
             <!-- Article Header & Metadata Ledger -->
             <header class="ap-article-header">
                 <nav aria-label="Breadcrumb">
@@ -456,9 +474,9 @@
                     <span class="ap-pill ap-pill-emerald">Verified Analysis</span>
                 </div>
 
-                <h1 class="ap-title" itemprop="headline">Microsoft Copilot vs Apple Intelligence Security on Enterprise Endpoints</h1>
+                <h1 class="ap-title">Microsoft Copilot vs Apple Intelligence Security on Enterprise Endpoints</h1>
 
-                <p class="ap-standfirst" itemprop="description">
+                <p class="ap-standfirst">
                     An architectural and cybersecurity analysis comparing Microsoft Copilot and Apple Intelligence on enterprise endpoints. Explore AI data flows, EDR visibility, and governance.
                 </p>
 
@@ -473,7 +491,7 @@
                     </div>
                     <div class="ap-byline-cell">
                         <span class="ap-byline-label">Published</span>
-                        <time class="ap-byline-val" datetime="June 11, 2026" itemprop="datePublished">June 11, 2026</time>
+                        <time class="ap-byline-val" datetime="2026-06-11">June 11, 2026</time>
                         <span class="ap-byline-sub">Peer Reviewed &amp; Field Verified</span>
                     </div>
                     <div class="ap-byline-cell">
@@ -569,7 +587,7 @@
                     </div>
                 </aside>
 
-                <div class="ap-prose" itemprop="articleBody">
+                <div class="ap-prose">
 <section id="sec-overview">
 
 
@@ -1103,54 +1121,54 @@ graph TD
                 <h2 class="ap-related-heading">Related Security Research</h2>
             </div>
             <div class="ap-related-grid">
-            <a href="/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.html" class="ap-related-card">
+            <a href="/articles/which-ai-race-measuring-2026.html" class="ap-related-card">
                 <div class="ap-related-thumb">
-                    <img src="/images/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.png" alt="The Exposure Blind Spot: Why Enterprise Vulnerability Management Is Struggling in the AI Era" loading="lazy">
+                    <img src="/images/articles/which-ai-race-measuring-2026.png" alt="Which AI Race Are We Actually Measuring?" width="640" height="360" loading="lazy">
                 </div>
                 <div class="ap-related-content">
                     <div class="ap-related-meta">
-                        <span class="ap-pill ap-pill-category">Cybersecurity</span>
-                        <span>October 30, 2026</span>
+                        <span class="ap-pill ap-pill-category">Editorial Analysis</span>
+                        <span>July 27, 2026</span>
                     </div>
-                    <h3 class="ap-related-title">The Exposure Blind Spot: Why Enterprise Vulnerability Management Is Struggling in the AI Era</h3>
-                    <p class="ap-related-excerpt">Enterprise security isn&#x27;t just struggling to patch. It&#x27;s struggling to understand its own environment. This analysis examines how gaps in asset, identity and dependency visibility slow both vulnerability remediation and incident response, and how one shared context foundation supports both.</p>
+                    <h3 class="ap-related-title">Which AI Race Are We Actually Measuring?</h3>
+                    <p class="ap-related-excerpt">Most discussions about &#x27;who is winning the AI race&#x27; assume there is one competition with one finish line. The evidence suggests otherwise. An editorial analysis of the five concurrent AI races — frontier…</p>
                     <div class="ap-related-footer">
                         <span>By Harish G</span>
-                        <span>14 min read &rarr;</span>
+                        <span>10 min read &rarr;</span>
                     </div>
                 </div>
             </a>
-            <a href="/articles/beyond-the-headlines-cybersecurity-incident-readiness-2026.html" class="ap-related-card">
+            <a href="/articles/microsoft-365-gov-breach-2026.html" class="ap-related-card">
                 <div class="ap-related-thumb">
-                    <img src="/images/articles/beyond-the-headlines-cybersecurity-incident-readiness-2026.png" alt="Beyond the Headlines: How Security Teams Can Prepare for the Next Cybersecurity Incident" loading="lazy">
+                    <img src="/images/articles/microsoft-365-gov-breach-2026.webp" alt="Microsoft 365 US Government Breach: Cloud Espionage Campaign" width="640" height="360" loading="lazy">
                 </div>
                 <div class="ap-related-content">
                     <div class="ap-related-meta">
-                        <span class="ap-pill ap-pill-category">Cybersecurity</span>
-                        <span>October 22, 2026</span>
+                        <span class="ap-pill ap-pill-category">Nation-State Threat</span>
+                        <span>January 16, 2026</span>
                     </div>
-                    <h3 class="ap-related-title">Beyond the Headlines: How Security Teams Can Prepare for the Next Cybersecurity Incident</h3>
-                    <p class="ap-related-excerpt">A news-driven technical security analysis and defensive readiness playbook. Deconstructing the October 22 vulnerability surge across PHP, Node.js, NGINX, Go, GitLab, and eMudhra alongside the SBI data exposure into actionable detection, exposure management, and compliance controls.</p>
+                    <h3 class="ap-related-title">Microsoft 365 US Government Breach: Cloud Espionage Campaign</h3>
+                    <p class="ap-related-excerpt">Sophisticated cyber espionage campaign compromises US federal agencies through Microsoft 365 cloud services. Stolen credentials and phishing used to access email accounts.</p>
                     <div class="ap-related-footer">
                         <span>By Harish G</span>
-                        <span>8 min read &rarr;</span>
+                        <span>10 min read &rarr;</span>
                     </div>
                 </div>
             </a>
-            <a href="/articles/sbi-customer-data-exposure-2026.html" class="ap-related-card">
+            <a href="/articles/stryker-wiper-attack-2026.html" class="ap-related-card">
                 <div class="ap-related-thumb">
-                    <img src="/images/articles/sbi-customer-data-exposure-2026.jpg" alt="The SBI Data Exposure: What 3,897 PII Records on the Dark Web Reveal About Data Security and Breach Response" loading="lazy">
+                    <img src="/images/articles/stryker-wiper-01.webp" alt="Stryker Wiper Deep-Dive: Handala&#x27;s Abuse of Microsoft Intune to Remote-Wipe 80,000 Devices" width="640" height="360" loading="lazy">
                 </div>
                 <div class="ap-related-content">
                     <div class="ap-related-meta">
-                        <span class="ap-pill ap-pill-category">Data Breach</span>
-                        <span>October 22, 2026</span>
+                        <span class="ap-pill ap-pill-category">Active Threat</span>
+                        <span>March 31, 2026</span>
                     </div>
-                    <h3 class="ap-related-title">The SBI Data Exposure: What 3,897 PII Records on the Dark Web Reveal About Data Security and Breach Response</h3>
-                    <p class="ap-related-excerpt">SBI disclosed that a preliminary review of ~375,000 dark-web records found 3,897 customer records with PII. What is confirmed, what is alleged, what the counts mean, and what defenders should investigate.</p>
+                    <h3 class="ap-related-title">Stryker Wiper Deep-Dive: Handala&#x27;s Abuse of Microsoft Intune to Remote-Wipe 80,000 Devices</h3>
+                    <p class="ap-related-excerpt">80,000 devices wiped via Intune. No malware. Just abused cloud features. Here is the full 7,500-word deep-dive into the LotC (Living-off-the-Cloud) tactics used by the Handala group and how to stop them.</p>
                     <div class="ap-related-footer">
                         <span>By Harish G</span>
-                        <span>8 min read &rarr;</span>
+                        <span>25 min read &rarr;</span>
                     </div>
                 </div>
             </a>

@@ -3,13 +3,15 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
     <!-- Preserved Production SEO Meta Tags & Canonical URL -->
     <title>Malware Analysis: inside the &#x27;MaliciousCorgi&#x27; VS Code Attack | TheHGTech</title>
     <meta name="description" content="Technical analysis of the MaliciousCorgi campaign. How fake VS Code extensions infected 100,000 developers, bypassed Marketplace security with WASM, and stole AWS secrets.">
     <meta name="keywords" content="VS Code Malware, MaliciousCorgi, Supply Chain Attack, WASM Obfuscation, Developer Security, Cyber Attack 2026, Reverse Engineering">
-    <meta name="author" content="TheHGTech Security Team">
+    <meta name="author" content="Harish G">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://thehgtech.com/articles/vscode-malicious-extensions-supply-chain-2026.html">
 
@@ -52,42 +54,45 @@
     </script>
 
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "NewsArticle",
-      "headline": "Malware Analysis: inside the 'MaliciousCorgi' VS Code Attack",
-      "description": "Technical analysis of the MaliciousCorgi campaign. How fake VS Code extensions infected 100,000 developers, bypassed Marketplace security with WASM, and stole AWS secrets.",
-      "image": [
-        "https://thehgtech.com/images/articles/vscode-malicious-extensions-2026.png"
-      ],
-      "datePublished": "2026-01-30",
-      "dateModified": "2026-01-30",
-      "author": {
-        "@type": "Person",
-        "@id": "https://thehgtech.com/about.html#harish-g",
-        "name": "Harish G",
-        "url": "https://thehgtech.com/about.html",
-        "sameAs": [
-          "https://www.linkedin.com/in/harish-g-2216955b/"
-        ]
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "TheHGTech",
-        "url": "https://thehgtech.com",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://thehgtech.com/logo-dark.png"
-        },
-        "@id": "https://thehgtech.com/#organization"
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://thehgtech.com/articles/vscode-malicious-extensions-supply-chain-2026.html"
-      },
-      "articleSection": "AI Security"
-    }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Malware Analysis: inside the 'MaliciousCorgi' VS Code Attack",
+  "description": "Technical analysis of the MaliciousCorgi campaign. How fake VS Code extensions infected 100,000 developers, bypassed Marketplace security with WASM, and stole AWS secrets.",
+  "image": [
+    "https://thehgtech.com/images/articles/vscode-malicious-extensions-2026.png"
+  ],
+  "datePublished": "2026-01-30",
+  "dateModified": "2026-01-30",
+  "author": {
+    "@type": "Person",
+    "@id": "https://thehgtech.com/about.html#harish-g",
+    "name": "Harish G",
+    "url": "https://thehgtech.com/about.html",
+    "sameAs": [
+      "https://www.linkedin.com/in/harish-g-2216955b/",
+      "https://harishg.com",
+      "https://x.com/thehgtech"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TheHGTech",
+    "url": "https://thehgtech.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://thehgtech.com/logo-dark.png"
+    },
+    "@id": "https://thehgtech.com/#organization"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://thehgtech.com/articles/vscode-malicious-extensions-supply-chain-2026.html"
+  },
+  "articleSection": "AI Security",
+  "wordCount": 933
+}
+</script>
 
     <!-- Approved Brand Identity Favicon & App Icons -->
     <link rel="icon" href="/assets/brand/favicon/favicon.ico" sizes="any">
@@ -109,11 +114,11 @@
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
     <link rel="stylesheet" href="/mobile-nav.css">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/css/article-editorial.css?v=1.0">
 
     <!-- Non-blocking FontAwesome & Interaction Bar Stylesheet -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="/interaction-bar.css?v=20251207-0041">
 
     <!-- Pre-render Theme Initialization -->
@@ -379,7 +384,7 @@
     </div>
 
     <main id="main-content" class="ap-main">
-        <article itemscope itemtype="https://schema.org/NewsArticle">
+        <article>
             <!-- Article Header & Metadata Ledger -->
             <header class="ap-article-header">
                 <nav aria-label="Breadcrumb">
@@ -398,24 +403,24 @@
                     <span class="ap-pill ap-pill-emerald">Verified Analysis</span>
                 </div>
 
-                <h1 class="ap-title" itemprop="headline">Malware Analysis: inside the &#x27;MaliciousCorgi&#x27; VS Code Attack</h1>
+                <h1 class="ap-title">Malware Analysis: inside the &#x27;MaliciousCorgi&#x27; VS Code Attack</h1>
 
-                <p class="ap-standfirst" itemprop="description">
+                <p class="ap-standfirst">
                     Technical analysis of the MaliciousCorgi campaign. How fake VS Code extensions infected 100,000 developers, bypassed Marketplace security with WASM, and stole AWS secrets.
                 </p>
 
                 <div class="ap-byline-ledger">
                     <div class="ap-byline-author">
-                        <div class="ap-author-avatar" aria-hidden="true">TS</div>
+                        <div class="ap-author-avatar" aria-hidden="true">HG</div>
                         <div class="ap-byline-cell">
                             <span class="ap-byline-label">Lead Author</span>
-                            <span class="ap-byline-val"><a href="/about.html" rel="author">TheHGTech Security Team</a></span>
+                            <span class="ap-byline-val"><a href="/about.html" rel="author">Harish G</a></span>
                             <span class="ap-byline-sub">TheHGTech Security Research Team</span>
                         </div>
                     </div>
                     <div class="ap-byline-cell">
                         <span class="ap-byline-label">Published</span>
-                        <time class="ap-byline-val" datetime="January 30, 2026" itemprop="datePublished">January 30, 2026</time>
+                        <time class="ap-byline-val" datetime="2026-01-30">January 30, 2026</time>
                         <span class="ap-byline-sub">Peer Reviewed &amp; Field Verified</span>
                     </div>
                     <div class="ap-byline-cell">
@@ -443,7 +448,7 @@
             <!-- LCP-Optimized 16:9 Featured Hero Figure -->
             <figure class="ap-hero-figure">
                 <div class="ap-hero-img-wrap">
-                    <img src="/images/articles/vscode-malicious-extensions-2026.png"
+                    <img src="/images/articles/vscode-malicious-extensions-2026.webp"
                          alt="Malware Analysis: inside the &#x27;MaliciousCorgi&#x27; VS Code Attack"
                          width="1200"
                          height="675"
@@ -491,7 +496,7 @@
                     </div>
                 </aside>
 
-                <div class="ap-prose" itemprop="articleBody">
+                <div class="ap-prose">
 <section id="sec-overview">
 
         
@@ -754,10 +759,10 @@ Content-Type: application/json
                     </div>
 
                     <div class="ap-author-card">
-                        <div class="ap-author-avatar" aria-hidden="true">TS</div>
+                        <div class="ap-author-avatar" aria-hidden="true">HG</div>
                         <div>
                             <div class="ap-byline-label">About the Author</div>
-                            <div class="ap-byline-val" style="margin:0.15rem 0 0.35rem;"><a href="/about.html">TheHGTech Security Team</a> — Independent Security Researcher</div>
+                            <div class="ap-byline-val" style="margin:0.15rem 0 0.35rem;"><a href="/about.html">Harish G</a> — Independent Security Researcher</div>
                             <p style="margin:0;font-size:0.88rem;line-height:1.6;color:var(--ap-ink-secondary);">
                                 Independent vulnerability researcher and defensive architect focusing on enterprise detection engineering, WebPKI trust infrastructure, CISA KEV triage, and practitioner field manuals at TheHGTech.
                             </p>
@@ -836,7 +841,7 @@ Content-Type: application/json
             <div class="ap-related-grid">
             <a href="/articles/luxshare-apple-breach-2025.html" class="ap-related-card">
                 <div class="ap-related-thumb">
-                    <img src="/images/articles/luxshare-apple-breach-2025.png" alt="Luxshare Ransomware Attack: Apple Vision Pro CAD Designs and Secret Product Data Stolen" loading="lazy">
+                    <img src="/images/articles/luxshare-apple-breach-2025.webp" alt="Luxshare Ransomware Attack: Apple Vision Pro CAD Designs and Secret Product Data Stolen" width="640" height="360" loading="lazy">
                 </div>
                 <div class="ap-related-content">
                     <div class="ap-related-meta">
@@ -847,41 +852,41 @@ Content-Type: application/json
                     <p class="ap-related-excerpt">RansomHub claims breach of Apple supplier Luxshare. Over 1TB of confidential data stolen including 3D CAD designs for Vision Pro, iPhone, AirPods, and unreleased products.</p>
                     <div class="ap-related-footer">
                         <span>By Harish G</span>
+                        <span>10 min read &rarr;</span>
+                    </div>
+                </div>
+            </a>
+            <a href="/articles/trellix-source-code-breach-2026.html" class="ap-related-card">
+                <div class="ap-related-thumb">
+                    <img src="/images/articles/trellix-breach-hero.webp" alt="Trellix Source Code Breach: What Actually Happened &amp; Why It Matters" width="640" height="360" loading="lazy">
+                </div>
+                <div class="ap-related-content">
+                    <div class="ap-related-meta">
+                        <span class="ap-pill ap-pill-category">Security News</span>
+                        <span>May 5, 2026</span>
+                    </div>
+                    <h3 class="ap-related-title">Trellix Source Code Breach: What Actually Happened &amp; Why It Matters</h3>
+                    <p class="ap-related-excerpt">Trellix disclosed unauthorized access to its internal source code repository. Discover what happened, the implications for supply chain security, and why read-only access still matters.</p>
+                    <div class="ap-related-footer">
+                        <span>By Harish G</span>
                         <span>8 min read &rarr;</span>
                     </div>
                 </div>
             </a>
-            <a href="/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.html" class="ap-related-card">
+            <a href="/articles/glassworm-openvsx-supply-chain-2026.html" class="ap-related-card">
                 <div class="ap-related-thumb">
-                    <img src="/images/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.png" alt="The Exposure Blind Spot: Why Enterprise Vulnerability Management Is Struggling in the AI Era" loading="lazy">
+                    <img src="/images/articles/glassworm-openvsx-supply-chain-2026.webp" alt="GlassWorm Returns: Open VSX Extensions Compromised in Second Wave Supply Chain Attack" width="640" height="360" loading="lazy">
                 </div>
                 <div class="ap-related-content">
                     <div class="ap-related-meta">
-                        <span class="ap-pill ap-pill-category">Cybersecurity</span>
-                        <span>October 30, 2026</span>
+                        <span class="ap-pill ap-pill-category">Supply Chain</span>
+                        <span>February 3, 2026</span>
                     </div>
-                    <h3 class="ap-related-title">The Exposure Blind Spot: Why Enterprise Vulnerability Management Is Struggling in the AI Era</h3>
-                    <p class="ap-related-excerpt">Enterprise security isn&#x27;t just struggling to patch. It&#x27;s struggling to understand its own environment. This analysis examines how gaps in asset, identity and dependency visibility slow both vulnerability remediation and incident response, and how one shared context foundation supports both.</p>
+                    <h3 class="ap-related-title">GlassWorm Returns: Open VSX Extensions Compromised in Second Wave Supply Chain Attack</h3>
+                    <p class="ap-related-excerpt">Self-propagating GlassWorm malware strikes again, compromising 4 established Open VSX extensions via credential theft. New variant targets macOS developers, uses Solana blockchain for C2.</p>
                     <div class="ap-related-footer">
                         <span>By Harish G</span>
-                        <span>14 min read &rarr;</span>
-                    </div>
-                </div>
-            </a>
-            <a href="/articles/beyond-the-headlines-cybersecurity-incident-readiness-2026.html" class="ap-related-card">
-                <div class="ap-related-thumb">
-                    <img src="/images/articles/beyond-the-headlines-cybersecurity-incident-readiness-2026.png" alt="Beyond the Headlines: How Security Teams Can Prepare for the Next Cybersecurity Incident" loading="lazy">
-                </div>
-                <div class="ap-related-content">
-                    <div class="ap-related-meta">
-                        <span class="ap-pill ap-pill-category">Cybersecurity</span>
-                        <span>October 22, 2026</span>
-                    </div>
-                    <h3 class="ap-related-title">Beyond the Headlines: How Security Teams Can Prepare for the Next Cybersecurity Incident</h3>
-                    <p class="ap-related-excerpt">A news-driven technical security analysis and defensive readiness playbook. Deconstructing the October 22 vulnerability surge across PHP, Node.js, NGINX, Go, GitLab, and eMudhra alongside the SBI data exposure into actionable detection, exposure management, and compliance controls.</p>
-                    <div class="ap-related-footer">
-                        <span>By Harish G</span>
-                        <span>8 min read &rarr;</span>
+                        <span>10 min read &rarr;</span>
                     </div>
                 </div>
             </a>

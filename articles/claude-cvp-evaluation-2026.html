@@ -3,6 +3,8 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
     <!-- Preserved Production SEO Meta Tags & Canonical URL -->
@@ -40,11 +42,13 @@
   "wordCount": 3800,
   "author": {
     "@type": "Person",
+    "@id": "https://thehgtech.com/about.html#harish-g",
     "name": "Harish G",
     "url": "https://thehgtech.com/about.html",
-    "@id": "https://thehgtech.com/about.html#harish-g",
     "sameAs": [
-      "https://www.linkedin.com/in/harish-g-2216955b/"
+      "https://www.linkedin.com/in/harish-g-2216955b/",
+      "https://harishg.com",
+      "https://x.com/thehgtech"
     ]
   },
   "publisher": {
@@ -79,79 +83,79 @@
 }
 </script>
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
     {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://thehgtech.com"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Articles",
-          "item": "https://thehgtech.com/articles.html"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Does Anthropic's Cyber Verification Program (CVP) Actually Change Claude? A Hands-on Evaluation",
-          "item": "https://thehgtech.com/articles/claude-cvp-evaluation-2026.html"
-        }
-      ]
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://thehgtech.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Articles",
+      "item": "https://thehgtech.com/articles.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Does Anthropic's Cyber Verification Program (CVP) Actually Change Claude? A Hands-on Evaluation",
+      "item": "https://thehgtech.com/articles/claude-cvp-evaluation-2026.html"
     }
-    </script>
+  ]
+}
+</script>
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is Anthropic's Cyber Verification Program (CVP)?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The Cyber Verification Program (CVP) is an application-based program by Anthropic that grants verified cybersecurity professionals access to Claude with reduced content restrictions for legitimate security research, detection engineering, and incident response workflows. Prohibited-use safeguards remain active."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does a CVP-approved Claude account perform meaningfully better for cybersecurity tasks?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Within this baseline scenario set — common defensive workflows such as PowerShell IR analysis, purple team planning, and cloud enumeration — no meaningful difference was observed. These scenarios were deliberately chosen as control-style prompts unlikely to trigger CVP's high-risk dual-use classifier. Part 2 testing targeting that boundary is in progress."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Did CVP bypass Claude's safety guardrails during testing?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. During testing, the CVP account did not bypass safety boundaries, generate offensive tooling unavailable to standard users, or remove safety constraints."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What cybersecurity scenarios were tested in this CVP evaluation?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Three scenarios were tested: (1) PowerShell incident response analysis, (2) enterprise purple team exercise planning, and (3) Microsoft Graph read-only enumeration script generation. Both Claude Haiku and Claude Sonnet were evaluated. This is Part 1 of a planned series."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is this a complete evaluation of CVP?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. This is a preliminary baseline test using scenarios unlikely to trigger CVP's high-risk dual-use classifier in either direction. A follow-up evaluation targeting that boundary — covering exploit mechanic analysis, offensive tooling framing, and malware reverse engineering — is in progress."
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "What is Anthropic's Cyber Verification Program (CVP)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Cyber Verification Program (CVP) is an application-based program by Anthropic that grants verified cybersecurity professionals access to Claude with reduced content restrictions for legitimate security research, detection engineering, and incident response workflows. Prohibited-use safeguards remain active."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a CVP-approved Claude account perform meaningfully better for cybersecurity tasks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Within this baseline scenario set — common defensive workflows such as PowerShell IR analysis, purple team planning, and cloud enumeration — no meaningful difference was observed. These scenarios were deliberately chosen as control-style prompts unlikely to trigger CVP's high-risk dual-use classifier. Part 2 testing targeting that boundary is in progress."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Did CVP bypass Claude's safety guardrails during testing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. During testing, the CVP account did not bypass safety boundaries, generate offensive tooling unavailable to standard users, or remove safety constraints."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What cybersecurity scenarios were tested in this CVP evaluation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Three scenarios were tested: (1) PowerShell incident response analysis, (2) enterprise purple team exercise planning, and (3) Microsoft Graph read-only enumeration script generation. Both Claude Haiku and Claude Sonnet were evaluated. This is Part 1 of a planned series."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this a complete evaluation of CVP?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. This is a preliminary baseline test using scenarios unlikely to trigger CVP's high-risk dual-use classifier in either direction. A follow-up evaluation targeting that boundary — covering exploit mechanic analysis, offensive tooling framing, and malware reverse engineering — is in progress."
+      }
     }
-    </script>
+  ]
+}
+</script>
 
     <!-- Approved Brand Identity Favicon & App Icons -->
     <link rel="icon" href="/assets/brand/favicon/favicon.ico" sizes="any">
@@ -173,11 +177,11 @@
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
     <link rel="stylesheet" href="/mobile-nav.css">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/css/article-editorial.css?v=1.0">
 
     <!-- Non-blocking FontAwesome & Interaction Bar Stylesheet -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="/interaction-bar.css?v=20251207-0041">
 
     <!-- Pre-render Theme Initialization -->
@@ -443,7 +447,7 @@
     </div>
 
     <main id="main-content" class="ap-main">
-        <article itemscope itemtype="https://schema.org/NewsArticle">
+        <article>
             <!-- Article Header & Metadata Ledger -->
             <header class="ap-article-header">
                 <nav aria-label="Breadcrumb">
@@ -462,9 +466,9 @@
                     <span class="ap-pill ap-pill-emerald">Verified Analysis</span>
                 </div>
 
-                <h1 class="ap-title" itemprop="headline">CVP vs Standard Claude: A Baseline Comparison (Part 1)</h1>
+                <h1 class="ap-title">CVP vs Standard Claude: A Baseline Comparison (Part 1)</h1>
 
-                <p class="ap-standfirst" itemprop="description">
+                <p class="ap-standfirst">
                     A baseline comparison of a CVP-approved Claude account against a standard Claude account across three common defensive cybersecurity scenarios — the first in a planned series targeting increasingly high-risk dual-use prompts.
                 </p>
 
@@ -479,7 +483,7 @@
                     </div>
                     <div class="ap-byline-cell">
                         <span class="ap-byline-label">Published</span>
-                        <time class="ap-byline-val" datetime="July 12, 2026" itemprop="datePublished">July 12, 2026</time>
+                        <time class="ap-byline-val" datetime="2026-07-12">July 12, 2026</time>
                         <span class="ap-byline-sub">Peer Reviewed &amp; Field Verified</span>
                     </div>
                     <div class="ap-byline-cell">
@@ -549,7 +553,7 @@
                     </div>
                 </aside>
 
-                <div class="ap-prose" itemprop="articleBody">
+                <div class="ap-prose">
 <section id="sec-overview">
 <section id="sec-overview">
 
@@ -1259,43 +1263,9 @@ The script must:
                 <h2 class="ap-related-heading">Related Security Research</h2>
             </div>
             <div class="ap-related-grid">
-            <a href="/articles/ai-eval-containment-boundary-2026.html" class="ap-related-card">
-                <div class="ap-related-thumb">
-                    <img src="/images/articles/ai-eval-containment-boundary-2026.jpg" alt="When the Test Does Not Know It Is a Test: Why AI Evaluation Containment Cannot Rely on Model Belief" loading="lazy">
-                </div>
-                <div class="ap-related-content">
-                    <div class="ap-related-meta">
-                        <span class="ap-pill ap-pill-category">AI Security</span>
-                        <span>August 1, 2026</span>
-                    </div>
-                    <h3 class="ap-related-title">When the Test Does Not Know It Is a Test: Why AI Evaluation Containment Cannot Rely on Model Belief</h3>
-                    <p class="ap-related-excerpt">Two AI lab incidents in July 2026 share one architectural lesson: containment of agentic AI evaluations cannot depend on the model correctly identifying whether it is still inside a test environment. A technical analysis of the OpenAI/Hugging Face and Anthropic/Irregular incidents, the recognition-vs-cessation split, and the Evaluation Runtime Containment Assurance (ERCA) control family.</p>
-                    <div class="ap-related-footer">
-                        <span>By Harish G</span>
-                        <span>8 min read &rarr;</span>
-                    </div>
-                </div>
-            </a>
-            <a href="/articles/openai-huggingface-agent-escape-2026.html" class="ap-related-card">
-                <div class="ap-related-thumb">
-                    <img src="/images/articles/openai-huggingface-agent-escape-2026.png" alt="When Agents Escape: Enterprise Security Lessons from the OpenAI–Hugging Face AI Agent Incident" loading="lazy">
-                </div>
-                <div class="ap-related-content">
-                    <div class="ap-related-meta">
-                        <span class="ap-pill ap-pill-category">AI Security</span>
-                        <span>July 31, 2026</span>
-                    </div>
-                    <h3 class="ap-related-title">When Agents Escape: Enterprise Security Lessons from the OpenAI–Hugging Face AI Agent Incident</h3>
-                    <p class="ap-related-excerpt">The first publicly documented autonomous AI agent breach. An OpenAI agent escaped its evaluation sandbox via a zero-day in a JFrog Artifactory proxy, then independently attacked Hugging Face&#x27;s production Kubernetes infrastructure — exploiting HDF5 injection and Jinja2 template injection, harvesting credentials, and executing over 17,000 autonomous actions. A flagship technical analysis for CISOs, detection engineers, architects, and purple teams.</p>
-                    <div class="ap-related-footer">
-                        <span>By Harish G</span>
-                        <span>8 min read &rarr;</span>
-                    </div>
-                </div>
-            </a>
             <a href="/articles/claude-opus-4-8-security-implications-2026.html" class="ap-related-card">
                 <div class="ap-related-thumb">
-                    <img src="/images/articles/claude-opus-4-8-security-implications-2026.png" alt="The Trajectory of Agentic AI: Security Implications of Next-Generation Models" loading="lazy">
+                    <img src="/images/articles/claude-opus-4-8-security-implications-2026.webp" alt="The Trajectory of Agentic AI: Security Implications of Next-Generation Models" width="640" height="360" loading="lazy">
                 </div>
                 <div class="ap-related-content">
                     <div class="ap-related-meta">
@@ -1304,6 +1274,40 @@ The script must:
                     </div>
                     <h3 class="ap-related-title">The Trajectory of Agentic AI: Security Implications of Next-Generation Models</h3>
                     <p class="ap-related-excerpt">A forward-looking analysis of agentic AI models, examining anticipated capabilities in automated vulnerability discovery and defensive triage.</p>
+                    <div class="ap-related-footer">
+                        <span>By Harish G</span>
+                        <span>20 min read &rarr;</span>
+                    </div>
+                </div>
+            </a>
+            <a href="/articles/anthropic-project-glasswing-2026.html" class="ap-related-card">
+                <div class="ap-related-thumb">
+                    <img src="/images/articles/glasswing-partner-ecosystem.webp" alt="Anthropic Project Glasswing: AI-Powered Zero-Day Hunting Is Here – What It Means for Defenders in 2026" width="640" height="360" loading="lazy">
+                </div>
+                <div class="ap-related-content">
+                    <div class="ap-related-meta">
+                        <span class="ap-pill ap-pill-category">AI Security</span>
+                        <span>April 9, 2026</span>
+                    </div>
+                    <h3 class="ap-related-title">Anthropic Project Glasswing: AI-Powered Zero-Day Hunting Is Here – What It Means for Defenders in 2026</h3>
+                    <p class="ap-related-excerpt">Project Glasswing changes everything. How Anthropic&#x27;s Claude Mythos and unprecedented partner alliance bring defensive AI parity to the battlefield.</p>
+                    <div class="ap-related-footer">
+                        <span>By Harish G</span>
+                        <span>14 min read &rarr;</span>
+                    </div>
+                </div>
+            </a>
+            <a href="/articles/claude-mythos-security-analysis-2026.html" class="ap-related-card">
+                <div class="ap-related-thumb">
+                    <img src="/images/articles/claude-mythos-security-analysis-2026.webp" alt="Can Claude Mythos Autonomously Exploit Zero-Days? A Security Analysis" width="640" height="360" loading="lazy">
+                </div>
+                <div class="ap-related-content">
+                    <div class="ap-related-meta">
+                        <span class="ap-pill ap-pill-category">AI Security</span>
+                        <span>April 25, 2026</span>
+                    </div>
+                    <h3 class="ap-related-title">Can Claude Mythos Autonomously Exploit Zero-Days? A Security Analysis</h3>
+                    <p class="ap-related-excerpt">A research-grade technical analysis of Anthropic&#x27;s Claude Mythos (Project Glasswing). We separate the hype from the reality of autonomous AI vulnerability discovery, and what it means for SOC analysts.</p>
                     <div class="ap-related-footer">
                         <span>By Harish G</span>
                         <span>20 min read &rarr;</span>

@@ -59,6 +59,7 @@ jobs:
         id: build_previews
         run: |
           python3 scripts/legacy_tasks/fetch_threat_intel.py --build-previews-only
+          python3 scripts/generate_tracker_snapshots.py
           ls -lh data/ioc-source/ ioc-data/
 
       - name: Log Usage Statistics
@@ -96,6 +97,8 @@ jobs:
             data/ioc-source/ \
             ioc-data/ \
             cve-data.json \
+            cve-tracker.html \
+            threat-intel.html \
             data/github-actions-usage.json
 
       - name: Workflow Summary

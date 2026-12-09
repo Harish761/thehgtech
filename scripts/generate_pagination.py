@@ -21,6 +21,20 @@ pages_dir = repo_root / 'articles' / 'page'
 
 pages_dir.mkdir(parents=True, exist_ok=True)
 
+def prefer_webp_image(img_path: str) -> str:
+    """Return smaller existing .webp sibling path on disk when available."""
+    if not img_path or img_path.startswith('http'):
+        return img_path
+    has_lead = img_path.startswith('/')
+    rel = img_path.lstrip('/')
+    p = repo_root / rel
+    if p.suffix.lower() in ('.png', '.jpg', '.jpeg') and p.exists():
+        wp = p.with_suffix('.webp')
+        if wp.exists() and wp.stat().st_size < p.stat().st_size:
+            wrel = wp.relative_to(repo_root).as_posix()
+            return ('/' + wrel) if has_lead else wrel
+    return img_path
+
 with open(articles_json_path, 'r', encoding='utf-8') as f:
     data = json.load(f)
 articles = data.get('articles', [])
@@ -106,6 +120,7 @@ def generate_rl_card_html(article):
     image_url = article.get('image', '')
     if image_url and not image_url.startswith('/') and not image_url.startswith('http'):
         image_url = '/' + image_url
+    image_url = prefer_webp_image(image_url)
     title_escaped = html.escape(article.get('title', ''), quote=True)
     url_escaped = html.escape(url, quote=True)
     image_url_escaped = html.escape(image_url, quote=True)
@@ -185,6 +200,7 @@ def generate_article_html(article):
     image_url = article.get('image', '')
     if image_url and not image_url.startswith('/') and not image_url.startswith('http'):
         image_url = '/' + image_url
+    image_url = prefer_webp_image(image_url)
     title = article.get('title', '')
     title_escaped = html.escape(title, quote=True)
     url_escaped = html.escape(url, quote=True)
@@ -427,7 +443,7 @@ final_index_html = clean_index
 if sorted_monographs:
     lead = sorted_monographs[0]
     lead_url = html.escape(str(lead.get('externalUrl') or '').lstrip('/'), quote=True)
-    lead_img = html.escape(str(lead.get('image') or 'images/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.png').lstrip('/'), quote=True)
+    lead_img = html.escape(prefer_webp_image(str(lead.get('image') or 'images/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.png').lstrip('/')), quote=True)
     lead_cat = html.escape(str(lead.get('category') or (lead.get('tags') or ['Research'])[0]), quote=True)
     lead_date = html.escape(str(lead.get('date') or ''), quote=True)
     lead_read = html.escape(str(lead.get('readTime') or '10 min read'), quote=True)
@@ -493,7 +509,7 @@ if sorted_monographs:
     recent_items_html = []
     for r_idx, art in enumerate(sorted_monographs[1:5], start=1):
         art_url = str(art.get('externalUrl') or '').lstrip('/')
-        art_img = str(art.get('image') or 'images/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.png').lstrip('/')
+        art_img = prefer_webp_image(str(art.get('image') or 'images/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.png').lstrip('/'))
         art_cat = html.escape(str(art.get('category') or (art.get('tags') or ['Research'])[0]), quote=True)
         art_date = html.escape(str(art.get('date') or ''), quote=True)
         art_read = html.escape(str(art.get('readTime') or '9 min read'), quote=True)
@@ -586,6 +602,7 @@ def render_crawlable_guide_card(g, issue_num):
     gimg = g.get('image') or '/images/guides/default-guide.png'
     if not gimg.startswith('/') and not gimg.startswith('http'):
         gimg = '/' + gimg
+    gimg = prefer_webp_image(gimg)
     gimg_escaped = html.escape(gimg, quote=True)
     if g.get('badge'):
         badge_html = f'<span class="guide-new-badge">{html.escape(str(g.get("badge")), quote=True)}</span>'
@@ -652,6 +669,7 @@ if guides_json_path.exists() and guides_html_path.exists():
         lead_img = lead.get('image') or '/images/guides/default-guide.png'
         if not lead_img.startswith('/') and not lead_img.startswith('http'):
             lead_img = '/' + lead_img
+        lead_img = prefer_webp_image(lead_img)
         lead_date = format_guide_display_date(lead.get('date', ''))
         latest_short = lead_date.split(',')[0] if lead_date else lead.get('date', '')
 

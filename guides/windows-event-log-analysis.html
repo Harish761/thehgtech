@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Windows Event Log Analysis: Critical Event IDs Cheat Sheet | TheHGTech</title>
     <meta name="description" content="Master Windows event log analysis: critical Event IDs, authentication analysis, PowerShell logging, lateral movement detection.">
@@ -41,12 +43,12 @@
 
     <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/fonts.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
 
     <!-- Core Site Chrome & Navigation Stylesheets -->
     <link rel="stylesheet" href="/header.css">
     <link rel="stylesheet" href="/header-dropdown.min.css?v=1">
-    <link rel="stylesheet" href="/print.css">
+    <link rel="stylesheet" href="/print.css" media="print">
     <link rel="stylesheet" href="/m-core.min.css?v=4.4">
     <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
     <link rel="stylesheet" href="/m-components.min.css?v=3.0">
@@ -91,42 +93,45 @@
     </script>
 
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "Windows Event Log Analysis: Critical Event IDs Cheat Sheet [2025]",
-      "description": "Complete guide to Windows Event Log analysis for security professionals. Critical Event IDs, PowerShell analysis, and threat detection techniques.",
-      "author": {
-        "@type": "Person",
-        "@id": "https://thehgtech.com/about.html#harish-g",
-        "name": "Harish G",
-        "url": "https://thehgtech.com/about.html",
-        "sameAs": [
-          "https://www.linkedin.com/in/harish-g-2216955b/"
-        ]
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "TheHGTech",
-        "url": "https://thehgtech.com",
-        "@id": "https://thehgtech.com/#organization",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://thehgtech.com/logo-dark.png"
-        }
-      },
-      "datePublished": "2025-12-17",
-      "dateModified": "2026-01-09",
-      "mainEntityOfPage": "https://thehgtech.com/guides/windows-event-log-analysis.html",
-      "articleSection": "Security Guides",
-      "keywords": [
-        "Windows Events",
-        "Security Monitoring",
-        "Threat Detection",
-        "SIEM"
-      ]
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Windows Event Log Analysis: Critical Event IDs Cheat Sheet [2025]",
+  "description": "Complete guide to Windows Event Log analysis for security professionals. Critical Event IDs, PowerShell analysis, and threat detection techniques.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://thehgtech.com/about.html#harish-g",
+    "name": "Harish G",
+    "url": "https://thehgtech.com/about.html",
+    "sameAs": [
+      "https://www.linkedin.com/in/harish-g-2216955b/",
+      "https://harishg.com",
+      "https://x.com/thehgtech"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TheHGTech",
+    "url": "https://thehgtech.com",
+    "@id": "https://thehgtech.com/#organization",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://thehgtech.com/logo-dark.png"
     }
-    </script>
+  },
+  "datePublished": "2025-12-17",
+  "dateModified": "2026-01-09",
+  "mainEntityOfPage": "https://thehgtech.com/guides/windows-event-log-analysis.html",
+  "articleSection": "Security Guides",
+  "keywords": [
+    "Windows Events",
+    "Security Monitoring",
+    "Threat Detection",
+    "SIEM"
+  ],
+  "wordCount": 1808
+}
+</script>
 
     <script type="application/ld+json">
 {
@@ -153,7 +158,7 @@
     }
   ]
 }
-    </script>
+</script>
     <style>
 .event-id { display: inline-block;
             background: rgba(59, 130, 246, 0.2);
@@ -515,7 +520,7 @@
 
         <!-- FEATURED TECHNICAL FIGURE -->
         <figure class="ed-monograph-figure">
-            <img src="/images/guides/windows-event-log-analysis.png"
+            <img src="/images/guides/windows-event-log-analysis.webp"
                  alt="Windows Event Log Analysis — Enterprise Security Architecture &amp; Implementation"
                  width="1200" height="630" loading="eager">
             <figcaption class="ed-monograph-figcaption">
@@ -1363,6 +1368,20 @@ SecurityEvent
                             <span class="ed-rail-link-type">Live Workbench // Intelligence</span>
                             <span class="ed-rail-link-name">CISA KEV & Zero-Day Vulnerability Tracker</span>
                         </a>
+                        <!-- RELATED-ARTICLES-START -->
+                        <a href="/articles/windows-notepad-rce-cve-2026-20841.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Vulnerability</span>
+                            <span class="ed-rail-link-name">Windows Notepad RCE (CVE-2026-20841): Markdown Link Injection Turns Text Editor into Attack …</span>
+                        </a>
+                        <a href="/articles/microsoft-patch-tuesday-february-2026.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Patch Tuesday</span>
+                            <span class="ed-rail-link-name">Microsoft Patch Tuesday February 2026: 6 Zero-Days Under Active Attack</span>
+                        </a>
+                        <a href="/articles/falconflank-crowdstrike-falcon-lpe-analysis.html" class="ed-rail-link">
+                            <span class="ed-rail-link-type">Case Study // Vulnerability Analysis, EDR Security, Windows Security, Enterprise Security</span>
+                            <span class="ed-rail-link-name">FalconFlank: Technical Analysis of CrowdStrike Falcon Sensor Local Privilege Escalation Proo…</span>
+                        </a>
+                        <!-- RELATED-ARTICLES-END -->
                     </nav>
                 </div>
             </aside>
