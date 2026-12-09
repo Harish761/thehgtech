@@ -27,6 +27,41 @@
     <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/fonts.css">
     <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+
+    <!-- Privacy-Hardened Google Analytics 4 (Offline-safe, strips hash/query, no ad signals) -->
+    <script>
+        (function () {
+            if (!navigator.onLine || !/^https?:$/.test(window.location.protocol)) return;
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { dataLayer.push(arguments); }
+            window.gtag = gtag;
+            gtag('js', new Date());
+            gtag('config', 'G-XL6RCXZJE2', {
+                page_location: window.location.origin + window.location.pathname,
+                page_referrer: '',
+                anonymize_ip: true,
+                allow_google_signals: false,
+                allow_ad_personalization_signals: false,
+                restricted_data_processing: true
+            });
+            var s = document.createElement('script');
+            s.async = true;
+            s.referrerPolicy = 'no-referrer';
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-XL6RCXZJE2';
+            document.head.appendChild(s);
+        })();
+    </script>
+    <!-- Fullres Analytics (Cookieless, Online-only static guide page) -->
+    <script>
+        (function () {
+            if (!navigator.onLine || !/^https?:$/.test(window.location.protocol)) return;
+            var fullres = document.createElement('script');
+            fullres.async = true;
+            fullres.referrerPolicy = 'no-referrer';
+            fullres.src = 'https://t.fullres.net/thehgtech.js?' + (new Date() - new Date() % 43200000);
+            document.head.appendChild(fullres);
+        })();
+    </script>
     
     <!-- Core Site Styles -->
     <link rel="stylesheet" href="../../design-system.css?v=20260528">

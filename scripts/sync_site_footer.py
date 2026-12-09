@@ -45,6 +45,10 @@ SKIP_EXACT = {
     "assets/brand/preview.html",
     "tools/zero-day-checker.html",
     "guides/incident-response-plan.html",  # Redirect/noindex stub
+    "articles/windows-vs-macos-endpoint-security-2026.html",  # Redirect/noindex stub
+    "articles/index.html",  # Redirect/noindex stub
+    "guides.html",  # Redirect/noindex stub
+    "comparisons.html",  # Redirect/noindex stub
 }
 
 MARKER_RE = re.compile(

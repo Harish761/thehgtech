@@ -40,5 +40,5 @@ jobs:
       - name: Run Technical SEO Validator
         run: python3 scripts/seo_validator.py
 
-      - name: Run SEO & Sitemap Regression Tests
-        run: python3 -m unittest -v tests/test_seo_validator.py tests/test_sitemap_generator.py tests/test_structured_data_and_metadata.py tests/test_indexation_controls.py
+      - name: Run SEO, Analytics & Sitemap Regression Tests
+        run: python3 -m unittest -v tests/test_seo_validator.py tests/test_sitemap_generator.py tests/test_structured_data_and_metadata.py tests/test_indexation_controls.py tests/test_ga4_tracking.py tests/test_grc_privacy_and_offline.py tests/test_pagination_idempotency.py tests/test_batch6_links_routing_embeds.py

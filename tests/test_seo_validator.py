@@ -16,20 +16,25 @@ def _write(root: Path, rel: str, content: str):
     p.write_text(content, encoding="utf-8")
 
 
+ANALYTICS_HEAD = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-XL6RCXZJE2"></script>
+<script>(function(){var f=document.createElement('script');f.src='https://t.fullres.net/thehgtech.js';document.head.appendChild(f);})();</script>"""
+
+
 def _build_valid_fixture(root: Path):
     _write(root, "_config.yml", 'include:\n  - ".well-known"\nexclude:\n  - "scripts"\n  - "*.md"\n')
     _write(root, "fonts/inter-variable.woff2", "fake-woff2")
     _write(root, "css/app.css", "body{}")
     _write(root, "js/app.js", "console.log('ok');")
     _write(root, "images/hero.png", "fake-png")
-    _write(root, "about.html", """<!DOCTYPE html>
+    _write(root, "about.html", f"""<!DOCTYPE html>
 <html lang="en"><head>
 <title>About | TheHGTech</title>
 <meta name="description" content="About TheHGTech independent cybersecurity research and live vulnerability intelligence.">
 <link rel="canonical" href="https://thehgtech.com/about.html">
+{ANALYTICS_HEAD}
 </head><body><h1>About</h1></body></html>
 """)
-    _write(root, "index.html", """<!DOCTYPE html>
+    _write(root, "index.html", f"""<!DOCTYPE html>
 <html lang="en"><head>
 <title>TheHGTech Home</title>
 <meta name="description" content="Independent cybersecurity research, technical guides, and live threat intelligence.">
@@ -37,10 +42,12 @@ def _build_valid_fixture(root: Path):
 <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/app.css">
 <meta property="og:image" content="https://thehgtech.com/images/hero.png">
+{ANALYTICS_HEAD}
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"TheHGTech","url":"https://thehgtech.com/"}
+{{"@context":"https://schema.org","@type":"WebSite","name":"TheHGTech","url":"https://thehgtech.com/"}}
 </script>
 </head><body>
+<h1>TheHGTech Home</h1>
 <a href="/articles/sample.html">Sample</a>
 <a href="/about.html">About</a>
 <a href="https://example.com/external">External</a>
@@ -48,34 +55,35 @@ def _build_valid_fixture(root: Path):
 <script src="/js/app.js"></script>
 </body></html>
 """)
-    _write(root, "articles/sample.html", """<!DOCTYPE html>
+    _write(root, "articles/sample.html", f"""<!DOCTYPE html>
 <html lang="en"><head>
 <title>Sample Analysis | TheHGTech</title>
 <meta name="description" content="Detailed technical analysis of sample vulnerability mechanisms and defensive controls.">
 <link rel="canonical" href="https://thehgtech.com/articles/sample.html">
+{ANALYTICS_HEAD}
 <script type="application/ld+json">
-{
+{{
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "Sample Analysis",
   "datePublished": "2026-04-12",
   "dateModified": "2026-04-12",
-  "author": {
+  "author": {{
     "@type": "Person",
     "@id": "https://thehgtech.com/about.html#harish-g",
     "name": "Harish G",
     "url": "https://thehgtech.com/about.html"
-  }
-}
+  }}
+}}
 </script>
 <script type="application/ld+json">
-{
+{{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "How does sample defense work?", "acceptedAnswer": {"@type": "Answer", "text": "It blocks exploit chains."}}
+    {{"@type": "Question", "name": "How does sample defense work?", "acceptedAnswer": {{"@type": "Answer", "text": "It blocks exploit chains."}}}}
   ]
-}
+}}
 </script>
 </head><body>
 <h1>Sample Analysis</h1>
@@ -83,11 +91,20 @@ def _build_valid_fixture(root: Path):
 <p>It blocks exploit chains.</p>
 </body></html>
 """)
-    # Intentional noindex page & excluded internal file should NOT trigger false positives
-    _write(root, "articles.html", """<!DOCTYPE html>
+    # Primary articles hub is indexable; archive mirror is intentionally noindex
+    _write(root, "articles.html", f"""<!DOCTYPE html>
+<html lang="en"><head>
+<title>Articles Hub | TheHGTech</title>
+<meta name="robots" content="index, follow">
+<meta name="description" content="Primary index of published cybersecurity analyses and vulnerability research.">
+<link rel="canonical" href="https://thehgtech.com/articles.html">
+{ANALYTICS_HEAD}
+</head><body><h1>Articles</h1><a href="/articles/sample.html">Sample</a></body></html>
+""")
+    _write(root, "article-list.html", """<!DOCTYPE html>
 <html lang="en"><head>
 <title>Articles Archive | TheHGTech</title>
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex, follow">
 <meta name="description" content="Archive index of published cybersecurity analyses and vulnerability research.">
 </head><body><a href="/articles/sample.html">Sample</a></body></html>
 """)
@@ -97,6 +114,7 @@ def _build_valid_fixture(root: Path):
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://thehgtech.com/</loc><lastmod>2026-04-12</lastmod></url>
   <url><loc>https://thehgtech.com/about.html</loc><lastmod>2026-04-12</lastmod></url>
+  <url><loc>https://thehgtech.com/articles.html</loc><lastmod>2026-04-12</lastmod></url>
   <url><loc>https://thehgtech.com/articles/sample.html</loc><lastmod>2026-04-12</lastmod></url>
 </urlset>
 """)
@@ -142,6 +160,9 @@ class TestSEOValidator(unittest.TestCase):
                 "BROKEN_INTERNAL_LINK",
                 "BROKEN_IMAGE_ASSET",
                 "BROKEN_SCRIPT_ASSET",
+                "MISSING_GA4_ANALYTICS",
+                "MISSING_FULLRES_ANALYTICS",
+                "MISSING_H1",
             ):
                 self.assertIn(expected, codes, f"Missing expected error code {expected}; got {codes}")
 
@@ -196,10 +217,15 @@ class TestSEOValidator(unittest.TestCase):
                 "sitemap.xml",
                 """<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://thehgtech.com/articles.html</loc></url>
+  <url><loc>https://thehgtech.com/article-list.html</loc></url>
   <url><loc>https://thehgtech.com/does-not-exist.html</loc></url>
 </urlset>
 """,
+            )
+            _write(
+                root,
+                "articles.html",
+                """<!DOCTYPE html><html lang="en"><head><title>Blocked Hub</title><meta name="robots" content="noindex, nofollow"><meta name="description" content="Blocked primary hub should trigger CORE_HUB_NOINDEX error."></head><body><h1>Blocked</h1></body></html>""",
             )
             report = seo_validator.SEOValidator(root).validate_all()
             codes = {e["code"] for e in report["errors"]}
@@ -208,6 +234,7 @@ class TestSEOValidator(unittest.TestCase):
                 "INVALID_NEWS_SITEMAP_ADVERTISED",
                 "NOINDEX_URL_IN_SITEMAP",
                 "BROKEN_SITEMAP_TARGET",
+                "CORE_HUB_NOINDEX",
             ):
                 self.assertIn(expected, codes, f"Missing expected error code {expected}; got {codes}")
 

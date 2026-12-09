@@ -12,7 +12,7 @@
 
     <!-- Meta Tags for SEO -->
     <meta name="description"
-        content="Free client-side GRC gap analysis engine for ISO 27001:2022, NIST CSF 2.0, and CIS Controls v8. Works offline after initial page load with zero analytics scripts.">
+        content="Free client-side GRC gap analysis engine for ISO 27001:2022, NIST CSF 2.0, and CIS Controls v8. Assessment data stays local in your browser and works offline after initial page load.">
     <meta name="keywords"
         content="ISO 27001 readiness, NIST CSF 2.0 assessment, CIS Controls v8 gap analysis, free GRC tool, cyber risk assessment, compliance automation, Statement of Applicability generator">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -22,14 +22,14 @@
     <meta property="og:url" content="https://thehgtech.com/tools/grc-assessment/">
     <meta property="og:title" content="Free GRC Tool: ISO 27001 & NIST Gap Analysis Engine">
     <meta property="og:description"
-        content="Free client-side GRC gap analysis engine for ISO 27001:2022, NIST CSF 2.0, and CIS Controls v8. Works offline after initial page load with zero analytics scripts.">
+        content="Free client-side GRC gap analysis engine for ISO 27001:2022, NIST CSF 2.0, and CIS Controls v8. Assessment data stays local in your browser and works offline after initial page load.">
     <meta property="og:image" content="https://thehgtech.com/images/og-image.jpg">
 
     <!-- Twitter Details -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Free GRC Tool: ISO 27001 & NIST Gap Analysis Engine">
     <meta name="twitter:description"
-        content="Free client-side GRC gap analysis engine for ISO 27001:2022, NIST CSF 2.0, and CIS Controls v8. Works offline after initial page load with zero analytics scripts.">
+        content="Free client-side GRC gap analysis engine for ISO 27001:2022, NIST CSF 2.0, and CIS Controls v8. Assessment data stays local in your browser and works offline after initial page load.">
     <meta name="twitter:image" content="https://thehgtech.com/images/og-image.jpg">
 
     <!-- Canonical URL -->
@@ -48,7 +48,7 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "description": "Free client-side GRC gap analysis engine for ISO/IEC 27001:2022, NIST CSF 2.0, and CIS Controls v8. Runs locally in your browser with zero client-side analytics scripts and works offline after initial page load.",
+      "description": "Free client-side GRC gap analysis engine for ISO/IEC 27001:2022, NIST CSF 2.0, and CIS Controls v8. Assessment answers stay local in your browser and the tool works offline after initial page load.",
       "url": "https://thehgtech.com/tools/grc-assessment/"
     }
     </script>
@@ -72,6 +72,30 @@
     <!-- GRC Specific CSS -->
     <link rel="stylesheet" href="grc-engine.css?v=3">
     <link rel="stylesheet" href="modal.css?v=2">
+
+    <!-- Privacy-Hardened Google Analytics 4 (Offline-safe, strips #s= hash & query params, no ad signals) -->
+    <script>
+        (function () {
+            if (!navigator.onLine || !/^https?:$/.test(window.location.protocol)) return;
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { dataLayer.push(arguments); }
+            window.gtag = gtag;
+            gtag('js', new Date());
+            gtag('config', 'G-XL6RCXZJE2', {
+                page_location: window.location.origin + window.location.pathname,
+                page_referrer: '',
+                anonymize_ip: true,
+                allow_google_signals: false,
+                allow_ad_personalization_signals: false,
+                restricted_data_processing: true
+            });
+            var s = document.createElement('script');
+            s.async = true;
+            s.referrerPolicy = 'no-referrer';
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-XL6RCXZJE2';
+            document.head.appendChild(s);
+        })();
+    </script>
 
     <!-- Print Stylesheet (Feature #12) -->
     <style media="print">
@@ -609,7 +633,7 @@
             <div class="success-box" style="margin-top: 1rem; margin-bottom: 2rem; max-width: 800px; text-align: left; background: rgba(16, 185, 129, 0.05); border-color: rgba(16, 185, 129, 0.2);">
                 <ul style="color: var(--text-secondary); margin-bottom: 0; padding-left: 1.25rem; line-height: 1.6; font-size: 0.95rem;">
                     <li><strong>What it is:</strong> A browser-native decision engine for <span style="color:var(--text-primary); font-weight:800; border-bottom: 2px solid var(--accent-cyan-glow);">ISO 27001:2022</span>, <span style="color:#0A84FF; font-weight:800;">NIST CSF 2.0</span>, <span style="color:#FF9F0A; font-weight:800;">CIS v8</span>, <span style="color:#8B5CF6; font-weight:800;">GDPR</span>, and <span style="color:#EC4899; font-weight:800;">SOC 2</span>.</li>
-                    <li><strong>Privacy by design:</strong> Runs zero client-side analytics or ad scripts; control answers, scores, and PDF/Excel/JSON exports stay strictly in your browser (<code>localStorage</code>) and work offline once loaded.</li>
+                    <li><strong>Privacy by design:</strong> Control answers, scores, justifications, and PDF/Excel/JSON exports stay strictly in your browser (<code>localStorage</code>) and work offline after initial page load. Aggregate page-view analytics (privacy-hardened GA4) strips all URL fragments/queries, disables ad signals, and never accesses assessment state.</li>
                     <li><strong>Transparency note:</strong> Initial static asset delivery via GitHub Pages &amp; Cloudflare processes normal HTTPS request metadata (IP address &amp; requested file path). Optional shareable <code>#s=</code> URL fragments are not sent in HTTP requests, but are unencrypted and visible in browser history, copied URLs, and screenshots.</li>
                 </ul>
             </div>
@@ -813,7 +837,7 @@
                     <header class="content-header">
                         <div class="domain-title-bar">
                             <span class="domain-badge" id="currentDomainBadge">Domain --</span>
-                            <h1 id="currentDomainTitle">Controls</h1>
+                            <h2 id="currentDomainTitle">Controls</h2>
                         </div>
                         <div class="progress-indicator">
                             <span id="progressText">0 / 0 Completed</span>
@@ -1278,8 +1302,8 @@
                 <h2>GRC Tool Privacy Architecture</h2>
                 <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem;">Last Updated: November 2026</p>
 
-                <h3>1. Zero Client-Side Analytics or Third-Party Tracking</h3>
-                <p>TheHGTech GRC Assessment Engine (<code>/tools/grc-assessment/</code>) loads <strong>zero client-side analytics scripts, ad scripts, or third-party CDNs</strong>. All charting, spreadsheet, PDF export, and icon assets are self-hosted on TheHGTech.</p>
+                <h3>1. Privacy-Hardened Aggregate Analytics &amp; Self-Hosted Assets</h3>
+                <p>TheHGTech GRC Assessment Engine (<code>/tools/grc-assessment/</code>) loads <strong>zero ad scripts and zero third-party UI/export CDNs</strong> — all charting, spreadsheet, PDF export, and icon assets are self-hosted on TheHGTech. For basic aggregate page-view counts while online, we load privacy-hardened Google Analytics 4 with strict security controls: URL fragments (<code>#s=</code>) and query parameters are explicitly stripped via <code>page_location</code>, <code>referrerPolicy="no-referrer"</code> is enforced, Google Signals and ad personalization are disabled, and zero assessment answers or custom control events are ever sent.</p>
 
                 <h3>2. Local-Only Assessment Processing &amp; Offline Operation</h3>
                 <ul style="margin-left: 1.5rem; margin-bottom: 1.5rem;">

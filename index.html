@@ -127,6 +127,23 @@
             } catch (_) { /* ignore storage restrictions */ }
         })();
     </script>
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XL6RCXZJE2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-XL6RCXZJE2');
+    </script>
+    <!-- Fullres Analytics -->
+    <script>
+        (function () {
+            var fullres = document.createElement('script');
+            fullres.async = true;
+            fullres.src = 'https://t.fullres.net/thehgtech.js?' + (new Date() - new Date() % 43200000);
+            document.head.appendChild(fullres);
+        })();
+    </script>
 </head>
 
 <body class="lg-home">
@@ -404,6 +421,7 @@
 </header>
 
 <main id="main-content">
+    <h1 class="sr-only">TheHGTech — Cybersecurity Research, Daily News Shorts &amp; Live Threat Intelligence</h1>
 
     <!-- ======================================================================
          TOP LIVE TELEMETRY CAPSULE RIBBON
@@ -433,7 +451,7 @@
                         <strong id="metricRansomwareCount">37</strong>
                         <span>Extortion Groups</span>
                     </a>
-                    <a href="article-list.html" class="lg-metric-pill" title="Published Research Monographs &amp; Reports">
+                    <a href="articles.html" class="lg-metric-pill" title="Published Research Monographs &amp; Reports">
                         <strong id="metricArticlesCount">197+</strong>
                         <span>Monographs</span>
                     </a>
@@ -466,7 +484,7 @@
                             <button type="button" class="lg-seg-btn" data-hero-tab="guides"><span class="lg-hide-xs">Security&nbsp;</span>Guides</button>
                             <button type="button" class="lg-seg-btn" data-hero-tab="dossier">Weekly<span class="lg-hide-xs">&nbsp;Dossier</span></button>
                         </div>
-                        <a id="heroTopArchiveLink" href="article-list.html" class="lg-btn-glass" style="padding:0.42rem 0.9rem;font-size:0.78rem;">Research Library (197+) &rarr;</a>
+                        <a id="heroTopArchiveLink" href="articles.html" class="lg-btn-glass" style="padding:0.42rem 0.9rem;font-size:0.78rem;">Research Library (197+) &rarr;</a>
                     </div>
                 </div>
 
@@ -474,11 +492,11 @@
                     <!-- Left: Lead Flagship Publication -->
                     <div class="lg-hero-lead">
                         <div style="display:flex;flex-direction:column;gap:0.9rem;">
-                            <a id="heroCoverMediaLink" href="articles/enterprise-vulnerability-management-exposure-blind-spot-2026.html" class="lg-cover-media-link">
+                            <a id="heroCoverMediaLink" href="articles/no-sleep-november-2026-cybersecurity-retrospective.html" class="lg-cover-media-link">
                                 <img id="heroCoverImg"
                                     class="lg-cover-img"
-                                    src="images/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.png"
-                                    alt="The Exposure Blind Spot: Why Enterprise Vulnerability Management Is Struggling in the AI Era"
+                                    src="images/articles/no-sleep-november-2026-cybersecurity-retrospective.jpg"
+                                    alt="NO SLEEP NOVEMBER 2026: The Breaches, the Breakdowns, and the People Left Watching the Alerts"
                                     fetchpriority="high"
                                     width="880"
                                     height="484">
@@ -486,27 +504,27 @@
 
                             <div class="lg-cover-body">
                                 <div class="lg-meta-row">
-                                    <span id="heroCoverBadge" class="lg-badge">Vulnerability Management</span>
-                                    <span id="heroCoverDate">2026-10-30</span>
+                                    <span id="heroCoverBadge" class="lg-badge">Threat Analysis</span>
+                                    <span id="heroCoverDate">December 01, 2026</span>
                                     <span aria-hidden="true">&bull;</span>
-                                    <span id="heroCoverReadTime">11 min read</span>
+                                    <span id="heroCoverReadTime">12 min read</span>
                                 </div>
 
-                                <h1 class="lg-cover-title">
-                                    <a id="heroCoverTitleLink" href="articles/enterprise-vulnerability-management-exposure-blind-spot-2026.html">
-                                        The Exposure Blind Spot: Why Enterprise Vulnerability Management Is Struggling in the AI Era
+                                <h2 class="lg-cover-title">
+                                    <a id="heroCoverTitleLink" href="articles/no-sleep-november-2026-cybersecurity-retrospective.html">
+                                        NO SLEEP NOVEMBER 2026: The Breaches, the Breakdowns, and the People Left Watching the Alerts
                                     </a>
-                                </h1>
+                                </h2>
 
                                 <p id="heroCoverExcerpt" class="lg-cover-excerpt">
-                                    Why legacy CVSS-first patching collapses against autonomous exploit generation—and how security teams are re-architecting continuous exposure management around EPSS, CISA KEV, and runtime reachability.
+                                    Evidence-based November 2026 cybersecurity retrospective covering Microsoft 365, DigiCert, SAP, 1Password, 44 CISA KEVs, comparable ransomware trends, and operational lessons for defense teams.
                                 </p>
                             </div>
                         </div>
 
                         <div class="lg-cover-footer">
                             <div class="lg-cover-actions">
-                                <a id="heroPrimaryCta" href="articles/enterprise-vulnerability-management-exposure-blind-spot-2026.html" class="lg-btn-primary">
+                                <a id="heroPrimaryCta" href="articles/no-sleep-november-2026-cybersecurity-retrospective.html" class="lg-btn-primary">
                                     <span>Read Monograph</span>
                                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
                                 </a>
@@ -523,11 +541,74 @@
                             <span id="heroRecentCountLabel">Newest Releases</span>
                         </div>
 
-                        <div id="heroRecentList" class="lg-hero-recent-list"></div>
+                        <div id="heroRecentList" class="lg-hero-recent-list">
+                            <!-- GENERATED-INDEX-FALLBACK-START -->
+                            <a href="articles/enterprise-vulnerability-management-exposure-blind-spot-2026.html" class="lg-hero-recent-item" data-recent-idx="1">
+                                <div class="lg-hero-recent-thumb">
+                                    <img src="images/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.png" alt="The Exposure Blind Spot: Why Enterprise Vulnerability Management Is Struggling in the AI Era" loading="lazy" width="184" height="116">
+                                </div>
+                                <div class="lg-hero-recent-info">
+                                    <div class="lg-hero-recent-meta">
+                                        <span class="lg-hero-recent-cat">Cybersecurity</span>
+                                        <span>&bull;</span>
+                                        <span>October 30, 2026</span>
+                                        <span>&bull;</span>
+                                        <span>14 min read</span>
+                                    </div>
+                                    <h3 class="lg-hero-recent-title">The Exposure Blind Spot: Why Enterprise Vulnerability Management Is Struggling in the AI Era</h3>
+                                </div>
+                            </a>
+                            <a href="articles/beyond-the-headlines-cybersecurity-incident-readiness-2026.html" class="lg-hero-recent-item" data-recent-idx="2">
+                                <div class="lg-hero-recent-thumb">
+                                    <img src="images/articles/beyond-the-headlines-cybersecurity-incident-readiness-2026.png" alt="Beyond the Headlines: How Security Teams Can Prepare for the Next Cybersecurity Incident" loading="lazy" width="184" height="116">
+                                </div>
+                                <div class="lg-hero-recent-info">
+                                    <div class="lg-hero-recent-meta">
+                                        <span class="lg-hero-recent-cat">Cybersecurity</span>
+                                        <span>&bull;</span>
+                                        <span>October 22, 2026</span>
+                                        <span>&bull;</span>
+                                        <span>9 min read</span>
+                                    </div>
+                                    <h3 class="lg-hero-recent-title">Beyond the Headlines: How Security Teams Can Prepare for the Next Cybersecurity Incident</h3>
+                                </div>
+                            </a>
+                            <a href="articles/sbi-customer-data-exposure-2026.html" class="lg-hero-recent-item" data-recent-idx="3">
+                                <div class="lg-hero-recent-thumb">
+                                    <img src="images/articles/sbi-customer-data-exposure-2026.jpg" alt="The SBI Data Exposure: What 3,897 PII Records on the Dark Web Reveal About Data Security and Breach Response" loading="lazy" width="184" height="116">
+                                </div>
+                                <div class="lg-hero-recent-info">
+                                    <div class="lg-hero-recent-meta">
+                                        <span class="lg-hero-recent-cat">Data Breach</span>
+                                        <span>&bull;</span>
+                                        <span>October 22, 2026</span>
+                                        <span>&bull;</span>
+                                        <span>9 min read</span>
+                                    </div>
+                                    <h3 class="lg-hero-recent-title">The SBI Data Exposure: What 3,897 PII Records on the Dark Web Reveal About Data Security and Breach Response</h3>
+                                </div>
+                            </a>
+                            <a href="articles/emudhra-ca-weak-key-incident-2026.html" class="lg-hero-recent-item" data-recent-idx="4">
+                                <div class="lg-hero-recent-thumb">
+                                    <img src="images/articles/emudhra-ca-weak-key-incident-2026.png" alt="The eMudhra CA Key Failure: How Weak Cryptographic Entropy Threatened HTTPS Trust" loading="lazy" width="184" height="116">
+                                </div>
+                                <div class="lg-hero-recent-info">
+                                    <div class="lg-hero-recent-meta">
+                                        <span class="lg-hero-recent-cat">PKI &amp; Cryptography</span>
+                                        <span>&bull;</span>
+                                        <span>October 21, 2026</span>
+                                        <span>&bull;</span>
+                                        <span>9 min read</span>
+                                    </div>
+                                    <h3 class="lg-hero-recent-title">The eMudhra CA Key Failure: How Weak Cryptographic Entropy Threatened HTTPS Trust</h3>
+                                </div>
+                            </a>
+                            <!-- GENERATED-INDEX-FALLBACK-END -->
+                        </div>
 
                         <div class="lg-hero-recent-foot">
                             <span id="heroRecentSubNote" style="color:var(--lg-ink-3);font-family:var(--lg-font-mono);font-size:0.71rem;">Original Technical Investigations</span>
-                            <a id="heroRecentArchiveLink" href="article-list.html" class="lg-link-arrow">Browse Full Archive &rarr;</a>
+                            <a id="heroRecentArchiveLink" href="articles.html" class="lg-link-arrow">Browse Full Archive &rarr;</a>
                         </div>
                     </div>
                 </div>

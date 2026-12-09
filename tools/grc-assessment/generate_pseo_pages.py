@@ -54,6 +54,29 @@ def generate_html(control, domain):
     <link rel="canonical" href="{canonical_url}">
     <meta property="og:url" content="{canonical_url}">
     <meta property="og:title" content="{page_title}">
+    <!-- Privacy-Hardened Google Analytics 4 (Offline-safe, strips hash/query, no ad signals) -->
+    <script>
+        (function () {{
+            if (!navigator.onLine || !/^https?:$/.test(window.location.protocol)) return;
+            window.dataLayer = window.dataLayer || [];
+            function gtag() {{ dataLayer.push(arguments); }}
+            window.gtag = gtag;
+            gtag('js', new Date());
+            gtag('config', 'G-XL6RCXZJE2', {{
+                page_location: window.location.origin + window.location.pathname,
+                page_referrer: '',
+                anonymize_ip: true,
+                allow_google_signals: false,
+                allow_ad_personalization_signals: false,
+                restricted_data_processing: true
+            }});
+            var s = document.createElement('script');
+            s.async = true;
+            s.referrerPolicy = 'no-referrer';
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-XL6RCXZJE2';
+            document.head.appendChild(s);
+        }})();
+    </script>
 </head>
 <body>
     <div class="container">
@@ -125,6 +148,40 @@ def generate_glossary_index(data) -> str:
     <link rel="canonical" href="https://thehgtech.com/tools/grc-assessment/controls/">
     <meta property="og:url" content="https://thehgtech.com/tools/grc-assessment/controls/">
     <meta property="og:title" content="ISO 27001 Controls & Clauses Glossary | TheHGTech">
+    <!-- Privacy-Hardened Google Analytics 4 (Offline-safe, strips hash/query, no ad signals) -->
+    <script>
+        (function () {
+            if (!navigator.onLine || !/^https?:$/.test(window.location.protocol)) return;
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { dataLayer.push(arguments); }
+            window.gtag = gtag;
+            gtag('js', new Date());
+            gtag('config', 'G-XL6RCXZJE2', {
+                page_location: window.location.origin + window.location.pathname,
+                page_referrer: '',
+                anonymize_ip: true,
+                allow_google_signals: false,
+                allow_ad_personalization_signals: false,
+                restricted_data_processing: true
+            });
+            var s = document.createElement('script');
+            s.async = true;
+            s.referrerPolicy = 'no-referrer';
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-XL6RCXZJE2';
+            document.head.appendChild(s);
+        })();
+    </script>
+    <!-- Fullres Analytics (Cookieless, Online-only static glossary page) -->
+    <script>
+        (function () {
+            if (!navigator.onLine || !/^https?:$/.test(window.location.protocol)) return;
+            var fullres = document.createElement('script');
+            fullres.async = true;
+            fullres.referrerPolicy = 'no-referrer';
+            fullres.src = 'https://t.fullres.net/thehgtech.js?' + (new Date() - new Date() % 43200000);
+            document.head.appendChild(fullres);
+        })();
+    </script>
 </head>
 <body>
     <div class="container">

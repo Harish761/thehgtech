@@ -92,7 +92,7 @@
                     heading: 'Recent Research Monographs',
                     countLabel: 'Newest Investigations',
                     subNote: 'Original Technical Investigations',
-                    archiveUrl: 'article-list.html',
+                    archiveUrl: 'articles.html',
                     archiveLabel: 'Research Library (197+) →',
                     secondaryUrl: 'articles.html',
                     secondaryLabel: 'Articles Portal'

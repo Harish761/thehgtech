@@ -14,6 +14,7 @@
         content="Real-time ransomware intelligence workbench. Search 200+ victim disclosures, track LockBit, Akira, Qilin, and 30+ extortion syndicates. Live OSINT telemetry updated twice daily.">
     <meta name="keywords"
         content="ransomware tracker, ransomware intelligence, ransomware victims, LockBit tracker, Akira ransomware, Qilin ransomware, extortion leak sites, victim ledger, threat intelligence, ransomware.live">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 
     <!-- Open Graph -->
     <meta property="og:title" content="Live Ransomware Intelligence Workbench: Search Victims & Syndicates">
@@ -121,6 +122,15 @@
         gtag('config', 'G-XL6RCXZJE2');
     </script>
     <link rel="stylesheet" href="/css/footer.css">
+    <!-- Fullres Analytics -->
+    <script>
+        (function () {
+            var fullres = document.createElement('script');
+            fullres.async = true;
+            fullres.src = 'https://t.fullres.net/thehgtech.js?' + (new Date() - new Date() % 43200000);
+            document.head.appendChild(fullres);
+        })();
+    </script>
 </head>
 
 <body class="rw-workbench">

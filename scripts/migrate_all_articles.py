@@ -1006,6 +1006,25 @@ def process_single_article(file_path: Path) -> dict:
     {ld_scripts_html}
 
 {build_common_head_assets(has_mermaid)}
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XL6RCXZJE2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {{ dataLayer.push(arguments); }}
+        gtag('js', new Date());
+        gtag('config', 'G-XL6RCXZJE2');
+    </script>
+
+    <!-- Fullres Analytics -->
+    <script>
+        (function () {{
+            var fullres = document.createElement('script');
+            fullres.async = true;
+            fullres.src = 'https://t.fullres.net/thehgtech.js?' + (new Date() - new Date() % 43200000);
+            document.head.appendChild(fullres);
+        }})();
+    </script>
 </head>
 
 <body class="article-pilot">

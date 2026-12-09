@@ -36,6 +36,7 @@ class TestSitemapGenerator(unittest.TestCase):
         # Must include core indexable hubs
         for required in [
             "https://thehgtech.com/",
+            "https://thehgtech.com/articles.html",
             "https://thehgtech.com/cve-tracker.html",
             "https://thehgtech.com/threat-intel.html",
             "https://thehgtech.com/ransomware-tracker.html",
@@ -51,8 +52,7 @@ class TestSitemapGenerator(unittest.TestCase):
         ]:
             self.assertIn(required, urls, f"Required indexable hub missing from sitemap.xml: {required}")
 
-        # Must exclude noindex archives while they remain noindex
-        self.assertNotIn("https://thehgtech.com/articles.html", urls)
+        # Must exclude noindex archive mirrors
         self.assertNotIn("https://thehgtech.com/article-list.html", urls)
         self.assertNotIn("https://thehgtech.com/articles-list.html", urls)
 

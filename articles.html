@@ -8,7 +8,54 @@
     <meta name="description"
         content="Independent cybersecurity research, practitioner field manuals, live vulnerability intelligence, and security architecture analysis.">
     <meta name="author" content="TheHGTech">
-    <meta name="robots" content="noindex, nofollow">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://thehgtech.com/articles.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://thehgtech.com/articles.html">
+    <meta property="og:title" content="Articles &amp; Threat Intelligence Research | TheHGTech">
+    <meta property="og:description" content="Independent cybersecurity research, practitioner field manuals, live vulnerability intelligence, and security architecture analysis.">
+    <meta property="og:image" content="https://thehgtech.com/images/og-image.jpg">
+    <meta property="og:site_name" content="TheHGTech">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Articles &amp; Threat Intelligence Research | TheHGTech">
+    <meta name="twitter:description" content="Independent cybersecurity research, practitioner field manuals, live vulnerability intelligence, and security architecture analysis.">
+    <meta name="twitter:image" content="https://thehgtech.com/images/og-image.jpg">
+    <meta name="twitter:site" content="@thehgtech">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Articles & Threat Intelligence Research",
+      "description": "Independent cybersecurity research, practitioner field manuals, live vulnerability intelligence, and security architecture analysis.",
+      "url": "https://thehgtech.com/articles.html",
+      "publisher": {
+        "@type": "NewsMediaOrganization",
+        "@id": "https://thehgtech.com/#organization",
+        "name": "TheHGTech",
+        "url": "https://thehgtech.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://thehgtech.com/logo-dark.png"
+        }
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://thehgtech.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Articles", "item": "https://thehgtech.com/articles.html" }
+      ]
+    }
+    </script>
 
     <!-- Approved Brand Identity Favicon & App Icons -->
     <link rel="icon" href="assets/brand/favicon/favicon.ico" sizes="any">
@@ -1503,7 +1550,36 @@
             color: #64748B;
             font-family: var(--ed-font-mono, monospace);
         }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
     </style>
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XL6RCXZJE2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-XL6RCXZJE2');
+    </script>
+    <!-- Fullres Analytics -->
+    <script>
+        (function () {
+            var fullres = document.createElement('script');
+            fullres.async = true;
+            fullres.src = 'https://t.fullres.net/thehgtech.js?' + (new Date() - new Date() % 43200000);
+            document.head.appendChild(fullres);
+        })();
+    </script>
 </head>
 
 <body class="guides-editorial">
@@ -1777,6 +1853,7 @@
     </div>
 
     <main id="main-content">
+        <h1 class="sr-only">Cybersecurity Research &amp; Threat Intelligence Articles | TheHGTech</h1>
         <!-- ==========================================================================
              SECTION 2: RESPONSIVE HERO
              Desktop: Immersive Panoramic Background with Floating Article Panel
@@ -1814,9 +1891,9 @@
                     </div>
 
                     <!-- Prominent Headline (Zero overlap with image) -->
-                    <h1 class="unit-hero-title">
+                    <h2 class="unit-hero-title">
                         <a href="articles/enterprise-vulnerability-management-exposure-blind-spot-2026.html" id="heroTitleLink">The Exposure Blind Spot: Why Enterprise Vulnerability Management Is Struggling in the AI Era</a>
-                    </h1>
+                    </h2>
 
                     <!-- Description / Deck -->
                     <p class="unit-hero-deck" id="heroExcerpt">

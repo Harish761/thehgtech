@@ -148,7 +148,7 @@ class TestNewsletterSafetyControls(unittest.TestCase):
         )
         self.assertFalse(ok)
         self.assertEqual(code, 1)
-        self.assertIn("redirect", info)
+        self.assertIn(info, ("noindex_page", "meta_refresh_redirect_stub", "redirect_title_stub"))
 
         ok, info, code = send_newsletter.process_article_newsletter(
             file_path="guides/incident-response-plan.html",

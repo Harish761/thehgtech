@@ -46,8 +46,27 @@ INTENTIONAL_NO_DESC_PATHS = {"404.html", "offline.html"}
 INTENTIONAL_EMBED_PREFIXES = ("embed/",)
 INTENTIONAL_REDIRECT_STUBS = {
     "articles/windows-vs-macos-endpoint-security-2026.html",
+    "articles/index.html",
     "guides/incident-response-plan.html",
+    "guides.html",
+    "comparisons.html",
     "tools/zero-day-checker.html",
+}
+CORE_INDEXABLE_HUBS = {
+    "index.html",
+    "articles.html",
+    "guides/index.html",
+    "comparisons/index.html",
+    "cve-tracker.html",
+    "threat-intel.html",
+    "ransomware-tracker.html",
+    "hacker-chatter.html",
+    "tools/grc-assessment/index.html",
+    "workflows/index.html",
+}
+# Interactive GRC engine uses #s= hash state; enforces privacy-hardened GA4 only (no Fullres)
+GRC_PRIVACY_GA4_ONLY_PATHS = {
+    "tools/grc-assessment/index.html",
 }
 VERIFIED_2026_01_01_PATHS = {
     "guides/iso-27001-certification-roadmap.html",
@@ -291,6 +310,10 @@ class SEOValidator:
             re.search(r'<meta\b[^>]*name=["\']robots["\'][^>]*content=["\'][^"\']*noindex', head, re.I)
             or re.search(r'<meta\b[^>]*content=["\'][^"\']*noindex[^"\']*["\'][^>]*name=["\']robots["\']', head, re.I)
         )
+        is_nofollow = bool(
+            re.search(r'<meta\b[^>]*name=["\']robots["\'][^>]*content=["\'][^"\']*nofollow', head, re.I)
+            or re.search(r'<meta\b[^>]*content=["\'][^"\']*nofollow[^"\']*["\'][^>]*name=["\']robots["\']', head, re.I)
+        )
         is_refresh = bool(re.search(r'<meta\b[^>]*http-equiv=["\']refresh["\']', head, re.I))
         is_redirect_stub = is_refresh or rel in INTENTIONAL_REDIRECT_STUBS or bool(re.search(r"<title>\s*Redirecting\b", head, re.I))
         is_embed = rel.startswith(INTENTIONAL_EMBED_PREFIXES)
@@ -298,10 +321,41 @@ class SEOValidator:
 
         self.page_info[rel] = {
             "is_noindex": is_noindex,
+            "is_nofollow": is_nofollow,
             "is_redirect_stub": is_redirect_stub,
             "is_embed": is_embed,
             "is_paginated": is_paginated,
         }
+
+        # 0. Core Hub Indexability & Sitewide Analytics / Heading Guard
+        if rel in CORE_INDEXABLE_HUBS:
+            if is_noindex or is_nofollow:
+                self.add_error(
+                    "CORE_HUB_NOINDEX",
+                    rel,
+                    1,
+                    f"Core public hub page must remain indexable & followable (found noindex={is_noindex}, nofollow={is_nofollow})",
+                )
+
+        is_indexable_public = (
+            not is_noindex
+            and not is_redirect_stub
+            and not is_embed
+            and not is_paginated
+            and rel not in INTENTIONAL_NO_DESC_PATHS
+        )
+        if is_indexable_public:
+            if "G-XL6RCXZJE2" not in raw:
+                self.add_error("MISSING_GA4_ANALYTICS", rel, 1, "Indexable page is missing GA4 (G-XL6RCXZJE2) tracking snippet")
+            if rel not in GRC_PRIVACY_GA4_ONLY_PATHS and "t.fullres.net" not in raw:
+                self.add_error("MISSING_FULLRES_ANALYTICS", rel, 1, "Indexable page is missing Fullres (t.fullres.net) analytics snippet")
+            body_for_h1 = raw[head_idx:] if head_idx != -1 else raw
+            body_for_h1 = re.sub(r"<script\b[^>]*>.*?</script>", "", body_for_h1, flags=re.I | re.S)
+            h1_matches = re.findall(r"<h1\b[^>]*>.*?</h1>", body_for_h1, flags=re.I | re.S)
+            if len(h1_matches) == 0:
+                self.add_error("MISSING_H1", rel, 1, "Indexable page has no <h1> heading")
+            elif len(h1_matches) > 1:
+                self.add_error("MULTIPLE_H1", rel, 1, f"Indexable page has {len(h1_matches)} <h1> headings (expected exactly 1)")
 
         # 1. Title check
         title_matches = list(re.finditer(r"<title>(.*?)</title>", head, re.I | re.S))

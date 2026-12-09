@@ -269,9 +269,10 @@ class TestBatch6LinksRoutingEmbeds(unittest.TestCase):
             self.assertIn('id="rlPagination"', txt, f"{rel} missing #rlPagination")
             self.assertIn('id="rlModal"', txt, f"{rel} missing #rlModal")
 
-        # Section 3 constraint: existing noindex directives MUST remain untouched
+        # Primary articles hub MUST be indexable & canonical; paginated archive mirrors stay noindex, follow
         articles_html = (REPO_ROOT / "articles.html").read_text(encoding="utf-8")
-        self.assertIn('<meta name="robots" content="noindex, nofollow">', articles_html)
+        self.assertIn('<meta name="robots" content="index, follow', articles_html)
+        self.assertIn('<link rel="canonical" href="https://thehgtech.com/articles.html">', articles_html)
         for rel in ["article-list.html", "articles-list.html", "articles/page/1/index.html", "articles/page/2/index.html"]:
             txt = (REPO_ROOT / rel).read_text(encoding="utf-8")
             self.assertIn('<meta name="robots" content="noindex, follow">', txt, f"{rel} lost noindex, follow")

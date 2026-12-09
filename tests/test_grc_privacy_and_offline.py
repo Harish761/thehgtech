@@ -6,17 +6,31 @@ from pathlib import Path
 from tests.test_jekyll_exclusions import _parse_config_yml, _simulate_jekyll_filter
 
 
-FORBIDDEN_TELEMETRY_AND_CDN_PATTERNS = [
-    ("GA4 measurement ID", re.compile(r"G-XL6RCXZJE2", re.IGNORECASE)),
-    ("Google Tag Manager", re.compile(r"googletagmanager\.com", re.IGNORECASE)),
-    ("Google Analytics", re.compile(r"google-analytics\.com|\bgtag\(", re.IGNORECASE)),
-    ("Fullres script", re.compile(r"fullres\.net", re.IGNORECASE)),
+FORBIDDEN_CDN_AND_AD_PATTERNS = [
     ("Cloudflare Web Analytics snippet", re.compile(r"cloudflareinsights\.com|beacon\.min\.js", re.IGNORECASE)),
     ("Cloudflare CDNJS", re.compile(r"cdnjs\.cloudflare\.com", re.IGNORECASE)),
     ("jsDelivr CDN", re.compile(r"cdn\.jsdelivr\.net", re.IGNORECASE)),
     ("unpkg CDN", re.compile(r"unpkg\.com", re.IGNORECASE)),
     ("Google Fonts CDN", re.compile(r"fonts\.googleapis\.com|fonts\.gstatic\.com", re.IGNORECASE)),
+    ("Carbon Ads script", re.compile(r"carbonads\.com|carbonads\.net", re.IGNORECASE)),
 ]
+
+REQUIRED_PRIVACY_GA4_GUARDS = [
+    "G-XL6RCXZJE2",
+    "navigator.onLine",
+    "page_location: window.location.origin + window.location.pathname",
+    "page_referrer: ''",
+    "anonymize_ip: true",
+    "allow_google_signals: false",
+    "allow_ad_personalization_signals: false",
+    "restricted_data_processing: true",
+    "referrerPolicy = 'no-referrer'",
+]
+
+STATIC_DOC_FULLRES_ALLOWED = {
+    "tools/grc-assessment/iso27001-grc-guide.html",
+    "tools/grc-assessment/controls/index.html",
+}
 
 SELF_HOSTED_VENDOR_FILES = [
     "vendor/fontawesome/css/all.min.css",
@@ -38,20 +52,25 @@ class TestGRCPrivacyAndOffline(unittest.TestCase):
         cls.grc_dir = cls.repo_root / "tools" / "grc-assessment"
         cls.grc_html_files = sorted(cls.grc_dir.rglob("*.html"))
 
-    def test_01_all_108_grc_html_pages_present_zero_telemetry_zero_cdn(self):
+    def test_01_all_108_grc_html_pages_privacy_hardened_and_zero_cdn(self):
         self.assertEqual(
             len(self.grc_html_files),
             108,
             f"Expected 108 GRC HTML files, found {len(self.grc_html_files)}",
         )
         for html_file in self.grc_html_files:
-            rel = html_file.relative_to(self.repo_root)
+            rel = html_file.relative_to(self.repo_root).as_posix()
             content = html_file.read_text(encoding="utf-8")
-            for label, pattern in FORBIDDEN_TELEMETRY_AND_CDN_PATTERNS:
+            for label, pattern in FORBIDDEN_CDN_AND_AD_PATTERNS:
                 self.assertIsNone(
                     pattern.search(content),
                     f"Forbidden {label} found in {rel}",
                 )
+            # Interactive GRC engine & control stubs must never load Fullres (prevents #s= URL hash exposure)
+            if rel not in STATIC_DOC_FULLRES_ALLOWED:
+                self.assertNotIn("fullres.net", content, f"Fullres must not load on {rel}")
+            for guard in REQUIRED_PRIVACY_GA4_GUARDS:
+                self.assertIn(guard, content, f"Missing privacy-hardened GA4 guard {guard!r} in {rel}")
             self.assertIn(
                 '<meta name="referrer" content="no-referrer">',
                 content,
@@ -135,10 +154,10 @@ class TestGRCPrivacyAndOffline(unittest.TestCase):
         self.assertNotIn("`${window.location.origin}${window.location.pathname}?s=", engine_js)
         self.assertNotIn("location.reload()", engine_js, "grc-engine.js must not reload the page (breaks offline mode)")
 
-    def test_06_generate_pseo_pages_is_zero_telemetry_and_preserves_noindex(self):
+    def test_06_generate_pseo_pages_is_privacy_hardened_and_preserves_noindex(self):
         gen_path = self.grc_dir / "generate_pseo_pages.py"
         gen_src = gen_path.read_text(encoding="utf-8")
-        for label, pattern in FORBIDDEN_TELEMETRY_AND_CDN_PATTERNS:
+        for label, pattern in FORBIDDEN_CDN_AND_AD_PATTERNS:
             self.assertIsNone(pattern.search(gen_src), f"Forbidden {label} found in generate_pseo_pages.py")
         self.assertNotIn("/Volumes/", gen_src, "Hardcoded machine path found in generate_pseo_pages.py")
 
@@ -154,7 +173,10 @@ class TestGRCPrivacyAndOffline(unittest.TestCase):
         self.assertTrue(fname.startswith("iso-27001-") and fname.endswith("-guide.html"))
         self.assertIn('<meta name="robots" content="noindex, follow">', ctrl_html)
         self.assertIn('<meta name="referrer" content="no-referrer">', ctrl_html)
-        for label, pattern in FORBIDDEN_TELEMETRY_AND_CDN_PATTERNS:
+        self.assertNotIn("fullres.net", ctrl_html)
+        for guard in REQUIRED_PRIVACY_GA4_GUARDS:
+            self.assertIn(guard, ctrl_html)
+        for label, pattern in FORBIDDEN_CDN_AND_AD_PATTERNS:
             self.assertIsNone(pattern.search(ctrl_html), f"Generated control HTML leaked {label}")
 
         hub_html = mod.generate_glossary_index(sample_data)
@@ -162,7 +184,9 @@ class TestGRCPrivacyAndOffline(unittest.TestCase):
         self.assertIn('<meta name="referrer" content="no-referrer">', hub_html)
         links = re.findall(r'<a href="(iso-27001-[^"]+-guide\.html)">', hub_html)
         self.assertEqual(len(links), 105)
-        for label, pattern in FORBIDDEN_TELEMETRY_AND_CDN_PATTERNS:
+        for guard in REQUIRED_PRIVACY_GA4_GUARDS:
+            self.assertIn(guard, hub_html)
+        for label, pattern in FORBIDDEN_CDN_AND_AD_PATTERNS:
             self.assertIsNone(pattern.search(hub_html), f"Generated glossary hub leaked {label}")
 
 

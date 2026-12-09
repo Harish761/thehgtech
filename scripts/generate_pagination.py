@@ -283,10 +283,10 @@ for page in range(1, total_pages + 1):
         count=1
     )
     if page == 1:
-        # Page 1 canonical points to article-list.html
+        # Page 1 canonical points to canonical indexable hub articles.html
         page_content = re.sub(
             r'<link\s+rel="canonical"\s+href="[^"]*"[^>]*>',
-            '<link rel="canonical" href="https://thehgtech.com/article-list.html">',
+            '<link rel="canonical" href="https://thehgtech.com/articles.html">',
             page_content
         )
     else:
@@ -369,7 +369,7 @@ with open(article_list_html_path, 'w', encoding='utf-8') as f:
 with open(articles_list_html_path, 'w', encoding='utf-8') as f:
     f.write(final_articles_html)
 
-# 2B. Populate static crawlable article cards inside articles.html #rlArticlesGrid (preserving existing robots/noindex directives)
+# 2B. Populate static crawlable article cards inside articles.html #rlArticlesGrid (keeping articles.html indexable)
 if articles_html_path.exists():
     raw_portal_html = articles_html_path.read_text(encoding='utf-8')
     all_static_cards = "\n".join(generate_rl_card_html(a) for a in standalone_articles)
@@ -396,26 +396,154 @@ if articles_html_path.exists():
         articles_html_path.write_text(portal_updated, encoding='utf-8')
         print(f"Populated {len(standalone_articles)} static crawlable article cards in articles.html")
 
-# 3. Inject static fallback into index.html
+# 3. Inject static crawlable lead & recent article links into index.html (matches js/homepage-dynamic.js DOM exactly)
 with open(index_html_path, 'r', encoding='utf-8') as f:
     raw_index_html = f.read()
 
 clean_index = clean_index_template(raw_index_html)
 
-index_articles_html = ""
-for article in standalone_articles[:6]:
-    url = article.get('externalUrl', '#')
-    if not url.startswith('/') and not url.startswith('http'):
-        url = '/' + url
-    image_url = article.get('image', '')
-    if image_url and not image_url.startswith('/') and not image_url.startswith('http'):
-        image_url = '/' + image_url
-    title_escaped = html.escape(article.get('title', ''), quote=True)
-    url_escaped = html.escape(url, quote=True)
-    image_url_escaped = html.escape(image_url, quote=True)
-    date_escaped = html.escape(article.get('date', ''), quote=True)
-    
-    index_articles_html += f"""
+# Sort standalone non-bot monographs chronologically matching js/homepage-dynamic.js
+def _article_sort_key(item_with_idx):
+    idx, art = item_with_idx
+    date_str = str(art.get('date') or '').strip()
+    ts = 0
+    if date_str:
+        from datetime import datetime
+        for fmt in ('%Y-%m-%d', '%B %d, %Y', '%b %d, %Y'):
+            try:
+                ts = int(datetime.strptime(date_str, fmt).timestamp())
+                break
+            except ValueError:
+                continue
+    return (-ts, idx)
+
+monographs = [
+    a for a in standalone_articles
+    if a.get('author') != 'TheHGTech Bot' and not str(a.get('id') or '').startswith('report-')
+]
+sorted_monographs = [a for _, a in sorted(enumerate(monographs), key=_article_sort_key)]
+
+final_index_html = clean_index
+if sorted_monographs:
+    lead = sorted_monographs[0]
+    lead_url = html.escape(str(lead.get('externalUrl') or '').lstrip('/'), quote=True)
+    lead_img = html.escape(str(lead.get('image') or 'images/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.png').lstrip('/'), quote=True)
+    lead_cat = html.escape(str(lead.get('category') or (lead.get('tags') or ['Research'])[0]), quote=True)
+    lead_date = html.escape(str(lead.get('date') or ''), quote=True)
+    lead_read = html.escape(str(lead.get('readTime') or '10 min read'), quote=True)
+    lead_title = html.escape(str(lead.get('title') or ''), quote=True)
+    lead_excerpt = html.escape(str(lead.get('excerpt') or ''), quote=True)
+
+    final_index_html = re.sub(
+        r'<a id="heroCoverMediaLink" href="[^"]*" class="lg-cover-media-link">\s*<img id="heroCoverImg"[^>]*>\s*</a>',
+        lambda m: (
+            f'<a id="heroCoverMediaLink" href="{lead_url}" class="lg-cover-media-link">\n'
+            f'                                <img id="heroCoverImg"\n'
+            f'                                    class="lg-cover-img"\n'
+            f'                                    src="{lead_img}"\n'
+            f'                                    alt="{lead_title}"\n'
+            f'                                    fetchpriority="high"\n'
+            f'                                    width="880"\n'
+            f'                                    height="484">\n'
+            f'                            </a>'
+        ),
+        final_index_html,
+        count=1,
+        flags=re.DOTALL,
+    )
+    final_index_html = re.sub(
+        r'(<span id="heroCoverBadge" class="lg-badge">)[^<]*(</span>)',
+        lambda m: f'{m.group(1)}{lead_cat}{m.group(2)}',
+        final_index_html,
+        count=1,
+    )
+    final_index_html = re.sub(
+        r'(<span id="heroCoverDate">)[^<]*(</span>)',
+        lambda m: f'{m.group(1)}{lead_date}{m.group(2)}',
+        final_index_html,
+        count=1,
+    )
+    final_index_html = re.sub(
+        r'(<span id="heroCoverReadTime">)[^<]*(</span>)',
+        lambda m: f'{m.group(1)}{lead_read}{m.group(2)}',
+        final_index_html,
+        count=1,
+    )
+    final_index_html = re.sub(
+        r'<a id="heroCoverTitleLink" href="[^"]*">.*?</a>',
+        lambda m: f'<a id="heroCoverTitleLink" href="{lead_url}">\n                                        {lead_title}\n                                    </a>',
+        final_index_html,
+        count=1,
+        flags=re.DOTALL,
+    )
+    final_index_html = re.sub(
+        r'(<p id="heroCoverExcerpt" class="lg-cover-excerpt">).*?(</p>)',
+        lambda m: f'{m.group(1)}\n                                    {lead_excerpt}\n                                {m.group(2)}',
+        final_index_html,
+        count=1,
+        flags=re.DOTALL,
+    )
+    final_index_html = re.sub(
+        r'<a id="heroPrimaryCta" href="[^"]*" class="lg-btn-primary">',
+        lambda m: f'<a id="heroPrimaryCta" href="{lead_url}" class="lg-btn-primary">',
+        final_index_html,
+        count=1,
+    )
+
+    recent_items_html = []
+    for r_idx, art in enumerate(sorted_monographs[1:5], start=1):
+        art_url = str(art.get('externalUrl') or '').lstrip('/')
+        art_img = str(art.get('image') or 'images/articles/enterprise-vulnerability-management-exposure-blind-spot-2026.png').lstrip('/')
+        art_cat = html.escape(str(art.get('category') or (art.get('tags') or ['Research'])[0]), quote=True)
+        art_date = html.escape(str(art.get('date') or ''), quote=True)
+        art_read = html.escape(str(art.get('readTime') or '9 min read'), quote=True)
+        art_title = html.escape(str(art.get('title') or ''), quote=True)
+        recent_items_html.append(
+            f'                            <a href="{html.escape(art_url, quote=True)}" class="lg-hero-recent-item" data-recent-idx="{r_idx}">\n'
+            f'                                <div class="lg-hero-recent-thumb">\n'
+            f'                                    <img src="{html.escape(art_img, quote=True)}" alt="{art_title}" loading="lazy" width="184" height="116">\n'
+            f'                                </div>\n'
+            f'                                <div class="lg-hero-recent-info">\n'
+            f'                                    <div class="lg-hero-recent-meta">\n'
+            f'                                        <span class="lg-hero-recent-cat">{art_cat}</span>\n'
+            f'                                        <span>&bull;</span>\n'
+            f'                                        <span>{art_date}</span>\n'
+            f'                                        <span>&bull;</span>\n'
+            f'                                        <span>{art_read}</span>\n'
+            f'                                    </div>\n'
+            f'                                    <h3 class="lg-hero-recent-title">{art_title}</h3>\n'
+            f'                                </div>\n'
+            f'                            </a>'
+        )
+    recent_block = (
+        '<div id="heroRecentList" class="lg-hero-recent-list">\n'
+        + f'                            {MARKER_INDEX_START}\n'
+        + "\n".join(recent_items_html) + "\n"
+        + f'                            {MARKER_INDEX_END}\n'
+        + '                        </div>'
+    )
+    final_index_html, n_idx_recent = re.subn(
+        r'<div id="heroRecentList" class="lg-hero-recent-list">.*?</div>(?=\s*<div class="lg-hero-recent-foot">)',
+        lambda m: recent_block,
+        final_index_html,
+        count=1,
+        flags=re.DOTALL,
+    )
+    if n_idx_recent == 0:
+        # Legacy fallback for older index template
+        index_articles_html = ""
+        for article in standalone_articles[:6]:
+            url = article.get('externalUrl', '#')
+            if not url.startswith('/') and not url.startswith('http'):
+                url = '/' + url
+            image_url = article.get('image', '')
+            if image_url and not image_url.startswith('/') and not image_url.startswith('http'):
+                image_url = '/' + image_url
+            title_escaped = html.escape(article.get('title', ''), quote=True)
+            url_escaped = html.escape(url, quote=True)
+            image_url_escaped = html.escape(image_url, quote=True)
+            date_escaped = html.escape(article.get('date', ''), quote=True)
+            index_articles_html += f"""
     <a href="{url_escaped}" class="featured-card" style="display:flex; gap:1.5rem; text-decoration:none; background:var(--bg-card); padding:1.5rem; border-radius:12px; border:1px solid var(--border);">
         <img src="{image_url_escaped}" alt="{title_escaped}" style="width:120px; height:80px; object-fit:cover; border-radius:8px;" loading="lazy">
         <div>
@@ -424,10 +552,8 @@ for article in standalone_articles[:6]:
         </div>
     </a>
     """
-
-index_fallback = f"\n{MARKER_INDEX_START}\n<noscript>\n<div style='display:flex; flex-direction:column; gap:1rem;'>{index_articles_html}</div>\n</noscript>\n{MARKER_INDEX_END}"
-
-final_index_html = clean_index.replace(loading_html_index, loading_html_index + index_fallback)
+        index_fallback = f"\n{MARKER_INDEX_START}\n<noscript>\n<div style='display:flex; flex-direction:column; gap:1rem;'>{index_articles_html}</div>\n</noscript>\n{MARKER_INDEX_END}"
+        final_index_html = clean_index.replace(loading_html_index, loading_html_index + index_fallback)
 
 with open(index_html_path, 'w', encoding='utf-8') as f:
     f.write(final_index_html)
