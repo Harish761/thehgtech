@@ -2747,6 +2747,23 @@
       "Description": "In December 2026, <a href=\"https://x.com/darkwebinformer/status/2127793739280076808\" target=\"_blank\" rel=\"noopener\">a recent incarnation of the BreachForums hacking forum was breached by a rival forum and its data published publicly</a>. The data included 711k unique email addresses belonging to both registered users and individuals whose data appeared in forum posts and private messages. Registered user records also included usernames and Argon2 password hashes."
     }
   ],
+  "breached.st": [
+    {
+      "Name": "BreachForumsBreachedSt",
+      "Title": "BreachForums (breached.st)",
+      "BreachDate": "2026-12-03",
+      "AddedDate": "2026-12-10T22:12:44Z",
+      "PwnCount": 330428,
+      "DataClasses": [
+        "Display names",
+        "Email addresses",
+        "Usernames"
+      ],
+      "IsVerified": true,
+      "IsFabricated": false,
+      "Description": "In December 2026, <a href=\"https://x.com/DailyDarkWeb/status/2129276965907497223\" target=\"_blank\" rel=\"noopener\">a data breach of the breached.st incarnation of the BreachForums hacking forum was published to a rival forum</a>. The data contained 330k unique email addresses along with usernames and display names, with account creation dates running through to early December 2026."
+    }
+  ],
   "breachforums.vc": [
     {
       "Name": "BreachForumsClone",
