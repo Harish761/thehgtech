@@ -1,62 +1,62 @@
 // Auto-Generated Threat Intel (Multi-Vendor Dashboard)
-// Updated: 2026-12-11T15:37:29.614554+05:30 IST (2026-12-11 10:07 UTC)
+// Updated: 2026-12-12T11:15:26.048627+05:30 IST (2026-12-12 05:45 UTC)
 // Sources: OpenPhish, Malware Bazaar, Spamhaus DROP, CINS Army, Blocklist.de, URLhaus, ThreatFox, Feodo Tracker, SSL Blacklist
 // NOTE: Full IOC lists are stored in GitHub Pages (ioc-data/) and loaded on-demand
 
 window.threatIntelData = {
-    "lastUpdated": "2026-12-11T15:37:28.969548+05:30",
-    "lastUpdatedFormatted": "Dec 11, 2026 at 03:37 PM IST",
-    "lastUpdatedUtc": "2026-12-11 10:07 UTC",
-    "comparisonPeriod": "Dec 10 \u2013 Dec 11, 2026",
+    "lastUpdated": "2026-12-12T11:15:25.283573+05:30",
+    "lastUpdatedFormatted": "Dec 12, 2026 at 11:15 AM IST",
+    "lastUpdatedUtc": "2026-12-12 05:45 UTC",
+    "comparisonPeriod": "Dec 11 \u2013 Dec 12, 2026",
     "stats": {
-        "totalIOCs": 106875,
+        "totalIOCs": 105331,
         "byType": {
-            "url": 39502,
-            "ip": 51402,
+            "url": 39202,
+            "ip": 50224,
             "hash": 641,
             "domain": 2158,
-            "ssl-cert": 11413,
-            "ip-range": 1759
+            "ssl-cert": 11407,
+            "ip-range": 1699
         },
         "byVendor": {
-            "OpenPhish": 3815,
+            "OpenPhish": 3515,
             "Malware Bazaar": 476,
-            "Spamhaus DROP": 1759,
-            "CINS Army": 38398,
-            "Blocklist.de": 10454,
+            "Spamhaus DROP": 1699,
+            "CINS Army": 37242,
+            "Blocklist.de": 10432,
             "URLhaus": 34528,
             "ThreatFox": 6027,
             "Feodo Tracker": 5,
-            "SSL Blacklist": 11413
+            "SSL Blacklist": 11407
         },
         "topMalware": [
             {
                 "name": "Vidar",
-                "count": 1796,
+                "count": 1794,
                 "types": [
-                    "hash",
-                    "url",
                     "ssl-cert",
-                    "domain"
+                    "url",
+                    "domain",
+                    "hash"
                 ]
             },
             {
                 "name": "AsyncRAT",
                 "count": 1629,
                 "types": [
-                    "hash",
                     "ssl-cert",
                     "domain",
-                    "ip"
+                    "ip",
+                    "hash"
                 ]
             },
             {
                 "name": "Cobalt Strike",
                 "count": 1183,
                 "types": [
-                    "hash",
+                    "domain",
                     "ip",
-                    "domain"
+                    "hash"
                 ]
             },
             {
@@ -70,8 +70,8 @@ window.threatIntelData = {
                 "name": "QuasarRAT",
                 "count": 732,
                 "types": [
-                    "hash",
-                    "ssl-cert"
+                    "ssl-cert",
+                    "hash"
                 ]
             },
             {
@@ -93,8 +93,8 @@ window.threatIntelData = {
                 "name": "ConnectWise",
                 "count": 561,
                 "types": [
-                    "hash",
-                    "ssl-cert"
+                    "ssl-cert",
+                    "hash"
                 ]
             },
             {
@@ -151,363 +151,348 @@ window.threatIntelData = {
         ],
         "recentIOCs": [
             {
-                "type": "ssl-cert",
-                "indicator": "e3f4ba4c9edce49b6cd05a517115f1c555f35d81",
-                "description": "Malicious SSL certificate - Vidar C&C",
-                "timestamp": "2026-11-26 06:43:06",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "162[.]243[.]103[.]246",
+                "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Feodo Tracker",
+                "sourceUrl": "https://feodotracker.abuse.ch/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "botnet",
+                    "c2",
+                    "banking-trojan"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "Vidar",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:21.127104+05:30",
+                "campaign": "Banking Malware C2",
+                "confidence": "High (Active C2)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "fc106a1b721f1e8f48d8992745a69506ffbfb0f7",
-                "description": "Malicious SSL certificate - Vidar C&C",
-                "timestamp": "2026-11-26 06:29:19",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "178[.]62[.]3[.]223",
+                "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Feodo Tracker",
+                "sourceUrl": "https://feodotracker.abuse.ch/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "botnet",
+                    "c2",
+                    "banking-trojan"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "Vidar",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:21.127104+05:30",
+                "campaign": "Banking Malware C2",
+                "confidence": "High (Active C2)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "9ca8233118bf720ea5c2e141f0dde31c4cc9c818",
-                "description": "Malicious SSL certificate - PureLogsStealer C&C",
-                "timestamp": "2026-11-25 18:28:00",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "27[.]133[.]154[.]218",
+                "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Feodo Tracker",
+                "sourceUrl": "https://feodotracker.abuse.ch/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "botnet",
+                    "c2",
+                    "banking-trojan"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "PureLogsStealer",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:21.127104+05:30",
+                "campaign": "Banking Malware C2",
+                "confidence": "High (Active C2)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "3ec4de7981b35b599489e6131411bfab779a3993",
-                "description": "Malicious SSL certificate - Vidar C&C",
-                "timestamp": "2026-11-25 17:34:17",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "34[.]204[.]119[.]63",
+                "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Feodo Tracker",
+                "sourceUrl": "https://feodotracker.abuse.ch/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "botnet",
+                    "c2",
+                    "banking-trojan"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "Vidar",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:21.127104+05:30",
+                "campaign": "Banking Malware C2",
+                "confidence": "High (Active C2)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "5531f1af029fc7cccf27c690b6e38a11689308e6",
-                "description": "Malicious SSL certificate - Vidar C&C",
-                "timestamp": "2026-11-25 17:08:30",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "50[.]16[.]16[.]211",
+                "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Feodo Tracker",
+                "sourceUrl": "https://feodotracker.abuse.ch/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "botnet",
+                    "c2",
+                    "banking-trojan"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "Vidar",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:21.127104+05:30",
+                "campaign": "Banking Malware C2",
+                "confidence": "High (Active C2)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "07afce465ef29e5bd8b2bf1c86e81cfe37424878",
-                "description": "Malicious SSL certificate - PureLogsStealer C&C",
-                "timestamp": "2026-11-25 14:10:31",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]1[.]220[.]166",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "PureLogsStealer",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "c2c7c65a60e250f94f78944558c5db7d8086dca4",
-                "description": "Malicious SSL certificate - PureLogsStealer C&C",
-                "timestamp": "2026-11-18 07:59:11",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]116[.]125[.]33",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "PureLogsStealer",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "5d4337304f628324e97723e352148d9d259ef3c3",
-                "description": "Malicious SSL certificate - FennecRAT C&C",
-                "timestamp": "2026-11-18 03:51:44",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]12[.]252[.]163",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "FennecRAT",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "13b6b2f68e58287e1fbe149b9ae41f5259406f38",
-                "description": "Malicious SSL certificate - Malware C&C",
-                "timestamp": "2026-11-18 03:30:41",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]14[.]14[.]45",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "Malware",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "c51052b024b7b8fd7afff4c0912d6c00b3d2eb05",
-                "description": "Malicious SSL certificate - ACRStealer C&C",
-                "timestamp": "2026-11-18 03:26:03",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]14[.]60[.]125",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "ACRStealer",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "203fb6154172879c08291fefb46062b27eb73f55",
-                "description": "Malicious SSL certificate - ConnectWise C&C",
-                "timestamp": "2026-11-18 03:25:44",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]15[.]24[.]14",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "ConnectWise",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "52a71237e3ce64976990f68f176eb8a8c1daa052",
-                "description": "Malicious SSL certificate - Malware C&C",
-                "timestamp": "2026-11-18 03:24:22",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]162[.]241[.]239",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "Malware",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "110dc32c90365e41ccfc8eaf47b89c8f5adc45fc",
-                "description": "Malicious SSL certificate - WARDENStealer C&C",
-                "timestamp": "2026-11-18 03:04:38",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]179[.]232[.]194",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "WARDENStealer",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "2c4f45913d2f0f0869145d6eb5399d6e00a303ea",
-                "description": "Malicious SSL certificate - PureLogsStealer C&C",
-                "timestamp": "2026-11-11 13:41:45",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]214[.]214[.]114",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "PureLogsStealer",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "b60be83fabb664ff9b542c3f0f9d7d514b9c1fa3",
-                "description": "Malicious SSL certificate - RatonRAT C&C",
-                "timestamp": "2026-11-11 10:14:23",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]222[.]42[.]237",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "RatonRAT",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "25235b80d03ab6eaf4e2b0eeed5663d302ec38b1",
-                "description": "Malicious SSL certificate - Vidar C&C",
-                "timestamp": "2026-11-11 10:13:28",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]222[.]80[.]212",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "Vidar",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "bfa41aa99aa3dcd67f178a96fd369e74277234cf",
-                "description": "Malicious SSL certificate - Vidar C&C",
-                "timestamp": "2026-11-11 10:11:37",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]234[.]53[.]65",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "Vidar",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "f04b05a8f3f341ac61c3244469516cc850edde00",
-                "description": "Malicious SSL certificate - PavinLoader C&C",
-                "timestamp": "2026-11-11 08:52:43",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]235[.]192[.]214",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "PavinLoader",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "0796ad594b2148e4fe97407cc4703c2e78ffa752",
-                "description": "Malicious SSL certificate - ACRStealer C&C",
-                "timestamp": "2026-11-11 08:01:57",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]27[.]251[.]252",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "ACRStealer",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             },
             {
-                "type": "ssl-cert",
-                "indicator": "baa0e54314fcd527db444d8782d41003a661f84d",
-                "description": "Malicious SSL certificate - Havoc C&C",
-                "timestamp": "2026-11-11 08:01:41",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-11 15:37 IST",
+                "type": "ip",
+                "indicator": "1[.]4[.]129[.]48",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-12 11:15 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-12 11:15 IST",
                 "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
+                    "ssh",
+                    "brute-force"
                 ],
-                "addedAt": "2026-12-11T15:37:26.351760+05:30",
-                "campaign": "Havoc",
-                "confidence": "High"
+                "addedAt": "2026-12-12T11:15:19.119838+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
             }
         ],
-        "lastUpdated": "2026-12-11T15:37:28.969548+05:30",
-        "lastUpdatedFormatted": "Dec 11, 2026 at 03:37 PM IST",
-        "lastUpdatedUtc": "2026-12-11 10:07 UTC"
+        "lastUpdated": "2026-12-12T11:15:25.283573+05:30",
+        "lastUpdatedFormatted": "Dec 12, 2026 at 11:15 AM IST",
+        "lastUpdatedUtc": "2026-12-12 05:45 UTC"
     },
     "vendors": {
         "OpenPhish": {
             "description": "Real-time phishing URL feed updated every 15 minutes. Tracks active phishing sites targeting major brands and financial institutions.",
             "website": "https://openphish.com/",
             "updateFrequency": "Every 15 minutes",
-            "iocCount": 3815,
+            "iocCount": 3515,
             "iocDataUrl": "https://thehgtech.com/ioc-data/openphish.json",
             "isStale": false,
             "feedStatus": "active",
             "stats": {
-                "total": 3815,
+                "total": 3515,
                 "newInLastHour": 300,
-                "lastUpdate": "2026-12-11 10:07 UTC",
+                "lastUpdate": "2026-12-12 05:45 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -515,11 +500,11 @@ window.threatIntelData = {
                 "url"
             ],
             "sampleIndicators": [
-                "hxxps://exoneration-clearance-10ba[.]s4564[.]workers[.]dev/analysis_workspace/",
-                "hxxps://4824uhi2ds021-sjkfdbbqkw3ugkdjsaerf[.]vercel[.]app/case/100081295808699",
-                "hxxps://okjhgfr[.]eu[.]cc/",
-                "hxxps://nlpscience[.]ro/find/investmentcapitalsolutions[.]html",
-                "hxxps://netflixclone-eight-snowy[.]vercel[.]app/"
+                "hxxps://face-book-1[.]blogspot[.]com/",
+                "hxxps://clientesdaviviend[.]usthemeparkadventures[.]com/",
+                "hxxp://svpr0tecciones2026[.]wasmer[.]app/",
+                "hxxps://davivienda-credito[.]wasmer[.]app/",
+                "hxxp://serv1ci0sc0mpras[.]wasmer[.]app/"
             ]
         },
         "Malware Bazaar": {
@@ -533,7 +518,7 @@ window.threatIntelData = {
             "stats": {
                 "total": 476,
                 "newInLastHour": 0,
-                "lastUpdate": "2026-12-11 10:07 UTC",
+                "lastUpdate": "2026-12-12 05:45 UTC",
                 "isStale": true,
                 "feedStatus": "stale"
             },
@@ -552,14 +537,14 @@ window.threatIntelData = {
             "description": "Don't Route Or Peer - hijacked/leased IP ranges controlled by criminals. Industry-standard malicious IP blocklist.",
             "website": "https://www.spamhaus.org/",
             "updateFrequency": "Daily",
-            "iocCount": 1759,
+            "iocCount": 1699,
             "iocDataUrl": "https://thehgtech.com/ioc-data/spamhaus-drop.json",
             "isStale": false,
             "feedStatus": "active",
             "stats": {
-                "total": 1759,
-                "newInLastHour": 206,
-                "lastUpdate": "2026-12-11 10:07 UTC",
+                "total": 1699,
+                "newInLastHour": 0,
+                "lastUpdate": "2026-12-12 05:45 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -578,14 +563,14 @@ window.threatIntelData = {
             "description": "Malicious IPs from CINS Army threat intelligence. Fast-updating list of confirmed attackers.",
             "website": "http://cinsscore.com/",
             "updateFrequency": "Every 15 minutes",
-            "iocCount": 38398,
+            "iocCount": 37242,
             "iocDataUrl": "https://thehgtech.com/ioc-data/cins-army.json",
             "isStale": false,
             "feedStatus": "active",
             "stats": {
-                "total": 38398,
-                "newInLastHour": 15391,
-                "lastUpdate": "2026-12-11 10:07 UTC",
+                "total": 37242,
+                "newInLastHour": 15000,
+                "lastUpdate": "2026-12-12 05:45 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -593,25 +578,25 @@ window.threatIntelData = {
                 "ip"
             ],
             "sampleIndicators": [
+                "1[.]117[.]232[.]51",
                 "1[.]14[.]3[.]170",
+                "1[.]14[.]97[.]198",
                 "1[.]145[.]6[.]181",
-                "1[.]15[.]14[.]29",
-                "1[.]189[.]170[.]70",
-                "1[.]189[.]41[.]213"
+                "1[.]15[.]14[.]29"
             ]
         },
         "Blocklist.de": {
             "description": "IPs conducting SSH brute-force attacks. Community-reported attackers targeting SSH services.",
             "website": "https://www.blocklist.de/",
             "updateFrequency": "Hourly",
-            "iocCount": 10454,
+            "iocCount": 10432,
             "iocDataUrl": "https://thehgtech.com/ioc-data/blocklist-de.json",
             "isStale": false,
             "feedStatus": "active",
             "stats": {
-                "total": 10454,
-                "newInLastHour": 4620,
-                "lastUpdate": "2026-12-11 10:07 UTC",
+                "total": 10432,
+                "newInLastHour": 4404,
+                "lastUpdate": "2026-12-12 05:45 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -619,10 +604,10 @@ window.threatIntelData = {
                 "ip"
             ],
             "sampleIndicators": [
+                "1[.]1[.]220[.]166",
                 "1[.]116[.]125[.]33",
                 "1[.]12[.]252[.]163",
-                "1[.]12[.]55[.]80",
-                "1[.]14[.]174[.]234",
+                "1[.]14[.]14[.]45",
                 "1[.]14[.]60[.]125"
             ]
         },
@@ -637,7 +622,7 @@ window.threatIntelData = {
             "stats": {
                 "total": 34528,
                 "newInLastHour": 0,
-                "lastUpdate": "2026-12-11 10:07 UTC",
+                "lastUpdate": "2026-12-12 05:45 UTC",
                 "isStale": true,
                 "feedStatus": "stale"
             },
@@ -663,15 +648,15 @@ window.threatIntelData = {
             "stats": {
                 "total": 6027,
                 "newInLastHour": 0,
-                "lastUpdate": "2026-12-11 10:07 UTC",
+                "lastUpdate": "2026-12-12 05:45 UTC",
                 "isStale": true,
                 "feedStatus": "stale"
             },
             "types": [
-                "hash",
                 "url",
                 "domain",
-                "ip"
+                "ip",
+                "hash"
             ],
             "sampleIndicators": [
                 "b4ec1ea1528a1cf690b1067a214751cfee1ef0eca037c7989b4bef17fbf6b53b",
@@ -692,7 +677,7 @@ window.threatIntelData = {
             "stats": {
                 "total": 5,
                 "newInLastHour": 5,
-                "lastUpdate": "2026-12-11 10:07 UTC",
+                "lastUpdate": "2026-12-12 05:45 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -711,14 +696,14 @@ window.threatIntelData = {
             "description": "Malicious SSL certificates used by botnet C2 servers. Helps detect encrypted malware communications.",
             "website": "https://sslbl.abuse.ch/",
             "updateFrequency": "Daily",
-            "iocCount": 11413,
+            "iocCount": 11407,
             "iocDataUrl": "https://thehgtech.com/ioc-data/ssl-blacklist.json",
             "isStale": false,
             "feedStatus": "active",
             "stats": {
-                "total": 11413,
-                "newInLastHour": 8841,
-                "lastUpdate": "2026-12-11 10:07 UTC",
+                "total": 11407,
+                "newInLastHour": 0,
+                "lastUpdate": "2026-12-12 05:45 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -736,1711 +721,1616 @@ window.threatIntelData = {
     },
     "overview": [
         {
-            "type": "ssl-cert",
-            "indicator": "e3f4ba4c9edce49b6cd05a517115f1c555f35d81",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-26 06:43:06",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "fc106a1b721f1e8f48d8992745a69506ffbfb0f7",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-26 06:29:19",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "9ca8233118bf720ea5c2e141f0dde31c4cc9c818",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-11-25 18:28:00",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "3ec4de7981b35b599489e6131411bfab779a3993",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-25 17:34:17",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "5531f1af029fc7cccf27c690b6e38a11689308e6",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-25 17:08:30",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "07afce465ef29e5bd8b2bf1c86e81cfe37424878",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-11-25 14:10:31",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
+            "type": "ip",
+            "indicator": "162[.]243[.]103[.]246",
+            "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Feodo Tracker",
+            "sourceUrl": "https://feodotracker.abuse.ch/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "botnet",
+                "c2",
+                "banking-trojan"
+            ],
+            "addedAt": "2026-12-12T11:15:21.127104+05:30",
+            "campaign": "Banking Malware C2",
+            "confidence": "High (Active C2)"
+        },
+        {
+            "type": "ip",
+            "indicator": "178[.]62[.]3[.]223",
+            "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Feodo Tracker",
+            "sourceUrl": "https://feodotracker.abuse.ch/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "botnet",
+                "c2",
+                "banking-trojan"
+            ],
+            "addedAt": "2026-12-12T11:15:21.127104+05:30",
+            "campaign": "Banking Malware C2",
+            "confidence": "High (Active C2)"
+        },
+        {
+            "type": "ip",
+            "indicator": "27[.]133[.]154[.]218",
+            "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Feodo Tracker",
+            "sourceUrl": "https://feodotracker.abuse.ch/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "botnet",
+                "c2",
+                "banking-trojan"
+            ],
+            "addedAt": "2026-12-12T11:15:21.127104+05:30",
+            "campaign": "Banking Malware C2",
+            "confidence": "High (Active C2)"
+        },
+        {
+            "type": "ip",
+            "indicator": "34[.]204[.]119[.]63",
+            "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Feodo Tracker",
+            "sourceUrl": "https://feodotracker.abuse.ch/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "botnet",
+                "c2",
+                "banking-trojan"
+            ],
+            "addedAt": "2026-12-12T11:15:21.127104+05:30",
+            "campaign": "Banking Malware C2",
+            "confidence": "High (Active C2)"
+        },
+        {
+            "type": "ip",
+            "indicator": "50[.]16[.]16[.]211",
+            "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Feodo Tracker",
+            "sourceUrl": "https://feodotracker.abuse.ch/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "botnet",
+                "c2",
+                "banking-trojan"
+            ],
+            "addedAt": "2026-12-12T11:15:21.127104+05:30",
+            "campaign": "Banking Malware C2",
+            "confidence": "High (Active C2)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]1[.]220[.]166",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]116[.]125[.]33",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]12[.]252[.]163",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]14[.]14[.]45",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]14[.]60[.]125",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]15[.]24[.]14",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]162[.]241[.]239",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]179[.]232[.]194",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]214[.]214[.]114",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]222[.]42[.]237",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]222[.]80[.]212",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]234[.]53[.]65",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]235[.]192[.]214",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]27[.]251[.]252",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]4[.]129[.]48",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]64[.]16[.]166",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]92[.]89[.]183",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "1[.]94[.]223[.]99",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "100[.]36[.]117[.]39",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "100[.]53[.]132[.]122",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]124[.]0[.]151",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]126[.]21[.]120",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]126[.]21[.]236",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]126[.]22[.]10",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]126[.]22[.]109",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]126[.]22[.]11",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]126[.]24[.]71",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]126[.]26[.]93",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]126[.]4[.]240",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]126[.]64[.]76",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]168[.]5[.]67",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]201[.]71[.]54",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]206[.]211[.]65",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]227[.]203[.]162",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]227[.]236[.]176",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]32[.]240[.]31",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]32[.]241[.]122",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]35[.]105[.]177",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]35[.]136[.]62",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]36[.]114[.]181",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]36[.]118[.]49",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]36[.]119[.]203",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]36[.]124[.]73",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]36[.]124[.]76",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]36[.]127[.]11",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]36[.]228[.]201",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]37[.]156[.]70",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]43[.]11[.]106",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]43[.]118[.]120",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]43[.]175[.]238",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]43[.]53[.]29",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]43[.]94[.]215",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]46[.]67[.]26",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]47[.]158[.]56",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]47[.]20[.]56",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]47[.]8[.]113",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]47[.]8[.]188",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]53[.]149[.]146",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]53[.]149[.]165",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]76[.]244[.]135",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]89[.]112[.]4",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]89[.]141[.]184",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]89[.]76[.]249",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]91[.]114[.]194",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]91[.]126[.]150",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]192[.]88",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]193[.]131",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]193[.]145",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]193[.]183",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]195[.]17",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]195[.]253",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]195[.]62",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]197[.]182",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]202[.]177",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]202[.]178",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]202[.]48",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]203[.]141",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]206[.]202",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]209[.]234",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]214[.]98",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]220[.]112",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]225[.]252",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]230[.]56",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]0[.]42[.]34",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]129[.]82[.]3",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]140[.]97[.]134",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]158[.]64[.]77",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]210[.]148[.]41",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
         {
-            "type": "ssl-cert",
-            "indicator": "c2c7c65a60e250f94f78944558c5db7d8086dca4",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-11-18 07:59:11",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "5d4337304f628324e97723e352148d9d259ef3c3",
-            "description": "Malicious SSL certificate - FennecRAT C&C",
-            "timestamp": "2026-11-18 03:51:44",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "FennecRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "13b6b2f68e58287e1fbe149b9ae41f5259406f38",
-            "description": "Malicious SSL certificate - Malware C&C",
-            "timestamp": "2026-11-18 03:30:41",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Malware",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "c51052b024b7b8fd7afff4c0912d6c00b3d2eb05",
-            "description": "Malicious SSL certificate - ACRStealer C&C",
-            "timestamp": "2026-11-18 03:26:03",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "ACRStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "203fb6154172879c08291fefb46062b27eb73f55",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-11-18 03:25:44",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "ConnectWise",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "52a71237e3ce64976990f68f176eb8a8c1daa052",
-            "description": "Malicious SSL certificate - Malware C&C",
-            "timestamp": "2026-11-18 03:24:22",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Malware",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "110dc32c90365e41ccfc8eaf47b89c8f5adc45fc",
-            "description": "Malicious SSL certificate - WARDENStealer C&C",
-            "timestamp": "2026-11-18 03:04:38",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "WARDENStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "2c4f45913d2f0f0869145d6eb5399d6e00a303ea",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-11-11 13:41:45",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "b60be83fabb664ff9b542c3f0f9d7d514b9c1fa3",
-            "description": "Malicious SSL certificate - RatonRAT C&C",
-            "timestamp": "2026-11-11 10:14:23",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "RatonRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "25235b80d03ab6eaf4e2b0eeed5663d302ec38b1",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-11 10:13:28",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "bfa41aa99aa3dcd67f178a96fd369e74277234cf",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-11 10:11:37",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "f04b05a8f3f341ac61c3244469516cc850edde00",
-            "description": "Malicious SSL certificate - PavinLoader C&C",
-            "timestamp": "2026-11-11 08:52:43",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PavinLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "0796ad594b2148e4fe97407cc4703c2e78ffa752",
-            "description": "Malicious SSL certificate - ACRStealer C&C",
-            "timestamp": "2026-11-11 08:01:57",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "ACRStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "baa0e54314fcd527db444d8782d41003a661f84d",
-            "description": "Malicious SSL certificate - Havoc C&C",
-            "timestamp": "2026-11-11 08:01:41",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Havoc",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "9d191436a0dcb9dd826614de108db06cfc158b57",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-11-11 08:01:17",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "78fef26abba5424bfa791ced6cd78f0f87d34c1e",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-11-11 08:00:59",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "cd25fefedddbac11b8cba96ce39f6689968348e0",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-04 09:51:40",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "c68ff15755ee7bc3663259b23f74ae0519b2b809",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-11-04 09:28:23",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "34caba1bef1d1006199db86c6e2d5bf1d67c884e",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-11-03 17:43:08",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "277a06bc0dfdd0da5455bdb3d5b92f7cd5fc9520",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-11-03 16:33:57",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "b04b85ac36b0501fad420e3bc7976c3d31409b4e",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-11-03 16:33:46",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "70e5be14909fe413ceb33179b521e33253b23b25",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-11-03 16:32:56",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "aba67183b38e7af2ffbd3cde35fcaeb1ae838a6c",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-11-03 16:30:45",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "cb99d5384d603d6553a543c657cdd10245327790",
-            "description": "Malicious SSL certificate - AzaleaAgent C&C",
-            "timestamp": "2026-11-03 16:19:43",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "AzaleaAgent",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "071723a919a59de8e12007a28efe58cdce47582f",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-03 16:13:59",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "51355dd769baf664063ba8e548fba4edbb43d30c",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-11-03 16:12:07",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "d17c1ce0af678753b38a651d6739399aa8e1a9dd",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-03 16:12:00",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "14124f6716dafc9943ff7de4b0146934c488b6aa",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-11-03 16:10:37",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "c9ef1afcd9bedbf2dc024330895598c74da7cf1a",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-03 16:06:40",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "d5374668b952d61a5b52d0f414ecf19c87302df7",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-03 16:05:27",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "2264e0945e0afa792cdde7b564a6fb1d1e286618",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-03 12:23:24",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "b3419f377a0765d386af3f3a61bede653db873f7",
-            "description": "Malicious SSL certificate - ArvionRAT C&C",
-            "timestamp": "2026-10-27 15:35:42",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "ArvionRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "891b265025da1fe909b4792dfe0f3df462694bef",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-10-27 15:02:13",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "ConnectWise",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "d8d068667512bafa6720747c23266764f70638a9",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-10-27 15:01:45",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "ConnectWise",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "f7c6d6e9767952571df5b177956e71f6e664711d",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-10-27 15:00:47",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "ConnectWise",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "9c1e389a6cea4a7eb32b2e1d89acedfd5b7a52f9",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-10-27 15:00:16",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "ConnectWise",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "8a6380c8c1857ae5e6c215fc9593e152d2350c87",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-10-27 13:45:32",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "ConnectWise",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "33f97c9513d957c407b1fb86aee23c20f9145680",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-10-27 13:44:58",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "ConnectWise",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "b850658af6eba65201db37e5e0491bc33b8bba8e",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-10-27 13:44:00",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "ConnectWise",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "d7ab2ab9aa49099722347f16ecdebd91097d1aa0",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-10-27 13:43:23",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "ConnectWise",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "bea642be1361616c46c371216f52414d41ad58d7",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-10-27 13:43:11",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "ConnectWise",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "6ea4447a4cff2bc512fc4d7ccc412111d64f8af8",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-10-27 13:41:10",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "ConnectWise",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "4f77e6691513a2677569524e2331ab29238f07b2",
-            "description": "Malicious SSL certificate - Malware C&C",
-            "timestamp": "2026-10-27 13:40:34",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Malware",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "e5eefcb70e310314c73361c957aa2a1f970fbd65",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-10-27 06:31:58",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "a54ad395d86f7e564d4c23c150ce28359538d64d",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-10-27 06:27:02",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "9aa781171a4918d3e4069dd810fb846797806db7",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-10-27 06:24:26",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "ba95841b4146ce72ee532c53be1651bc97d73388",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-10-27 06:23:43",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "109f3ba748ac0f3a080d01039cfd0de392b83b30",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-10-27 06:23:14",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "4500afbacb26f57137b330589027e0560957267f",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-10-27 06:22:57",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "4d319fb9760ff822c5079e3ddbda8304de89f565",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-27 06:22:04",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "4269a895d221ce05070c61672e42fc549739137e",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-27 06:20:40",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "5570df9517e8673cf294c4ae0314ff1e95e10c7a",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-27 06:20:10",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "9061737b3e3cb6dae0a02abe33346d72ccd27af4",
-            "description": "Malicious SSL certificate - RatonRAT C&C",
-            "timestamp": "2026-10-20 15:40:31",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "RatonRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "59fb8a90649cac57e345fbd3af9f76d6a73fac12",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-10-20 06:27:30",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "9a2205a15c886d6278d9e0d60747e8ad287b6c7b",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-10-20 06:27:07",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "75964711a6e10849d232b5df09f428a4eaa48a68",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-10-20 06:25:14",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "9001ac2344ddd1b2e32f5d25b5e56b323e6fc862",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-20 05:22:47",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "11cfb1e85c316e9b9785c6778bc077bb04093dfd",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-10-12 18:59:42",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "c389945d4fc75250b291953e0abad0662dd9ce7d",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-12 18:14:36",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "24ec954313877b212b522682aef606180ff6f343",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-10-12 18:14:12",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "515574d4dc4957fbd0043d3a4269485384e504e7",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-12 18:12:34",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "51f9d6339bfdb9321630392913941e04d921cf7d",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-12 18:11:48",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "9d4574e66ed485ca617fe78078a7dba674937bb3",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-12 18:10:31",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "629700c6fb58a48ce5c34e9e830225fad3e62634",
-            "description": "Malicious SSL certificate - DCAgentRMM C&C",
-            "timestamp": "2026-10-12 07:35:26",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "DCAgentRMM",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "6ae4974b641caa8b6aae8d3392e7fb4f8c7e3577",
-            "description": "Malicious SSL certificate - DCAgentRMM C&C",
-            "timestamp": "2026-10-12 07:35:25",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "DCAgentRMM",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "245f189a60a8b20a5dc562134b3d55d6539ac186",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-12 06:13:42",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "ab1d61a4f4692b105daa345a7185119f0d29cb79",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-12 06:13:40",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "6def2654b3b68fb89142113e6c5ad1b9e866134c",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-05 13:04:04",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "920de17c5bfce79df2950dacfb6a1f473e918edc",
-            "description": "Malicious SSL certificate - AokigaharaStealer C&C",
-            "timestamp": "2026-10-05 12:57:51",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "AokigaharaStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "184e5ede55f2eaf584182989d8a41411b6d34ae0",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-10-05 08:51:24",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "77c620cd80ac90a263808350b4133b607d973373",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-10-05 08:42:42",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "4e01833ef19ddbe7747012a4b08e54601bc318ae",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-10-05 08:17:27",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "9df78fcc97d1d3ee0d6a49ad2f2ac31559d77e8b",
-            "description": "Malicious SSL certificate - Malware C&C",
-            "timestamp": "2026-10-05 08:13:44",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Malware",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "4bacdd95bace5a7e29064123c1326e2035f617c6",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-10-05 08:13:13",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "f8f56c66c440df5666400e34a532c04d6ca4e5b0",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-05 08:12:45",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "a06e3d9da60d6d6b57b1ef0bc4bf4a5187196fef",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-05 08:12:29",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "9d97ad9422a82188bb315281c6a5afdc851a04c1",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-10-05 08:11:17",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "3ab97a242ba3d2cfb46ca928f9941131f0849b59",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-10-05 08:08:58",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "ff19b149ab6b98a3051ae96de6c0942ab0444fa0",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-10-05 08:08:28",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "a600c01abd88a26bd9187ec2805992644f98ae8f",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-10-05 08:04:34",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "0ef7a55ce8aea56c72d1486b2a42d43c85ae1ff0",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-05 06:26:03",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "0db74536080bbf99f4e8e8b53efd477d1ccaf3e0",
-            "description": "Malicious SSL certificate - Malware C&C",
-            "timestamp": "2026-09-20 09:46:58",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Malware",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "8daac8268eaa54e2c2d1aef6108fba9ba29eaa36",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-09-20 08:21:52",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "372b91c0d31a75b4e1765af998d984881e34dab1",
-            "description": "Malicious SSL certificate - AsyncRAT C&C",
-            "timestamp": "2026-09-20 06:37:43",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "AsyncRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "dec7517543aba8ea73a1b336a0e72230bdfab6cc",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-09-20 06:34:44",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "4c48cf2aee29c6b3dd9aceb27ae6674b27cec999",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-09-20 06:31:38",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "cc50b31d95b1d87ac2b597a84544d9368780978a",
-            "description": "Malicious SSL certificate - OrcusRAT C&C",
-            "timestamp": "2026-09-20 06:31:03",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "OrcusRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "ca488616709ba9b2d92517094a073d4b6c6849f1",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-09-20 06:30:52",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "ed64fe5bf9ba187fb8b7a54fce4a986d6681f4f2",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-09-20 06:30:43",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "15a05c644b5ec4ed5c0ba785992c3a4410fbef2a",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-09-20 06:29:48",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "efdc9593038f9c5962ec9529b7dd02ce4b40f6c9",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-09-20 06:29:35",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "3a91a4aef42d019cf22e2f7a7ee737cff41012cf",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-09-20 06:29:25",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "7704ef9bd99fb57c8f194fdf7fdc950d4bcd26af",
-            "description": "Malicious SSL certificate - DCAgentRMM C&C",
-            "timestamp": "2026-09-20 06:28:45",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "DCAgentRMM",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "009a05eaf082d20ae13a65abda12afd959cd76de",
-            "description": "Malicious SSL certificate - VenomRAT C&C",
-            "timestamp": "2026-09-13 19:23:01",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-11 15:37 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-11T15:37:26.351760+05:30",
-            "campaign": "VenomRAT",
-            "confidence": "High"
+            "type": "ip",
+            "indicator": "102[.]210[.]148[.]92",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]210[.]149[.]105",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]210[.]57[.]21",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]216[.]240[.]51",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]220[.]160[.]109",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]220[.]160[.]117",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]220[.]160[.]67",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-12 11:15 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-12 11:15 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-12T11:15:19.119838+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
         }
     ],
     "dailySummary": {
         "stats": {
-            "totalIndicators": 106875,
+            "totalIndicators": 105331,
             "activeSources": 9,
-            "criticalAlerts": 47008,
+            "criticalAlerts": 47002,
             "activeCampaigns": 224
         },
         "topThreats": [
@@ -2452,9 +2342,9 @@ window.threatIntelData = {
             },
             {
                 "category": "C2",
-                "count": 11658,
-                "trend": "up",
-                "percentage": 307
+                "count": 11652,
+                "trend": "stable",
+                "percentage": 0
             },
             {
                 "category": "Botnet",
@@ -2464,9 +2354,9 @@ window.threatIntelData = {
             },
             {
                 "category": "Phishing",
-                "count": 3818,
+                "count": 3518,
                 "trend": "stable",
-                "percentage": 0
+                "percentage": -7
             }
         ],
         "targetedSectors": [
@@ -2490,14 +2380,14 @@ window.threatIntelData = {
         "campaigns": [
             {
                 "name": "CINS Threat List",
-                "count": 38398,
+                "count": 37242,
                 "types": [
                     "ip"
                 ],
                 "sampleIndicators": [
+                    "1[.]117[.]232[.]51",
                     "1[.]14[.]3[.]170",
-                    "1[.]145[.]6[.]181",
-                    "1[.]15[.]14[.]29"
+                    "1[.]14[.]97[.]198"
                 ]
             },
             {
@@ -2514,36 +2404,36 @@ window.threatIntelData = {
             },
             {
                 "name": "SSH Attacks",
-                "count": 10454,
+                "count": 10432,
                 "types": [
                     "ip"
                 ],
                 "sampleIndicators": [
+                    "1[.]1[.]220[.]166",
                     "1[.]116[.]125[.]33",
-                    "1[.]12[.]252[.]163",
-                    "1[.]12[.]55[.]80"
+                    "1[.]12[.]252[.]163"
                 ]
             },
             {
                 "name": "Generic Phishing",
-                "count": 3781,
+                "count": 3472,
                 "types": [
                     "url"
                 ],
                 "sampleIndicators": [
-                    "hxxps://exoneration-clearance-10ba[.]s4564[.]workers[.]dev/analysis_workspace/",
-                    "hxxps://4824uhi2ds021-sjkfdbbqkw3ugkdjsaerf[.]vercel[.]app/case/100081295808699",
-                    "hxxps://okjhgfr[.]eu[.]cc/"
+                    "hxxps://face-book-1[.]blogspot[.]com/",
+                    "hxxps://clientesdaviviend[.]usthemeparkadventures[.]com/",
+                    "hxxp://svpr0tecciones2026[.]wasmer[.]app/"
                 ]
             },
             {
                 "name": "Vidar",
-                "count": 1796,
+                "count": 1794,
                 "types": [
-                    "hash",
-                    "url",
                     "ssl-cert",
-                    "domain"
+                    "url",
+                    "domain",
+                    "hash"
                 ],
                 "sampleIndicators": [
                     "963c8d952db068f9cd6b76e2313e69296ca6124f57755eeaa8c008ee05d349be",
@@ -2553,7 +2443,7 @@ window.threatIntelData = {
             },
             {
                 "name": "Spamhaus DROP List",
-                "count": 1759,
+                "count": 1699,
                 "types": [
                     "ip-range"
                 ],
@@ -2567,10 +2457,10 @@ window.threatIntelData = {
                 "name": "AsyncRAT",
                 "count": 1629,
                 "types": [
-                    "hash",
                     "ssl-cert",
                     "domain",
-                    "ip"
+                    "ip",
+                    "hash"
                 ],
                 "sampleIndicators": [
                     "195fec1204186bb02fde9ac09f5a45add84dde09533400a354a2d97fd6b20acd",
@@ -2582,9 +2472,9 @@ window.threatIntelData = {
                 "name": "Cobalt Strike",
                 "count": 1183,
                 "types": [
-                    "hash",
+                    "domain",
                     "ip",
-                    "domain"
+                    "hash"
                 ],
                 "sampleIndicators": [
                     "4d12d57d6db212de40d9b28811b1e19b",
@@ -2608,8 +2498,8 @@ window.threatIntelData = {
                 "name": "QuasarRAT",
                 "count": 732,
                 "types": [
-                    "hash",
-                    "ssl-cert"
+                    "ssl-cert",
+                    "hash"
                 ],
                 "sampleIndicators": [
                     "898a138ef42c7846cd641bd8406a9ec940991b26113389bbc847648a76cf104c",
@@ -2622,8 +2512,8 @@ window.threatIntelData = {
     "snapshotMetrics": {
         "topAttackVector": "Malicious IPs",
         "mostTargetedRegion": "North America",
-        "fastestRisingThreat": "AsyncRAT",
-        "totalAttacksThisHour": 29363,
-        "lastCalculated": "2026-12-11 15:37 IST"
+        "fastestRisingThreat": "Financial Phishing",
+        "totalAttacksThisHour": 19709,
+        "lastCalculated": "2026-12-12 11:15 IST"
     }
 };
