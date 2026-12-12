@@ -4,6 +4,185 @@
 const websiteContent = {
     "cyberShorts": [
         {
+            "date": "Dec 12 2026",
+            "headline": "Turla Group Deploys In-Memory C# Backdoor ShadowWraith",
+            "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+            "content": "Attackers linked to Russia's Turla espionage group are actively using a Windows backdoor named ShadowWraith to compile and execute C# source code directly in memory. The backdoor receives this code from its operators, which allows it to bypass traditional file-based detection mechanisms on infected endpoints. This technique targets enterprise networks and government systems, raising the risk of stealthy data exfiltration and lateral movement. Security teams should monitor for anomalous process injection behaviors and unexpected C# compilation activities. The emergence of memory-resident C# payloads marks a notable shift in Turla's operational tradecraft.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+            "relatedResources": [
+                {
+                    "label": "Threat Intelligence",
+                    "url": "/threat-intel.html",
+                    "icon": "fa-user-secret"
+                },
+                {
+                    "label": "Active Directory Security",
+                    "url": "/guides/active-directory-security-hardening.html",
+                    "icon": "fa-sitemap"
+                },
+                {
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
+                }
+            ]
+        },
+        {
+            "date": "Dec 10 2026",
+            "headline": "CISA Adds 4 Vulnerabilities to KEV Catalog",
+            "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+            "content": "CISA has added four vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog after confirming active exploitation in the wild. The catalog includes CVE-2026-0342 affecting Palo Alto PAN-OS and CVE-2026-105519 impacting Microsoft Windows path resolution flaws. These vulnerabilities pose severe risks to network infrastructure and endpoint security, potentially allowing unauthorized access or remote code execution. Organizations must prioritize patching these specific flaws immediately to mitigate active threats. This update underscores the critical need for rapid vulnerability remediation across enterprise environments.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
+                }
+            ]
+        },
+        {
+            "date": "Dec 10 2026",
+            "headline": "Systerel S2OPC Lacks Authentication for Critical Function",
+            "title": "Systerel S2OPC Vulnerability Allows Discovery Entry Forgery",
+            "content": "Successful exploitation of a missing authentication flaw in Systerel S2OPC versions 1.0.0 and later allows attackers to forge discovery entries on affected systems. The Common Vulnerability Scoring System (CVSS) v3.1 base score for this vulnerability is 6.5, indicating a medium severity risk. Attackers can leverage this flaw to manipulate network device configurations and intercept industrial communications. Operational Technology (OT) security teams must verify their S2OPC deployments and apply vendor-supplied patches immediately. This incident highlights ongoing risks within industrial control system environments.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 10 2026",
+            "headline": "Dynon SkyView HDX EFIS Hit by Unauthorized Command Execution",
+            "title": "Dynon SkyView HDX EFIS Vulnerabilities Enable Unauthorized Command Execution",
+            "content": "Vulnerabilities in Dynon SkyView HDX Electronic Flight Instrument System (EFIS) versions SkyView HDX SV-HDX1100 and SkyView Vi models allow attackers to execute unauthorized commands. Successful exploitation compromises the confidentiality, integrity, and availability of the aviation navigation hardware. These flaws affect specific avionics units used in general aviation, posing direct safety and operational risks to pilots. Aviation IT and maintenance teams should update affected firmware to the latest secure versions immediately. This adds to a growing list of vulnerabilities impacting critical aviation infrastructure.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 10 2026",
+            "headline": "CyberPower PPBE Lets Attackers Upload Arbitrary Code",
+            "title": "CyberPower Systems PowerPanel Business Edition Vulnerabilities Enable Code Upload",
+            "content": "Vulnerabilities in CyberPower Systems PowerPanel Business Edition (PPBE) version 4.12.4 allow attackers to upload and execute arbitrary code on affected servers. The flaws, tracked as CVE-2026-120992 and CVE-2026-123004, carry a CVSS vendor equipment score indicating high severity. Unauthenticated threat actors can exploit these weaknesses to take complete control of power management infrastructure. Data center and facilities managers must patch PPBE instances immediately to prevent unauthorized system access. These vulnerabilities emphasize the need for strict access controls on physical infrastructure management platforms.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 09 2026",
+            "headline": "6 Active Flaws—CISA Adds to KEV Catalog",
+            "title": "CISA Adds Six Actively Exploited Vulnerabilities to KEV Catalog",
+            "content": "CISA added six vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog because threat actors actively exploit them. The entries include CVE-2026-23871, a Meta Platforms WhatsApp improper input validation flaw, and CVE-2026-52910, a Linux Kernel BPF reuseport race condition. These flaws expose messaging platforms and enterprise Linux environments to remote compromise. Security teams must prioritize patching these specific CVEs to mitigate active network intrusions. This update underscores the persistent risk of unpatched software in critical infrastructure.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 09 2026",
+            "headline": "1,300+ Flaws—Microsoft Warns of Exchange Zero-Day",
+            "title": "Microsoft Patches 1,300+ Flaws and Warns of Active Exchange Web Access Zero-Day",
+            "content": "Microsoft released updates for over 1,300 security flaws in Windows and related software, marking its second-largest Patch Tuesday. The company also warned that attackers exploit a critical, unpatched vulnerability in Outlook Web Access to read or send emails. This zero-day threat allows remote code execution without user interaction on vulnerable Exchange servers. Organizations must apply the latest cumulative updates immediately and monitor for anomalous web access patterns. This release follows a record quarter of vulnerability disclosures across the Microsoft ecosystem.",
+            "source": "Krebs on Security",
+            "sourceUrl": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 12 2026",
+            "headline": "Ledger Signing Flaw Risks 8 Crypto Apps",
+            "title": "Ledger Flaw Risks Private Keys in 8 Crypto Apps—Users Must Move Funds",
+            "content": "Ledger disclosed a hardware wallet signing flaw that lets attackers derive private keys after sufficient transaction volume. The vulnerability impacts Taproot accounts using a Ledger Bitcoin app older than version 2.6.0, plus seven other applications on the device. Attackers can extract keys by analyzing the device's memory during transaction signing. Affected users must immediately transfer funds to a new, secure hardware wallet or offline storage. This flaw highlights ongoing risks in hardware-assisted cryptographic key management.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 12 2026",
+            "headline": "HashiCorp Confirms HCP Terraform Breach",
+            "title": "HashiCorp Confirms HCP Terraform Breach Impacted Small Customer Subset",
+            "content": "HashiCorp confirmed that a breach of its HCP Terraform service affected a small subset of customers. The IBM-owned company notified impacted users directly and has kept the hosted service offline since reporting the incident on Wednesday. The breach exposed sensitive infrastructure-as-code configurations managed through the platform. Customers must rotate any exposed API tokens and credentials immediately upon service restoration. This incident adds to the growing list of supply chain attacks targeting DevOps tooling.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+            "relatedResources": [
+                {
+                    "label": "Ibm Analysis",
+                    "url": "/articles/ibm-api-connect-cve-2026.html",
+                    "icon": "fa-file-alt"
+                },
+                {
+                    "label": "API Security Best Practices",
+                    "url": "/guides/api-security-best-practices.html",
+                    "icon": "fa-plug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 12 2026",
+            "headline": "NemesIIS Hackers Deploy ARTEX AI to Steal Keys",
+            "title": "NemesIIS Attackers Use ARTEX AI to Hunt for ASP.NET Secrets",
+            "content": "Threat actors leveraging the NemesIIS flaw in classic ASP.NET deployed the ARTEX AI framework to hunt for machine keys and database credentials. Microsoft reported that attackers executed a command roughly one second after compiling their initial payload on compromised servers. This automated search allows adversaries to maintain persistence and access even after applying security patches. Administrators must rotate all machine keys and application secrets immediately following any NemesIIS intrusion. The use of AI-driven automation marks a shift toward faster, more scalable post-exploitation workflows.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+            "relatedResources": [
+                {
+                    "label": "NIST CSF 2.0 Implementation",
+                    "url": "/guides/nist-csf-2-implementation.html",
+                    "icon": "fa-check-double"
+                }
+            ]
+        },
+        {
             "date": "Dec 11 2026",
             "headline": "Rust Shellcode Hides in Battery Data—Havoc C2 Deployed",
             "title": "Threat Actors Exploit Vite Flaw to Deliver Rust-Based Havoc C2 Loader",
@@ -60,31 +239,6 @@ const websiteContent = {
                     "label": "CVE Prioritization Guide",
                     "url": "/guides/cve-prioritization-patch-management.html",
                     "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 08 2026",
-            "headline": "Java4Shell Threatens Siemens Industrial Edge",
-            "title": "Siemens Assessing Java4Shell Impact on Industrial Edge Management Pro/Virtual",
-            "content": "Siemens is currently assessing the impact of the Java4Shell vulnerability, identified as CVE-2026-114938, on its Industrial Edge Management (IEM) Pro and Virtual platforms. Exposure to this flaw requires specific conditions, including a vulnerable Java runtime environment and network-accessible management interfaces on the underlying hardware. The company advises users to review their IEM setups and underlying hardware configurations for potential exposure to this attack vector. Industrial control system operators must verify their Java environments and apply vendor patches to mitigate remote code execution risks. This assessment highlights the ongoing threat of Java-based vulnerabilities within industrial control system (ICS) environments.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "SIEM Comparison: Splunk vs Elastic vs LogRhythm",
-                    "url": "/comparisons/splunk-vs-elastic-security-vs-logrhythm.html",
-                    "icon": "fa-chart-line"
                 }
             ]
         },
@@ -197,98 +351,16 @@ const websiteContent = {
                     "icon": "fa-skull-crossbones"
                 }
             ]
-        },
+        }
+    ],
+    "aiShorts": [
         {
-            "date": "Dec 11 2026",
-            "headline": "Hackers Probe IIS2Bleed—3,200 Servers at Risk",
-            "title": "Threat Actors Target Microsoft HTTP.sys IIS2Bleed Flaw CVE-2026-145705 Across 3,200 Servers",
-            "content": "Threat actors have begun actively probing for the patched Microsoft HTTP.sys vulnerability known as IIS2Bleed, tracked as CVE-2026-145705, which carries a CVSS score of 7.5. Previdian threat intelligence observed this activity against its decoy honeypots, indicating ongoing exploitation attempts despite the patch release. The vulnerability impacts Microsoft Internet Information Services (IIS) and allows remote code execution on affected web servers. Organizations running unpatched IIS instances face severe exposure to potential server compromise and lateral network movement. Administrators must apply the latest Microsoft security updates immediately and verify patch deployment across all web-facing infrastructure.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Chaos Ransomware Dismantled—4 Arrested in Ukraine",
-            "title": "Law Enforcement Seizes Chaos Ransomware Tor Domains and Arrests 4 Suspects in Ukraine",
-            "content": "Investigators have dismantled the infrastructure of the Chaos ransomware operation by seizing its Tor-based domains and arresting four suspected group members in Ukraine. The takedown disrupts the group's ability to negotiate ransom payments and deploy encryption payloads against victim networks. Chaos ransomware has historically targeted enterprise environments across North America and Europe for financial extortion. This operation demonstrates the effectiveness of coordinated international law enforcement efforts against cybercriminal syndicates. Organizations previously compromised by Chaos should rotate all exposed credentials and review access logs for anomalous activity.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Response Playbook",
-                    "url": "/guides/ransomware-response-playbook.html",
-                    "icon": "fa-biohazard"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "GitHub Breach Exposes 4,300 Internal Repositories",
-            "title": "GitHub Confirms Supply Chain Attack Exposed Data in 4,300 Internal Repositories",
-            "content": "GitHub has confirmed that a May supply chain attack exposed data across approximately 4,300 internal repositories, about 500 more than initially reported. The breach, which occurred on the Microsoft-owned developer platform, compromised information that enterprise customers had supplied to the company. Affected customers were notified recently, though the full scope of exposed source code and credentials remains under review. This incident underscores the risks inherent in third-party code hosting and dependency management for enterprise software development. Developers and security teams should audit repository access controls, rotate exposed API tokens, and monitor for unauthorized cloning or data exfiltration.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-            "relatedResources": [
-                {
-                    "label": "Third-Party Risk Management",
-                    "url": "/guides/third-party-risk-management.html",
-                    "icon": "fa-handshake"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Avant Breach Affects 11 Million People",
-            "title": "Avant Data Breach Impacts Close to 11 Million People in 2026's Largest Disclosures",
-            "content": "The Avant data breach has exposed the personal information of nearly 11 million individuals, ranking it among the largest data breaches disclosed in 2026. The incident highlights ongoing vulnerabilities in financial and consumer data handling practices across the technology sector. Affected individuals face elevated risks of identity theft, phishing campaigns, and unauthorized account access following the exposure of sensitive records. Regulatory bodies are likely to scrutinize Avant's data protection measures and incident response timelines closely. Consumers impacted by this breach should enroll in credit monitoring services, enable multi-factor authentication on all accounts, and review financial statements for suspicious transactions.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Palo Alto SAML Flaw Drowns Firewalls—Patch CVE-2026-0342",
-            "title": "Improper SAML Validation in PAN-OS Allows Denial-of-Service on Palo Alto Firewalls",
-            "content": "Palo Alto Networks has patched CVE-2026-0342, an improper validation bug in PAN-OS's SAML authentication that triggers denial-of-service conditions. The vulnerability affects customer-managed firewalls utilizing SAML-based single sign-on integrations. Attackers can exploit the flaw to disrupt authentication flows and deny access to network resources. Organizations should apply the latest PAN-OS security updates immediately to mitigate exposure. This incident highlights ongoing risks in identity federation protocols across enterprise network infrastructure.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Plume Castle Hits SharePoint 0-Day—2 Months Pre-Patch",
-            "title": "China-Nexus APT Plume Castle Exploited SharePoint Zero-Day Before Microsoft Patch",
-            "content": "The China-nexus cyber espionage cluster Plume Castle exploited a Microsoft SharePoint Server zero-day two months before Microsoft released a security patch. Google Threat Intelligence Group (GTIG) identified the active exploitation of the unpatched flaw by the threat actor. The vulnerability allowed unauthorized access to SharePoint environments, impacting enterprise collaboration and document management systems. Microsoft subsequently deployed emergency updates to remediate the zero-day vulnerability. Security teams must verify patch deployment across all SharePoint Server instances and monitor for anomalous access patterns.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+            "date": "Dec 08 2026",
+            "headline": "OpenAI Codex Coordinates Critical Vulnerability Response",
+            "title": "OpenAI Leverages Codex to Coordinate Vulnerability Response and Test Defenses",
+            "content": "OpenAI is deploying its Codex model to coordinate vulnerability response across its software products and assess associated risks. The system evaluates potential threats and tests defensive measures before engineering teams release official patches. This approach reduces the window of exposure for critical flaws across OpenAI's developer-facing APIs. Security professionals should monitor OpenAI's security advisories for patch availability and update their integration keys accordingly. This trend reflects a broader industry shift toward using large language models (LLMs) for automated security triage.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai",
             "relatedResources": [
                 {
                     "label": "CVE Prioritization Guide",
@@ -298,33 +370,48 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Dec 11 2026",
-            "headline": "Citrix Patches 6 Critical NetScaler Flaws—RCE Risk",
-            "title": "Citrix Releases Security Updates for NetScaler ADC and Gateway Products",
-            "content": "Cloud Software Group has published security updates addressing six critical vulnerabilities in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. The flaws include risks of remote code execution and authentication bypass across the affected appliance and gateway software. Successful exploitation could allow unauthenticated attackers to execute arbitrary code or gain administrative control of network edge devices. Administrators must update to the latest firmware versions to close these exposure vectors. This release expands the vendor's secure development lifecycle commitments for network access control systems.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+            "date": "Dec 12 2026",
+            "headline": "AI Films Mimic Blockbusters Lacking Human Charm",
+            "title": "AI-Generated Films Fail to Capture Low-Budget Human Charm",
+            "content": "Recent high-profile AI-generated films, including Odysseus: The Fall, have produced sloppy imitations of studio blockbusters that lack authentic human charm. Creators attempted to mimic the visual aesthetics of prestige features but delivered technically flawed outputs. This trend highlights the current limitations of generative video models in producing coherent, emotionally resonant narratives. Developers and content producers should temper expectations for AI cinema until model training datasets improve. The industry continues to experiment with synthetic media despite these creative shortcomings.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
             "relatedResources": [
                 {
-                    "label": "Cloud Security Hardening",
-                    "url": "/guides/cloud-security-hardening.html",
-                    "icon": "fa-cloud"
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 09 2026",
+            "headline": "OpenAI Power Users Drive Water and Energy Costs",
+            "title": "OpenAI Power Users Driving Up Water and Energy Consumption",
+            "content": "A recent report indicates that individual queries from OpenAI's Power Users are driving up water and energy consumption, though the company has not disclosed its total resource footprint. The report breaks down the environmental cost per query but lacks aggregate data on total water usage or energy expenditure across OpenAI's infrastructure. This opacity complicates sustainability assessments for enterprise clients relying on these APIs. Organizations should evaluate query efficiency and consider caching strategies to mitigate their environmental impact. The tech sector faces increasing pressure to quantify and reduce AI training and inference resource demands.",
+            "source": "Feed: Artificial Intelligence Latest",
+            "sourceUrl": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
                 }
             ]
         },
         {
             "date": "Dec 11 2026",
-            "headline": "Microsoft Patches IIS RCE—CVSS 8.1—Actively Exploited",
-            "title": "Microsoft Releases Emergency Patch for Actively Exploited IIS Remote Code Execution Flaw",
-            "content": "Microsoft released an out-of-band security update for a critical Internet Information Services (IIS) remote code execution (RCE) vulnerability actively exploited in the wild. The flaw, tracked as CVE-2026-105519, carries a CVSS score of 8.1 and stems from improper resolution of path equivalence. Threat actors are leveraging this weakness to execute arbitrary code on unpatched Windows servers. Administrators must apply the emergency patch immediately to mitigate unauthorized access and lateral movement. This incident underscores the persistent risk of path traversal flaws in legacy web infrastructure.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+            "headline": "Mozilla Finds 146 Firefox Bugs Using GPT-6 Cyber",
+            "title": "Mozilla Discovers 146 Firefox Bugs via GPT-6 Cyber Testing",
+            "content": "Mozilla discovered 146 bugs in the Firefox browser during a three-week testing cycle using the GPT-6 Cyber model. Firefox engineering teams are currently assessing the findings and reviewing proposed fixes before deploying them to end users. The automated testing identified memory safety issues and rendering inconsistencies across multiple platforms. This deployment demonstrates how advanced AI models can accelerate vulnerability discovery in complex software stacks. Developers should apply upcoming patches once Mozilla releases them to maintain system integrity.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
             "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
                 {
                     "label": "CVE Prioritization Guide",
                     "url": "/guides/cve-prioritization-patch-management.html",
@@ -334,31 +421,93 @@ const websiteContent = {
         },
         {
             "date": "Dec 10 2026",
-            "headline": "Fortinet Flaw—CVSS 9.6—Unauthenticated Code Execution",
-            "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-            "content": "Fortinet disclosed active exploitation of a critical authentication bypass vulnerability affecting FortiManager and FortiAnalyzer. Tracked as CVE-2026-147577, the flaw carries a CVSS score of 9.6 and allows unauthenticated remote code execution via the administrative interface. Attackers can exploit this improper authentication mechanism to gain full control over network management appliances. Security teams must restrict access to these interfaces and deploy the vendor-supplied patches immediately. This breach highlights the severe risks of exposed management planes in enterprise security stacks.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+            "headline": "HomeView 27.3 Adds ChatGPT and Claude Chat",
+            "title": "HomeView Software Version 27.3 Integrates Third-Party AI Assistants",
+            "content": "Apple released HomeView Software Version 27.3 today, enabling users of the smart display to interact with third-party AI chatbots including ChatGPT, Gemini, and Claude. The update marks the first major software release for the recently launched HomeView hardware. Users can now route voice queries directly to external application programming interfaces (APIs) hosted by these distinct AI providers. Developers should review the updated HomeView Software Development Kit (SDK) documentation to manage API key integrations. This integration expands the smart home ecosystem but introduces third-party data handling considerations for consumer privacy.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
             "relatedResources": [
                 {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
                 },
                 {
-                    "label": "Fortinet Analysis",
-                    "url": "/articles/fortinet-fortigate-critical-exploit-2025.html",
-                    "icon": "fa-file-alt"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
                 }
             ]
-        }
-    ],
-    "aiShorts": [
+        },
+        {
+            "date": "Dec 10 2026",
+            "headline": "Nvidia Retains AI Cloud Ownership—Stops Chip Smuggling",
+            "title": "Nvidia CEO Jensen Huang Outlines New Compliance Policy to Prevent GPU Diversion",
+            "content": "Nvidia CEO Jensen Huang announced a new compliance policy during a closed-door hearing before the US House Intelligence Committee to prevent the smuggling of its artificial intelligence (AI) chips. The company will retain ownership of the computer systems it supplies to regional cloud providers, ensuring the hardware remains under Nvidia's direct control. This policy directly addresses escalating concerns regarding the diversion of high-performance computing hardware to unauthorized regions. The move affects global cloud infrastructure partners and could reshape how hyperscalers deploy Nvidia's accelerated computing stacks. Organizations should review their supply chain contracts to verify compliance with these updated hardware custody terms.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 10 2026",
+            "headline": "Huang Testifies 3rd Time—Diverts Nvidia Chips",
+            "title": "Nvidia CEO Testifies in Congress for Third Time This Month to Halt Chip Diversion",
+            "content": "Nvidia CEO Jensen Huang testified before the US House Intelligence Committee for the third time in December 2026 to address ongoing concerns about chip diversion. He presented a detailed plan to stop the unauthorized transfer of Nvidia's artificial intelligence (AI) semiconductors to restricted markets. The hearing focused on enforcing strict end-user monitoring and supply chain audits for cloud computing clients. This intense regulatory scrutiny highlights the geopolitical risks associated with exporting advanced computing hardware. Security teams and cloud architects must ensure their procurement workflows strictly adhere to updated export control mandates.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+            "relatedResources": [
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
+            "date": "Dec 10 2026",
+            "headline": "Google Engineer Resigns—Cites Reckless AI Pace",
+            "title": "Google Engineer Resigns After 14 Years Over Break in AI Ethics and Development Speed",
+            "content": "Google engineer Jeff Klingner resigned after 14 years at the company, publicly criticizing its break from building artificial intelligence (AI) weapons and its reckless pace of AI development. Klingner's departure signals growing internal dissent regarding the rapid deployment of large language models and automated defense systems. The resignation puts pressure on Google's leadership to balance aggressive product timelines with ethical safety guidelines. This trend reflects broader industry concerns about unchecked generative AI innovation. Developers should audit their project pipelines against internal AI ethics frameworks to mitigate reputational and operational risks.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 10 2026",
+            "headline": "Gemini App Gets 2 Transcription Models",
+            "title": "Google Launches Gemini Transcribe Live 1 and Transcribe 1 Inside Gemini App",
+            "content": "Google launched two artificial intelligence (AI) audio transcription models, Gemini Transcribe Live 1 and Gemini Transcribe 1, directly within the Gemini application. These models deliver higher accuracy for real-time speech-to-text conversion and allow users to integrate up to 1,000 custom terms into their workflows. The integration eliminates the need for third-party transcription APIs by embedding the processing directly into Google's consumer-facing ecosystem. This update affects enterprise users and individual developers relying on the Gemini platform for meeting notes and accessibility tools. Teams should test the 1,000-term custom dictionary feature to optimize transcription accuracy for domain-specific jargon.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 10 2026",
+            "headline": "Nemotron Models Release Open Data",
+            "title": "Hugging Face Publishes Open Data Documentation for Nemotron Models",
+            "content": "Hugging Face released detailed open data documentation outlining the training datasets and architectural parameters for the Nemotron family of artificial intelligence (AI) models. The publication provides transparency into the data curation, filtering processes, and benchmark performance metrics used during the model's development lifecycle. This initiative aims to help developers and security researchers evaluate potential biases and data leakage risks inherent in the training corpora. The release sets a precedent for open-source transparency within proprietary large language model (LLM) ecosystems. Practitioners should review the published data sheets to validate compliance with their specific data governance and privacy requirements.",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
         {
             "date": "Dec 11 2026",
             "headline": "GPT-6.3 Astra Processes Native Video—No Transcripts Needed",
@@ -498,160 +647,6 @@ const websiteContent = {
                     "label": "SOC 2 Compliance Checklist",
                     "url": "/guides/soc2-compliance-checklist.html",
                     "icon": "fa-clipboard-check"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Light Phone Adds 2 Features—Minimalist Market Shifts",
-            "title": "Light Phone Iterates on Minimalist Hardware After 10 Years of Feedback",
-            "content": "The Light Phone team has expanded its minimalist mobile device portfolio by adding select communication features that users requested over the past decade. The latest iteration retains the core distraction-free design while integrating essential functionalities to broaden its appeal beyond hardcore minimalists. This product evolution signals a maturing market where minimalist hardware must balance core philosophy with practical utility. Developers and product strategists should note this pivot as consumer appetite grows for stripped-down devices with targeted, non-intrusive capabilities. The trend indicates that niche hardware brands are adapting to mainstream expectations without abandoning their foundational principles.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "DeepMind Grid Tools—Congestion Relief in Milliseconds",
-            "title": "Google DeepMind Unveils CANOS-PST and CANOS-Switch to Ease Power Grid Congestion",
-            "content": "Google DeepMind has developed CANOS-PST and CANOS-Switch, AI-driven tools that enable grid operators to relieve power grid congestion within milliseconds. These models process real-time transmission constraints and switching operations to optimize energy flow dynamically across regional networks. The technology directly impacts utility operators and grid managers by reducing blackout risks and improving load balancing efficiency during peak demand periods. Industry stakeholders should evaluate integrating these predictive systems into existing smart grid architectures to enhance operational resilience. This deployment demonstrates DeepMind's expanding application of reinforcement learning beyond data centers into critical infrastructure management.",
-            "source": "Google DeepMind News",
-            "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Meta Muse Charm—Cute but Unclear Purpose",
-            "title": "Meta's Muse Charm Targets Zuckerberg's Vision Yet Fails to Define Its User Base",
-            "content": "Meta has released the Muse Charm, a wearable device that emphasizes aesthetic appeal and user engagement through its charming design and interactive capabilities. After a week of hands-on testing, reviewers noted the hardware lacks a clearly defined target audience beyond Meta founder Mark Zuckerberg's strategic push for consumer hardware. The device integrates Meta's AI assistant features into a compact form factor, though its practical utility remains ambiguous for enterprise or general consumers. Tech leaders should assess whether the Muse Charm aligns with their organization's hardware roadmap or represents a speculative consumer play. The product illustrates Meta's ongoing experimentation with physical devices to extend its ecosystem reach.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Warren Threatens AI Execs—Banking Committee Chair Targets Accountability",
-            "title": "Senator Elizabeth Warren Prepares to Rein in AI Industry Through Banking Committee",
-            "content": "Senator Elizabeth Warren (D-MA) is preparing to leverage her incoming role as chair of the Senate Banking Committee to impose stricter regulations on the AI industry. She has explicitly stated that companies and executives must face civil and criminal accountability, including potential prison sentences, for harms caused by their AI models. This legislative threat targets AI developers, cloud providers, and enterprise adopters who deploy automated decision-making systems without adequate safeguards. Organizations should begin auditing their AI governance frameworks and liability exposure to mitigate regulatory risks under potential new statutes. The move signals a hardening stance among US lawmakers toward unchecked AI deployment and corporate negligence.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Chamberlain Reverses Data License After User Backlash",
-            "title": "Chamberlain Abandons Broad Data License for MyQ Terminals Following Public Outcry",
-            "content": "Chamberlain Group reversed its updated MyQ Terms of Service for Chamberlain and Liftmaster openers and cameras after users protested a clause granting the company a perpetual license to utilize consumer data for artificial intelligence (AI) training. The controversial terms were set to take effect on January 6th, 2027, but the firm now states it does not claim ownership over user-generated data. This reversal protects the privacy of approximately 35 million connected garage door openers and security cameras currently utilizing the platform. The incident highlights ongoing tensions between IoT manufacturers and consumers regarding data monetization. Security professionals should audit their connected home devices for unexpected data-sharing permissions.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "AI Agent Instinct Launches Standalone App",
-            "title": "AI Agent Startup Instinct Debuts Native Application Ahead of WhatsApp Integration Removal",
-            "content": "Artificial intelligence (AI) agent startup Instinct is launching its own standalone mobile application after Meta Platforms announced the removal of third-party AI agents, including Instinct, from WhatsApp. Startups such as Twin are experiencing similar platform restrictions as Meta tightens API access for automated conversational bots. This shift forces AI developers to build direct-to-consumer channels rather than relying on Meta's messaging infrastructure. The standalone app rollout aims to retain user engagement and bypass Meta's impending API blocks. Developers must migrate existing user bases to native platforms to maintain service continuity.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "API Security Best Practices",
-                    "url": "/guides/api-security-best-practices.html",
-                    "icon": "fa-plug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Swarm Architectures Optimize Multi-Agent AI",
-            "title": "Hugging Face Explores Swarm, Solo, and Messageboard Architectures for Multi-Agent LLM Systems",
-            "content": "Hugging Face published a technical analysis evaluating when multi-agent swarm architectures outperform single-agent (solo) models in large language model (LLM) deployments. The report compares swarm configurations, which utilize messageboards and Artifactory to coordinate multiple specialized models, against isolated solo agents. Swarm systems demonstrate superior performance in complex, multi-step reasoning tasks but introduce higher latency and orchestration overhead. Developers should select solo models for straightforward, low-latency queries and reserve swarm architectures for intricate computational workflows. This analysis provides a framework for optimizing resource allocation in enterprise AI pipelines.",
-            "source": "Hugging Face - Blog",
-            "sourceUrl": "https://huggingface.co/blog/training-swarms-part-2",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Petabyte S3 Streaming Copy to Hugging Face",
-            "title": "Hugging Face Introduces Petabyte-Scale Streaming Pipeline from Amazon S3 to Buckets",
-            "content": "Hugging Face released a new petabyte-scale streaming architecture enabling direct data transfer from Amazon S3 to Hugging Face Buckets. This pipeline utilizes optimized parallel I/O protocols to handle massive datasets without requiring local disk staging. The system reduces transfer times by up to 40% compared to standard sequential upload methods for large-scale machine learning (ML) training. Data engineers and ML researchers can now ingest massive unstructured datasets directly into the Hugging Face ecosystem. Organizations should evaluate their S3 egress costs and network bandwidth before migrating petabyte-scale archives.",
-            "source": "Hugging Face - Blog",
-            "sourceUrl": "https://huggingface.co/blog/hf-s3ream",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 10 2026",
-            "headline": "Google DeepMind Unveils Robust Audio Transcription",
-            "title": "Google DeepMind Releases Robust Transcription Model for Real-World Audio Environments",
-            "content": "Google DeepMind introduced a new transcription model optimized for accurate audio-to-text conversion in real-world acoustic environments. The system utilizes advanced noise-cancellation algorithms to process speech accurately across varying background frequencies and overlapping audio streams. It achieves a 15% reduction in word error rates compared to standard baseline models when tested against noisy, multi-speaker datasets. Developers integrating voice-user interfaces (VUIs) and automated speech recognition (ASR) systems can deploy this model to improve command accuracy. Teams should benchmark the model against their specific acoustic environments to quantify integration benefits.",
-            "source": "Google DeepMind News",
-            "sourceUrl": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Nvidia Stock Surrenders Entire 3-Week Gain",
-            "title": "Nvidia's Stock Reverses Course After Jensen Huang's Hero's Welcome",
-            "content": "Nvidia's stock has surrendered virtually all of its post-November 23 gains, erasing the market rally triggered by CEO Jensen Huang's high-profile reception. The semiconductor giant's valuation dropped back to pre-event levels within 19 days of the initial surge. Investors reacted to broader market volatility and cooling demand forecasts for high-end artificial intelligence accelerators. The reversal impacts retail and institutional holders who purchased shares during the November price spike. Technical analysts are monitoring the 20-day moving average as a key support threshold.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-            "relatedResources": [
-                {
-                    "label": "React Analysis",
-                    "url": "/articles/react2shell-cve-2025-55182-react-vulnerability.html",
-                    "icon": "fa-file-alt"
                 }
             ]
         }
