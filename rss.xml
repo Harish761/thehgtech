@@ -5,15 +5,15 @@
     <link>https://thehgtech.com</link>
     <description>Expert cybersecurity analysis, threat intelligence briefings, ransomware forensics, and zero-day research.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:08:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:29:18 GMT</lastBuildDate>
     <atom:link href="https://thehgtech.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Inside Microsoft&#x27;s 60-Day Crisis: Azure Outage, Entra Leak &amp; VEO (2026)</title>
       <link>https://thehgtech.com/articles/inside-microsoft-60-day-crisis-veo-entra-leak-azure-outage-2026.html</link>
       <guid isPermaLink="true">https://thehgtech.com/articles/inside-microsoft-60-day-crisis-veo-entra-leak-azure-outage-2026.html</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Evidence-based forensic analysis of Microsoft&#x27;s Oct–Dec 2026 crisis: 60,000-eligible VEO, M365 EX1550543 outage, Entra Connect Health leak, and Azure YG6T-SK8 RDAgent failure.</description>
-      <content:encoded><![CDATA[<p>Evidence-based forensic analysis of Microsoft's Oct–Dec 2026 crisis: 60,000-eligible VEO, M365 EX1550543 outage, Entra Connect Health leak, and Azure YG6T-SK8 RDAgent failure.</p><p><a href="https://thehgtech.com/articles/inside-microsoft-60-day-crisis-veo-entra-leak-azure-outage-2026.html">Read the full analysis at TheHGTech</a></p>]]></content:encoded>
+      <description>Evidence-based forensic analysis of Microsoft&#x27;s Oct–Dec 2026 crisis: VEO restructuring, M365 EX1550543 outage, Entra Connect Health API exposure, and Azure YG6T-SK8 RDAgent failure.</description>
+      <content:encoded><![CDATA[<p>Evidence-based forensic analysis of Microsoft's Oct–Dec 2026 crisis: VEO restructuring, M365 EX1550543 outage, Entra Connect Health API exposure, and Azure YG6T-SK8 RDAgent failure.</p><p><a href="https://thehgtech.com/articles/inside-microsoft-60-day-crisis-veo-entra-leak-azure-outage-2026.html">Read the full analysis at TheHGTech</a></p>]]></content:encoded>
     </item>
     <item>
       <title>No Sleep November 2026: Major Breaches, Trends &amp; Defender Lessons</title>
