@@ -1,6 +1,31 @@
 {
     "articles": [
         {
+            "id": "microsoft-60-day-crisis-veo-entra-leak-azure-outage-2026",
+            "date": "December 14, 2026",
+            "category": "Enterprise Security",
+            "badge": "INVESTIGATION",
+            "title": "Inside Microsoft's 60-Day Operational Crisis: VEO Restructuring, M365 & Azure Outages, and the Entra Connect Health Leak",
+            "excerpt": "Evidence-based forensic analysis of Microsoft's Oct–Dec 2026 crisis: 60,000-eligible VEO, M365 EX1550543 gateway collapse, 119-day Entra Connect Health API leak, and Azure YG6T-SK8 RDAgent failure that grounded 287 IndiGo flights.",
+            "tags": [
+                "Microsoft Azure",
+                "Azure Outage",
+                "YG6T-SK8",
+                "RDAgent",
+                "Entra Connect Health",
+                "Microsoft 365",
+                "EX1550543",
+                "VEO",
+                "Cloud Security",
+                "Enterprise Security"
+            ],
+            "author": "Harish G",
+            "featured": true,
+            "readTime": "18 min read",
+            "image": "/images/articles/microsoft-60-day-crisis-outages-entra-veo-2026.png",
+            "externalUrl": "/articles/inside-microsoft-60-day-crisis-veo-entra-leak-azure-outage-2026.html"
+        },
+        {
             "id": "no-sleep-november-2026-cybersecurity-retrospective",
             "date": "December 01, 2026",
             "category": "Threat Analysis",
