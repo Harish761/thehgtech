@@ -4,183 +4,151 @@
 const websiteContent = {
     "cyberShorts": [
         {
-            "date": "Dec 11 2026",
-            "headline": "Rust Shellcode Loader Targets Vite—Deploy Havoc C2",
-            "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-            "content": "Threat actors are exploiting CVE-2026-140097, a critical improper encoding flaw in Vite, to deploy a Rust-based shellcode loader. This loader establishes the Havoc command-and-control (C2) framework on compromised hosts. The attack chain specifically hides malicious payloads within battery chemistry data. Developers using Vite as a frontend build tool and development server face immediate compromise risks. Teams must update Vite to the latest patched version and monitor build logs for anomalous chemistry data strings.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "CISA Adds 1 KEV—Vite Encoding Flaw",
-            "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-            "content": "CISA has added CVE-2026-140097 to its Known Exploited Vulnerabilities (KEV) Catalog based on active exploitation evidence. This Vite improper encoding or escaping of output vulnerability serves as a frequent attack vector for malicious cyber actors. Organizations running vulnerable Vite instances face severe risks of remote code execution. Administrators must prioritize patching this specific CVE immediately to align with federal compliance mandates. This addition underscores the escalating threat landscape targeting frontend development tools.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 08 2026",
-            "headline": "Java4Shell Threatens Siemens Edge—Check IEM",
-            "title": "Siemens Industrial Edge Management Pro/Virtual",
-            "content": "Siemens is assessing the impact of Java4Shell (CVE-2026-114938) on its Industrial Edge Management (IEM) and underlying hardware. Exposure requires specific conditions, including a vulnerable Java runtime environment within the IEM setup. Industrial control system operators must verify their configurations immediately to prevent potential unauthorized access. The company advises customers to review system logs and apply vendor-supplied patches. This incident highlights the ongoing risk of legacy Java vulnerabilities in critical infrastructure.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "SIEM Comparison: Splunk vs Elastic vs LogRhythm",
-                    "url": "/comparisons/splunk-vs-elastic-security-vs-logrhythm.html",
-                    "icon": "fa-chart-line"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Chaos Ransomware Takedown—4 Arrested",
-            "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-            "content": "International police dismantled the Chaos ransomware operation and arrested four members in a coordinated takedown. This marks the group's second disruption in two years, though authorities seized less money than in prior operations. The successful apprehension reduces the immediate threat of Chaos-affiliated attacks against enterprise networks. Security teams should verify their incident response plans and review threat intelligence feeds for residual Chaos affiliates. This operation demonstrates sustained global law enforcement commitment to disrupting ransomware ecosystems.",
-            "source": "darkreading",
-            "sourceUrl": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+            "date": "Dec 14 2026",
+            "headline": "Kazu Ransomware Operator Arrested in Morocco",
+            "title": "Suspected Kazu Ransomware Operator Arrested in Morocco After Hitting 42 Organizations",
+            "content": "Moroccan authorities arrested the suspected operator of the Kazu ransomware gang, which has targeted at least 42 organizations since mid-2025. The threat actors compromised healthcare and government sectors across multiple industries. This arrest disrupts an active campaign that deployed ransomware to encrypt critical infrastructure. Security teams should review their endpoint detection and response logs for Kazu-related artifacts. The case highlights ongoing international efforts to dismantle persistent ransomware syndicates.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
             "relatedResources": [
                 {
                     "label": "Ransomware Response Playbook",
                     "url": "/guides/ransomware-response-playbook.html",
                     "icon": "fa-biohazard"
+                },
+                {
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
                 }
             ]
         },
         {
-            "date": "Dec 11 2026",
-            "headline": "NemesIIS Exploitation Surges—Hunt ASP.NET Keys",
-            "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-            "content": "Attackers have launched several thousand exploitation attempts against the critical NemesIIS flaw in Microsoft Internet Information Services (IIS). Patching alone may not fully mitigate the threat, as adversaries actively hunt for exposed ASP.NET keys to maintain persistence. Web server administrators face severe risks of unauthorized configuration access and data exfiltration. Teams must rotate exposed keys immediately and implement network segmentation for IIS assets. This surge reflects a broader trend of threat actors weaponizing legacy web server misconfigurations.",
-            "source": "darkreading",
-            "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+            "date": "Dec 14 2026",
+            "headline": "Vite RCE Flaw Exploited Pre-CVE—Patch Immediately",
+            "title": "Critical Vite Vulnerability Exploited Before CVE Publication Allows RCE",
+            "content": "Attackers exploited a critical unauthenticated remote code execution (RCE) vulnerability in Vite prior to its public disclosure as CVE-2026-140097. The flaw allows unauthenticated attackers to execute arbitrary code on affected development servers. The vulnerability impacts Vite build tools used by numerous web applications and developer environments. Organizations must upgrade to patched versions and audit their continuous integration pipelines. This incident underscores the risk of exploiting unpatched software before formal vulnerability tracking.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
             "relatedResources": [
                 {
-                    "label": "Network Segmentation & Zero Trust",
-                    "url": "/guides/network-segmentation-zero-trust.html",
-                    "icon": "fa-project-diagram"
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
                 }
             ]
         },
         {
-            "date": "Dec 11 2026",
-            "headline": "USPS Zero-Percent Failure Rate Targeted Ballots",
-            "title": "Inspector General Confirms USPS Planned Zero-Percent Failure Rate for Non-Compliant Mail Ballots",
-            "content": "The US Postal Service (USPS) Inspector General validated whistleblower allegations that the agency planned to implement a zero-percent failure rate for mail ballots or envelopes that did not comply with new regulations. USPS rushed its information technology (IT) implementation to meet this strict mandate, raising concerns about election integrity. The watchdog confirmed these findings in a recent report, highlighting systemic pressures on postal workers processing political mail. Security professionals and election officials should review USPS ballot handling protocols for compliance gaps. This development underscores ongoing vulnerabilities in the nation's mail-in voting infrastructure.",
-            "source": "CyberScoop",
-            "sourceUrl": "https://cyberscoop.com/usps-inspector-general-report-mail-in-ballot-rejection-rules/",
+            "date": "Dec 14 2026",
+            "headline": "Kryptos Logic Supplied Zero-Days for Predator Spyware",
+            "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+            "content": "Amnesty International's Security Lab and Lighthouse Reports identified that Kryptos Logic, a U.S. security company, supplied zero-day exploits used by Intellexa's Predator spyware. Attackers deployed these zero-days to compromise mobile phones from at least 2021 through 2024. The spyware targeted journalists, activists, and government officials with advanced intrusion capabilities. Developers and security researchers should audit third-party vulnerability supply chains for undisclosed exploits. This revelation exposes critical risks in the legitimate vulnerability research and sales ecosystem.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+            "relatedResources": [
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
+            "date": "Dec 14 2026",
+            "headline": "MedCom Breach Exposes 500,000 Patient Records",
+            "title": "MedCom Solutions Data Breach Affects 500,000 People via Third-Party Server Hack",
+            "content": "Hackers stole sensitive patient information from MedCom Solutions servers hosted by a third-party service provider. The breach exposed the personal health data of 500,000 individuals across the affected patient database. Healthcare organizations relying on third-party hosting must verify their vendor access controls and encryption standards. Affected patients should monitor for identity theft and enroll in credit monitoring services. This incident reinforces the severe impact of third-party supply chain compromises on healthcare data integrity.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+            "relatedResources": [
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
+            "date": "Dec 14 2026",
+            "headline": "Deloitte Payroll Breach Exposes Employee Financial Data",
+            "title": "Deloitte Notifies US Employees of Payroll Data Breach from September Access",
+            "content": "Deloitte notified its U.S. employees of a payroll data breach after a threat actor accessed sensitive payroll records in September. The compromised records contain employees' personal identifiers and financial information. The firm has initiated an internal investigation and is working with law enforcement to identify the perpetrator. Affected employees should review their financial statements for unauthorized transactions and enable multi-factor authentication. This breach illustrates the persistent risk of insider-accessible corporate financial data to targeted cybercriminals.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
             "relatedResources": []
         },
         {
-            "date": "Dec 11 2026",
-            "headline": "Foreign Hackers Breach 2 Pentagon Networks",
-            "title": "Foreign Adversary Breaches Two US Cyber Command Networks Using Modified AI Tool",
-            "content": "A foreign adversary successfully breached two networks belonging to the US Cyber Command, according to unnamed sources. Investigators suspect the attackers utilized a modified artificial intelligence (AI) tool to facilitate the intrusion. The breach exposes critical defense infrastructure to potential espionage and data exfiltration. US government agencies must immediately audit their network segmentation and AI supply chains. This incident highlights the growing threat of state-sponsored actors weaponizing generative AI for cyber espionage.",
-            "source": "Malwarebytes",
-            "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks",
-            "relatedResources": [
-                {
-                    "label": "Network Segmentation & Zero Trust",
-                    "url": "/guides/network-segmentation-zero-trust.html",
-                    "icon": "fa-project-diagram"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Microsoft Rushes IIS Out-of-Band Patch",
-            "title": "Microsoft Issues Out-of-Band Fix for Actively Exploited IIS Remote Code Execution Vulnerability",
-            "content": "Microsoft released an out-of-band security update to address a remotely exploitable vulnerability in Internet Information Services (IIS). Attackers are already exploiting this flaw to execute arbitrary code on vulnerable Windows servers. The company issued the patch just days after resolving the NemesIIS vulnerability, accelerating its typical Patch Tuesday cycle. System administrators must apply the update immediately to prevent unauthorized server access. This rapid-fire patching sequence signals intense pressure on Microsoft's web server infrastructure.",
-            "source": "CSO Online",
-            "sourceUrl": "https://www.csoonline.com/article/4259799/microsoft-rushes-out-of-bound-fix-for-another-iis-flaw-just-days-after-nemesiis.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Palo Alto Fixes 8.3 CVSS PAN-OS DoS Flaw",
-            "title": "Palo Alto Networks Patches Actively Exploited DoS Vulnerability in PAN-OS Firewalls",
-            "content": "Palo Alto Networks warned customers of a high-severity flaw in its PAN-OS software that attackers have actively exploited to cause denial-of-service (DoS) conditions. Tracked as CVE-2026-0342, the vulnerability carries a CVSS score of 8.3 and stems from improper validation of certificate chain data. Threat actors are leveraging this weakness to disrupt firewall services across enterprise networks. Administrators must update affected PAN-OS versions immediately to mitigate service interruptions. This flaw adds to the growing list of critical perimeter security vulnerabilities impacting enterprise defenses.",
-            "source": "CSO Online",
-            "sourceUrl": "https://www.csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Emperador Ransomware Demands $80M From Nestlé",
-            "title": "Emperador Ransomware Group Extorts $80 Million From Nestlé Using SystemKiller Tool",
-            "content": "The Emperador ransomware gang has claimed over 60 victims, including a reported $80 million extortion demand against the multinational food and beverage corporation Nestlé. The attackers deploy a custom tool called SystemKiller to terminate security processes and disable recovery features before encrypting target systems. Organizations must isolate infected endpoints and maintain offline backups to resist SystemKiller's destructive capabilities. Security teams should monitor for anomalous process termination and unauthorized remote access. This campaign demonstrates the escalating financial impact of modern ransomware operations on global enterprises.",
-            "source": "GRAHAM CLULEY",
-            "sourceUrl": "https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know",
+            "date": "Dec 14 2026",
+            "headline": "US Gov Servers Hacked—AI Tool Artex Plants Webshells",
+            "title": "Chinese-Speaking Actor Hacks US Government Servers via NemesIIS Using Artex",
+            "content": "A Chinese-speaking threat actor compromised United States government servers by exploiting the NemesIIS vulnerability. The attacker leveraged an artificial intelligence tool called Artex to plant webshells on the targeted infrastructure. Ransomware groups simultaneously began exploiting the same NemesIIS flaw alongside the IIS2Bleed vulnerability. This incident highlights the growing trend of integrating AI-driven tools into offensive cyber operations. Security teams must immediately patch vulnerable Microsoft ASP.NET and Internet Information Services (IIS) deployments.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
             "relatedResources": [
                 {
                     "label": "Ransomware Response Playbook",
                     "url": "/guides/ransomware-response-playbook.html",
                     "icon": "fa-biohazard"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
                 }
             ]
+        },
+        {
+            "date": "Dec 14 2026",
+            "headline": "Etherscan Servers Breached—ASP.NET and IIS Flaws",
+            "title": "Etherscan Discloses Server Breach After Exploiting NemesIIS and IIS2Bleed",
+            "content": "Ethereum blockchain explorer Etherscan disclosed that threat actors compromised some of its servers by exploiting the NemesIIS and IIS2Bleed vulnerabilities. The attackers targeted recently disclosed security flaws within Microsoft ASP.NET and Internet Information Services (IIS). This breach exposes critical infrastructure within the cryptocurrency tracking and search engine sector. Organizations running unpatched ASP.NET and IIS instances face severe exposure to active exploitation. Administrators must apply the latest security updates to mitigate ongoing risks.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 14 2026",
+            "headline": "575K Airline Customers Hit by APEXX Payment Breach",
+            "title": "Five European Airlines Disclose Customer Data Breaches After APEXX Incident",
+            "content": "Five European airlines disclosed customer data breaches stemming from a single incident at payment provider APEXX Global. The breach at APEXX Global alone impacted more than 575,000 customers across three of the affected airlines. Attackers accessed sensitive passenger and payment information stored within the third-party payment processing environment. The incident underscores the severe risk that third-party vendor vulnerabilities pose to the global aviation sector. Airlines and passengers should monitor credit reports and enforce multi-factor authentication on all travel accounts.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+            "relatedResources": [
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
+            "date": "Dec 14 2026",
+            "headline": "Vite Bug Delivers Backdoor for Claude and Codex",
+            "title": "Attackers Exploit Critical Vite Bug to Target AI Coding Tools",
+            "content": "Threat actors are exploiting a recently patched security flaw in Vite to deliver a backdoor designed to steal credentials and tokens. The implant specifically targets artificial intelligence (AI) coding tools including Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. Successful execution grants adversaries unauthorized access to developer environments and proprietary source code repositories. Developers must upgrade Vite to the latest patched version immediately and rotate exposed API keys. This attack signals a targeted shift toward compromising AI-assisted software development pipelines.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+            "relatedResources": [
+                {
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
+                }
+            ]
+        },
+        {
+            "date": "Dec 14 2026",
+            "headline": "Mitel Releases Hardening Script—Flaws Actively Exploited",
+            "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws",
+            "content": "Mitel released an updated hardening script to assist customers in reducing exposure to actively exploited security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI). The company disclosed the vulnerabilities ahead of the official availability of permanent software patches. Threat actors are currently leveraging these flaws to compromise unified communications and collaboration (UCC) environments. Organizations must deploy the revised script immediately to restrict external access and segment vulnerable network traffic. Users should monitor Mitel's advisory channels for patch release dates and apply them as soon as they become available.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+            "relatedResources": []
         },
         {
             "date": "Dec 13 2026",
@@ -244,22 +212,144 @@ const websiteContent = {
     ],
     "aiShorts": [
         {
-            "date": "Dec 11 2026",
-            "headline": "GPT-6.3 Astra Processes Video Audio Natively",
-            "title": "OpenAI Deploys GPT-6.3 Astra With Native Multimodal Perception Capabilities",
-            "content": "OpenAI is rolling out GPT-6.3 Astra, an efficient flagship artificial intelligence (AI) model that natively processes audio and video inputs. Unlike previous iterations that relied on tools breaking motion and sound into still images and text transcripts, this model handles raw multimedia data directly. The update affects developers and enterprise users integrating the API into automated workflows and real-time applications. This shift aligns with industry trends toward unified multimodal models that reduce latency and processing overhead. Developers should review the updated application programming interface (API) documentation to implement the new audio and video endpoints.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+            "date": "Dec 10 2026",
+            "headline": "OpenAI Aids Human Rights Defenders—Secure AI Tools Now",
+            "title": "OpenAI Releases Security Resources for Human Rights Defenders Using AI",
+            "content": "OpenAI released a comprehensive resource guide on Human Rights Day to assist human rights defenders in securing their AI accounts and managing sensitive data. The guide details steps to enable multi-factor authentication, audit connected third-party applications, and report policy concerns directly to the platform. These measures protect vulnerable populations from state-sponsored surveillance and data harvesting campaigns. Defenders operating in high-risk regions must prioritize account hardening to prevent unauthorized access to classified communications. This initiative reflects the growing intersection of human rights advocacy and enterprise-grade AI security protocols.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders",
             "relatedResources": [
                 {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
+            "date": "Dec 08 2026",
+            "headline": "OpenAI Uses Codex—Vulnerability Response Scales Faster",
+            "title": "OpenAI Deploys Codex to Coordinate Coordinated Vulnerability Response Across Software",
+            "content": "OpenAI integrated its Codex artificial intelligence (AI) system to coordinate vulnerability response across its software products, enabling automated risk assessment and pre-patch defense testing. Codex analyzes codebase anomalies to identify critical flaws before human engineers deploy official patches. This automated pipeline reduces the window of exposure for developers integrating OpenAI APIs into production environments. Organizations relying on these APIs should monitor OpenAI's security advisories and apply patches within 48 hours of release. The deployment signals a shift toward AI-driven internal security operations for large technology vendors.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai",
+            "relatedResources": [
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
+            "date": "Dec 11 2026",
+            "headline": "OpenAI Launches GPT-6.3 Astra—Hardest Work",
+            "title": "OpenAI Unveils GPT-6.3 Astra as its New Flagship Model for Complex Tasks",
+            "content": "OpenAI introduced GPT-6.3 Astra, its latest flagship large language model designed to tackle complex, multi-step computational and analytical workflows. The model features an expanded context window and optimized inference architecture to reduce latency during extended sessions. Enterprise developers and data scientists can access the API to automate advanced coding, mathematical modeling, and natural language processing pipelines. Early benchmarks indicate a 15% improvement in reasoning accuracy over its predecessor on standardized graduate-level assessments. Developers should review the updated rate limits and pricing tiers before migrating production workloads to the new endpoint.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
                 },
                 {
                     "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
                     "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
                     "icon": "fa-shield-virus"
+                }
+            ]
+        },
+        {
+            "date": "Dec 11 2026",
+            "headline": "Karman HPU Moves 10MW—Cools Data Centers Efficiently",
+            "title": "Karman Raises $320M for SpaceX-Inspired Heat Pump Replacing 5 Chillers",
+            "content": "Karman, a startup inspired by SpaceX engineering, raised $320 million to commercialize its High Performance Unit (HPU), a thermal management system capable of moving 10 megawatts of heat. The HPU replaces five conventional chillers while consuming 10% less electrical power, addressing escalating energy costs in hyperscale computing. Hyperscale data center operators and cloud providers face mounting pressure to reduce power usage effectiveness (PUE) ratios amid rising global electricity demand. The company plans to deploy its first commercial units in Q2 2027 at a major North American cloud region. Operators should evaluate thermal load calculations to determine if the HPU fits existing liquid-cooled rack architectures.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 11 2026",
+            "headline": "Soft Nationalization—Drug Use Blocks AI Security Clearances",
+            "title": "U.S. Exploring AI Nationalization as Foreign Citizenship and Lifestyle Complicate Clearances",
+            "content": "U.S. officials are exploring the \"soft nationalization\" of artificial intelligence (AI) to secure domestic frontier model development, but strict security clearance requirements are creating bottlenecks. Foreign citizenship, documented drug use, and unconventional lifestyles are disqualifying factors for top-tier researchers at leading Silicon Valley labs. This policy shift threatens to slow recruitment and retainment of critical talent needed to compete with global state-sponsored AI programs. Federal agencies and private contractors must balance stringent background investigations with the urgent need for rapid AI innovation. Organizations hiring frontier AI researchers should prepare for extended clearance timelines and enhanced continuous evaluation protocols.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 11 2026",
+            "headline": "Huang Faces Congress Over AI Security Failures",
+            "title": "Jensen Huang Confronts Congressional Scrutiny Over AI Security and Negligence",
+            "content": "Nvidia CEO Jensen Huang testified before Congress regarding potential security negligence within the company's AI infrastructure. Representative Pat Fallon characterized the situation as either criminal activity or incredible negligence, demanding immediate accountability. The hearing highlights escalating regulatory pressure on enterprise AI providers to secure model training pipelines and customer data. Industry stakeholders must review their third-party AI vendor compliance frameworks to mitigate legislative and financial risks. This scrutiny signals a broader trend of lawmakers targeting Big Tech AI operations for systemic security flaws.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 11 2026",
+            "headline": "Light Phone Adds Features—Minimalism Evolves",
+            "title": "Light Phone Iterates on Minimalist Design After 10 Years of User Feedback",
+            "content": "Light Phone has expanded its minimalist hardware lineup by integrating previously requested features into its latest device iterations. The company spent over a decade receiving consistent feedback that consumers wanted one additional function beyond basic calling capabilities. These incremental updates reflect a market shift where extreme minimalism must balance core utility with modern connectivity demands. Developers and hardware designers should note this pivot as a case study in user-driven minimalist product roadmaps. The trend indicates that niche hardware brands are adapting to survive against dominant smartphone ecosystems.",
+            "source": "The Verge",
+            "sourceUrl": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 11 2026",
+            "headline": "DeepMind AI Relieves Grid Congestion in Milliseconds",
+            "title": "Google DeepMind Deploys CANOS-PST and CANOS-Switch to Optimize Power Grids",
+            "content": "Google DeepMind introduced CANOS-PST and CANOS-Switch, AI systems designed to relieve power grid congestion within milliseconds. These models analyze real-time energy distribution data to identify bottlenecks and reroute power flows automatically. Grid operators and utility providers benefit from reduced blackout risks and improved load balancing during peak demand periods. The deployment demonstrates how reinforcement learning can solve complex physical infrastructure challenges at scale. Operators should evaluate integrating similar predictive control systems into their existing energy management platforms.",
+            "source": "Google DeepMind News",
+            "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 11 2026",
+            "headline": "Meta Muse Charm Targets Zuckerberg—But For Whom?",
+            "title": "Meta's Muse Charm Smart Glasses Target Zuckerberg's Vision Despite Unclear User Base",
+            "content": "Meta launched the Muse Charm, a smart glasses device engineered to deliver an accessible hardware experience for Mark Zuckerberg's vision. After a week of testing, reviewers noted the device's charming design but questioned its target demographic beyond the CEO's stated goals. The hardware lacks clear enterprise or consumer use cases, creating ambiguity for potential buyers in the augmented reality market. Developers should monitor Meta's SDK updates to assess whether the device gains developer traction or remains a niche prototype. This release underscores Meta's ongoing struggle to define practical applications for its consumer AR hardware.",
+            "source": "The Verge",
+            "sourceUrl": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 11 2026",
+            "headline": "Warren Threatens Prison—AI Accountability Looms",
+            "title": "Senator Elizabeth Warren Prepares to Impose Criminal Liability on AI Executives",
+            "content": "Incoming Senate Banking Committee Chair Elizabeth Warren plans to leverage her committee's authority to enforce strict accountability on AI companies. She explicitly threatened executives with prison time for civil and criminal liabilities stemming from harms caused by their AI models. This legislative push targets foundational model developers and enterprise deployers who currently face minimal regulatory penalties for algorithmic failures. AI developers and corporate legal teams must audit their model deployment pipelines to ensure compliance with impending federal standards. The initiative reflects a growing bipartisan consensus that current AI governance frameworks are insufficient to mitigate systemic risks.",
+            "source": "The Verge",
+            "sourceUrl": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
                 }
             ]
         },
@@ -364,45 +454,6 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Dec 11 2026",
-            "headline": "Google SynthID Detector Checks C2PA Metadata",
-            "title": "Google Expands SynthID Detector to Flag C2PA AI Content Credentials",
-            "content": "Google updated its SynthID Detector tool to identify C2PA (Coalition for Content Provenance and Authenticity) content credentials alongside its native watermarking. The enhanced detector flags instances of AI-generated or AI-edited media and displays metadata regarding the creation process. SynthID watermarking indicates whether an upload was modified by AI, though support remains limited to specific Google platforms currently. This expansion impacts media publishers and consumers seeking verified content authenticity. Security professionals must integrate C2PA checks into their media verification workflows to combat synthetic media fraud.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Ars Technica Hires Senior AI Reporter",
-            "title": "Ars Technica Seeks Senior AI Reporter to Cover Emerging Technologies",
-            "content": "Ars Technica is recruiting a senior artificial intelligence reporter to cover developments in machine learning and generative models. The role requires deep technical expertise and a track record of investigating complex AI systems. Candidates must demonstrate strong writing skills and an understanding of software engineering principles. This hire reflects Ars Technica's commitment to expanding its dedicated technology journalism team. Interested professionals should submit their portfolios and cover letters through the official Ars Technica careers portal before the posting deadline.",
-            "source": "Artificial Intelligence - Ars Technica",
-            "sourceUrl": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "SpaceX Builds 64-Foot Wall Around Data Center",
-            "title": "SpaceX Constructs 64-Foot Barrier Around Colossus Data Center Amid Noise Lawsuits",
-            "content": "SpaceX is erecting a 64-foot wall around its Colossus data center to address noise nuisance lawsuits filed by local residents. The barrier aims to mitigate sound pollution from the facility's cooling and power infrastructure. This construction affects nearby communities and SpaceX's operational expansion in Texas. The company previously faced legal challenges regarding environmental and acoustic impacts of its rapid data center buildout. Engineers and project managers should assess the structural integrity and acoustic dampening efficacy of the new wall.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-            "relatedResources": []
-        },
-        {
             "date": "Dec 12 2026",
             "headline": "Google Halts Mercor Partnership Amid China Probe",
             "title": "Google Pauses Work with Data Labeling Startup Mercor Amid Chinese Business Accusations",
@@ -460,21 +511,6 @@ const websiteContent = {
             "source": "TechCrunch",
             "sourceUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
             "relatedResources": []
-        },
-        {
-            "date": "Dec 12 2026",
-            "headline": "ChatGPT Query Uses 0.33 Watt-Hours—Missing Data Center Toll",
-            "title": "OpenAI's Water and Power Metrics Mask True Data Center Environmental Impact",
-            "content": "OpenAI revealed that a single ChatGPT query consumes a median 0.33 watt-hours of energy, roughly equivalent to watching 5 seconds of television. The company measures its environmental impact in these small units rather than the total toll data centers take on local power grids. This reporting method obscures the massive cumulative resource drain of training and inference workloads. The broader impact affects regional utilities and climate accountability standards. Developers and tech leaders should demand full lifecycle assessments and third-party audits of cloud infrastructure energy consumption.",
-            "source": "The Verge",
-            "sourceUrl": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
         }
     ],
     "articles": {},
