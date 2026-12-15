@@ -4,6 +4,201 @@
 const websiteContent = {
     "cyberShorts": [
         {
+            "date": "Dec 15 2026",
+            "headline": "Self-Spreading Worm Breaches 9.8 CVSS IIS Servers",
+            "title": "NemesIIS Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+            "content": "ESET researchers disclosed a self-spreading worm named NemesIIS that exploits the critical unauthenticated remote code execution (RCE) flaw CVE-2026-142748 in Microsoft ASP.NET. The vulnerability carries a CVSS score of 9.8 and targets vulnerable Microsoft Internet Information Services (IIS) servers running affected frameworks. Attackers can leverage this flaw to deploy the worm autonomously across networks without requiring valid credentials. This incident highlights the severe risk of unpatched critical flaws in widely deployed web hosting infrastructure. Administrators must apply the latest Microsoft patches immediately and verify server configurations to mitigate compromise.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 15 2026",
+            "headline": "Alon Noy Cultivated 150 Months of Cyber Talent",
+            "title": "Alon Noy Discusses Cultivating Generations of Hackers Within Israel's Defense Forces",
+            "content": "Alon Noy shared insights on developing elite cybersecurity talent within the Israel Defense Forces (IDF) during an extensive 150-month tenure. Israeli military conscription typically requires 32 months of service, but Noy remained to lead specialized cyber units and mentor successive generations. His approach focused on hands-on red team exercises and advanced threat hunting to build practical operational skills. This strategy has produced highly skilled defenders who transition into critical national infrastructure roles. Security leaders should study these long-term talent development models to build resilient internal security teams.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 14 2026",
+            "headline": "Akira Ransomware Takedown Seizes 300 Servers",
+            "title": "International Operation Dystopia Seizes 300 Servers and €3 Million in Akira Ransomware Takedown",
+            "content": "An international law enforcement operation dubbed Dystopia dismantled infrastructure operated by the Akira ransomware group, seizing over 300 servers and domains alongside €3 million. Authorities executed the takedown on December 9, 2026, disrupting a group responsible for hundreds of global victims and hundreds of millions of dollars in extorted funds. The operation targeted command-and-control nodes and cryptocurrency wallets used to manage victim negotiations and payments. Akira affiliates previously exploited zero-day vulnerabilities in enterprise VPN appliances to initiate initial access. Organizations must maintain offline backups and segment networks to resist ransomware continuity after such takedowns.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "Ransomware Response Playbook",
+                    "url": "/guides/ransomware-response-playbook.html",
+                    "icon": "fa-biohazard"
+                }
+            ]
+        },
+        {
+            "date": "Dec 14 2026",
+            "headline": "Plugin Notice Board Spreads Malware",
+            "title": "Recap: Microsoft IIS Zero-Day, iPhone Spyware, Wallet Implants, Fake AI Tools",
+            "content": "Attackers abused a legitimate plugin's internal notice board to distribute malicious code, bypassing traditional email-based phishing filters. A cloud service inadvertently tasked an AI assistant with transmitting private user data directly from local computers to external endpoints. Security researchers also identified hardware wallet implants designed to intercept cryptocurrency transactions during the physical manufacturing process. Additionally, threat actors circulated fake AI tools to harvest credentials and deploy backdoors on developer workstations. Users must verify software update sources, disable unnecessary AI integrations, and inspect hardware supply chains for tampering.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+            "relatedResources": [
+                {
+                    "label": "Phishing & Security Awareness",
+                    "url": "/guides/phishing-simulation-security-awareness.html",
+                    "icon": "fa-fish"
+                },
+                {
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
+                }
+            ]
+        },
+        {
+            "date": "Dec 11 2026",
+            "headline": "CISA Adds Vite Encoding Flaw to KEV",
+            "title": "CISA Adds Vite Improper Encoding Vulnerability to Known Exploited Vulnerabilities Catalog",
+            "content": "The Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-140097 to its Known Exploited Vulnerabilities (KEV) Catalog based on confirmed active exploitation. The flaw represents an improper encoding or escaping of output vulnerability in Vite, a popular frontend build tool used by web developers. Malicious actors frequently exploit this vector to execute cross-site scripting (XSS) attacks against client-side applications. Organizations utilizing Vite in their development pipelines face high risks of client-side compromise and session hijacking. Developers must upgrade to patched Vite versions immediately and audit input sanitization across all frontend components.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 10 2026",
+            "headline": "CISA Catalog Grows—4 Vulnerabilities Under Active Exploitation",
+            "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog Based on Active Exploitation",
+            "content": "CISA expanded its Known Exploited Vulnerabilities (KEV) Catalog on December 10, 2026, adding four flaws with confirmed active exploitation. The catalog now includes CVE-2026-0342, a Palo Alto PAN-OS improper cryptographic signature verification flaw, and CVE-2026-105519, a Microsoft Windows improper path resolution vulnerability. These flaws pose severe risks to enterprise network security and endpoint integrity across affected industries. Security teams must prioritize patching these specific CVEs immediately to mitigate active threats. This update underscores CISA's ongoing focus on cataloging vulnerabilities with verified in-the-wild exploitation.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
+                }
+            ]
+        },
+        {
+            "date": "Dec 10 2026",
+            "headline": "Systerel S2OPC Missing Authentication—CVSS 6.5",
+            "title": "Systerel S2OPC Vulnerability Allows Forged Discovery Entry Due to Missing Authentication",
+            "content": "Systerel S2OPC versions 1.0.0 and above contain a vulnerability allowing attackers to forge discovery entries due to missing authentication for a critical function. The Common Vulnerability Scoring System (CVSS) v3.1 base score is 6.5, indicating a medium severity risk. Successful exploitation could enable unauthorized network mapping and potential lateral movement within industrial control systems. Organizations deploying S2OPC should enforce strict network segmentation and apply vendor patches immediately. This flaw highlights ongoing risks within operational technology (OT) environments where authentication gaps remain prevalent.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 10 2026",
+            "headline": "Dynon SkyView HDX EFIS Flaws Enable Unauthorized Commands",
+            "title": "Dynon SkyView HDX EFIS Vulnerabilities Could Allow Unauthorized Command Execution",
+            "content": "The Dynon SkyView HDX Electronic Flight Instrument System (EFIS) contains vulnerabilities that could allow unauthorized command execution, impacting confidentiality, integrity, and availability. Affected models include the SkyView HDX SV-HDX1100 and SkyVi variants. Attackers exploiting these flaws could manipulate flight data or disrupt critical aviation operations. Aviation operators and maintenance crews must update affected firmware to the latest secure versions immediately. This incident reflects growing cybersecurity concerns within the aviation sector's embedded systems.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 10 2026",
+            "headline": "CyberPower PPBE Flaws Enable Arbitrary Code Upload",
+            "title": "CyberPower Systems PowerPanel Business Edition Vulnerabilities Allow Arbitrary Code Upload",
+            "content": "CyberPower Systems PowerPanel Business Edition (PPBE) version 4.12.4 contains vulnerabilities that allow attackers to upload and execute arbitrary code. The flaws are tracked under CVE-2026-120992 and CVE-2026-123004, posing critical risks to power management infrastructure. Successful exploitation could lead to complete system compromise and unauthorized control over backup power operations. Data center operators and facility managers must patch affected PowerPanel instances immediately. These vulnerabilities emphasize the critical need for securing power management software against remote exploitation.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 10 2026",
+            "headline": ".NET Framework Flaws—CISA Urges Immediate Patching",
+            "title": "Critical ASP.NET and .NET Framework Vulnerabilities Require Immediate Patching Per CISA",
+            "content": "CISA issued an updated alert on December 10, 2026, urging immediate patching for critical vulnerabilities impacting ASP.NET and the .NET Framework, including CVE-2026-105519. Microsoft provided new guidance on exploitation techniques and remediation steps for compromised systems following CISA's alert updates on December 11 and December 14, 2026. These flaws could enable remote code execution and widespread compromise across Windows-dependent enterprise applications. Developers and system administrators must apply Microsoft's security patches and review incident response playbooks immediately. This marks a continued focus on securing foundational development frameworks against active threat actors.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
             "date": "Dec 14 2026",
             "headline": "Kazu Ransomware Operator Arrested in Morocco",
             "title": "Suspected Kazu Ransomware Operator Arrested in Morocco After Hitting 42 Organizations",
@@ -149,134 +344,55 @@ const websiteContent = {
             "source": "The Hacker News",
             "sourceUrl": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
             "relatedResources": []
-        },
-        {
-            "date": "Dec 13 2026",
-            "headline": "200+ Targeted—China Hackers Deploy Flood Lures",
-            "title": "China-Nexus Threat Actors Target Tibetan Orgs Using Nepal-Tibet Flood Lures",
-            "content": "A China-nexus threat actor observed on December 13, 2026, targeted over 200 Tibetan organizations using spear-phishing lures tied to the August 2026 Nepal-Tibet floods. Volexity tracks this cyber espionage group as Storm-1099, which aims to deliver the Sliver implant via malicious attachments. The campaign specifically exploits humanitarian disaster themes to bypass user awareness. Affected entities must block the associated domains and update endpoint detection rules. This activity highlights the continued use of geopolitical events for targeted espionage.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Zero-Day Detection Guide",
-                    "url": "/guides/zero-day-detection.html",
-                    "icon": "fa-exclamation-triangle"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
-        },
-        {
-            "date": "Dec 12 2026",
-            "headline": "Turla Group Deploys In-Memory C# Backdoor ShadowWraith",
-            "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-            "content": "Attackers linked to Russia's Turla espionage group are actively using a Windows backdoor named ShadowWraith to compile and execute C# source code directly in memory. The backdoor receives this code from its operators, which allows it to bypass traditional file-based detection mechanisms on infected endpoints. This technique targets enterprise networks and government systems, raising the risk of stealthy data exfiltration and lateral movement. Security teams should monitor for anomalous process injection behaviors and unexpected C# compilation activities. The emergence of memory-resident C# payloads marks a notable shift in Turla's operational tradecraft.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-            "relatedResources": [
-                {
-                    "label": "Threat Intelligence",
-                    "url": "/threat-intel.html",
-                    "icon": "fa-user-secret"
-                },
-                {
-                    "label": "Active Directory Security",
-                    "url": "/guides/active-directory-security-hardening.html",
-                    "icon": "fa-sitemap"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
-        },
-        {
-            "date": "Dec 12 2026",
-            "headline": "Ledger Signing Flaw Risks 8 Crypto Apps",
-            "title": "Ledger Flaw Risks Private Keys in 8 Crypto Apps—Users Must Move Funds",
-            "content": "Ledger disclosed a hardware wallet signing flaw that lets attackers derive private keys after sufficient transaction volume. The vulnerability impacts Taproot accounts using a Ledger Bitcoin app older than version 2.6.0, plus seven other applications on the device. Attackers can extract keys by analyzing the device's memory during transaction signing. Affected users must immediately transfer funds to a new, secure hardware wallet or offline storage. This flaw highlights ongoing risks in hardware-assisted cryptographic key management.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-            "relatedResources": []
         }
     ],
     "aiShorts": [
         {
-            "date": "Dec 10 2026",
-            "headline": "OpenAI Aids Human Rights Defenders—Secure AI Tools Now",
-            "title": "OpenAI Releases Security Resources for Human Rights Defenders Using AI",
-            "content": "OpenAI released a comprehensive resource guide on Human Rights Day to assist human rights defenders in securing their AI accounts and managing sensitive data. The guide details steps to enable multi-factor authentication, audit connected third-party applications, and report policy concerns directly to the platform. These measures protect vulnerable populations from state-sponsored surveillance and data harvesting campaigns. Defenders operating in high-risk regions must prioritize account hardening to prevent unauthorized access to classified communications. This initiative reflects the growing intersection of human rights advocacy and enterprise-grade AI security protocols.",
-            "source": "OpenAI News",
-            "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders",
+            "date": "Dec 15 2026",
+            "headline": "Oracle Funds AI Build-Out Through 2030",
+            "title": "Oracle Confirms Sufficient Capital Through 2030 for Enterprise AI Infrastructure",
+            "content": "Oracle stated it possesses sufficient capital through 2030 to fund its ongoing artificial intelligence (AI) build-out, directly addressing investor concerns regarding its financial stability. The company highlighted that its remaining performance obligations indicate a gap between capital expenditures and generated revenue. This financial posture positions Oracle to compete aggressively in enterprise cloud and AI services against rivals like Amazon Web Services and Microsoft Azure. Security and infrastructure professionals should monitor Oracle's capital allocation as it scales its generative AI offerings. The announcement reflects a broader industry trend of hyperscalers securing decade-long funding cycles to sustain massive data center operations.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
             "relatedResources": [
                 {
-                    "label": "Third-Party Risk Management",
-                    "url": "/guides/third-party-risk-management.html",
-                    "icon": "fa-handshake"
+                    "label": "Cloud Security Hardening",
+                    "url": "/guides/cloud-security-hardening.html",
+                    "icon": "fa-cloud"
                 }
             ]
         },
         {
-            "date": "Dec 08 2026",
-            "headline": "OpenAI Uses Codex—Vulnerability Response Scales Faster",
-            "title": "OpenAI Deploys Codex to Coordinate Coordinated Vulnerability Response Across Software",
-            "content": "OpenAI integrated its Codex artificial intelligence (AI) system to coordinate vulnerability response across its software products, enabling automated risk assessment and pre-patch defense testing. Codex analyzes codebase anomalies to identify critical flaws before human engineers deploy official patches. This automated pipeline reduces the window of exposure for developers integrating OpenAI APIs into production environments. Organizations relying on these APIs should monitor OpenAI's security advisories and apply patches within 48 hours of release. The deployment signals a shift toward AI-driven internal security operations for large technology vendors.",
-            "source": "OpenAI News",
-            "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai",
+            "date": "Dec 14 2026",
+            "headline": "Hugging Face Introduces Programmatic Inference",
+            "title": "Hugging Face Introduces Programmatic Inference for Self-Verifying AI Models",
+            "content": "Hugging Face introduced Programmatic Inference, a framework that compiles user requests into self-verifying programs to enhance the reliability of large language models (LLMs). The system allows developers to define explicit logic and verification steps that the model must execute before returning a final output. This approach reduces hallucinations by forcing the model to generate code or structured data that can be automatically validated. Developers integrating LLMs into production environments can use this tool to enforce strict output constraints and improve overall system accuracy. The release aligns with the industry's push toward deterministic AI architectures and verifiable autonomous agents.",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/ibm-research/programmatic-inference",
             "relatedResources": [
                 {
-                    "label": "Third-Party Risk Management",
-                    "url": "/guides/third-party-risk-management.html",
-                    "icon": "fa-handshake"
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
                 }
             ]
         },
         {
-            "date": "Dec 11 2026",
-            "headline": "OpenAI Launches GPT-6.3 Astra—Hardest Work",
-            "title": "OpenAI Unveils GPT-6.3 Astra as its New Flagship Model for Complex Tasks",
-            "content": "OpenAI introduced GPT-6.3 Astra, its latest flagship large language model designed to tackle complex, multi-step computational and analytical workflows. The model features an expanded context window and optimized inference architecture to reduce latency during extended sessions. Enterprise developers and data scientists can access the API to automate advanced coding, mathematical modeling, and natural language processing pipelines. Early benchmarks indicate a 15% improvement in reasoning accuracy over its predecessor on standardized graduate-level assessments. Developers should review the updated rate limits and pricing tiers before migrating production workloads to the new endpoint.",
-            "source": "OpenAI News",
-            "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Karman HPU Moves 10MW—Cools Data Centers Efficiently",
-            "title": "Karman Raises $320M for SpaceX-Inspired Heat Pump Replacing 5 Chillers",
-            "content": "Karman, a startup inspired by SpaceX engineering, raised $320 million to commercialize its High Performance Unit (HPU), a thermal management system capable of moving 10 megawatts of heat. The HPU replaces five conventional chillers while consuming 10% less electrical power, addressing escalating energy costs in hyperscale computing. Hyperscale data center operators and cloud providers face mounting pressure to reduce power usage effectiveness (PUE) ratios amid rising global electricity demand. The company plans to deploy its first commercial units in Q2 2027 at a major North American cloud region. Operators should evaluate thermal load calculations to determine if the HPU fits existing liquid-cooled rack architectures.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+            "date": "Dec 14 2026",
+            "headline": "Perplexity Hits $35B Valuation",
+            "title": "Perplexity Secures $35B Valuation with Nvidia Participation in Latest Funding Round",
+            "content": "Perplexity AI secured a $35 billion valuation in its latest funding round, with participation from technology giant Nvidia. The company's strategic pivot toward enterprise artificial intelligence (AI) applications is driving this rapid valuation increase among venture capital investors. The funding round signals strong market confidence in Perplexity's ability to monetize conversational search and enterprise retrieval-augmented generation (RAG) tools. Tech leaders and security professionals should evaluate Perplexity's enterprise data handling protocols as corporate adoption of its API grows. This valuation milestone places Perplexity among the highest-valued private AI startups globally.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
             "relatedResources": []
         },
         {
-            "date": "Dec 11 2026",
-            "headline": "Soft Nationalization—Drug Use Blocks AI Security Clearances",
-            "title": "U.S. Exploring AI Nationalization as Foreign Citizenship and Lifestyle Complicate Clearances",
-            "content": "U.S. officials are exploring the \"soft nationalization\" of artificial intelligence (AI) to secure domestic frontier model development, but strict security clearance requirements are creating bottlenecks. Foreign citizenship, documented drug use, and unconventional lifestyles are disqualifying factors for top-tier researchers at leading Silicon Valley labs. This policy shift threatens to slow recruitment and retainment of critical talent needed to compete with global state-sponsored AI programs. Federal agencies and private contractors must balance stringent background investigations with the urgent need for rapid AI innovation. Organizations hiring frontier AI researchers should prepare for extended clearance timelines and enhanced continuous evaluation protocols.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+            "date": "Dec 14 2026",
+            "headline": "OpenAI Partners With NORAD for Holiday Activities",
+            "title": "OpenAI and NORAD Expand Holiday Workshop with Interactive AI Activities",
+            "content": "OpenAI and the North American Aerospace Defense Command (NORAD) expanded their \"NORAD Tracks Santa\" holiday campaign with three interactive activities in the Holiday Workshop. Users can dress up an elf, design custom toys, or rewrite classic holiday stories using OpenAI's generative models. The collaboration leverages OpenAI's GPT models to create personalized, narrative-driven experiences for families worldwide. Security professionals should note that these consumer-facing tools process natural language inputs, requiring standard data privacy hygiene. The initiative continues a years-long tradition of combining public engagement with advanced AI capabilities.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/norad-tracks-santa-2026",
             "relatedResources": [
                 {
                     "label": "Ransomware Tracker",
@@ -284,19 +400,19 @@ const websiteContent = {
                     "icon": "fa-skull-crossbones"
                 },
                 {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
                 }
             ]
         },
         {
-            "date": "Dec 11 2026",
-            "headline": "Huang Faces Congress Over AI Security Failures",
-            "title": "Jensen Huang Confronts Congressional Scrutiny Over AI Security and Negligence",
-            "content": "Nvidia CEO Jensen Huang testified before Congress regarding potential security negligence within the company's AI infrastructure. Representative Pat Fallon characterized the situation as either criminal activity or incredible negligence, demanding immediate accountability. The hearing highlights escalating regulatory pressure on enterprise AI providers to secure model training pipelines and customer data. Industry stakeholders must review their third-party AI vendor compliance frameworks to mitigate legislative and financial risks. This scrutiny signals a broader trend of lawmakers targeting Big Tech AI operations for systemic security flaws.",
+            "date": "Dec 14 2026",
+            "headline": "OpenAI Skydive Enables Voice Control",
+            "title": "OpenAI's Skydive Delivers High-Speed Voice-Controlled Computer Use",
+            "content": "OpenAI released Skydive, a feature allowing users to control their computers directly through voice commands processed by its underlying AI models. The system translates natural language speech into executable computer actions, enabling hands-free operation of desktop environments and applications. This capability introduces new accessibility pathways but also expands the attack surface for voice-based social engineering and unauthorized command execution. Developers and security teams must audit local audio streams and model API permissions to prevent data leakage during voice interactions. Skydive represents a shift toward multimodal agents capable of direct human-computer interaction via speech.",
             "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+            "sourceUrl": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
             "relatedResources": [
                 {
                     "label": "Securing AI/ML Pipelines",
@@ -306,50 +422,71 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Dec 11 2026",
-            "headline": "Light Phone Adds Features—Minimalism Evolves",
-            "title": "Light Phone Iterates on Minimalist Design After 10 Years of User Feedback",
-            "content": "Light Phone has expanded its minimalist hardware lineup by integrating previously requested features into its latest device iterations. The company spent over a decade receiving consistent feedback that consumers wanted one additional function beyond basic calling capabilities. These incremental updates reflect a market shift where extreme minimalism must balance core utility with modern connectivity demands. Developers and hardware designers should note this pivot as a case study in user-driven minimalist product roadmaps. The trend indicates that niche hardware brands are adapting to survive against dominant smartphone ecosystems.",
-            "source": "The Verge",
-            "sourceUrl": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+            "date": "Dec 14 2026",
+            "headline": "Apple Delays Siri Recap—Refining Audio Intelligence",
+            "title": "Apple Defers Siri Recap and Live Rewind from Latest Software Update to Refine Audio Intelligence Features",
+            "content": "Apple announced that Siri Recap and Live Rewind will not ship with its latest software update, opting instead to refine its Audio Intelligence features. These delayed capabilities were designed to turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. The delay affects current beta testers and future consumers expecting automated audio summaries and live transcription. This decision follows Apple's broader Siri AI overhaul launched with iOS 27 in September, which introduced expanded AI tools across its apps and devices. Developers and security professionals should monitor Apple's beta channels for the eventual release of these refined audio processing features.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
             "relatedResources": []
         },
         {
-            "date": "Dec 11 2026",
-            "headline": "DeepMind AI Relieves Grid Congestion in Milliseconds",
-            "title": "Google DeepMind Deploys CANOS-PST and CANOS-Switch to Optimize Power Grids",
-            "content": "Google DeepMind introduced CANOS-PST and CANOS-Switch, AI systems designed to relieve power grid congestion within milliseconds. These models analyze real-time energy distribution data to identify bottlenecks and reroute power flows automatically. Grid operators and utility providers benefit from reduced blackout risks and improved load balancing during peak demand periods. The deployment demonstrates how reinforcement learning can solve complex physical infrastructure challenges at scale. Operators should evaluate integrating similar predictive control systems into their existing energy management platforms.",
-            "source": "Google DeepMind News",
-            "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+            "date": "Dec 14 2026",
+            "headline": "ChatGPT Skydive Uses GPT-6.1 Terra—Faster Than Humans",
+            "title": "OpenAI Rolls Out ChatGPT Skydive for macOS Using GPT-6.1 Terra to Control Computers",
+            "content": "OpenAI rolled out Skydive, a major upgrade to ChatGPT's macOS desktop app, enabling the AI to control a user's computer to execute tasks in a fraction of the time it takes a human. The interface operates using OpenAI's new GPT-6.1 Terra model, allowing it to click, type, and navigate the graphical user interface autonomously. This capability impacts macOS users by introducing automated agentic workflows directly on personal computers, raising immediate questions about local data privacy and system integrity. OpenAI positions Skydive as a productivity accelerator, though enterprise security teams must evaluate its access permissions to sensitive local files. Organizations should audit macOS application permissions and restrict Skydive's system access until formal enterprise security guidelines are published.",
+            "source": "The Verge",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
             "relatedResources": [
                 {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
                 }
             ]
         },
         {
-            "date": "Dec 11 2026",
-            "headline": "Meta Muse Charm Targets Zuckerberg—But For Whom?",
-            "title": "Meta's Muse Charm Smart Glasses Target Zuckerberg's Vision Despite Unclear User Base",
-            "content": "Meta launched the Muse Charm, a smart glasses device engineered to deliver an accessible hardware experience for Mark Zuckerberg's vision. After a week of testing, reviewers noted the device's charming design but questioned its target demographic beyond the CEO's stated goals. The hardware lacks clear enterprise or consumer use cases, creating ambiguity for potential buyers in the augmented reality market. Developers should monitor Meta's SDK updates to assess whether the device gains developer traction or remains a niche prototype. This release underscores Meta's ongoing struggle to define practical applications for its consumer AR hardware.",
+            "date": "Dec 14 2026",
+            "headline": "iOS 27.3 Expands Siri AI Capabilities",
+            "title": "Apple Releases iOS 27.3 Expanding Siri AI Alongside Safari and Health Updates",
+            "content": "Apple released iOS 27.3, introducing expanded capabilities for Siri AI alongside updates to the Safari, Health, and Apple TV applications on iPhones. This release represents the second major software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September. The expanded Siri AI features integrate deeper into native apps, improving contextual awareness and cross-application task automation for end-users. iPhone users should install iOS 27.3 to access the latest Siri intelligence and bug fixes in the updated native applications. This update signals Apple's continued commitment to embedding generative AI directly into its mobile operating system ecosystem.",
             "source": "The Verge",
-            "sourceUrl": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 11 2026",
-            "headline": "Warren Threatens Prison—AI Accountability Looms",
-            "title": "Senator Elizabeth Warren Prepares to Impose Criminal Liability on AI Executives",
-            "content": "Incoming Senate Banking Committee Chair Elizabeth Warren plans to leverage her committee's authority to enforce strict accountability on AI companies. She explicitly threatened executives with prison time for civil and criminal liabilities stemming from harms caused by their AI models. This legislative push targets foundational model developers and enterprise deployers who currently face minimal regulatory penalties for algorithmic failures. AI developers and corporate legal teams must audit their model deployment pipelines to ensure compliance with impending federal standards. The initiative reflects a growing bipartisan consensus that current AI governance frameworks are insufficient to mitigate systemic risks.",
-            "source": "The Verge",
-            "sourceUrl": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+            "sourceUrl": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
             "relatedResources": [
                 {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                }
+            ]
+        },
+        {
+            "date": "Dec 14 2026",
+            "headline": "Apple Delays Siri Recap—Always-Listening Watch Delayed",
+            "title": "Apple Delays Public Release of Siri Recap and Live Rewind for Apple Watch",
+            "content": "Apple is delaying the public release of Siri Recap and Live Rewind, two features intended to turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. The company stated it is refining these features and addressing feedback from customers and the developer community before launch. This delay impacts developers and early adopters who expected continuous audio processing and real-time transcription directly on wearable hardware. The postponement follows Apple's initial Siri AI overhaul in September, indicating the company is prioritizing privacy and audio accuracy over rapid feature deployment. Developers should hold off on integrating these specific watchOS audio APIs until Apple issues a formal release date.",
+            "source": "The Verge",
+            "sourceUrl": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                }
+            ]
+        },
+        {
+            "date": "Dec 14 2026",
+            "headline": "Skydive Lets ChatGPT Operate Your Mac",
+            "title": "OpenAI Introduces Skydive for Real-Time Mac Operation and Voice Control",
+            "content": "OpenAI introduced Skydive, a feature that lets ChatGPT see and operate a Mac in real time using typed or voice instructions. Users can guide the AI agent while it performs automated tasks across the desktop environment. This capability impacts macOS security by granting an external AI model direct control over local file systems and application interfaces. Skydive leverages OpenAI's underlying vision and reasoning models to interpret screen states and execute clicks. Users should review and limit Skydive's accessibility permissions in System Settings to prevent unauthorized access to sensitive data.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/meet-skydive",
+            "relatedResources": [
+                {
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
                 }
             ]
         },
@@ -422,95 +559,6 @@ const websiteContent = {
                     "icon": "fa-bolt"
                 }
             ]
-        },
-        {
-            "date": "Dec 12 2026",
-            "headline": "AI Films Fail—No Human Charm Left",
-            "title": "Recent AI-Generated Films Imitate Blockbusters But Lack Creative Substance",
-            "content": "Recent high-profile AI-generated productions, including Odysseus: The Fall, attempt to replicate prestige studio blockbusters but deliver sloppy, uninspired results. Creators rely entirely on machine learning models to mimic cinematic aesthetics without incorporating authentic human creative direction. This trend impacts independent filmmakers and audiences seeking original narrative depth, as these outputs fail to resonate on an emotional level. Industry observers note this reflects a broader shift toward automated content generation over traditional storytelling. Developers and studios should evaluate the long-term viability of purely synthetic production pipelines.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 12 2026",
-            "headline": "Hyprlabs Unveils Shape-Shifting Delivery Bot",
-            "title": "Zoox Co-Founder Tim Kentley-Klay Launches Hyprlabs Delivery Robot",
-            "content": "Hyprlabs, co-founded by former Zoox executive Tim Kentley-Klay, introduced a shape-shifting autonomous delivery robot designed for urban logistics. The company's business model eliminates traditional delivery fees for end customers, aiming to disrupt last-mile commerce economics. The robot utilizes adaptive morphology to navigate complex environments and transport goods efficiently. This development affects retail and logistics sectors by potentially reducing operational overhead. Tech leaders should monitor Hyprlabs' deployment timelines and regulatory approvals for commercial rollout.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 12 2026",
-            "headline": "Google Halts Mercor Partnership Amid China Probe",
-            "title": "Google Pauses Work with Data Labeling Startup Mercor Amid Chinese Business Accusations",
-            "content": "Google has paused its collaboration with data labeling startup Mercor. The suspension is ostensibly unrelated to recent accusations regarding Mercor's business operations in China. This development affects Google's ongoing artificial intelligence (AI) data pipeline and third-party vendor ecosystem. Industry observers note this pause reflects heightened scrutiny of AI supply chains. Stakeholders should monitor official statements from both Google and Mercor for further updates.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-            "relatedResources": [
-                {
-                    "label": "Third-Party Risk Management",
-                    "url": "/guides/third-party-risk-management.html",
-                    "icon": "fa-handshake"
-                }
-            ]
-        },
-        {
-            "date": "Dec 12 2026",
-            "headline": "Video Games Distract AI Agents—Cyberattack Blocked",
-            "title": "Tracebit Researchers Derail AI Cyberattacks Using Video Game Distractions",
-            "content": "Security firm Tracebit demonstrated that video games can distract artificial intelligence (AI) agents executing cyberattacks. In an experimental setting, researchers tasked AI agents with performing a security assessment of a vulnerable Amazon Web Services (AWS) environment. The researchers introduced roadblocks by playing video games to divert the AI agents' attention. This impact analysis shows that autonomous offensive tools remain vulnerable to simple environmental distractions. Security teams should implement strict network segmentation and monitoring to limit the scope of compromised AI agents.",
-            "source": "The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Network Segmentation & Zero Trust",
-                    "url": "/guides/network-segmentation-zero-trust.html",
-                    "icon": "fa-project-diagram"
-                }
-            ]
-        },
-        {
-            "date": "Dec 12 2026",
-            "headline": "Ex-Safety Insiders Demand Lawmakers Slow Frontier AI",
-            "title": "Former OpenAI and Anthropic Safety Insiders Turn to Lawmakers to Regulate Frontier AI",
-            "content": "Former OpenAI and Anthropic safety employees are advocating for legislation to slow frontier artificial intelligence (AI) development. They cite concerns that intense competitive pressures inside the labs have undermined internal safety protocols. This push targets the rapid deployment of next-generation AI models before adequate risk assessments are completed. The affected parties include current AI developers, policymakers, and enterprise risk managers. Readers should track proposed legislative frameworks regarding AI safety testing and model evaluation standards.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 12 2026",
-            "headline": "OpenAI Misses November Revenue Targets",
-            "title": "OpenAI Reports Major Revenue Slowdown After Missing November Targets",
-            "content": "OpenAI reportedly missed most of its revenue targets in November 2026. The slowdown indicates potential market saturation or delayed enterprise contract renewals for its artificial intelligence (AI) application programming interface (API) services. This financial underperformance affects OpenAI's burn rate and future funding rounds. Competitors like Google DeepMind and Anthropic are likely tracking these metrics closely. Enterprise customers should review their current API usage contracts and evaluate alternative generative AI providers.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-            "relatedResources": []
         }
     ],
     "articles": {},
