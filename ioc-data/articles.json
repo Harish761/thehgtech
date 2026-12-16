@@ -1,6 +1,31 @@
 {
     "articles": [
         {
+            "id": "is-palo-alto-becoming-fortinet-pan-os-cve-poc-analysis-2026",
+            "date": "December 16, 2026",
+            "category": "Enterprise Security",
+            "badge": "INVESTIGATION",
+            "title": "Is Palo Alto Networks Becoming the Next Fortinet? The Growing PAN-OS CVE-to-Exploit Problem",
+            "excerpt": "Primary-source 2024–2026 benchmark comparing Palo Alto Networks (17 CISA KEVs; 76.5% recent) against Fortinet (33 KEVs), dissecting CVE-2026-0342, CVE-2026-0300, CVE-2026-0257, CVE-2026-0322, staged hotfix windows, and a full PAN-OS SOC playbook.",
+            "tags": [
+                "Palo Alto Networks",
+                "PAN-OS",
+                "Fortinet",
+                "CVE-2026-0342",
+                "CVE-2026-0300",
+                "CVE-2026-0257",
+                "CVE-2026-0322",
+                "CISA KEV",
+                "Perimeter Security",
+                "SOC Playbook"
+            ],
+            "author": "Harish G",
+            "featured": true,
+            "readTime": "20 min read",
+            "image": "/images/articles/palo-alto-pan-os-fortinet-cve-poc-analysis-2026.png",
+            "externalUrl": "/articles/is-palo-alto-becoming-fortinet-pan-os-cve-poc-analysis-2026.html"
+        },
+        {
             "id": "microsoft-60-day-crisis-veo-entra-leak-azure-outage-2026",
             "date": "December 14, 2026",
             "category": "Enterprise Security",
