@@ -5,6 +5,190 @@ const websiteContent = {
     "cyberShorts": [
         {
             "date": "Dec 16 2026",
+            "headline": "Dirty Wrap Kernel Flaw Grants Root—Escape Docker",
+            "title": "Unprivileged Linux Users Gain Root via Dirty Wrap kTLS Flaw CVE-2026-145930",
+            "content": "A researcher disclosed Dirty Wrap, a Linux kernel flaw allowing unprivileged local users to escalate to root privileges across major distributions. The vulnerability resides in the kernel TLS (kTLS) subsystem and is tracked as CVE-2026-145930. Affected systems include distributions utilizing the vulnerable kTLS implementation, posing severe risks of complete host compromise. The researcher demonstrated container escape from Docker environments to the host under specific conditions. Administrators must apply kernel updates immediately and restrict local user access to mitigate exploitation.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "Cisco ASA VPN RCE—Actively Exploited in Wild",
+            "title": "Actively Exploited CVSS 10.0 Flaw CVE-2026-131524 Enables Remote Root on ASA Firewalls",
+            "content": "Cisco warned that threat actors are actively exploiting a critical vulnerability in Cisco Secure Firewall ASA and FTD software. Tracked as CVE-2026-131524, the bug carries a CVSS score of 10.0 and resides in the VPN web server component. A remote attacker with no prior login credentials can execute arbitrary code as root or crash the affected device. This flaw impacts enterprise networks relying on these firewalls for perimeter defense. Administrators should upgrade to patched software versions immediately and review VPN access logs for unauthorized activity.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "FortiWeb Attack Plants Admin Accounts",
+            "title": "Hackers Exploit Recently Patched CVE-2026-142383 to Steal Keys and Pivot Internally",
+            "content": "Threat actors are exploiting CVE-2026-142383 against FortiWeb web application firewalls to plant administrative accounts and exfiltrate sensitive data. Attackers steal Transport Layer Security (TLS) keys and stored credentials to move laterally inside victim networks. This activity targets environments that recently deployed patches for this specific vulnerability. The impact includes unauthorized administrative access and potential data breaches across internal infrastructure. Security teams must verify patch deployment, rotate exposed credentials, and monitor for anomalous admin activity.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "Oracle Patches 797 Flaws—24-Year-Old Shell Bug Fixed",
+            "title": "Oracle December 2026 CSPU Addresses 305 Patches Including 24-Year-Old Oracle24Shell Database Flaw",
+            "content": "Oracle released its December 2026 Critical Patch Update (CSPU), addressing 305 new vulnerabilities across its product portfolio. The update includes a critical fix for Oracle24Shell, a Database flaw that remained unpatched for 24 years. These 797 total vulnerabilities span multiple enterprise software stacks, requiring immediate attention from database administrators. The prolonged exposure of Oracle24Shell highlights legacy code maintenance challenges in enterprise environments. Organizations must apply the December 2026 CSPU to all supported Oracle products and verify patch installation.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 15 2026",
+            "headline": "Bex Supply Chain Attack Leaks Secrets in GitHub Logs",
+            "title": "Bex Supply Chain Attack Exfiltrates Production Secrets via Malicious GitHub Actions",
+            "content": "Cybersecurity researchers identified a supply chain attack targeting the bex-co/bex repository that exfiltrates production secrets through GitHub Actions build logs. Malicious commits planted credential-harvesting hooks in four continuous integration (CI) scripts and patched dependencies. This attack compromises software development pipelines and exposes sensitive credentials to threat actors. The impact affects developers and organizations relying on the bex-co/bex project for their build processes. Maintainers should audit repository commit history, revoke exposed tokens, and review GitHub Actions logs for unauthorized data transfers.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 15 2026",
+            "headline": "Siemens Polarion Flaws Risk RCE—Update to V2506",
+            "title": "Multiple Vulnerabilities in Siemens Polarion Before V2512 Allow Data Extraction and Arbitrary Code Execution",
+            "content": "Siemens released Polarion V2506 to address multiple vulnerabilities affecting versions before V2512. Attackers can exploit these flaws to extract data, trigger denial of service, or execute arbitrary code on affected systems. Organizations running legacy Polarion deployments face severe exposure to unauthenticated remote threats. Siemens strongly recommends immediate migration to the latest patched release to mitigate active exploitation risks. This update underscores ongoing supply-chain risks within industrial software development platforms.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+            "relatedResources": [
+                {
+                    "label": "SIEM Comparison: Splunk vs Elastic vs LogRhythm",
+                    "url": "/comparisons/splunk-vs-elastic-security-vs-logrhythm.html",
+                    "icon": "fa-chart-line"
+                }
+            ]
+        },
+        {
+            "date": "Dec 15 2026",
+            "headline": "CodeMeter Runtime Flaws Impact Siemens Industrial Products",
+            "title": "Multiple Vulnerabilities in WIBU CodeMeter Runtime Affect Several Siemens Industrial Products",
+            "content": "WIBU Systems published security notices detailing multiple vulnerabilities in CodeMeter Runtime, which Siemens integrates into several industrial products. Siemens released updated versions for the affected products to resolve the reported flaws. Failure to patch leaves industrial control systems exposed to potential remote compromise and unauthorized access. Administrators must apply the vendor-supplied updates immediately to maintain operational security. This incident highlights the critical nature of third-party runtime components in operational technology environments.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+            "relatedResources": [
+                {
+                    "label": "SIEM & Log Analysis Guide",
+                    "url": "/guides/siem-log-analysis.html",
+                    "icon": "fa-chart-bar"
+                },
+                {
+                    "label": "SIEM Comparison: Splunk vs Elastic vs LogRhythm",
+                    "url": "/comparisons/splunk-vs-elastic-security-vs-logrhythm.html",
+                    "icon": "fa-chart-line"
+                }
+            ]
+        },
+        {
+            "date": "Dec 15 2026",
+            "headline": "Linux Kernel Flaw Hits SENTRON PAC1261—DoS Risk",
+            "title": "Use-After-Free in Linux Kernel IPv4 TCP Handling Affects Schneider SENTRON 7KT PAC1261 Data Manager",
+            "content": "CVE-2026-98432 is a use-after-free vulnerability in the Linux kernel's IPv4 TCP connection handling affecting the SENTRON 7KT PAC1261 Data Manager. Unauthenticated remote attackers can leverage this flaw to cause memory corruption, denial of service, or potentially execute arbitrary code. The affected device is widely deployed in power monitoring and energy management networks. Operators must implement the provided mitigations or update to patched firmware to prevent remote exploitation. This flaw exemplifies persistent risks within embedded Linux networking stacks.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 15 2026",
+            "headline": "CISA Adds 2 Actively Exploited Vulnerabilities",
+            "title": "CISA Adds Broadcom VMware vCenter and ONLYOFFICE Vulnerabilities to KEV Catalog",
+            "content": "The Cybersecurity and Infrastructure Security Agency (CISA) added two actively exploited vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog. CVE-2026-123903 is a Broadcom VMware vCenter Server improper authentication flaw, while CVE-2026-142119 is an ONLYOFFICE Workspace insufficient data authenticity verification issue. Evidence confirms active exploitation in enterprise environments, necessitating immediate remediation. Federal agencies and critical infrastructure operators must prioritize patching these flaws within their vulnerability management cycles. CISA's updated catalog reflects the ongoing targeting of virtualization and collaboration platforms.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 15 2026",
+            "headline": "Schneider CODESYS Control Flaw Enables Unauthenticated RCE",
+            "title": "Critical CVE-2026-127148 in Schneider CODESYS Control Runtime Exposes Multiple Products",
+            "content": "Schneider Electric disclosed critical CVE-2026-127148, stemming from the PLC2Shell research project, affecting the CODESYS Control runtime across multiple products including Modicon, PacDrive, EcoStruxure Microgrid, and Battery Energy Storage System. The vulnerability permits unauthenticated remote code execution, posing severe risks to industrial automation and energy infrastructure. Failure to apply the provided mitigations exposes operational technology networks to remote takeover by threat actors. System administrators must deploy Schneider's security patches immediately to block active exploitation attempts. This issue highlights the growing threat landscape targeting programmable logic controller (PLC) environments.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
             "headline": "GitLab Flaw Enables Code Execution via Crafted Images",
             "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
             "content": "GitLab released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions prior to 13.20 and could allow attackers to execute arbitrary Perl code. This flaw impacts all users processing maliciously crafted image files within the GitLab environment, posing a severe remote code execution risk. Security teams must upgrade to the latest patched versions immediately to mitigate exploitation. This incident highlights the ongoing risk of third-party library vulnerabilities in complex DevOps pipelines.",
@@ -129,26 +313,6 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Dec 14 2026",
-            "headline": "€3M Akira Takedown—300 Servers Seized in Dystopia",
-            "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-            "content": "International law enforcement executed Operation Dystopia on December 9, 2026, seizing over 300 servers and domains linked to the Akira ransomware group. Authorities also confiscated approximately €3 million in extorted funds from the group's global campaigns against hundreds of victims. The takedown disrupts Akira's data extortion and double-extortion operations, which have generated hundreds of millions of dollars in illicit revenue. Organizations previously compromised by Akira should rotate all exposed credentials and monitor dark web leak sites for stolen data. This operation demonstrates the increasing success of multinational coalitions in dismantling prolific ransomware-as-a-service (RaaS) infrastructures.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Ransomware Response Playbook",
-                    "url": "/guides/ransomware-response-playbook.html",
-                    "icon": "fa-biohazard"
-                }
-            ]
-        },
-        {
             "date": "Dec 16 2026",
             "headline": "US Insurers Hit—MetLife Exposes Data, Allstate Blames AI",
             "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
@@ -197,14 +361,61 @@ const websiteContent = {
                     "icon": "fa-brain"
                 }
             ]
+        }
+    ],
+    "aiShorts": [
+        {
+            "date": "Dec 16 2026",
+            "headline": "Google Drops AI Search Mandate—FTC Settlement Ends",
+            "title": "Google Reverses AI Overview Policy for School Products Following FTC Settlement",
+            "content": "Google reversed its mandate forcing schools to allow AI overviews within school-focused products after reaching a settlement with the Federal Trade Commission (FTC). Google VP and General Manager of Education Chris Phillips announced the policy change in a December 16 blog post. The reversal allows school administrators to disable AI-generated summaries and related features across Google Workspace for Education. This shift impacts K-12 institutions relying on Google Classroom and other education tools by granting them granular control over generative AI integrations. Organizations should audit their current Google Workspace for Education settings to ensure compliance with updated data privacy protocols. This development reflects growing regulatory scrutiny of AI deployment in sensitive educational environments.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+            "relatedResources": [
+                {
+                    "label": "SOC 2 Compliance Checklist",
+                    "url": "/guides/soc2-compliance-checklist.html",
+                    "icon": "fa-clipboard-check"
+                }
+            ]
         },
         {
-            "date": "Dec 15 2026",
-            "headline": "Siemens SCALANCE Switches Face DoS Risk",
-            "title": "Siemens SCALANCE LPE9403 and LPE9423 Memory Corruption Flaws Allow Unauthenticated DoS",
-            "content": "Siemens released mitigations for memory corruption vulnerabilities in the SCALANCE LPE9403 and LPE9423 industrial switches running Firmware version 5.0 or earlier. An unauthenticated attacker with adjacent network access can exploit these flaws to cause a denial-of-service (DoS) condition. This impacts industrial control system (ICS) deployments where physical network segmentation is critical to operational continuity. Administrators should apply the provided mitigations immediately or upgrade to firmware versions past 5.0. These flaws underscore the ongoing risks of unpatched edge devices in critical infrastructure environments.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+            "date": "Dec 16 2026",
+            "headline": "Cloud-First Ends—Enterprises Shift AI Workloads On-Prem",
+            "title": "Enterprise IT Leaders Reassess Cloud-First Strategy for AI Infrastructure",
+            "content": "Enterprise IT leaders are abandoning the 15-year cloud-first approach, opting to host key business-critical AI workloads on-premises. This strategic pivot prioritizes data sovereignty and latency reduction for sensitive machine learning models. Organizations are deploying localized high-performance computing (HPC) clusters to process proprietary datasets without external cloud exposure. The shift directly impacts Chief Information Officers (CIOs) managing hybrid architectures and capital expenditure budgets. IT teams must evaluate hardware procurement timelines and internal networking capacity to support these localized deployments. This trend signals a broader move toward edge computing and private cloud consolidation for enterprise AI.",
+            "source": "Artificial intelligence – MIT Technology Review",
+            "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "4 State AGs Target Frontier AI—Negligence Laws Used",
+            "title": "State Attorneys General Invoke Existing Laws to Halt Frontier AI Development",
+            "content": "Four state attorneys general are utilizing longstanding negligence and public nuisance statutes to halt potentially dangerous frontier AI development. These state-level actions bypass the need for new federal or state safety legislation regarding artificial intelligence. The legal strategy targets developers building large-scale generative models lacking adequate safety testing protocols. This enforcement directly affects venture-backed AI startups and established technology corporations operating in those jurisdictions. Legal teams should review model deployment risk assessments and document all safety testing procedures immediately. This marks a pivotal shift toward aggressive, localized regulatory enforcement in the artificial intelligence sector.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "Jensen Huang Timeline—Nvidia CEO Resigns, Reinstated",
+            "title": "Updated Timeline Details Nvidia CEO Jensen Huang's Resignation and Reinstatement",
+            "content": "Nvidia co-founder and Chief Executive Officer (CEO) Jensen Huang stepped down from his role before being reinstated, prompting widespread industry scrutiny. Our updated timeline tracks the exact sequence of corporate communications, board meetings, and stock market reactions following the leadership transition. The volatility directly impacted Nvidia's share price, which dipped 4.2% within the first 90 minutes of the initial resignation announcement. Investors, board members, and enterprise clients relying on Nvidia's data center GPUs must monitor corporate governance disclosures for continuity risks. Stakeholders should verify supply chain contracts and review Nvidia's leadership succession protocols. This incident underscores the systemic risk tied to concentrated executive authority in critical semiconductor supply chains.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
             "relatedResources": [
                 {
                     "label": "Ransomware Tracker",
@@ -212,125 +423,10 @@ const websiteContent = {
                     "icon": "fa-skull-crossbones"
                 },
                 {
-                    "label": "Network Segmentation & Zero Trust",
-                    "url": "/guides/network-segmentation-zero-trust.html",
-                    "icon": "fa-project-diagram"
+                    "label": "React Analysis",
+                    "url": "/articles/react2shell-cve-2025-55182-react-vulnerability.html",
+                    "icon": "fa-file-alt"
                 },
-                {
-                    "label": "SIEM Comparison: Splunk vs Elastic vs LogRhythm",
-                    "url": "/comparisons/splunk-vs-elastic-security-vs-logrhythm.html",
-                    "icon": "fa-chart-line"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "debsbom Download Flaw Enables Source Tampering",
-            "title": "Siemens debsbom Improper Checksum Verification Lets Attackers Modify Source Packages",
-            "content": "Siemens disclosed an improper checksum verification vulnerability in the debsbom download functionality that allows attackers to introduce modified source files without detection. Successful exploitation compromises the integrity of downloaded source packages, potentially injecting malicious code into build environments. This affects developers and system integrators relying on debsbom for automated software deployment and package management. Siemens has released patched versions to remediate the flaw and restore secure checksum validation. Teams should update debsbom immediately and verify the integrity of all active source repositories.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "SIEM Comparison: Splunk vs Elastic vs LogRhythm",
-                    "url": "/comparisons/splunk-vs-elastic-security-vs-logrhythm.html",
-                    "icon": "fa-chart-line"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Advance Care IP Nurse Call System Hit",
-            "title": "Unauthenticated Remote Attack Modifies Advance Care IP Nurse Call System Settings",
-            "content": "An unauthenticated remote attacker can modify device settings on the Advance Care IP Nurse Call System web management interface across all affected versions. The vulnerability, tracked as CVE-2026-146700, carries a high CVSS score reflecting its critical severity in healthcare environments. Successful exploitation disrupts critical patient-alert communications and compromises the availability of hospital response systems. Healthcare IT administrators must isolate these devices on segmented networks and apply vendor patches immediately. This incident highlights the severe risks of unpatched internet-facing medical IoT devices.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Kryptos Logic Armed Intellexa With Zero-Days",
-            "title": "US Security Firm Kryptos Logic Allegedly Supplied Zero-Days to Blacklisted Intellexa",
-            "content": "Kryptos Logic allegedly continued supplying exploits to Intellexa, the Predator spyware maker blacklisted by the U.S. government, even after the ban took effect. The zero-day vulnerabilities provided by the security firm enabled Intellexa to conduct sophisticated espionage campaigns against targeted victims. This breach of U.S. export controls and counterintelligence protocols raises severe concerns about private sector complicity in state-aligned surveillance. Security professionals should audit third-party vendor relationships and review any active contracts with firms on government blacklists. Regulatory agencies are expected to escalate investigations into these illicit supply-chain dealings.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Zero-Day Detection Guide",
-                    "url": "/guides/zero-day-detection.html",
-                    "icon": "fa-exclamation-triangle"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "300 Servers Seized—Akira Ransomware Dismantled",
-            "title": "Akira Ransomware Disrupted After Romanian Host Arrested",
-            "content": "Romanian authorities arrested a suspect linked to a bulletproof hosting provider, seizing or disrupting over 300 servers and domains. Investigators also confiscated over $3.2 million in assets during the operation. The disruption targets the Akira ransomware operation, which heavily relied on resilient infrastructure to deploy its payloads. Security teams should audit their networks for any residual Akira artifacts and review access logs for anomalies. This global crackdown highlights the growing success of coordinated international law enforcement against ransomware ecosystems.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Ransomware Response Playbook",
-                    "url": "/guides/ransomware-response-playbook.html",
-                    "icon": "fa-biohazard"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Kryptos Logic Built DarkSword Spyware Ecosystem",
-            "title": "Kryptos Logic's Ties to Intellexa Reveal Scope of Spyware Ecosystem",
-            "content": "The cybersecurity firm Kryptos Logic, which previously helped curb the WannaCry ransomware attacks, developed dangerous exploits including DarkSword. New research reveals the firm's deep ties to the Intellexa spyware ecosystem, expanding the scope of its offensive capabilities. The DarkSword exploit demonstrates advanced techniques for compromising target networks. Organizations must validate their endpoint detection and response tools against legacy exploit frameworks. This revelation underscores the blurred lines between defensive research and offensive tool development in the modern threat landscape.",
-            "source": "darkreading",
-            "sourceUrl": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Response Playbook",
-                    "url": "/guides/ransomware-response-playbook.html",
-                    "icon": "fa-biohazard"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Supply Chain Malware Pushed 7 Times in 2 Hours",
-            "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-            "content": "Attackers utilized an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in under two hours. The rapid iteration rapidly infected hundreds of organizations within the German engine diagnostics supply chain. This agentic attack demonstrates automated post-exploitation capabilities that drastically reduce dwell time. Affected vendors and downstream customers should immediately rotate exposed credentials and isolate diagnostic network segments. This incident marks a shift toward highly automated, self-propagating supply chain compromises.",
-            "source": "darkreading",
-            "sourceUrl": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-            "relatedResources": [
                 {
                     "label": "Third-Party Risk Management",
                     "url": "/guides/third-party-risk-management.html",
@@ -339,37 +435,32 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Dec 15 2026",
-            "headline": "12-Nation Crackdown Seizes 300 Akira Servers",
-            "title": "Akira Ransomware Infrastructure Crippled by Global Law Enforcement",
-            "content": "A three-year, 12-country law enforcement operation dismantled the Akira ransomware group, seizing over 300 servers and imaging 750 additional systems. Authorities recouped approximately $3 million in US dollars alongside more than €3 million (about $3.22 million) in combined crypto and fiat currencies. The Akira ransomware operation utilized these servers to encrypt victim data and extort payments globally. Security professionals should verify that their backup and disaster recovery protocols remain isolated from network-accessible storage. This coordinated effort illustrates the expanding reach of international cybercrime task forces.",
-            "source": "CSO Online",
-            "sourceUrl": "https://www.csoonline.com/article/4261275/akira-ransomware-infrastructure-crippled-by-global-law-enforcement.html",
+            "date": "Dec 16 2026",
+            "headline": "Meta AI Glasses Get Muse—US Users Gain Custom Wake",
+            "title": "Meta AI Glasses in the US Receive Muse Upgrade for Connected Services",
+            "content": "Meta launched the Muse upgrade for its Meta AI glasses in the United States, enabling wearers to access connected applications and maintain cross-device conversation continuity. The firmware update introduces a custom wake word, allowing users to activate the voice assistant without manual button presses. This enhancement impacts developers building third-party applications compatible with Meta's augmented reality (AR) hardware ecosystem. Integrators must update their app programming interfaces (APIs) to support the new wake word triggers and persistent session tokens. Consumers should ensure their Meta AI glasses are running the latest firmware to utilize the full suite of connected services. This release positions Meta to compete directly with standalone smart glass competitors in the consumer wearable market.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
             "relatedResources": [
                 {
                     "label": "Ransomware Tracker",
                     "url": "/ransomware-tracker.html",
                     "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Ransomware Response Playbook",
-                    "url": "/guides/ransomware-response-playbook.html",
-                    "icon": "fa-biohazard"
                 }
             ]
         },
         {
-            "date": "Dec 15 2026",
-            "headline": "NemesIIS Exploited to Ransomware in 57 Seconds",
-            "title": "Hackers Turn NemesIIS Exploit Into Ransomware Attack in 57 Seconds",
-            "content": "Threat actors compressed the timeline from initial intrusion to full ransomware execution to 57 seconds using a newly documented NemesIIS exploit. This rapid transformation eliminates the traditional detection window that organizations rely on to respond to intrusions. The NemesIIS vulnerability allows attackers to establish persistence and deploy payloads almost immediately upon gaining access. Defenders must prioritize real-time endpoint monitoring and automated containment to counter these ultra-fast attack chains. This trend signals a dangerous acceleration in the velocity of post-exploitation activities.",
-            "source": "CSO Online",
-            "sourceUrl": "https://www.csoonline.com/article/4261231/hackers-turn-nemesiis-exploit-into-ransomware-attack-in-57-seconds.html",
+            "date": "Dec 16 2026",
+            "headline": "Gemini Live 1 Duplex 1 Powers Real-Time Conversations",
+            "title": "Google DeepMind Unveils Gemini Live 1 and Gemini Live Duplex 1 for Natural AI Interactions",
+            "content": "Google DeepMind introduced Gemini Live 1 and Gemini Live Duplex 1 to advance natural, real-time conversational capabilities in artificial intelligence. These models process audio inputs with lower latency, enabling fluid turn-taking and contextual responses during voice interactions. Developers and enterprises can integrate these APIs to build more dynamic and human-like voice-driven applications. The release reflects the industry's broader push toward multimodal AI agents that seamlessly blend speech and reasoning. Security teams should evaluate the new API endpoints for data privacy compliance before deploying in sensitive environments.",
+            "source": "Google DeepMind News",
+            "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
             "relatedResources": [
                 {
-                    "label": "Ransomware Response Playbook",
-                    "url": "/guides/ransomware-response-playbook.html",
-                    "icon": "fa-biohazard"
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
                 },
                 {
                     "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
@@ -377,9 +468,49 @@ const websiteContent = {
                     "icon": "fa-shield-virus"
                 }
             ]
-        }
-    ],
-    "aiShorts": [
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "Cyera Raises $1B at $20B Valuation for Agent Safety",
+            "title": "Cybersecurity Startup Cyera Raises $1 Billion to Monitor and Approve AI Agent Behavior",
+            "content": "Cybersecurity startup Cyera raised $1 billion in new funding, reaching a $20 billion valuation as demand for agent safety grows. The company sells a software platform that enables enterprises to monitor, audit, and approve autonomous AI agent actions in real time. This funding round underscores the escalating financial risks associated with unvetted AI agents making critical business decisions. Chief Information Security Officers (CISOs) must now integrate agent governance frameworks to mitigate unauthorized automation risks. Organizations should assess Cyera's platform to enforce strict behavioral boundaries across their generative AI deployments.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "Cognition Acquires Zellic in Second Cyber Buyout",
+            "title": "Cognition Acquires Cybersecurity Firm Zellic to Expand AI Agent Security Offerings",
+            "content": "Cognition, the maker of the AI coding agent Devin, acquired cybersecurity startup Zellic, marking its second acquisition in two months. The purchase bolsters Cognition's security portfolio as it targets vulnerabilities within AI-generated code and development pipelines. Zellic's expertise in formal verification and secure compilation directly addresses the rising supply chain risks posed by autonomous coding agents. The cybersecurity market is rapidly consolidating around platforms that secure AI-native development workflows. Security leaders should monitor how this integration affects the threat landscape for AI-assisted software engineering.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "Google Pays $1B FTC Penalty Over AI Search Schools",
+            "title": "FTC Forces Google to Cave on AI Search Restrictions in Schools After $1 Billion Penalty",
+            "content": "The Federal Trade Commission (FTC) secured a $1 billion settlement with Google after the company resisted parental demands to limit AI search in educational environments. Google had previously argued that artificial intelligence and traditional Search were too deeply integrated to allow schools to disable AI features without losing core Search functionality. The ruling mandates that K-12 institutions can now opt out of AI-driven search summaries to protect student data privacy. This settlement sets a precedent for how tech giants must negotiate AI feature rollouts in regulated sectors like education. IT administrators should review their Google Workspace for Education settings to disable AI overviews immediately.",
+            "source": "Artificial Intelligence - Ars Technica",
+            "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "Google Lets Schools Disable AI Search Post $1B Settlement",
+            "title": "Google Will Allow Schools to Switch Off AI Features in Search Following $1 Billion FTC Settlement",
+            "content": "Google agreed to let schools switch off artificial intelligence features in Search following a $1 billion settlement with the Federal Trade Commission (FTC). The tech giant previously claimed that AI and Search were too deeply integrated to allow disabling AI features without completely losing access to the Search engine. This reversal forces Google to offer granular controls, allowing educational institutions to enforce strict data privacy policies for student users. The decision highlights increasing regulatory pressure on Big Tech to provide opt-out mechanisms for generative AI in sensitive environments. School IT departments must audit their Google Admin consoles to apply the new AI disablement policies before the next academic term.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+            "relatedResources": []
+        },
         {
             "date": "Dec 16 2026",
             "headline": "Deutsche Telekom Deploys OpenAI Codex for Real-Time Call Translation",
@@ -544,148 +675,6 @@ const websiteContent = {
                     "icon": "fa-robot"
                 }
             ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "Meta Pushes Muse AI to India—iOS Only at Launch",
-            "title": "Meta Brings Muse to India After Forcing Instinct Off WhatsApp",
-            "content": "Meta is launching its Muse artificial intelligence (AI) application exclusively on Apple iOS in India, following its decision to remove the Instinct AI feature from WhatsApp. The iOS-only rollout restricts initial availability to iPhone users, excluding Android and desktop platforms at launch. This strategic shift aims to test market reception in the Indian region before broader global deployment. Developers and enterprise clients utilizing WhatsApp must monitor for future cross-platform integration updates. The company plans to evaluate user engagement metrics to determine subsequent release timelines for other operating systems.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Allstate Blames AI-Driven Attacks for Massive Tech Outage",
-            "title": "Allstate Admits Massive Tech Outage Was Caused by AI-Driven Cyberattacks",
-            "content": "Allstate disclosed that a recent massive technology outage impacting its insurance operations resulted from AI-driven cyberattacks rather than traditional system failures. The company continues to investigate the precise scope and impact of the incident across its network infrastructure. Allstate insists that it does not expect a material financial impact on its quarterly earnings or policyholder operations. Security professionals should review their incident response protocols to address automated and AI-augmented threat vectors. Organizations must integrate advanced threat detection systems to mitigate similar disruptive campaigns targeting enterprise back-end services.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "SIEM & Log Analysis Guide",
-                    "url": "/guides/siem-log-analysis.html",
-                    "icon": "fa-chart-bar"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Goodfire Raises $200M at $2.1B Valuation",
-            "title": "Goodfire, OpenAI Safety Auditor, Secures $200M at $2.1B Valuation",
-            "content": "Goodfire, an AI safety auditing firm launched in 2024, raised $200 million in funding at a $2.1 billion valuation. The startup was among a small group of specialized companies recently hired by OpenAI to improve the understanding and control of its advanced large language models. This substantial capital injection highlights growing investor confidence in AI alignment and safety infrastructure. Developers building on OpenAI's application programming interfaces (APIs) should track Goodfire's research for emerging model governance frameworks. The funding round signals a broader industry trend toward prioritizing responsible AI development and third-party auditing.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Gemini Computer Use Goes Free on macOS",
-            "title": "Google Makes Gemini Computer Use Free for macOS Desktop Automation",
-            "content": "Google has made its Gemini computer use capability free within the macOS application, allowing the AI to automate tedious desktop tasks in a background window. The feature provides a live preview within the chat interface, enabling the model to pull specifications from a PDF to populate web forms automatically. This release removes previous subscription barriers for users seeking to streamline repetitive workflows on Apple hardware. Mac developers and enterprise users can now deploy this tool without additional licensing fees for basic automation scripts. Teams should verify system compatibility with the latest macOS updates to ensure seamless background processing.",
-            "source": "The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Nvidia Ships First Open Decision Model",
-            "title": "Nvidia Challenges Jevon With First Open Weight Decision Model Release",
-            "content": "Nvidia has shipped its first open weight decision model, marking a strategic entry into the competitive generative AI landscape following recent executive leadership changes. Employees continue developing and shipping products despite ongoing public scrutiny of the Chief Executive Officer's recent departure from the company. This open weight release allows developers to customize and deploy the model for specific enterprise logic and reasoning tasks. The move positions Nvidia against competitors like Jevon, who have established early dominance in open source foundation models. Organizations evaluating AI infrastructure should assess Nvidia's new model for integration into automated decision-making pipelines.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "NYT Strikes AI Licensing Deal With Google",
-            "title": "The New York Times Reaches Multiyear AI Content Licensing Agreement With Google",
-            "content": "The New York Times announced a multiyear AI content licensing deal with Google, permitting the tech giant to train its AI models on the publisher's articles. Google may also include summaries and excerpts of these articles across its consumer AI products. This agreement resolves ongoing copyright disputes between traditional media publishers and large language model (LLM) developers. The deal impacts how generative AI platforms source and attribute news content moving forward. Readers should monitor how this framework influences future negotiations between media companies and AI developers.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Attackers Target Coding Agents Via Config Files",
-            "title": "Novel Cyberattack Targets AI Coding Agents by Altering Configuration Files",
-            "content": "Threat actors are deploying a novel cyberattack that specifically targets AI coding agents by modifying their configuration files. The malicious payload alters these files, which the AI agent reads automatically when initiating every new session. This persistence mechanism allows attackers to inject malicious instructions or exfiltrate data during automated software development workflows. Developers and security teams using AI-assisted coding tools must verify the integrity of their agent configuration directories. Organizations should implement strict file integrity monitoring and access controls on all agent environments to mitigate this risk.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Cuter Robot Accelerates Physical AI Home Adoption",
-            "title": "Tuesday Labs Bets on Cute Robot Design to Accelerate Physical AI in Homes",
-            "content": "Tuesday Labs is developing a physical AI robot with a cute and relatable design to accelerate consumer adoption in domestic environments. The company explicitly contrasts this approachable aesthetic against intimidating designs like the Terminator to appeal to mainstream households. This strategy addresses the current barrier of consumer hesitation toward deploying autonomous physical machines inside private homes. Developers in the physical AI sector should evaluate how user interface and industrial design influence deployment velocity. Stakeholders must prioritize safety protocols and ethical guidelines as these humanoid robots transition from commercial to residential settings.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "AI Agent Swarms Face Busywork Productivity Gap",
-            "title": "AI Agent Swarms Encounter Productivity Tracking Challenges in Enterprise Workflows",
-            "content": "AI agent swarms have achieved notable automation milestones, yet enterprises struggle to measure their actual output versus background busywork. The core issue lies in the difficulty of distinguishing between completed tasks and redundant or failed automated loops within complex workflows. This visibility gap complicates return-on-investment calculations and resource allocation for organizations deploying multiple autonomous agents. Engineering leaders must establish robust telemetry and key performance indicators to audit agent swarm efficiency. Teams should audit their automation pipelines regularly to ensure agent swarms deliver measurable business value.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Wikimedia Hardware Costs Triple Amid AI Bot Traffic",
-            "title": "Wikimedia Foundation Reports Tripled Hardware Costs Driven by RAM Shortages and AI Bot Traffic",
-            "content": "The Wikimedia Foundation reported that ongoing shortages of random access memory (RAM) and other hardware components have tripled its annual hardware costs to $13 million. This price surge reflects a broader trend of escalating infrastructure expenses for high-traffic nonprofit internet platforms. The foundation also noted that unchecked AI bot traffic is exacerbating server load and bandwidth consumption. Nonprofits hosting large-scale databases must negotiate long-term supply contracts and implement bot traffic rate limiting. Administrators should deploy caching layers and request filtering to reduce the financial impact of automated scraping.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-            "relatedResources": [
-                {
-                    "label": "API Security Best Practices",
-                    "url": "/guides/api-security-best-practices.html",
-                    "icon": "fa-plug"
-                }
-            ]
         }
     ],
     "articles": {},
@@ -771,80 +760,223 @@ const websiteContent = {
     },
     "recentCVEs": [
         {
-            "cveId": "CVE-2026-142119",
-            "dateAdded": "Dec 15, 2026",
-            "vendor": "ONLYOFFICE Workspace",
-            "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of",
+            "cveId": "CVE-2022-32793",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Apple Multiple Products",
+            "description": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
             "score": "HIGH",
             "status": "Confirmed",
             "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
             "isZeroDay": false
         },
         {
-            "cveId": "CVE-2026-123903",
-            "dateAdded": "Dec 15, 2026",
-            "vendor": "Broadcom VMware vCenter Server",
-            "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can",
+            "cveId": "CVE-2022-26771",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Apple Multiple Products",
+            "description": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected",
             "score": "HIGH",
             "status": "Confirmed",
             "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
             "isZeroDay": false
         },
         {
-            "cveId": "CVE-2026-140097",
-            "dateAdded": "Dec 11, 2026",
-            "vendor": "Vite Vite",
-            "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can res",
+            "cveId": "CVE-2024-3157",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Google Chromium",
+            "description": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape",
             "score": "HIGH",
             "status": "Confirmed",
             "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
             "isZeroDay": false
         },
         {
-            "cveId": "CVE-2026-136858",
-            "dateAdded": "Dec 10, 2026",
-            "vendor": "JetBrains TeamCity",
-            "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and",
+            "cveId": "CVE-2026-120017",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "SAP NetWeaver AS ABAP and ABAP Platform",
+            "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass",
             "score": "HIGH",
             "status": "Confirmed",
             "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
             "isZeroDay": false
         },
         {
-            "cveId": "CVE-2026-147577",
-            "dateAdded": "Dec 10, 2026",
-            "vendor": "Fortinet FortiAnalyzer and FortiManager",
-            "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted H",
+            "cveId": "CVE-2025-29927",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Vercel Next.js",
+            "description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This coul",
             "score": "HIGH",
             "status": "Confirmed",
             "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
             "isZeroDay": false
         },
         {
-            "cveId": "CVE-2026-0342",
-            "dateAdded": "Dec 10, 2026",
-            "vendor": "Palo Alto Networks PAN-OS",
-            "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or caus",
+            "cveId": "CVE-2026-86934",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Claris FileMaker Server",
+            "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting",
             "score": "HIGH",
             "status": "Confirmed",
             "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
             "isZeroDay": false
         },
         {
-            "cveId": "CVE-2026-105519",
-            "dateAdded": "Dec 10, 2026",
-            "vendor": "Microsoft Windows",
-            "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successf",
+            "cveId": "CVE-2026-58072",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Veeam Service Provider Console",
+            "description": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
             "score": "HIGH",
             "status": "Confirmed",
             "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2026-58073",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Veeam Service Provider Console",
+            "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2026-41225",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "F5 BIG-IP",
+            "description": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuratio",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2025-54249",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Adobe Experience Manager",
+            "description": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauth",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2025-4576",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Liferay Portal and DXP",
+            "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2025-4123",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Grafana Grafana",
+            "description": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, r",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2025-4388",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Liferay Portal and DXP",
+            "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2025-46337",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "ADOdb ADOdb",
+            "description": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to th",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2024-38474",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Apache HTTP Server",
+            "description": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2024-25608",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Liferay Portal and DXP",
+            "description": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2024-37152",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Argo Project Argo CD",
+            "description": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensi",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2023-45648",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Apache Tomcat",
+            "description": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2022-0342",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Zyxel Multiple Firewalls",
+            "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticate",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2026-142383",
+            "dateAdded": "Dec 16, 2026",
+            "vendor": "Fortinet FortiWeb",
+            "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
             "isZeroDay": false
         }
     ],
