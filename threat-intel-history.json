@@ -9,8 +9,8 @@
     }
   },
   "previous_hour_campaigns": {
-    "Generic Phishing": 3191,
-    "Financial Phishing": 31,
+    "Generic Phishing": 3195,
+    "Financial Phishing": 27,
     "Booking.com Phishing": 4,
     "Unassigned Malware": 208,
     "CoinMiner": 76,
@@ -47,9 +47,9 @@
     "Adware.OfferCore": 1,
     "SalatStealer": 7,
     "GodPotato": 1,
-    "Spamhaus DROP List": 1670,
-    "CINS Threat List": 36295,
-    "SSH Attacks": 9818,
+    "Spamhaus DROP List": 1759,
+    "CINS Threat List": 36008,
+    "SSH Attacks": 9484,
     "malware_download": 34528,
     "Potassium": 25,
     "StrelaStealer": 3,
