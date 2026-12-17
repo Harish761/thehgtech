@@ -4,6 +4,191 @@
 const websiteContent = {
     "cyberShorts": [
         {
+            "date": "Dec 17 2026",
+            "headline": "FortiWeb Path Traversal—9.8 CVSS—Admin Backdoors Survive Patches",
+            "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+            "content": "Threat actors are actively exploiting CVE-2026-142383, a critical path traversal flaw in the FortiWeb GUI component, to deploy administrative backdoors that persist even after security patches are applied. The vulnerability carries a CVSS score of 9.8 and allows remote unauthenticated attackers to bypass directory restrictions and gain system-level access. Organizations running FortiWeb are at severe risk of complete application compromise and persistent unauthorized control of their web application firewalls. Fortinet released patches to address this flaw, though security teams must verify that backdoor artifacts are fully removed from affected systems. This incident underscores the growing threat of supply chain persistence tactics targeting perimeter defense appliances.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "Fortinet Analysis",
+                    "url": "/articles/fortinet-fortigate-critical-exploit-2025.html",
+                    "icon": "fa-file-alt"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "CISA Adds 22 Vulnerabilities—Zyxel, Apple Exploited",
+            "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+            "content": "The Cybersecurity and Infrastructure Security Agency (CISA) added 22 vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog based on confirmed active exploitation in the wild. Notable entries include CVE-2022-0342 affecting Zyxel Multiple Firewalls with improper authentication flaws and CVE-2022-26771 impacting multiple Apple products via out-of-bounds write errors. Federal agencies must patch these specific flaws by December 30, 2026, or face mandatory network segmentation or disconnection per binding operational directives. The expanded catalog reflects ongoing targeting of network infrastructure and consumer operating systems by advanced persistent threats. Security administrators should prioritize these 22 CVEs immediately to reduce their attack surface.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 15 2026",
+            "headline": "Schneider Electric Node2Shell—Brotli2Shell—Node.js Compromised",
+            "title": "Schneider Electric Google Brotli Decoder",
+            "content": "Schneider Electric disclosed a critical vulnerability in the Google Brotli decompression library, widely tracked as Node2Shell or Brotli2Shell, affecting third-party software components including Node.js and Microsoft IIS. The flaw allows remote attackers to execute arbitrary code on vulnerable servers by sending maliciously crafted compressed data to the Brotli decoder. Multiple Internet of Things (IoT) and industrial control system gateways utilizing these libraries face severe compromise risks, potentially leading to unauthorized remote access. Vendors have released updated Brotli decoder versions to mitigate the memory corruption flaw. Security teams must audit their Node.js and IIS deployments for vulnerable Brotli versions and apply patches immediately.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+            "relatedResources": [
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
+            "date": "Dec 15 2026",
+            "headline": "Siemens SCALANCE LPE9403—Adjacent Network DoS Risk",
+            "title": "Siemens SCALANCE LPE9403 and LPE9423",
+            "content": "Siemens identified memory corruption vulnerabilities in SCALANCE LPE9403 and LPE9423 switches running firmware version 5.0 and earlier, enabling unauthenticated denial-of-service (DoS) attacks. An attacker with adjacent network access can trigger the flaw to crash the device, disrupting industrial network operations and edge computing workflows. The vulnerability poses a critical availability risk to manufacturing and logistics environments relying on these Layer 2 managed switches. Siemens recommends immediate firmware upgrades or network isolation for devices where patches are unavailable. Organizations must segment adjacent networks to limit the blast radius of potential exploitation attempts.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "SIEM Comparison: Splunk vs Elastic vs LogRhythm",
+                    "url": "/comparisons/splunk-vs-elastic-security-vs-logrhythm.html",
+                    "icon": "fa-chart-line"
+                }
+            ]
+        },
+        {
+            "date": "Dec 15 2026",
+            "headline": "Siemens debsbom—Checksum Flaw—Source Package Integrity Risk",
+            "title": "Siemens debsbom",
+            "content": "Siemens released a security advisory for debsbom, identifying an improper checksum verification vulnerability in its download functionality that allows attackers to inject modified source files undetected. Successful exploitation compromises the integrity of downloaded Debian source packages, enabling supply chain attacks during software compilation. Developers and system integrators using debsbom to manage package dependencies face elevated risks of introducing trojanized code into production environments. Siemens has issued patched versions of the tool to enforce strict cryptographic verification on all remote file transfers. Teams must update debsbom immediately and audit existing downloaded packages for unauthorized modifications.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "SIEM Comparison: Splunk vs Elastic vs LogRhythm",
+                    "url": "/comparisons/splunk-vs-elastic-security-vs-logrhythm.html",
+                    "icon": "fa-chart-line"
+                }
+            ]
+        },
+        {
+            "date": "Dec 15 2026",
+            "headline": "Unauthenticated Remote Exploit Targets IP Nurse Call",
+            "title": "Advance Care IP Nurse Call System Vulnerability Allows Unauthenticated Remote Configuration Changes",
+            "content": "An unauthenticated remote attacker can modify settings on the Advance Care IP Nurse Call System via its web management interface. The vulnerability affects all versions of IP Nurse Call System (CVE-2026-146700) and carries a high severity risk. Healthcare facilities relying on this communication infrastructure face potential service disruption and unauthorized device control. Administrators must apply vendor-supplied patches immediately to block remote exploitation. This incident underscores the critical need for strict network segmentation of legacy medical IoT devices.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "ESET Discovers Wiper Malware Targeting Israel",
+            "title": "ESET Identifies New Wiper Malware Targeting Israeli Critical Infrastructure",
+            "content": "ESET researchers discovered a novel wiper malware campaign targeting Israeli critical infrastructure. The malicious code shares technical overlaps with previous Iranian cyber campaigns, though ESET did not attribute the activity to a specific state agency. Threat actors deployed the destructive payload to disrupt operational technology (OT) environments and erase data. Critical infrastructure operators in the Middle East should review endpoint detection logs for indicators of compromise. This development highlights the ongoing use of destructive malware in regional geopolitical conflicts.",
+            "source": "CyberScoop",
+            "sourceUrl": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
+            "relatedResources": [
+                {
+                    "label": "SIEM & Log Analysis Guide",
+                    "url": "/guides/siem-log-analysis.html",
+                    "icon": "fa-chart-bar"
+                },
+                {
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "Oracle24Shell Enables Credentialless RCE",
+            "title": "Oracle Patches 9.8 Severity Authentication Hole Allowing Unauthenticated Remote Code Execution",
+            "content": "Oracle patched a 9.8 severity authentication vulnerability in Oracle Database Server known as Oracle24Shell. The flaw allows an attacker to perform remote code execution (RCE) without credentials because it existed in the default configuration since 2002. All supported versions of Oracle Database are potentially affected, posing severe risks to enterprise data integrity. Security teams must update database instances immediately to mitigate unauthenticated network attacks. This 24-year-old configuration error reflects the dangers of default administrative settings in enterprise software.",
+            "source": "CSO Online",
+            "sourceUrl": "https://www.csoonline.com/article/4262029/oracle-patches-a-9-8-severity-authentication-hole-in-oracle-database-server.html",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "Google Debuts Titanium AI for Cyber Defense",
+            "title": "Google Debuts Titanium Restricted-Access AI Model for Cyber Defense",
+            "content": "Google debuted Titanium, a restricted-access artificial intelligence (AI) model designed specifically for cyber defense operations. Access is gated through the new Fairwind Beacon tier, available exclusively to critical infrastructure operators, allied governments, and authorized red-team providers. The model leverages advanced reasoning capabilities to detect and analyze complex network threats in real time. This restricted release aims to prevent adversarial misuse while strengthening national security defenses. Organizations must apply for Fairwind Beacon clearance to utilize the Titanium model for threat hunting.",
+            "source": "CyberScoop",
+            "sourceUrl": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Irregular Bags $200M at $1.5B Valuation",
+            "title": "Irregular Secures $200 Million in Funding at a $1.5 Billion Valuation",
+            "content": "Irregular closed a $200 million funding round, reaching a $1.5 billion valuation. The company plans to invest these funds into research, engineering talent, and compute infrastructure for its artificial intelligence (AI) security offerings. This capital injection positions Irregular to scale its automated vulnerability research and machine learning training pipelines. Security leaders should monitor Irregular's platform evolution as it competes in the crowded AI-driven application security testing market. The funding reflects sustained investor confidence in AI-native cybersecurity startups.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
             "date": "Dec 16 2026",
             "headline": "Dirty Wrap Kernel Flaw Grants Root—Escape Docker",
             "title": "Unprivileged Linux Users Gain Root via Dirty Wrap kTLS Flaw CVE-2026-145930",
@@ -186,139 +371,16 @@ const websiteContent = {
                     "icon": "fa-bug"
                 }
             ]
-        },
+        }
+    ],
+    "aiShorts": [
         {
-            "date": "Dec 16 2026",
-            "headline": "GitLab Flaw Enables Code Execution via Crafted Images",
-            "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-            "content": "GitLab released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions prior to 13.20 and could allow attackers to execute arbitrary Perl code. This flaw impacts all users processing maliciously crafted image files within the GitLab environment, posing a severe remote code execution risk. Security teams must upgrade to the latest patched versions immediately to mitigate exploitation. This incident highlights the ongoing risk of third-party library vulnerabilities in complex DevOps pipelines.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "SAP NetWeaver Missing Auth Bug Fully Compromised",
-            "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-            "content": "Threat actors are actively exploiting CVE-2026-120017, a missing authentication bug in SAP NetWeaver that allows unauthenticated attackers to fully compromise vulnerable systems. The critical flaw enables remote attackers to bypass standard security controls and gain complete administrative access to the underlying AS ABAP and ABAP Platform environments. This maximum-severity vulnerability exposes enterprise core business data and system configurations to unauthorized external actors. Organizations must apply the latest security patches from SAP immediately to block ongoing exploitation attempts. The active targeting of this flaw underscores the critical importance of maintaining rigorous patch management for enterprise resource planning infrastructure.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "CVSS 10.0 SAP NetWeaver Flaw Targets Privileged Accounts",
-            "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-            "content": "Threat actors are actively exploiting CVE-2026-120017, a now-patched, maximum-severity security flaw impacting SAP NetWeaver AS ABAP and the ABAP Platform. Onapsis researchers confirmed the vulnerability carries a CVSS score of 10.0 due to a missing authentication case, allowing unauthenticated remote attackers to target highly privileged accounts. This flaw exposes critical enterprise backend systems to complete takeover, enabling attackers to extract sensitive business data and disrupt operations. Organizations must verify they have applied SAP's latest cumulative security patches to close this attack vector. The active exploitation of this zero-day flaw highlights the severe risks facing enterprise application servers lacking immediate remediation.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "CISA Urges Patching OnlyOffice Zero-Day Now",
-            "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-            "content": "The Cybersecurity and Infrastructure Security Agency (CISA) issued an emergency directive urging organizations to patch a critical vulnerability in OnlyOffice immediately. The flaw allows remote, unauthenticated attackers to execute arbitrary commands on vulnerable servers, facilitating full system compromise. CISA classified the actively exploited bug as a zero-day, warning that threat actors are leveraging it in live attacks against unpatched deployments. Administrators must update OnlyOffice to the latest patched version to mitigate the risk of remote code execution. This advisory follows a broader trend of attackers rapidly weaponizing unpatched document and collaboration platform flaws.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "VMware vCenter Flaw Exploited in AI-Assisted Attack",
-            "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-            "content": "A threat actor cloned public proof-of-concept (PoC) code and began exploiting a critical VMware vCenter flaw on November 29, five days after its public disclosure. The attack leveraged artificial intelligence (AI) to automate the exploitation process, accelerating the speed and scale of the compromise against unpatched virtualized environments. This vulnerability allows attackers to gain unauthorized control over enterprise virtualization infrastructure, potentially leading to widespread lateral movement. Security teams must apply the latest VMware patches immediately to mitigate the risk of AI-assisted intrusions. The rapid adoption of AI by threat actors marks a dangerous evolution in automated cyberattack methodologies.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "CISA Lists 2 Critical Flaws—Active Exploitation Detected",
-            "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-            "content": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added two critical vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog after confirming active exploitation in the wild. The flaws impact VMware vCenter and ONLYOFFICE Workspace, with CVE-2026-XXXX representing a severe threat to enterprise virtualization environments. Organizations running these platforms face immediate risks of unauthorized access and lateral movement by threat actors. Security teams must prioritize patching these systems and verify configurations against CISA's remediation guidance. This action underscores the ongoing targeting of enterprise management and collaboration tools by advanced persistent threats.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "NemesIIS Worm Spreads—Unauthenticated RCE Hits IIS",
-            "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-            "content": "Cybersecurity researchers at ESET identified a self-spreading worm named NemesIIS that exploits the critical Microsoft ASP.NET vulnerability CVE-2026-142748. The flaw carries a CVSS score of 9.8 and allows unauthenticated remote code execution (RCE) on vulnerable Internet Information Services (IIS) servers. The worm autonomously propagates across exposed web servers, enabling rapid network compromise without manual intervention. System administrators must immediately apply the December 2026 security patches to all Microsoft IIS and ASP.NET environments. This development highlights the growing danger of automated malware leveraging critical infrastructure vulnerabilities.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "US Insurers Hit—MetLife Exposes Data, Allstate Blames AI",
-            "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-            "content": "Three major U.S. insurers disclosed security incidents this week, with MetLife and Athene reporting unauthorized data exposure and Allstate attributing its breach to artificial intelligence (AI). The simultaneous disclosures indicate a broader targeting trend against the financial services sector by sophisticated threat actors seeking sensitive customer data. MetLife and Athene must notify affected policyholders and implement enhanced encryption controls to mitigate future unauthorized access. Insurers should audit third-party AI vendor integrations for supply chain vulnerabilities and review data loss prevention (DLP) policies. This wave reflects escalating pressure on legacy financial infrastructure to secure both traditional and AI-driven operational technologies.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+            "date": "Dec 17 2026",
+            "headline": "OpenAI Anthropic Bent Safety Rules—Competitive Pressure",
+            "title": "Former Researchers Allege Commercial Pressures Undermined AI Safety at OpenAI and Anthropic",
+            "content": "Sworn statements from former OpenAI and Anthropic researchers allege that commercial pressures and employee financial incentives compromised internal AI safety policing. The disclosures raise specific questions about whether competitive market dynamics forced these organizations to bypass established ethical review protocols. This development affects enterprise risk managers, developers, and policymakers who rely on vendor-provided safety assurances for deploying large language models. Industry observers note this follows a broader trend of regulatory scrutiny targeting Big Tech AI laboratories. Security professionals should audit third-party AI vendor contracts for explicit liability clauses regarding model misuse and safety failures.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
             "relatedResources": [
                 {
                     "label": "Third-Party Risk Management",
@@ -329,31 +391,26 @@ const websiteContent = {
         },
         {
             "date": "Dec 16 2026",
-            "headline": "Missouri, Virginia Act—State Unemployment Systems Breached",
-            "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-            "content": "The governors of Missouri and Virginia announced administrative actions following cyberattacks targeting their respective state unemployment insurance portals. These breaches are part of a broader nationwide campaign affecting multiple state agencies, disrupting benefits administration for eligible workers. State IT departments must immediately review access logs, enforce multi-factor authentication (MFA) on all portal endpoints, and coordinate with federal cybersecurity agencies. Agencies should also validate the integrity of backend databases to ensure fraudulent claims processing does not occur. This trend highlights the critical need for hardened state-level identity and access management (IAM) frameworks.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+            "headline": "Google Titanium Model Finds Zero-Day—Critical Systems",
+            "title": "Google Deploys Titanium Frontier Cyber Model to Uncover Zero-Day Vulnerabilities",
+            "content": "Google launched Titanium, its first dedicated frontier cyber model, to assist researchers in identifying previously unknown software flaws. The system helped discover zero-day vulnerabilities within critical infrastructure systems, though specific Common Vulnerabilities and Exposures (CVE) identifiers were not immediately disclosed. This capability directly impacts security operations centers (SOCs) and vulnerability management teams responsible for patching high-value targets. The release signals Google's strategic push to integrate artificial intelligence directly into offensive and defensive cybersecurity research workflows. Organizations should evaluate Titanium's API integration to automate initial vulnerability triage and reduce mean-time-to-remediation.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
             "relatedResources": [
                 {
-                    "label": "NIST CSF 2.0 Implementation",
-                    "url": "/guides/nist-csf-2-implementation.html",
-                    "icon": "fa-check-double"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
                 }
             ]
         },
         {
-            "date": "Dec 16 2026",
-            "headline": "AI Attack Tools Trigger Corporate Data Breaches",
-            "title": "Proliferation of AI Cyberattack Platforms Accelerates Data Breaches and Tech Outages",
-            "content": "Security experts warn that the recent proliferation of easy-to-use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government. These attack platforms streamline and speed up intrusions, lowering the barrier to entry for malicious actors. The trend highlights how accumulated tech debt in legacy systems becomes highly exploitable when automated by artificial intelligence. Organizations must prioritize patching critical vulnerabilities and reducing technical debt to mitigate risks. Security teams should also monitor dark-web forums for emerging AI-driven attack-as-a-service offerings.",
-            "source": "Krebs on Security",
-            "sourceUrl": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+            "date": "Dec 17 2026",
+            "headline": "Higgsfield Scales AI Video—Rapid Growth Engine",
+            "title": "Higgsfield Co-Founder Details Rapid Growth Strategy for AI Video Startup",
+            "content": "Higgsfield, an AI video startup, is experiencing rapid growth driven by scalable generative video infrastructure and strategic differentiation from larger competitors. The company focuses on delivering high-fidelity synthetic media generation for enterprise marketing and entertainment applications. This expansion affects content creators, media production studios, and developers integrating generative video into commercial pipelines. The trend reflects the broader market shift from text-based generative AI to multimodal video synthesis. Technical teams should monitor Higgsfield's API documentation for latency benchmarks and resolution limits before adopting the platform.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
             "relatedResources": [
                 {
                     "label": "Securing AI/ML Pipelines",
@@ -361,9 +418,88 @@ const websiteContent = {
                     "icon": "fa-brain"
                 }
             ]
-        }
-    ],
-    "aiShorts": [
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Meta Muse Generates Images—Holiday AI Slop Risk",
+            "title": "Meta Expands Muse Agent Capabilities to Generate Images and Videos Across Platforms",
+            "content": "Meta updated its Muse agent to generate both images and videos, enabling users to create and distribute synthetic media across Meta's family of applications. The expanded multimodal output increases the volume of AI-generated content circulating on Facebook, Instagram, and WhatsApp. This development affects social media moderators, brand safety teams, and everyday users exposed to potentially synthetic holiday content. The rollout aligns with industry-wide trends of democratizing generative AI tools directly within social feeds. Users should enable metadata verification features and exercise caution when engaging with unverified visual media during high-traffic seasonal periods.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "OpenAI Agents Must Simplify—Real-World Tasks",
+            "title": "OpenAI Argues AI Agents Must Simplify to Handle Real-World Tasks Effectively",
+            "content": "OpenAI contends that artificial intelligence (AI) agents must undergo simplification to transition from experimental prototypes to reliable real-world task handlers. The industry has progressed through phases of ideation, experimentation, deployment, and now practical execution, necessitating streamlined agent architectures. This shift impacts software engineers, automation architects, and enterprise IT leaders building agentic workflows. Simplifying agent logic reduces error rates, latency, and operational overhead in production environments. Development teams should prioritize modular, single-task agent designs over complex, multi-step orchestrations during initial deployment phases.",
+            "source": "The Verge",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+            "relatedResources": [
+                {
+                    "label": "Incident Response Automation",
+                    "url": "/guides/incident-response-automation.html",
+                    "icon": "fa-bolt"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "Google DeepMind Unveils Gemini 1.5 Titanium",
+            "title": "Advancing Frontier Cyber Defense with Gemini 1.5 Titanium",
+            "content": "Google DeepMind introduced Gemini 1.5 Titanium, a frontier large language model (LLM) optimized for advanced cybersecurity defense operations. The model features a 2 million token context window and enhanced reasoning capabilities specifically tuned for threat detection and vulnerability analysis. Security professionals leveraging this model can automate complex incident response workflows and analyze extensive network logs for anomalous patterns. This release represents a strategic shift toward integrating generative AI directly into enterprise cyber defense stacks. Organizations should evaluate API integration for their Security Operations Centers (SOCs) to reduce mean-time-to-detect (MTTD) metrics.",
+            "source": "Google DeepMind News",
+            "sourceUrl": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+            "relatedResources": [
+                {
+                    "label": "SIEM & Log Analysis Guide",
+                    "url": "/guides/siem-log-analysis.html",
+                    "icon": "fa-chart-bar"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "Ramp Raises $3B at $78B Valuation",
+            "title": "Ramp’s Valuation Nearly Doubles in 6 Months with $3B Raise",
+            "content": "Ramp is raising $3 billion at a $78 billion valuation, marking its third fundraise within 6 months to expand its financial operations platform. The capital injection will scale its growing suite of artificial intelligence (AI) tools designed to automate corporate spend management and accounting workflows. This rapid valuation growth signals strong enterprise demand for integrated AI-driven financial automation. Finance and security leaders should monitor Ramp's API security posture as it processes high-volume transactional data. The funding round underscores the continued investor confidence in vertical AI applications for enterprise finance.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "Adobe Lets Users Disable Generative AI",
+            "title": "Photoshop and Lightroom Will Let You Disable Generative AI",
+            "content": "Adobe is introducing a global setting in its Creative Cloud suite that allows users to disable all generative AI features, starting with Photoshop and Lightroom. This toggle directly addresses photographer complaints regarding unauthorized AI editing tools like Generative Fill and concerns over image authenticity. The feature provides granular control over automated content generation within industry-standard creative applications. Creative professionals and digital asset managers should apply this setting to maintain strict provenance controls over their visual media. This move reflects growing industry pressure to offer opt-out mechanisms for AI-driven workflows.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "Meta Adds Teen Safety Features Post $18B Settlement",
+            "title": "Meta Adds Teen Safety Features, Including 15-Minute Break Reminders, After $18B Settlement",
+            "content": "Meta agreed to implement stricter teen safety controls, including 15-minute break reminders and a 2-hour daily usage cap across Instagram and Facebook starting next year, following an $18 billion legal settlement. These policy changes directly impact adolescent user engagement metrics and platform retention strategies. The company must integrate these limits into its existing Family Center and parental supervision tools by the mandated deadline. Parents, educators, and platform moderators should review updated privacy and safety settings to enforce these boundaries. This settlement highlights escalating regulatory scrutiny regarding youth mental health impacts from social media algorithms.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "Adobe Lets Photoshop Users Turn Off AI",
+            "title": "Adobe Will Let Photoshop and Lightroom Users Turn Off Generative AI",
+            "content": "Adobe announced a new setting for Photoshop and Lightroom that completely disables generative AI features, such as Generative Fill, responding to photographer complaints about image authenticity. The toggle blocks all automated content generation tools within the Creative Cloud ecosystem. Photographers, digital artists, and forensic image analysts will use this to ensure their outputs remain free of synthetic alterations. Users must navigate to the application preferences menu to activate the disable-AI protocol. This update sets a precedent for vendor transparency in creative software regarding algorithmic editing.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+            "relatedResources": []
+        },
         {
             "date": "Dec 16 2026",
             "headline": "Google Drops AI Search Mandate—FTC Settlement Ends",
@@ -510,171 +646,6 @@ const websiteContent = {
             "source": "AI News & Artificial Intelligence | TechCrunch",
             "sourceUrl": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
             "relatedResources": []
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "Deutsche Telekom Deploys OpenAI Codex for Real-Time Call Translation",
-            "title": "Deutsche Telekom Integrates OpenAI Models and Codex for Real-Time AI Translation in Voice Calls",
-            "content": "Deutsche Telekom is deploying OpenAI models and Codex to deliver real-time AI translation directly into phone calls, breaking down language barriers for global customers. The system processes voice inputs through OpenAI's Codex engine to translate speech instantly during active telecommunications sessions. This deployment affects enterprise telecom users and accelerates cross-border innovation by removing manual interpretation delays. The move reflects a broader industry trend of integrating large language models (LLMs) into legacy voice infrastructure. Security professionals should verify that the API endpoints for the OpenAI integration use mutual transport layer security (mTLS) to prevent eavesdropping on sensitive voice data.",
-            "source": "OpenAI News",
-            "sourceUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Galileo AI App Merges Chats Across Platforms",
-            "title": "Former Microsoft Executive Joe Belfiore Launches Galileo to Aggregate Scattered Chat Data",
-            "content": "Former Microsoft executive Joe Belfiore and his son Alexander launched Galileo, an experimental AI chat application designed to aggregate conversations scattered across multiple platforms into a single searchable database. Unlike dominant models such as ChatGPT, Claude, Copilot, or Gemini, Galileo focuses specifically on cross-platform data synthesis rather than generating original responses from scratch. The application targets developers and power users seeking to consolidate fragmented communication histories without migrating to a single vendor's ecosystem. Users should review the app's data retention policies, as aggregating chats from disparate sources introduces novel privacy and data leakage risks. The release highlights an emerging trend of niche AI tools prioritizing data portability over monolithic generative capabilities.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Public Pro Trading Platform Adds Voice-Driven AI",
-            "title": "Public Brokerage Launches Public Pro with Voice-Activated AI Trading Tools",
-            "content": "The digital brokerage Public opened waitlists for Public Pro, a trading platform embedding artificial intelligence (AI) capabilities directly into its user interface. Traders can speak to an AI assistant to retrieve stock data and surface trend indicators, or use natural language commands to build custom trading tools. The platform targets retail and active traders seeking automated analytics without manual dashboard navigation. Participants should monitor the beta rollout for latency issues in the voice-to-command pipeline, which could affect order execution speeds. This launch continues the trend of embedding generative AI assistants into financial technology workflows to democratize data access.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Ash Robot Arm Runs on 8 GB Jetson",
-            "title": "Ash AI Drives Real Robot Arm Using 8 GB Jetson After Simulation Training",
-            "content": "The Ash AI project successfully drives a physical robot arm using an 8 GB Jetson edge computing device, executing skills that were initially trained entirely within simulation environments. The system demonstrates efficient on-device inference by processing visual and motor control data locally without relying on cloud-based large language model (LLM) APIs. This deployment impacts robotics engineers and embedded systems developers by proving that compact NVIDIA Jetson hardware can handle complex real-world actuation tasks. Teams should benchmark the Jetson's thermal throttling limits when scaling Ash to multi-axis industrial robotic arms. The project underscores the growing viability of edge AI for low-latency, offline physical computing applications.",
-            "source": "Hugging Face - Blog",
-            "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Robust Tabular Foundation Models Target Domain Adaptation",
-            "title": "Researchers Build Robust Tabular Foundation Models for Domain-Specific Adaptation",
-            "content": "Researchers published a framework for building robust tabular foundation models specifically engineered for domain-specific adaptation across heterogeneous datasets. These models address the limitations of standard deep learning architectures by applying self-supervised learning techniques to structured data, improving predictive accuracy in fields like finance and healthcare. The approach impacts data scientists and machine learning engineers who manage high-dimensional, low-volume tabular datasets that traditional models often underfit. Practitioners should evaluate the framework's preprocessing pipelines to ensure compatibility with existing feature stores and database schemas. This development signals a shift toward specialized foundation models tailored for structured data rather than unstructured text or image modalities.",
-            "source": "Hugging Face - Blog",
-            "sourceUrl": "https://huggingface.co/blog/ibm-research/rad-tfm",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Nvidia Halts China AI Chip Shipments—U.S. Rules Permit",
-            "title": "Nvidia Pauses AI Chip Shipments to China Despite Permitted U.S. Export-Control Laws",
-            "content": "Nvidia is halting deliveries of select artificial intelligence (AI) chips to China, even though current United States export-control regulations technically authorize these sales. The company is pausing shipments of specific accelerated processing units designed for large language model training and inference workloads. This decision affects Chinese tech firms and cloud providers seeking to deploy advanced generative AI infrastructure locally. The move reflects ongoing geopolitical tensions and strict enforcement of the Bureau of Industry and Security (BIS) Entity List restrictions. Global semiconductor supply chains and enterprise AI developers should monitor evolving trade policies for compliance updates.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Freebuff Raises $15M—Ads Fund Free AI Tools",
-            "title": "Y Combinator-Backed Startup Freebuff Secures $15 Million to Monetize Free AI Tools via Advertising",
-            "content": "Freebuff, a Y Combinator-backed startup, raised $15 million to scale its platform offering free artificial intelligence (AI) tools supported entirely by advertising revenue. The company currently serves 1 million active users and maintains a $7.5 million annual run rate across its consumer-facing applications. Developers and product managers can leverage its no-cost API integrations for natural language processing and image generation tasks. This funding round signals growing investor confidence in ad-supported, freemium AI models competing against paid subscription services. Engineering teams should evaluate its API endpoints for low-latency, cost-free integration into internal workflows.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Ars Technica Seeks Senior AI Reporter",
-            "title": "Ars Technica is Hiring a Senior AI Reporter to Cover Artificial Intelligence Developments",
-            "content": "Ars Technica is recruiting a senior artificial intelligence (AI) reporter to produce in-depth coverage of emerging machine learning and security trends. The role requires experienced journalists with technical expertise to analyze complex systems, model architectures, and industry policy shifts. Candidates should possess a strong background in technology reporting and the ability to translate intricate technical details for professional readers. The hiring process aims to expand the publication's dedicated AI desk and investigative reporting capabilities. Prospective applicants must submit portfolios demonstrating prior coverage of software development, cybersecurity, and hardware innovation.",
-            "source": "Ars Technica",
-            "sourceUrl": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "UK CMA Orders WhatsApp—Rival AI Agents Allowed",
-            "title": "United Kingdom Competition and Markets Authority Compels Meta to Allow Rival AI Agents on WhatsApp",
-            "content": "The United Kingdom Competition and Markets Authority (CMA) ordered Meta to permit rival artificial intelligence (AI) agents to operate on WhatsApp after the company blocked a competitor named Instinct. The CMA determined that Meta's restriction violates fair competition guidelines while its broader investigation into Meta's market dominance continues. This ruling affects enterprise developers building third-party conversational bots and automation tools on the messaging platform. It establishes a precedent for regulating Big Tech gatekeeping of AI interoperability within consumer messaging ecosystems. Developers integrating AI agents should review Meta's updated platform policies to ensure compliance with open access requirements.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Claude Lets Users Build Widgets—iOS and Android",
-            "title": "Anthropic's Claude Introduces Widget Creation for iOS and Android via Natural Language Prompts",
-            "content": "Anthropic updated its Claude artificial intelligence (AI) assistant to enable native widget creation on iOS and Android devices through natural language prompts. Users can describe a desired interface layout, and the large language model generates the corresponding code and visual elements automatically. The feature targets mobile developers and power users seeking rapid prototyping of home screen applications without manual UI coding. It reflects the broader industry trend of integrating generative AI directly into operating system-level productivity tools. Teams should test the generated widget outputs for cross-platform compatibility and adherence to native design guidelines before deployment.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
         }
     ],
     "articles": {},
