@@ -41,7 +41,7 @@ org_schema = {
     "logo": "https://thehgtech.com/images/logo-dark.png",
     "sameAs": [
         "https://twitter.com/thehgtech",
-        "https://www.linkedin.com/company/thehgtech"
+        "https://www.linkedin.com/in/harish-g-2216955b/"
     ]
 }
 

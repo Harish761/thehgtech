@@ -51,7 +51,7 @@ head = """<!DOCTYPE html>
       "author": [{
           "@type": "Person",
           "name": "Harish G",
-          "url": "https://www.linkedin.com/in/harish-g-03704815a/"
+          "url": "https://www.linkedin.com/in/harish-g-2216955b/"
         }],
       "publisher": {
         "@type": "Organization",
@@ -626,7 +626,7 @@ rule Nitrogen_Python_Loader {{
                         <h4>Harish G</h4>
                         <p>Cybersecurity researcher and founder of TheHGTech. Specializing in AI threats, zero-day analysis, and enterprise security architecture. Dedicated to providing research-grade intelligence without the vendor noise.</p>
                         <div class="author-social">
-                            <a href="https://linkedin.com/in/harish-g-03704815a/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://www.linkedin.com/in/harish-g-2216955b/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
                             <a href="https://twitter.com/thehgtech" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
                             <a href="https://github.com/Harish761" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
                         </div>
