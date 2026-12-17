@@ -141,7 +141,7 @@ def build_llms_files():
         f"- Website: {BASE_URL}",
         "- Editorial & Security Contact: harish@thehgtech.com",
         "- X: https://x.com/thehgtech",
-        "- LinkedIn: https://linkedin.com/company/thehgtech",
+        "- LinkedIn: https://www.linkedin.com/in/harish-g-2216955b/",
         "- Reddit: https://www.reddit.com/user/thehgtech",
         "",
     ])
@@ -179,7 +179,7 @@ def build_llms_files():
         f"- Website: {BASE_URL}",
         "- Editorial & Security Contact: harish@thehgtech.com",
         "- X: https://x.com/thehgtech",
-        "- LinkedIn: https://linkedin.com/company/thehgtech",
+        "- LinkedIn: https://www.linkedin.com/in/harish-g-2216955b/",
         "- Reddit: https://www.reddit.com/user/thehgtech",
         "",
     ])

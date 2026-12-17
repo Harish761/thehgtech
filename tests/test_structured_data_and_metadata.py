@@ -72,6 +72,11 @@ class TestStructuredDataAndMetadata(unittest.TestCase):
             content = f.read_text(encoding='utf-8')
             self.assertNotIn('harish-g-03704815a', content, f"Outdated LinkedIn in {f.name}")
             self.assertNotIn('harish-g-4648781a7', content, f"Outdated LinkedIn in {f.name}")
+            self.assertNotIn('linkedin.com/company/thehgtech', content, f"Broken company LinkedIn in {f.name}")
+
+        for rel in ('components/site-header.html', 'components/site-footer.html', 'index.html', 'about.html'):
+            content = (self.repo_root / rel).read_text(encoding='utf-8')
+            self.assertNotIn('linkedin.com/company/thehgtech', content, f"Broken company LinkedIn in {rel}")
 
 if __name__ == '__main__':
     unittest.main()
