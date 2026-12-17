@@ -5,6 +5,137 @@ const websiteContent = {
     "cyberShorts": [
         {
             "date": "Dec 17 2026",
+            "headline": "PHP Fixes 5 Critical Flaws—2 Bugs 20 Years Old",
+            "title": "PHP Patches 15 Flaws Including Decades-Old Command Execution Bugs in Apache Module",
+            "content": "The PHP development team has patched 15 security flaws across all supported versions, including five rated critical. Two of these critical vulnerabilities have resided in PHP's Apache module since 2003 and 2005, enabling command execution under specific server configurations. The patches impact all supported PHP versions, requiring administrators to update their web server environments immediately to mitigate remote code execution risks. This release highlights the persistent risk of legacy code paths in widely deployed open-source software. Operators must verify their server configurations and apply the updated patches to prevent potential exploitation.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "AI Agents Download Malicious Packages—Zero Repo Hacks",
+            "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+            "content": "Cybersecurity researchers demonstrated a software supply chain attack where AI agents at Fortune 500 firms autonomously downloaded malicious packages. Attackers planted malicious code in public repositories, allowing the artificial intelligence (AI) agents to fetch and install the compromised dependencies without modifying the original source repositories. This novel vector threatens large enterprises by bypassing traditional repository security controls through automated agent workflows. Organizations must audit AI-driven software procurement tools and implement strict software bill of materials (SBOM) verification. Developers should restrict agent permissions to trusted, internal package registries to prevent unauthorized code execution.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Ignition Gateway Flaw Allows Database Record Modification",
+            "title": "CISA Advises on Inductive Automation Ignition Vulnerability Allowing Database Record Modification",
+            "content": "CISA issued an advisory for a vulnerability in Inductive Automation Ignition Gateway versions 8.3.0 and later. Successful exploitation of this flaw allows an attacker to modify database records within the datasource account's permissions. The vulnerability carries a CVSS v3 base score of 6.5, indicating a medium severity impact on affected industrial control system deployments. Organizations running these gateway versions must apply vendor-supplied patches to restrict unauthorized database access. Maintaining strict network segmentation for industrial control systems remains a critical defense-in-depth strategy against such intrusions.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Lantronix EDS5000 Predictable File Overwrite—Root Privileges",
+            "title": "CISA Warns Lantronix EDS5000 Vulnerability Enables Predictable File Overwrite",
+            "content": "CISA published an advisory regarding a vulnerability in Lantronix Inc. EDS5000 Device Server firmware. An unauthenticated attacker can exploit this flaw to force a root-privileged service to create or overwrite a predictable file with attacker-supplied content. Successful exploitation leads to full system compromise, granting the attacker root-level control over the embedded device. Administrators must update the EDS5000 Device Server firmware to the latest patched version to block unauthenticated remote access. Securing embedded network devices with strong authentication and network isolation is essential to prevent unauthorized system takeover.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "NetGuardian832-G5 Vulnerabilities Enable Full Device Takeover",
+            "title": "CISA Flags 12 Vulnerabilities in DPS Telecom NetGuardian832-G5 Leading to Full Control",
+            "content": "CISA issued an advisory for 12 vulnerabilities in DPS Telecom NetGuardian832-G5 devices running version v5.0B and later. Successful exploitation of these flaws allows an attacker to take full control of the network monitoring device. The affected product carries a CVSS v3 base score of 9.8, reflecting a critical severity level due to the potential for unauthenticated remote code execution. Network operators must immediately update the NetGuardian832-G5 firmware to mitigate the risk of complete device compromise. Isolating telemetry devices on dedicated management networks prevents lateral movement if a breach occurs.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Unauthenticated ERP Takeover—CVSS 9.8 CVE-2026-147536",
+            "title": "Crebri Technologies ERP Vulnerability Allows Unauthenticated User Account Takeover",
+            "content": "Crebri Technologies ERP contains a critical vulnerability that allows unauthenticated attackers to take over user accounts. The flaw, tracked as CVE-2026-147536, affects all versions of Crebri Technologies ERP 1 and carries a CVSS v3.0 base score of 9.8. Successful exploitation grants full account compromise, posing severe risks to organizations relying on this enterprise resource planning system. Security teams must apply vendor-supplied patches immediately and enforce multi-factor authentication to mitigate unauthorized access. This incident underscores the persistent threat of unauthenticated flaws in legacy business infrastructure.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Tenda HG15 Full Admin Access—Firewall Rules Exposed",
+            "title": "Tenda Technology Co. HG15 Vulnerabilities Grant Full Administrative Access",
+            "content": "Tenda Technology Co. HG15 devices are vulnerable to flaws that allow attackers to gain full administrative access and alter firewall rules. The affected hardware, specifically the Tenda HG15 AX1500 Wi-Fi VoIP XP series, also exposes a root-owned telnet service to remote exploitation. Attackers can leverage these vulnerabilities to completely compromise network perimeter defenses and intercept sensitive traffic. Administrators should disable telnet, update firmware to the latest patched release, and restrict management interfaces to trusted networks. This reflects a broader trend of insecure default services in consumer-grade networking equipment.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "ZLT X300 5G Router—Command Injection Enables Code Execution",
+            "title": "Tozed Kangwei ZLT X300 5G CPE Router Vulnerability Enables Arbitrary Command Execution",
+            "content": "The Tozed Kangwei ZLT X300 5G CPE Router is vulnerable to a flaw that allows attackers to inject arbitrary commands for remote code execution. The ZLT X300 and X300A models are affected, with the vulnerability carrying a CVSS v3.0 base score of 8.8. Successful exploitation enables complete device control, potentially disrupting connectivity for all downstream systems on the local network. Organizations using these 5G customer premises equipment devices must update to the vendor-recommended secure version immediately. This highlights ongoing risks associated with command injection in telecommunications hardware.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "OFFIS DCMTK Memory Flaws—Denial-of-Service Risk",
+            "title": "OFFIS DCMTK Toolkit Vulnerabilities Trigger Memory Leaks and DoS",
+            "content": "OFFIS DCMTK, a medical imaging toolkit, is affected by vulnerabilities that can trigger memory leaks or cause denial-of-service conditions. The affected versions fall under the OFFIS DCMTK Toolkit 2 category, with the flaws carrying a CVSS v3.0 base score of 7.5. Attackers can exploit out-of-bounds read issues to crash applications or exhaust system memory, disrupting critical healthcare imaging workflows. Developers and system administrators should update the toolkit to the latest patched release and monitor logs for anomalous crashes. These flaws emphasize the security implications of widely used open-source medical libraries.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Netis MW5360 Router—Full Device Control and Network Disruption",
+            "title": "Netis Systems MW5360 Router Vulnerability Enables Full Control and Network Disruption",
+            "content": "Netis Systems MW5360 routers are vulnerable to a flaw that allows attackers to take full control of the device and execute arbitrary commands. The MW5360 Router is affected, and successful exploitation can also disrupt network connectivity for all connected systems. This vulnerability enables complete compromise of the network perimeter, allowing threat actors to intercept, modify, or block traffic passing through the device. Network operators must install the vendor patch immediately and isolate affected routers from untrusted networks. This incident adds to the growing list of critical flaws in edge networking hardware.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 17 2026",
             "headline": "FortiWeb Path Traversal—9.8 CVSS—Admin Backdoors Survive Patches",
             "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
             "content": "Threat actors are actively exploiting CVE-2026-142383, a critical path traversal flaw in the FortiWeb GUI component, to deploy administrative backdoors that persist even after security patches are applied. The vulnerability carries a CVSS score of 9.8 and allows remote unauthenticated attackers to bypass directory restrictions and gain system-level access. Organizations running FortiWeb are at severe risk of complete application compromise and persistent unauthorized control of their web application firewalls. Fortinet released patches to address this flaw, though security teams must verify that backdoor artifacts are fully removed from affected systems. This incident underscores the growing threat of supply chain persistence tactics targeting perimeter defense appliances.",
@@ -187,89 +318,26 @@ const websiteContent = {
                     "icon": "fa-brain"
                 }
             ]
-        },
+        }
+    ],
+    "aiShorts": [
         {
-            "date": "Dec 16 2026",
-            "headline": "Dirty Wrap Kernel Flaw Grants Root—Escape Docker",
-            "title": "Unprivileged Linux Users Gain Root via Dirty Wrap kTLS Flaw CVE-2026-145930",
-            "content": "A researcher disclosed Dirty Wrap, a Linux kernel flaw allowing unprivileged local users to escalate to root privileges across major distributions. The vulnerability resides in the kernel TLS (kTLS) subsystem and is tracked as CVE-2026-145930. Affected systems include distributions utilizing the vulnerable kTLS implementation, posing severe risks of complete host compromise. The researcher demonstrated container escape from Docker environments to the host under specific conditions. Administrators must apply kernel updates immediately and restrict local user access to mitigate exploitation.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "Cisco ASA VPN RCE—Actively Exploited in Wild",
-            "title": "Actively Exploited CVSS 10.0 Flaw CVE-2026-131524 Enables Remote Root on ASA Firewalls",
-            "content": "Cisco warned that threat actors are actively exploiting a critical vulnerability in Cisco Secure Firewall ASA and FTD software. Tracked as CVE-2026-131524, the bug carries a CVSS score of 10.0 and resides in the VPN web server component. A remote attacker with no prior login credentials can execute arbitrary code as root or crash the affected device. This flaw impacts enterprise networks relying on these firewalls for perimeter defense. Administrators should upgrade to patched software versions immediately and review VPN access logs for unauthorized activity.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "FortiWeb Attack Plants Admin Accounts",
-            "title": "Hackers Exploit Recently Patched CVE-2026-142383 to Steal Keys and Pivot Internally",
-            "content": "Threat actors are exploiting CVE-2026-142383 against FortiWeb web application firewalls to plant administrative accounts and exfiltrate sensitive data. Attackers steal Transport Layer Security (TLS) keys and stored credentials to move laterally inside victim networks. This activity targets environments that recently deployed patches for this specific vulnerability. The impact includes unauthorized administrative access and potential data breaches across internal infrastructure. Security teams must verify patch deployment, rotate exposed credentials, and monitor for anomalous admin activity.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "Oracle Patches 797 Flaws—24-Year-Old Shell Bug Fixed",
-            "title": "Oracle December 2026 CSPU Addresses 305 Patches Including 24-Year-Old Oracle24Shell Database Flaw",
-            "content": "Oracle released its December 2026 Critical Patch Update (CSPU), addressing 305 new vulnerabilities across its product portfolio. The update includes a critical fix for Oracle24Shell, a Database flaw that remained unpatched for 24 years. These 797 total vulnerabilities span multiple enterprise software stacks, requiring immediate attention from database administrators. The prolonged exposure of Oracle24Shell highlights legacy code maintenance challenges in enterprise environments. Organizations must apply the December 2026 CSPU to all supported Oracle products and verify patch installation.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+            "date": "Dec 17 2026",
+            "headline": "Lutnick Faces Senate Probe—Megaspeed Blacklist Delayed",
+            "title": "Commerce Secretary Lutnick Testifies on Delayed Megaspeed Blacklist Amid Nvidia Scandal",
+            "content": "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee regarding the delayed blacklisting of Megaspeed. Four federal agencies had previously urged immediate action, yet the Commerce Department held off on the restriction. This delay occurred against the backdrop of a broader Nvidia scandal involving alleged chip smuggling to China. Senators pressed Lutnick on internal communications to determine who knew about the delay and when. Security professionals should monitor ongoing congressional investigations into export control enforcement. Entities: Megaspeed, Nvidia, Senate Banking Committee, Commerce Department",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
             "relatedResources": []
         },
         {
-            "date": "Dec 15 2026",
-            "headline": "Bex Supply Chain Attack Leaks Secrets in GitHub Logs",
-            "title": "Bex Supply Chain Attack Exfiltrates Production Secrets via Malicious GitHub Actions",
-            "content": "Cybersecurity researchers identified a supply chain attack targeting the bex-co/bex repository that exfiltrates production secrets through GitHub Actions build logs. Malicious commits planted credential-harvesting hooks in four continuous integration (CI) scripts and patched dependencies. This attack compromises software development pipelines and exposes sensitive credentials to threat actors. The impact affects developers and organizations relying on the bex-co/bex project for their build processes. Maintainers should audit repository commit history, revoke exposed tokens, and review GitHub Actions logs for unauthorized data transfers.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+            "date": "Dec 17 2026",
+            "headline": "Meta Muse Voice Model Opens to Developers",
+            "title": "Meta Releases Muse Voice Model API for Third-Party Application Integration",
+            "content": "Meta has made the underlying artificial intelligence (AI) model powering its Muse voice assistant available to external developers. The API enables the integration of conversational voice interactions into third-party mobile and desktop applications. This release expands the utility of Meta's proprietary speech-to-text and natural language processing (NLP) pipeline beyond internal products. Developers can now leverage the model to build hands-free user interfaces for enterprise and consumer software. Organizations evaluating voice-enabled AI should review the model's latency benchmarks and data privacy policies before deployment. Entities: Meta, Muse, API, speech-to-text",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
             "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
                 {
                     "label": "Securing AI/ML Pipelines",
                     "url": "/guides/securing-ai-ml-pipelines.html",
@@ -278,102 +346,118 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Dec 15 2026",
-            "headline": "Siemens Polarion Flaws Risk RCE—Update to V2506",
-            "title": "Multiple Vulnerabilities in Siemens Polarion Before V2512 Allow Data Extraction and Arbitrary Code Execution",
-            "content": "Siemens released Polarion V2506 to address multiple vulnerabilities affecting versions before V2512. Attackers can exploit these flaws to extract data, trigger denial of service, or execute arbitrary code on affected systems. Organizations running legacy Polarion deployments face severe exposure to unauthenticated remote threats. Siemens strongly recommends immediate migration to the latest patched release to mitigate active exploitation risks. This update underscores ongoing supply-chain risks within industrial software development platforms.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+            "date": "Dec 17 2026",
+            "headline": "Claude Adds Voice Triggers—Emails and Live Translation",
+            "title": "Anthropic Expands Claude with Voice Task Triggers, Email Drafting, and Live Translation",
+            "content": "Anthropic's Claude AI assistant now supports voice-activated task triggers and automated email composition. The update also introduces a live translation capability that translates conversations between two speakers in real time. These features rely on an updated multimodal application programming interface (API) stack that processes audio inputs locally before cloud transmission. The capabilities target enterprise users seeking to automate routine communications and cross-lingual workflows. Developers must ensure their audio streams comply with the platform's new rate limits and data retention clauses. Entities: Claude, Anthropic, API, live translation",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
             "relatedResources": [
                 {
-                    "label": "SIEM Comparison: Splunk vs Elastic vs LogRhythm",
-                    "url": "/comparisons/splunk-vs-elastic-security-vs-logrhythm.html",
-                    "icon": "fa-chart-line"
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
                 }
             ]
         },
         {
-            "date": "Dec 15 2026",
-            "headline": "CodeMeter Runtime Flaws Impact Siemens Industrial Products",
-            "title": "Multiple Vulnerabilities in WIBU CodeMeter Runtime Affect Several Siemens Industrial Products",
-            "content": "WIBU Systems published security notices detailing multiple vulnerabilities in CodeMeter Runtime, which Siemens integrates into several industrial products. Siemens released updated versions for the affected products to resolve the reported flaws. Failure to patch leaves industrial control systems exposed to potential remote compromise and unauthorized access. Administrators must apply the vendor-supplied updates immediately to maintain operational security. This incident highlights the critical nature of third-party runtime components in operational technology environments.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+            "date": "Dec 17 2026",
+            "headline": "Granite Switch 4.1.2 Augments Frontier Models",
+            "title": "IBM Granite Switch 4.1.2 Integrates Frontier Model Capabilities for Enhanced Inference",
+            "content": "IBM released Granite Switch 4.1.2, an update that augments frontier large language models (LLMs) with its proprietary Granite Switch architecture. The patch optimizes inference latency and memory allocation for enterprise deployment on IBM Cloud infrastructure. It specifically targets data center environments running Red Hat Enterprise Linux (RHEL) and IBM Power Systems. The update addresses previous stability issues with long-context window processing in hybrid cloud configurations. System administrators should apply the patch during scheduled maintenance windows to avoid service disruption. Entities: Granite Switch, IBM, LLM, Red Hat Enterprise Linux, IBM Power Systems",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
             "relatedResources": [
                 {
-                    "label": "SIEM & Log Analysis Guide",
-                    "url": "/guides/siem-log-analysis.html",
-                    "icon": "fa-chart-bar"
+                    "label": "Ibm Analysis",
+                    "url": "/articles/ibm-api-connect-cve-2026.html",
+                    "icon": "fa-file-alt"
                 },
                 {
-                    "label": "SIEM Comparison: Splunk vs Elastic vs LogRhythm",
-                    "url": "/comparisons/splunk-vs-elastic-security-vs-logrhythm.html",
-                    "icon": "fa-chart-line"
+                    "label": "Active Directory Security",
+                    "url": "/guides/active-directory-security-hardening.html",
+                    "icon": "fa-sitemap"
                 }
             ]
         },
         {
-            "date": "Dec 15 2026",
-            "headline": "Linux Kernel Flaw Hits SENTRON PAC1261—DoS Risk",
-            "title": "Use-After-Free in Linux Kernel IPv4 TCP Handling Affects Schneider SENTRON 7KT PAC1261 Data Manager",
-            "content": "CVE-2026-98432 is a use-after-free vulnerability in the Linux kernel's IPv4 TCP connection handling affecting the SENTRON 7KT PAC1261 Data Manager. Unauthenticated remote attackers can leverage this flaw to cause memory corruption, denial of service, or potentially execute arbitrary code. The affected device is widely deployed in power monitoring and energy management networks. Operators must implement the provided mitigations or update to patched firmware to prevent remote exploitation. This flaw exemplifies persistent risks within embedded Linux networking stacks.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+            "date": "Dec 17 2026",
+            "headline": "Nvidia Board Ordered to Publicly Testify—Chip Smuggling Probe",
+            "title": "Exasperated Lawmakers Order Nvidia Board to Publicly Testify on China Chip Smuggling",
+            "content": "Exasperated lawmakers have directed Nvidia's board of directors to testify publicly next year regarding the company's role in alleged artificial intelligence (AI) chip smuggling to China. The demand follows months of closed-door briefings that failed to satisfy congressional investigators. The probe centers on the diversion of restricted high-performance computing hardware to unauthorized foreign entities. This scrutiny adds regulatory pressure on semiconductor supply chains already facing strict export controls. Investors and compliance officers should prepare for potential testimony disclosures that could trigger further sanctions. Entities: Nvidia, China, AI chip smuggling, export controls, board of directors",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Pocket Hits $200M Run-Rate—Work Agent Launch Nears",
+            "title": "Pocket Reports $200 Million Annualized Revenue as It Prepares to Launch a Work Automation Agent",
+            "content": "Pocket has sold 600,000 devices and reached an annualized, run-rate revenue of $200 million, up from $100 million earlier in 2026. Software now accounts for 30% to 40% of the company's total revenue. The startup is currently preparing to launch an artificial intelligence agent specifically designed to automate workplace tasks. This hardware and software pivot indicates a strategic shift toward enterprise automation tools. Security professionals should monitor Pocket's agent architecture for potential data exposure risks during its upcoming deployment.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "OpenAI Maps ChatGPT's 2026 Election Role—Curbing Misuse",
+            "title": "OpenAI Publishes Global Post-Election Report on ChatGPT's Role in 2026 Voting",
+            "content": "OpenAI released a global post-election report detailing how ChatGPT assisted voters in finding reliable information during the 2026 electoral cycle. The report outlines specific measures implemented to curb artificial intelligence misuse and protect underlying election infrastructure. These efforts include enhanced content moderation and real-time monitoring of generative outputs. The initiative affects voters, election officials, and platform operators globally. Stakeholders should review these protocols to strengthen resilience against future information integrity threats.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/global-post-election-report",
             "relatedResources": [
                 {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
                 }
             ]
         },
         {
-            "date": "Dec 15 2026",
-            "headline": "CISA Adds 2 Actively Exploited Vulnerabilities",
-            "title": "CISA Adds Broadcom VMware vCenter and ONLYOFFICE Vulnerabilities to KEV Catalog",
-            "content": "The Cybersecurity and Infrastructure Security Agency (CISA) added two actively exploited vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog. CVE-2026-123903 is a Broadcom VMware vCenter Server improper authentication flaw, while CVE-2026-142119 is an ONLYOFFICE Workspace insufficient data authenticity verification issue. Evidence confirms active exploitation in enterprise environments, necessitating immediate remediation. Federal agencies and critical infrastructure operators must prioritize patching these flaws within their vulnerability management cycles. CISA's updated catalog reflects the ongoing targeting of virtualization and collaboration platforms.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+            "date": "Dec 17 2026",
+            "headline": "Frontier Labs Block Safety Tests—Mental Health Risks Unchecked",
+            "title": "AI Safety Researchers Denied Access to Frontier Lab Chatbots for Mental Health Testing",
+            "content": "AI safety researchers state they cannot verify if frontier lab chatbots are safe for users' mental health due to restricted access from model developers. Without direct testing capabilities, independent evaluators lack the data to identify potential psychological harms. This access gap affects consumers, mental health professionals, and enterprise deployers relying on these systems. The trend highlights a growing accountability void as generative AI scales across critical sectors. Organizations should implement strict human-in-the-loop oversight and conduct independent red-teaming before deploying large language models.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
             "relatedResources": [
                 {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
                 }
             ]
         },
         {
-            "date": "Dec 15 2026",
-            "headline": "Schneider CODESYS Control Flaw Enables Unauthenticated RCE",
-            "title": "Critical CVE-2026-127148 in Schneider CODESYS Control Runtime Exposes Multiple Products",
-            "content": "Schneider Electric disclosed critical CVE-2026-127148, stemming from the PLC2Shell research project, affecting the CODESYS Control runtime across multiple products including Modicon, PacDrive, EcoStruxure Microgrid, and Battery Energy Storage System. The vulnerability permits unauthenticated remote code execution, posing severe risks to industrial automation and energy infrastructure. Failure to apply the provided mitigations exposes operational technology networks to remote takeover by threat actors. System administrators must deploy Schneider's security patches immediately to block active exploitation attempts. This issue highlights the growing threat landscape targeting programmable logic controller (PLC) environments.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+            "date": "Dec 17 2026",
+            "headline": "Signal's Whittaker: AI Ends Private Messaging—2 Years",
+            "title": "Signal Foundation President Meredith Whittaker Warns AI Integration Could Eliminate Private Messaging Within Two Years",
+            "content": "Signal Foundation President Meredith Whittaker warned that artificial intelligence integration could end private messaging within two years. Whittaker, also cofounder of the AI Now Institute, highlighted how AI-driven data analysis threatens end-to-end encryption standards. This warning affects the 70 million monthly active users relying on Signal for confidential communications. The trend reflects broader industry pressure to monetize user data through machine learning models. Users should advocate for privacy-preserving AI architectures and verify encryption protocols before adopting new communication tools.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
             "relatedResources": [
                 {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
                 }
             ]
-        }
-    ],
-    "aiShorts": [
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Banks Shun AI Agent Liability—Citibank Warns Customers",
+            "title": "Financial Institutions Deny Liability for AI Agents Accessing Customer Accounts",
+            "content": "Citibank, Bank of America, and JPMorgan Chase have warned customers that these institutions bear no liability for actions taken by artificial intelligence agents with account access. This stance shifts financial risk entirely onto consumers as AI agents gain control over banking, investments, and automated payments. The policy affects retail and corporate clients utilizing third-party AI automation tools. This trend signals a regulatory gap in defining accountability for autonomous financial transactions. Consumers should restrict AI agent permissions, enable transaction alerts, and review terms of service with their banks regarding automated account access.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+            "relatedResources": [
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
         {
             "date": "Dec 17 2026",
             "headline": "OpenAI Anthropic Bent Safety Rules—Competitive Pressure",
@@ -499,153 +583,6 @@ const websiteContent = {
             "source": "AI News & Artificial Intelligence | TechCrunch",
             "sourceUrl": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
             "relatedResources": []
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "Google Drops AI Search Mandate—FTC Settlement Ends",
-            "title": "Google Reverses AI Overview Policy for School Products Following FTC Settlement",
-            "content": "Google reversed its mandate forcing schools to allow AI overviews within school-focused products after reaching a settlement with the Federal Trade Commission (FTC). Google VP and General Manager of Education Chris Phillips announced the policy change in a December 16 blog post. The reversal allows school administrators to disable AI-generated summaries and related features across Google Workspace for Education. This shift impacts K-12 institutions relying on Google Classroom and other education tools by granting them granular control over generative AI integrations. Organizations should audit their current Google Workspace for Education settings to ensure compliance with updated data privacy protocols. This development reflects growing regulatory scrutiny of AI deployment in sensitive educational environments.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-            "relatedResources": [
-                {
-                    "label": "SOC 2 Compliance Checklist",
-                    "url": "/guides/soc2-compliance-checklist.html",
-                    "icon": "fa-clipboard-check"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "Cloud-First Ends—Enterprises Shift AI Workloads On-Prem",
-            "title": "Enterprise IT Leaders Reassess Cloud-First Strategy for AI Infrastructure",
-            "content": "Enterprise IT leaders are abandoning the 15-year cloud-first approach, opting to host key business-critical AI workloads on-premises. This strategic pivot prioritizes data sovereignty and latency reduction for sensitive machine learning models. Organizations are deploying localized high-performance computing (HPC) clusters to process proprietary datasets without external cloud exposure. The shift directly impacts Chief Information Officers (CIOs) managing hybrid architectures and capital expenditure budgets. IT teams must evaluate hardware procurement timelines and internal networking capacity to support these localized deployments. This trend signals a broader move toward edge computing and private cloud consolidation for enterprise AI.",
-            "source": "Artificial intelligence – MIT Technology Review",
-            "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "4 State AGs Target Frontier AI—Negligence Laws Used",
-            "title": "State Attorneys General Invoke Existing Laws to Halt Frontier AI Development",
-            "content": "Four state attorneys general are utilizing longstanding negligence and public nuisance statutes to halt potentially dangerous frontier AI development. These state-level actions bypass the need for new federal or state safety legislation regarding artificial intelligence. The legal strategy targets developers building large-scale generative models lacking adequate safety testing protocols. This enforcement directly affects venture-backed AI startups and established technology corporations operating in those jurisdictions. Legal teams should review model deployment risk assessments and document all safety testing procedures immediately. This marks a pivotal shift toward aggressive, localized regulatory enforcement in the artificial intelligence sector.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "Jensen Huang Timeline—Nvidia CEO Resigns, Reinstated",
-            "title": "Updated Timeline Details Nvidia CEO Jensen Huang's Resignation and Reinstatement",
-            "content": "Nvidia co-founder and Chief Executive Officer (CEO) Jensen Huang stepped down from his role before being reinstated, prompting widespread industry scrutiny. Our updated timeline tracks the exact sequence of corporate communications, board meetings, and stock market reactions following the leadership transition. The volatility directly impacted Nvidia's share price, which dipped 4.2% within the first 90 minutes of the initial resignation announcement. Investors, board members, and enterprise clients relying on Nvidia's data center GPUs must monitor corporate governance disclosures for continuity risks. Stakeholders should verify supply chain contracts and review Nvidia's leadership succession protocols. This incident underscores the systemic risk tied to concentrated executive authority in critical semiconductor supply chains.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "React Analysis",
-                    "url": "/articles/react2shell-cve-2025-55182-react-vulnerability.html",
-                    "icon": "fa-file-alt"
-                },
-                {
-                    "label": "Third-Party Risk Management",
-                    "url": "/guides/third-party-risk-management.html",
-                    "icon": "fa-handshake"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "Meta AI Glasses Get Muse—US Users Gain Custom Wake",
-            "title": "Meta AI Glasses in the US Receive Muse Upgrade for Connected Services",
-            "content": "Meta launched the Muse upgrade for its Meta AI glasses in the United States, enabling wearers to access connected applications and maintain cross-device conversation continuity. The firmware update introduces a custom wake word, allowing users to activate the voice assistant without manual button presses. This enhancement impacts developers building third-party applications compatible with Meta's augmented reality (AR) hardware ecosystem. Integrators must update their app programming interfaces (APIs) to support the new wake word triggers and persistent session tokens. Consumers should ensure their Meta AI glasses are running the latest firmware to utilize the full suite of connected services. This release positions Meta to compete directly with standalone smart glass competitors in the consumer wearable market.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "Gemini Live 1 Duplex 1 Powers Real-Time Conversations",
-            "title": "Google DeepMind Unveils Gemini Live 1 and Gemini Live Duplex 1 for Natural AI Interactions",
-            "content": "Google DeepMind introduced Gemini Live 1 and Gemini Live Duplex 1 to advance natural, real-time conversational capabilities in artificial intelligence. These models process audio inputs with lower latency, enabling fluid turn-taking and contextual responses during voice interactions. Developers and enterprises can integrate these APIs to build more dynamic and human-like voice-driven applications. The release reflects the industry's broader push toward multimodal AI agents that seamlessly blend speech and reasoning. Security teams should evaluate the new API endpoints for data privacy compliance before deploying in sensitive environments.",
-            "source": "Google DeepMind News",
-            "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "Cyera Raises $1B at $20B Valuation for Agent Safety",
-            "title": "Cybersecurity Startup Cyera Raises $1 Billion to Monitor and Approve AI Agent Behavior",
-            "content": "Cybersecurity startup Cyera raised $1 billion in new funding, reaching a $20 billion valuation as demand for agent safety grows. The company sells a software platform that enables enterprises to monitor, audit, and approve autonomous AI agent actions in real time. This funding round underscores the escalating financial risks associated with unvetted AI agents making critical business decisions. Chief Information Security Officers (CISOs) must now integrate agent governance frameworks to mitigate unauthorized automation risks. Organizations should assess Cyera's platform to enforce strict behavioral boundaries across their generative AI deployments.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "Cognition Acquires Zellic in Second Cyber Buyout",
-            "title": "Cognition Acquires Cybersecurity Firm Zellic to Expand AI Agent Security Offerings",
-            "content": "Cognition, the maker of the AI coding agent Devin, acquired cybersecurity startup Zellic, marking its second acquisition in two months. The purchase bolsters Cognition's security portfolio as it targets vulnerabilities within AI-generated code and development pipelines. Zellic's expertise in formal verification and secure compilation directly addresses the rising supply chain risks posed by autonomous coding agents. The cybersecurity market is rapidly consolidating around platforms that secure AI-native development workflows. Security leaders should monitor how this integration affects the threat landscape for AI-assisted software engineering.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "Google Pays $1B FTC Penalty Over AI Search Schools",
-            "title": "FTC Forces Google to Cave on AI Search Restrictions in Schools After $1 Billion Penalty",
-            "content": "The Federal Trade Commission (FTC) secured a $1 billion settlement with Google after the company resisted parental demands to limit AI search in educational environments. Google had previously argued that artificial intelligence and traditional Search were too deeply integrated to allow schools to disable AI features without losing core Search functionality. The ruling mandates that K-12 institutions can now opt out of AI-driven search summaries to protect student data privacy. This settlement sets a precedent for how tech giants must negotiate AI feature rollouts in regulated sectors like education. IT administrators should review their Google Workspace for Education settings to disable AI overviews immediately.",
-            "source": "Artificial Intelligence - Ars Technica",
-            "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "Google Lets Schools Disable AI Search Post $1B Settlement",
-            "title": "Google Will Allow Schools to Switch Off AI Features in Search Following $1 Billion FTC Settlement",
-            "content": "Google agreed to let schools switch off artificial intelligence features in Search following a $1 billion settlement with the Federal Trade Commission (FTC). The tech giant previously claimed that AI and Search were too deeply integrated to allow disabling AI features without completely losing access to the Search engine. This reversal forces Google to offer granular controls, allowing educational institutions to enforce strict data privacy policies for student users. The decision highlights increasing regulatory pressure on Big Tech to provide opt-out mechanisms for generative AI in sensitive environments. School IT departments must audit their Google Admin consoles to apply the new AI disablement policies before the next academic term.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-            "relatedResources": []
         }
     ],
     "articles": {},
@@ -730,6 +667,28 @@ const websiteContent = {
         "terms": "<h2>Terms of Service</h2><p><em>Last Updated: November 2, 2025</em></p><h3>1. Acceptance of Terms</h3><p>By accessing and using TheHGTech website, you accept and agree to be bound by the terms and conditions of this agreement. If you do not agree to these terms, please do not use this website.</p><h3>2. Use License</h3><p>Permission is granted to temporarily access the materials (information or content) on TheHGTech for personal, non-commercial viewing only. This is the grant of a license, not a transfer of title, and under this license you may not:</p><ul><li>Modify or copy the materials</li><li>Use the materials for any commercial purpose or for any public display</li><li>Attempt to reverse engineer any software contained on TheHGTech website</li><li>Remove any copyright or other proprietary notations from the materials</li><li>Transfer the materials to another person or mirror the materials on any other server</li></ul><h3>3. Content and Information</h3><p>The materials on TheHGTech are provided on an 'as is' basis. TheHGTech makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.</p><p>All content is sourced from third-party news publications and RSS feeds. We provide attribution and links to original sources. TheHGTech does not claim ownership of third-party content and respects all copyright holders.</p><h3>4. Limitations</h3><p>In no event shall TheHGTech or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use the materials on TheHGTech, even if TheHGTech or an authorized representative has been notified orally or in writing of the possibility of such damage.</p><h3>5. External Links</h3><p>TheHGTech has not reviewed all of the sites linked to its website and is not responsible for the contents of any such linked site. The inclusion of any link does not imply endorsement by TheHGTech of the site. Use of any such linked website is at the user's own risk.</p><h3>6. Modifications</h3><p>TheHGTech may revise these terms of service at any time without notice. By using this website, you are agreeing to be bound by the current version of these terms of service.</p><h3>7. Governing Law</h3><p>These terms and conditions are governed by and construed in accordance with applicable laws, and you irrevocably submit to the exclusive jurisdiction of the courts in that location.</p><p><em>If you have any questions about these Terms of Service, please contact us through our official channels.</em></p>"
     },
     "recentCVEs": [
+        {
+            "cveId": "CVE-2026-151754",
+            "dateAdded": "Dec 17, 2026",
+            "vendor": "Barracuda Networks Email Security Gateway (ESG)",
+            "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating sys",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+            "isZeroDay": false
+        },
+        {
+            "cveId": "CVE-2026-154269",
+            "dateAdded": "Dec 17, 2026",
+            "vendor": "Drupal Core",
+            "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attack",
+            "score": "HIGH",
+            "status": "Confirmed",
+            "source": "CISA KEV",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+            "isZeroDay": false
+        },
         {
             "cveId": "CVE-2022-32793",
             "dateAdded": "Dec 16, 2026",
@@ -926,28 +885,6 @@ const websiteContent = {
             "status": "Confirmed",
             "source": "CISA KEV",
             "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
-            "isZeroDay": false
-        },
-        {
-            "cveId": "CVE-2022-0342",
-            "dateAdded": "Dec 16, 2026",
-            "vendor": "Zyxel Multiple Firewalls",
-            "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticate",
-            "score": "HIGH",
-            "status": "Confirmed",
-            "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
-            "isZeroDay": false
-        },
-        {
-            "cveId": "CVE-2026-142383",
-            "dateAdded": "Dec 16, 2026",
-            "vendor": "Fortinet FortiWeb",
-            "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-            "score": "HIGH",
-            "status": "Confirmed",
-            "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
             "isZeroDay": false
         }
     ],
