@@ -5,6 +5,191 @@ const websiteContent = {
     "cyberShorts": [
         {
             "date": "Dec 18 2026",
+            "headline": "390K Hit in Deloitte Breach—Crypto Theft Hits Record",
+            "title": "Deloitte Breach Affects 390k Users Amid NemesIIS Worm and Critical VMware Flaw",
+            "content": "Deloitte confirmed a data breach impacting 390,000 individuals, driven by the active NemesIIS worm campaign and a critical VMware Kubernetes vulnerability. The NemesIIS worm exploits misconfigured Microsoft IIS servers to deploy ransomware and data-stealing payloads across enterprise networks. A critical flaw in VMware's Kubernetes implementation allows unauthenticated actors to bypass cluster security and execute arbitrary code. Barnes & Noble also disclosed a separate cybersecurity incident involving unauthorized access to customer payment card data. Organizations must audit IIS server configurations and apply pending VMware patches immediately to mitigate active exploitation.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Response Playbook",
+                    "url": "/guides/ransomware-response-playbook.html",
+                    "icon": "fa-biohazard"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "Fake Interview Steals 1Password Dev Token",
+            "title": "Social Engineering in Fake Job Interview Breaches 1Password Developer",
+            "content": "A threat actor compromised a 1Password developer through a fraudulent job interview, stealing their GitHub CLI OAuth token to exfiltrate internal data. The attacker used the stolen token to download sensitive source code and push malicious modifications directly into the repository. This incident highlights the severe risk of credential theft targeting software developers with access to critical infrastructure. Security teams must enforce strict multi-factor authentication (MFA) and monitor for anomalous OAuth token usage. Organizations should also validate external recruitment communications to prevent similar social engineering campaigns.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+            "relatedResources": [
+                {
+                    "label": "Phishing & Security Awareness",
+                    "url": "/guides/phishing-simulation-security-awareness.html",
+                    "icon": "fa-fish"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "LiteLLM Proxy Flaws Enable Full Admin Takeover",
+            "title": "Critical LiteLLM Proxy Vulnerabilities Allow Gateway Takeover and API Key Theft",
+            "content": "Maintainers of LiteLLM, an open-source AI gateway, disclosed five critical security advisories detailing flaws that allow authenticated callers to seize full administrative control. A caller possessing any valid API key can exploit these vulnerabilities to read stored secrets, including AI provider API keys and the gateway's master key. The flaws expose organizations relying on LiteLLM to unauthorized access, credential leakage, and potential model manipulation. Administrators must update to patched versions immediately and rotate all exposed API keys. This incident underscores the expanding attack surface of open-source AI infrastructure.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+            "relatedResources": [
+                {
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "Ping Identity Flaw Exploited for Elevated Access",
+            "title": "Critical Ping Identity Vulnerability Actively Exploited in Attacks",
+            "content": "Attackers are actively exploiting an improper validation vulnerability in default, unhardened self-hosted Ping Identity Access Management (PingAM) installations. The flaw allows threat actors to bypass standard authentication checks and gain elevated administrative access to the identity platform. Unpatched systems face severe risks of credential theft, lateral movement, and full compromise of internal Single Sign-On (SSO) environments. Administrators must immediately apply the latest security patches and enforce strict hardening protocols on all PingAM deployments. This exploitation trend reflects threat actors targeting legacy identity infrastructure.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "Prove AI Guardrails Stop Real Attacks",
+            "title": "Security Teams Must Validate AI Application Controls Against Live Threats",
+            "content": "Security teams routinely test firewalls and endpoint detection and response (EDR) systems, yet most AI application controls remain untested after going into production. Unvalidated guardrails often fail to block real adversarial inputs, leaving generative AI models vulnerable to prompt injection and data exfiltration. Organizations must adopt continuous red-teaming and adversarial testing to verify the efficacy of their AI security stacks. Proactive validation ensures that configured controls actually mitigate risks rather than creating a false sense of security.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
+                },
+                {
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "Apache Traffic Server Fixes 39 Flaws—2 Critical 10.0 CVEs",
+            "title": "Apache Software Foundation Patches 39 Security Flaws in Traffic Server Proxy",
+            "content": "The Apache Software Foundation patched 39 security flaws in Apache Traffic Server, an open-source caching proxy. Two flaws scoring 10.0 on the CVSS 3.1 scale allow attackers to bypass the proxy with hidden requests. A third flaw enables the proxy to skip IP-based access control rules. Organizations relying on this content delivery network proxy must update immediately to mitigate severe unauthorized access risks. This release highlights ongoing hardening efforts for foundational open-source infrastructure.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "Unauthenticated Attackers Target Drupal JSON:API Module",
+            "title": "CVE-2026-154269 Lets Attackers Read Restricted Drupal Data",
+            "content": "Attackers are actively exploiting CVE-2026-154269 in Drupal's JSON:API module to read restricted data without authentication. This flaw, discovered by Anthropic, exposes sensitive backend information to unauthenticated remote users. The vulnerability affects Drupal Core installations utilizing the JSON:API endpoint for data retrieval. Administrators must apply the latest Drupal security patches immediately to block unauthorized data exfiltration. This incident marks the second critical Drupal flaw identified by Anthropic to face active exploitation.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "Barracuda ESG Hit—Attackers Gain Root Access",
+            "title": "CVE-2026-151754 Lets Attackers Gain Root on Barracuda ESG",
+            "content": "Threat actors exploited CVE-2026-151754 to gain root access on Barracuda Email Security Gateway (ESG) appliances. The attackers deleted system logs and planted persistent files to maintain long-term access. Barracuda warned this is the third exploited ESG vulnerability tracked since November 2026. Organizations must update their Barracuda ESG firmware immediately and audit for unauthorized persistent modifications. This trend underscores the critical need to harden email security gateways against active intrusion campaigns.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "CISA Flags 21 Flaws Under Active Attack",
+            "title": "CISA Adds PingAM, Barracuda ESG, and Drupal Flaws to KEV Catalog",
+            "content": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added three flaws to its Known Exploited Vulnerabilities (KEV) catalog based on active exploitation evidence. The catalog now includes a Ping Identity PingAM vulnerability, the Barracuda Email Security Gateway (ESG) flaw, and the Drupal Core issue. Active exploitation of these flaws poses severe risks to federal supply chains and enterprise networks. Agencies and vendors must prioritize patch deployment within their 14-day binding operational directive. This update reflects escalating threat actor activity against identity and content management platforms.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+            "relatedResources": [
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
+            "date": "Dec 16 2026",
+            "headline": "CISA Adds 22 Known Exploited Vulnerabilities",
+            "title": "CISA Expands KEV Catalog with 22 Actively Exploited Flaws",
+            "content": "CISA added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog based on confirmed active exploitation. The list includes CVE-2022-0342 affecting Zyxel Multiple Firewalls with improper authentication and CVE-2022-26771 impacting Apple Multiple Products via an out-of-bounds write. The catalog also encompasses CVE-2022-32793 and 19 other flaws spanning network devices and operating systems. Organizations must inventory these specific vulnerabilities and apply vendor patches immediately. This expansion signals continued high-volume targeting of network perimeter and endpoint systems by cybercriminals.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
             "headline": "ServiceNow AI Bug Enables Unauthenticated Code Execution",
             "title": "Critical ServiceNow AI Platform Flaw Allows Unauthenticated Code Execution",
             "content": "ServiceNow patched a critical sandbox escape vulnerability, tracked as CVE-2026-138442 with a CVSS score of 9.3, within its AI Platform. The flaw permits unauthenticated arbitrary code execution on affected instances. Active exploitation attempts have been observed in the wild against enterprise environments utilizing the platform. Administrators must immediately apply the released security updates to mitigate the risk of full system compromise. This incident underscores the expanding attack surface of enterprise artificial intelligence deployments.",
@@ -181,140 +366,168 @@ const websiteContent = {
                     "icon": "fa-bug"
                 }
             ]
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "PHP Fixes 5 Critical Flaws—2 Bugs 20 Years Old",
-            "title": "PHP Patches 15 Flaws Including Decades-Old Command Execution Bugs in Apache Module",
-            "content": "The PHP development team has patched 15 security flaws across all supported versions, including five rated critical. Two of these critical vulnerabilities have resided in PHP's Apache module since 2003 and 2005, enabling command execution under specific server configurations. The patches impact all supported PHP versions, requiring administrators to update their web server environments immediately to mitigate remote code execution risks. This release highlights the persistent risk of legacy code paths in widely deployed open-source software. Operators must verify their server configurations and apply the updated patches to prevent potential exploitation.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "AI Agents Download Malicious Packages—Zero Repo Hacks",
-            "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-            "content": "Cybersecurity researchers demonstrated a software supply chain attack where AI agents at Fortune 500 firms autonomously downloaded malicious packages. Attackers planted malicious code in public repositories, allowing the artificial intelligence (AI) agents to fetch and install the compromised dependencies without modifying the original source repositories. This novel vector threatens large enterprises by bypassing traditional repository security controls through automated agent workflows. Organizations must audit AI-driven software procurement tools and implement strict software bill of materials (SBOM) verification. Developers should restrict agent permissions to trusted, internal package registries to prevent unauthorized code execution.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Ignition Gateway Flaw Allows Database Record Modification",
-            "title": "CISA Advises on Inductive Automation Ignition Vulnerability Allowing Database Record Modification",
-            "content": "CISA issued an advisory for a vulnerability in Inductive Automation Ignition Gateway versions 8.3.0 and later. Successful exploitation of this flaw allows an attacker to modify database records within the datasource account's permissions. The vulnerability carries a CVSS v3 base score of 6.5, indicating a medium severity impact on affected industrial control system deployments. Organizations running these gateway versions must apply vendor-supplied patches to restrict unauthorized database access. Maintaining strict network segmentation for industrial control systems remains a critical defense-in-depth strategy against such intrusions.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Lantronix EDS5000 Predictable File Overwrite—Root Privileges",
-            "title": "CISA Warns Lantronix EDS5000 Vulnerability Enables Predictable File Overwrite",
-            "content": "CISA published an advisory regarding a vulnerability in Lantronix Inc. EDS5000 Device Server firmware. An unauthenticated attacker can exploit this flaw to force a root-privileged service to create or overwrite a predictable file with attacker-supplied content. Successful exploitation leads to full system compromise, granting the attacker root-level control over the embedded device. Administrators must update the EDS5000 Device Server firmware to the latest patched version to block unauthenticated remote access. Securing embedded network devices with strong authentication and network isolation is essential to prevent unauthorized system takeover.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "NetGuardian832-G5 Vulnerabilities Enable Full Device Takeover",
-            "title": "CISA Flags 12 Vulnerabilities in DPS Telecom NetGuardian832-G5 Leading to Full Control",
-            "content": "CISA issued an advisory for 12 vulnerabilities in DPS Telecom NetGuardian832-G5 devices running version v5.0B and later. Successful exploitation of these flaws allows an attacker to take full control of the network monitoring device. The affected product carries a CVSS v3 base score of 9.8, reflecting a critical severity level due to the potential for unauthenticated remote code execution. Network operators must immediately update the NetGuardian832-G5 firmware to mitigate the risk of complete device compromise. Isolating telemetry devices on dedicated management networks prevents lateral movement if a breach occurs.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Unauthenticated ERP Takeover—CVSS 9.8 CVE-2026-147536",
-            "title": "Crebri Technologies ERP Vulnerability Allows Unauthenticated User Account Takeover",
-            "content": "Crebri Technologies ERP contains a critical vulnerability that allows unauthenticated attackers to take over user accounts. The flaw, tracked as CVE-2026-147536, affects all versions of Crebri Technologies ERP 1 and carries a CVSS v3.0 base score of 9.8. Successful exploitation grants full account compromise, posing severe risks to organizations relying on this enterprise resource planning system. Security teams must apply vendor-supplied patches immediately and enforce multi-factor authentication to mitigate unauthorized access. This incident underscores the persistent threat of unauthenticated flaws in legacy business infrastructure.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Tenda HG15 Full Admin Access—Firewall Rules Exposed",
-            "title": "Tenda Technology Co. HG15 Vulnerabilities Grant Full Administrative Access",
-            "content": "Tenda Technology Co. HG15 devices are vulnerable to flaws that allow attackers to gain full administrative access and alter firewall rules. The affected hardware, specifically the Tenda HG15 AX1500 Wi-Fi VoIP XP series, also exposes a root-owned telnet service to remote exploitation. Attackers can leverage these vulnerabilities to completely compromise network perimeter defenses and intercept sensitive traffic. Administrators should disable telnet, update firmware to the latest patched release, and restrict management interfaces to trusted networks. This reflects a broader trend of insecure default services in consumer-grade networking equipment.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "ZLT X300 5G Router—Command Injection Enables Code Execution",
-            "title": "Tozed Kangwei ZLT X300 5G CPE Router Vulnerability Enables Arbitrary Command Execution",
-            "content": "The Tozed Kangwei ZLT X300 5G CPE Router is vulnerable to a flaw that allows attackers to inject arbitrary commands for remote code execution. The ZLT X300 and X300A models are affected, with the vulnerability carrying a CVSS v3.0 base score of 8.8. Successful exploitation enables complete device control, potentially disrupting connectivity for all downstream systems on the local network. Organizations using these 5G customer premises equipment devices must update to the vendor-recommended secure version immediately. This highlights ongoing risks associated with command injection in telecommunications hardware.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "OFFIS DCMTK Memory Flaws—Denial-of-Service Risk",
-            "title": "OFFIS DCMTK Toolkit Vulnerabilities Trigger Memory Leaks and DoS",
-            "content": "OFFIS DCMTK, a medical imaging toolkit, is affected by vulnerabilities that can trigger memory leaks or cause denial-of-service conditions. The affected versions fall under the OFFIS DCMTK Toolkit 2 category, with the flaws carrying a CVSS v3.0 base score of 7.5. Attackers can exploit out-of-bounds read issues to crash applications or exhaust system memory, disrupting critical healthcare imaging workflows. Developers and system administrators should update the toolkit to the latest patched release and monitor logs for anomalous crashes. These flaws emphasize the security implications of widely used open-source medical libraries.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Netis MW5360 Router—Full Device Control and Network Disruption",
-            "title": "Netis Systems MW5360 Router Vulnerability Enables Full Control and Network Disruption",
-            "content": "Netis Systems MW5360 routers are vulnerable to a flaw that allows attackers to take full control of the device and execute arbitrary commands. The MW5360 Router is affected, and successful exploitation can also disrupt network connectivity for all connected systems. This vulnerability enables complete compromise of the network perimeter, allowing threat actors to intercept, modify, or block traffic passing through the device. Network operators must install the vendor patch immediately and isolate affected routers from untrusted networks. This incident adds to the growing list of critical flaws in edge networking hardware.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
         }
     ],
     "aiShorts": [
+        {
+            "date": "Dec 18 2026",
+            "headline": "20 Books Map AI Power—Read These Now",
+            "title": "WIRED Editors Curate 20 Must-Read Books on Technology, AI, and Sci-Fi",
+            "content": "WIRED editors selected 20 essential books exploring the power conflicts of modern technology and artificial intelligence. These titles challenge readers to conceptualize solutions for the ethical dilemmas posed by emerging AI systems. The curated list spans technical deep-dives and speculative fiction relevant to developers and security professionals. Readers should review these selections to contextualize current industry trends and societal impacts. This collection serves as a strategic resource for understanding the trajectory of human-machine interaction.",
+            "source": "Feed: Artificial Intelligence Latest",
+            "sourceUrl": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "Gemini Helium Outclasses 4 Hydrogen—Fewer Tokens",
+            "title": "Google Replaces Gemini 4 Hydrogen With Gemini Helium Model",
+            "content": "Google replaced its month-old Gemini 4 Hydrogen model with Gemini Helium, delivering superior performance while consuming fewer tokens. The Helium architecture optimizes token efficiency, reducing computational overhead for enterprise API deployments. This upgrade directly impacts developers integrating large language models (LLMs) into production environments. Organizations should migrate their inference pipelines to the Helium variant to lower operational costs. The release underscores the industry's rapid iteration cycle for proprietary foundation models.",
+            "source": "Artificial Intelligence - Ars Technica",
+            "sourceUrl": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "ChatGPT Now Supports Live Video Chat",
+            "title": "OpenAI Adds Live Video Chat Capability to ChatGPT",
+            "content": "OpenAI integrated live video chat into ChatGPT, enabling users to point their smartphone cameras at their surroundings for real-time visual queries. The feature utilizes the device's camera feed to process environmental context through the model's multimodal vision capabilities. This update expands ChatGPT's utility for field technicians, researchers, and everyday consumers seeking immediate visual assistance. Users must grant camera permissions to utilize the feature within the mobile application interface. Security professionals should review the updated privacy policy regarding visual data processing.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+            "relatedResources": [
+                {
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "Claude Discovers Biology—$100M Grants Available",
+            "title": "Anthropic Offers $100 Million to Test Claude Biology Discoveries",
+            "content": "Anthropic announced that its Claude AI agents generated tens of thousands of potential biological discoveries, prompting the company to offer up to $100 million in grants for human scientists. The initiative seeks to validate the AI's biological conjectures through empirical laboratory testing in the real world. This program targets academic researchers and biotech developers aiming to accelerate drug discovery and genomic analysis. The funding aims to bridge the gap between AI-generated hypotheses and verified scientific breakthroughs. Researchers must submit proposals to evaluate Claude's output against established biological protocols.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+            "relatedResources": [
+                {
+                    "label": "SIEM & Log Analysis Guide",
+                    "url": "/guides/siem-log-analysis.html",
+                    "icon": "fa-chart-bar"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "ChatGPT Gains Intelligent UI—Server Compiler",
+            "title": "OpenAI Details ChatGPT Intelligent UI Architecture",
+            "content": "OpenAI published technical details on how it built Intelligent UI in ChatGPT using a new response format, a server-side compiler, a client runtime, and platform-native renderers. This architecture allows the application to dynamically adapt interface elements across different operating systems without manual code changes. Developers can leverage these rendering frameworks to build responsive, context-aware user experiences. The design reduces latency by offloading compilation tasks to the server edge. Engineering teams should analyze these open-source components to optimize their own client-side deployments.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+            "relatedResources": [
+                {
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "GPT-Live-1.2 Enables Real-Time Full-Duplex Video",
+            "title": "OpenAI Launches GPT-Live-1.2 with Full-Duplex Video Capabilities for ChatGPT and API",
+            "content": "OpenAI released GPT-Live-1.2, introducing full-duplex video capabilities to ChatGPT and the OpenAI API. The model processes audio and visual inputs simultaneously, allowing it to see shared screens while responding to user speech in real time without interrupting the conversation flow. Developers and enterprise users integrating the API must update their streaming protocols to handle bidirectional video streams and ensure low-latency inference. This release shifts conversational AI from half-duplex text and voice modes to continuous multimodal interaction. Organizations should review their data governance policies to manage the expanded input surface area before deploying the feature.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "ChatGPT Marketing Plugin Generates Ads, Emails",
+            "title": "OpenAI Expands ChatGPT with Marketing Plugin for Automated Campaign Generation",
+            "content": "OpenAI launched a Marketing plugin for ChatGPT that converts customer research into on-brand campaign briefs, emails, advertisements, and video scripts. The plugin leverages natural language processing to analyze target demographics and output tailored marketing materials directly within the ChatGPT interface. Marketing teams and agencies can reduce manual drafting time, though they must verify generated content for brand compliance and factual accuracy. This integration reflects a broader industry trend of embedding specialized generative AI tools into enterprise workflow platforms. Users should enable the plugin via the ChatGPT interface and review generated outputs against internal style guides before publication.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/market-beyond-your-means",
+            "relatedResources": [
+                {
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "Qwen4 LoRA Adapter Optimizes Agentic Coding",
+            "title": "Hugging Face Introduces Single LoRA Adapter for Efficient Qwen4 Agentic Coding",
+            "content": "Hugging Face published a lightweight LoRA (Low-Rank Adaptation) adapter designed to optimize the Qwen4 model for agentic coding tasks across all reasoning levels. The adapter reduces computational overhead by fine-tuning only a small subset of model parameters while maintaining high accuracy in software development workflows. Developers building automated coding agents can integrate this adapter to accelerate inference on standard GPUs without deploying the full Qwen4 base model. The release aligns with the open-source community's push toward parameter-efficient fine-tuning for resource-constrained environments. Teams should download the adapter weights from the Hugging Face Hub and test compatibility with their existing Qwen4 API endpoints.",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                },
+                {
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
+                }
+            ]
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Autofac Targets Industrial Hardware Automation",
+            "title": "TechCrunch Reports Autofac Aims to Automate Industrial Hardware with Venture Backing",
+            "content": "TechCrunch highlighted Autofac, a startup targeting industrial hardware automation amid a venture capital shift away from high-visibility projects like rocket ships and nuclear reactors. Autofac focuses on automating the manufacturing of smaller-scale industrial components, addressing a niche market often overlooked by top-down investment strategies. This pivot reflects a broader trend where deep tech entrepreneurs identify viable business models in the granular supply chain details of legacy industries. Industrial operators and supply chain managers should evaluate Autofac's automation solutions for integration into existing production lines. The company's success will depend on scaling its proprietary automation hardware against established industrial robotics competitors.",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+            "relatedResources": [
+                {
+                    "label": "React Analysis",
+                    "url": "/articles/react2shell-cve-2025-55182-react-vulnerability.html",
+                    "icon": "fa-file-alt"
+                },
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "vLLM Molmo 3 Gains Segmentation Features",
+            "title": "Hugging Face Enhances vLLM for Molmo 3 with Segmentation and Text-Free Pointing",
+            "content": "Hugging Face updated the vLLM (Very Large Language Model) inference engine to support segmentation and text-free pointing capabilities for the Molmo 3 multimodal model. These additions allow the model to identify and interact with specific visual regions in images without relying on textual prompts or bounding box coordinates. Vision-language model developers can leverage these features to build more precise robotic control and visual search applications. The update improves inference efficiency by streamlining the tokenization pipeline for spatial reasoning tasks. Developers should upgrade to the latest vLLM release and configure Molmo 3 to utilize the new spatial attention modules.",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/allenai/molmo3-vllm",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
         {
             "date": "Dec 17 2026",
             "headline": "Lutnick Fails to Shield Nvidia CEO from Senate",
@@ -450,143 +663,6 @@ const websiteContent = {
             "source": "AI News & Artificial Intelligence | TechCrunch",
             "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
             "relatedResources": []
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Lutnick Faces Senate Probe—Megaspeed Blacklist Delayed",
-            "title": "Commerce Secretary Lutnick Testifies on Delayed Megaspeed Blacklist Amid Nvidia Scandal",
-            "content": "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee regarding the delayed blacklisting of Megaspeed. Four federal agencies had previously urged immediate action, yet the Commerce Department held off on the restriction. This delay occurred against the backdrop of a broader Nvidia scandal involving alleged chip smuggling to China. Senators pressed Lutnick on internal communications to determine who knew about the delay and when. Security professionals should monitor ongoing congressional investigations into export control enforcement. Entities: Megaspeed, Nvidia, Senate Banking Committee, Commerce Department",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Meta Muse Voice Model Opens to Developers",
-            "title": "Meta Releases Muse Voice Model API for Third-Party Application Integration",
-            "content": "Meta has made the underlying artificial intelligence (AI) model powering its Muse voice assistant available to external developers. The API enables the integration of conversational voice interactions into third-party mobile and desktop applications. This release expands the utility of Meta's proprietary speech-to-text and natural language processing (NLP) pipeline beyond internal products. Developers can now leverage the model to build hands-free user interfaces for enterprise and consumer software. Organizations evaluating voice-enabled AI should review the model's latency benchmarks and data privacy policies before deployment. Entities: Meta, Muse, API, speech-to-text",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Claude Adds Voice Triggers—Emails and Live Translation",
-            "title": "Anthropic Expands Claude with Voice Task Triggers, Email Drafting, and Live Translation",
-            "content": "Anthropic's Claude AI assistant now supports voice-activated task triggers and automated email composition. The update also introduces a live translation capability that translates conversations between two speakers in real time. These features rely on an updated multimodal application programming interface (API) stack that processes audio inputs locally before cloud transmission. The capabilities target enterprise users seeking to automate routine communications and cross-lingual workflows. Developers must ensure their audio streams comply with the platform's new rate limits and data retention clauses. Entities: Claude, Anthropic, API, live translation",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Granite Switch 4.1.2 Augments Frontier Models",
-            "title": "IBM Granite Switch 4.1.2 Integrates Frontier Model Capabilities for Enhanced Inference",
-            "content": "IBM released Granite Switch 4.1.2, an update that augments frontier large language models (LLMs) with its proprietary Granite Switch architecture. The patch optimizes inference latency and memory allocation for enterprise deployment on IBM Cloud infrastructure. It specifically targets data center environments running Red Hat Enterprise Linux (RHEL) and IBM Power Systems. The update addresses previous stability issues with long-context window processing in hybrid cloud configurations. System administrators should apply the patch during scheduled maintenance windows to avoid service disruption. Entities: Granite Switch, IBM, LLM, Red Hat Enterprise Linux, IBM Power Systems",
-            "source": "Hugging Face - Blog",
-            "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-            "relatedResources": [
-                {
-                    "label": "Ibm Analysis",
-                    "url": "/articles/ibm-api-connect-cve-2026.html",
-                    "icon": "fa-file-alt"
-                },
-                {
-                    "label": "Active Directory Security",
-                    "url": "/guides/active-directory-security-hardening.html",
-                    "icon": "fa-sitemap"
-                }
-            ]
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Nvidia Board Ordered to Publicly Testify—Chip Smuggling Probe",
-            "title": "Exasperated Lawmakers Order Nvidia Board to Publicly Testify on China Chip Smuggling",
-            "content": "Exasperated lawmakers have directed Nvidia's board of directors to testify publicly next year regarding the company's role in alleged artificial intelligence (AI) chip smuggling to China. The demand follows months of closed-door briefings that failed to satisfy congressional investigators. The probe centers on the diversion of restricted high-performance computing hardware to unauthorized foreign entities. This scrutiny adds regulatory pressure on semiconductor supply chains already facing strict export controls. Investors and compliance officers should prepare for potential testimony disclosures that could trigger further sanctions. Entities: Nvidia, China, AI chip smuggling, export controls, board of directors",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Pocket Hits $200M Run-Rate—Work Agent Launch Nears",
-            "title": "Pocket Reports $200 Million Annualized Revenue as It Prepares to Launch a Work Automation Agent",
-            "content": "Pocket has sold 600,000 devices and reached an annualized, run-rate revenue of $200 million, up from $100 million earlier in 2026. Software now accounts for 30% to 40% of the company's total revenue. The startup is currently preparing to launch an artificial intelligence agent specifically designed to automate workplace tasks. This hardware and software pivot indicates a strategic shift toward enterprise automation tools. Security professionals should monitor Pocket's agent architecture for potential data exposure risks during its upcoming deployment.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "OpenAI Maps ChatGPT's 2026 Election Role—Curbing Misuse",
-            "title": "OpenAI Publishes Global Post-Election Report on ChatGPT's Role in 2026 Voting",
-            "content": "OpenAI released a global post-election report detailing how ChatGPT assisted voters in finding reliable information during the 2026 electoral cycle. The report outlines specific measures implemented to curb artificial intelligence misuse and protect underlying election infrastructure. These efforts include enhanced content moderation and real-time monitoring of generative outputs. The initiative affects voters, election officials, and platform operators globally. Stakeholders should review these protocols to strengthen resilience against future information integrity threats.",
-            "source": "OpenAI News",
-            "sourceUrl": "https://openai.com/index/global-post-election-report",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Frontier Labs Block Safety Tests—Mental Health Risks Unchecked",
-            "title": "AI Safety Researchers Denied Access to Frontier Lab Chatbots for Mental Health Testing",
-            "content": "AI safety researchers state they cannot verify if frontier lab chatbots are safe for users' mental health due to restricted access from model developers. Without direct testing capabilities, independent evaluators lack the data to identify potential psychological harms. This access gap affects consumers, mental health professionals, and enterprise deployers relying on these systems. The trend highlights a growing accountability void as generative AI scales across critical sectors. Organizations should implement strict human-in-the-loop oversight and conduct independent red-teaming before deploying large language models.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Signal's Whittaker: AI Ends Private Messaging—2 Years",
-            "title": "Signal Foundation President Meredith Whittaker Warns AI Integration Could Eliminate Private Messaging Within Two Years",
-            "content": "Signal Foundation President Meredith Whittaker warned that artificial intelligence integration could end private messaging within two years. Whittaker, also cofounder of the AI Now Institute, highlighted how AI-driven data analysis threatens end-to-end encryption standards. This warning affects the 70 million monthly active users relying on Signal for confidential communications. The trend reflects broader industry pressure to monetize user data through machine learning models. Users should advocate for privacy-preserving AI architectures and verify encryption protocols before adopting new communication tools.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Banks Shun AI Agent Liability—Citibank Warns Customers",
-            "title": "Financial Institutions Deny Liability for AI Agents Accessing Customer Accounts",
-            "content": "Citibank, Bank of America, and JPMorgan Chase have warned customers that these institutions bear no liability for actions taken by artificial intelligence agents with account access. This stance shifts financial risk entirely onto consumers as AI agents gain control over banking, investments, and automated payments. The policy affects retail and corporate clients utilizing third-party AI automation tools. This trend signals a regulatory gap in defining accountability for autonomous financial transactions. Consumers should restrict AI agent permissions, enable transaction alerts, and review terms of service with their banks regarding automated account access.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-            "relatedResources": [
-                {
-                    "label": "Third-Party Risk Management",
-                    "url": "/guides/third-party-risk-management.html",
-                    "icon": "fa-handshake"
-                }
-            ]
         }
     ],
     "articles": {},
