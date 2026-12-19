@@ -1,7 +1,91 @@
 {
-  "last_updated": "2026-12-19T08:19:35.005470",
-  "total_incidents": 34659,
+  "last_updated": "2026-12-19T18:40:19.861558",
+  "total_incidents": 34666,
   "incidents": [
+    {
+      "id": "barracuda_industrial_louvers,_inc.",
+      "victim_name": "Industrial Louvers, Inc.",
+      "threat_actor": "Barracuda",
+      "date_discovered": "2026-12-19T13:20:46.434247+00:00",
+      "industry": "Manufacturing",
+      "website": "",
+      "claim": "Industrial Louvers, Inc. is an American manufacturer specializing in custom architectural metal products for commercial construction.\nIts products include:\nArchitectural louvers and vents\nDecorative metal grilles\nEquipment screens\nSunshades and sun-control devices\nColumn covers\nCustom architectural metal products\n\nThe company describes itself as woman-owned and operated. Its products are manufactured and finished at its facility in Minnesota.\nTarget website: https://www.industriallouvers.com/\nFiles list on storage: louvers.txt\n615,557 Files leaked. | Status: selling | $200,000",
+      "screenshot": "https://images.ransomware.live/victims/1e9adca030d68f11c5bc7ab43e6bca7c.png",
+      "url": "http://qr6uopkqxmq254osyct3oibil32xp3qsimkkbqdscsrsb4zqbagnifad.onion/",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "qilin_extenet_systems",
+      "victim_name": "ExteNet Systems",
+      "threat_actor": "qilin",
+      "date_discovered": "2026-12-19T13:14:48.212016+00:00",
+      "industry": "Technology",
+      "website": "",
+      "claim": "N/A",
+      "screenshot": "",
+      "url": "http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/site/blog?uuid=4d0ddb9c-9e60-402f-8015-385946134c5d",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "metaencryptor_savills_plc",
+      "victim_name": "Savills PLC",
+      "threat_actor": "metaencryptor",
+      "date_discovered": "2026-12-19T12:10:56.899773+00:00",
+      "industry": "Professional Services",
+      "website": "",
+      "claim": "Data size: 231 Gb\nRevenue: $3.4B",
+      "screenshot": "https://images.ransomware.live/victims/10f154b524a1e94da4ef3d89b12a677d.png",
+      "url": "https://metacrpttdfpbm4qoxzcrqqgr6e6zafpazgxm72knmujw2mwvi34rwad.onion/company/Savills%20PLC",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "metaencryptor_msu_billings_foundation",
+      "victim_name": "MSU Billings Foundation",
+      "threat_actor": "metaencryptor",
+      "date_discovered": "2026-12-19T12:10:25.474007+00:00",
+      "industry": "Education",
+      "website": "",
+      "claim": "Established in 1968, the MSU Billings Foundation & Alumni is committed to advancing the goals of Montana State University Billings. Through strategic solicitation, investment, and stewardship of financial support, the Foundation fosters opportunities that benefit students, the university, and the broader community. Our mission is to promote philanthropy, build partnerships, and enhance educational opportunities for future generations.",
+      "screenshot": "https://images.ransomware.live/victims/0c9c20fc3ad1f31ac9d5b45a573dd103.png",
+      "url": "https://metacrpttdfpbm4qoxzcrqqgr6e6zafpazgxm72knmujw2mwvi34rwad.onion/company/MSU%20Billings%20Foundation",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "metaencryptor_beetmann",
+      "victim_name": "Beetmann",
+      "threat_actor": "metaencryptor",
+      "date_discovered": "2026-12-19T12:09:53.503172+00:00",
+      "industry": "Not Found",
+      "website": "",
+      "claim": "At BEETMANN we transform how companies manage energy with innovative, sustainable solutions tailored to their needs. We combine technology, expertise and strategy to optimise resources and create value.",
+      "screenshot": "https://images.ransomware.live/victims/a639d4ee11e52c53a7bdde3b5ab0dc08.png",
+      "url": "https://metacrpttdfpbm4qoxzcrqqgr6e6zafpazgxm72knmujw2mwvi34rwad.onion/company/Beetmann",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "falcon_hilcorp_energy_company",
+      "victim_name": "Hilcorp Energy Company",
+      "threat_actor": "Falcon",
+      "date_discovered": "2026-12-19T09:24:47.005951+00:00",
+      "industry": "Energy & Utilities",
+      "website": "",
+      "claim": "Energy",
+      "screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png",
+      "url": "http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "falcon_transocean_ltd",
+      "victim_name": "Transocean Ltd",
+      "threat_actor": "Falcon",
+      "date_discovered": "2026-12-19T09:23:55.975138+00:00",
+      "industry": "Energy & Utilities",
+      "website": "",
+      "claim": "Energy - (NYSE: RIG)",
+      "screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png",
+      "url": "http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies",
+      "source": "Ransomware.live OSINT API"
+    },
     {
       "id": "thecabal_usps_—_sample_pack_(10_datasets)",
       "victim_name": "USPS — Sample Pack (10 datasets)",
