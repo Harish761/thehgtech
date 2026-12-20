@@ -1,61 +1,61 @@
 // Auto-Generated Threat Intel (Multi-Vendor Dashboard)
-// Updated: 2026-12-20T04:26:41.188092+05:30 IST (2026-12-19 22:56 UTC)
+// Updated: 2026-12-20T10:16:13.769852+05:30 IST (2026-12-20 04:46 UTC)
 // Sources: OpenPhish, Malware Bazaar, Spamhaus DROP, CINS Army, Blocklist.de, URLhaus, ThreatFox, Feodo Tracker, SSL Blacklist
 // NOTE: Full IOC lists are stored in GitHub Pages (ioc-data/) and loaded on-demand
 
 window.threatIntelData = {
-    "lastUpdated": "2026-12-20T04:26:40.305477+05:30",
-    "lastUpdatedFormatted": "Dec 20, 2026 at 04:26 AM IST",
-    "lastUpdatedUtc": "2026-12-19 22:56 UTC",
+    "lastUpdated": "2026-12-20T10:16:13.070112+05:30",
+    "lastUpdatedFormatted": "Dec 20, 2026 at 10:16 AM IST",
+    "lastUpdatedUtc": "2026-12-20 04:46 UTC",
     "comparisonPeriod": "Dec 19 \u2013 Dec 20, 2026",
     "stats": {
-        "totalIOCs": 106636,
+        "totalIOCs": 105675,
         "byType": {
-            "url": 39482,
-            "ip": 51174,
+            "url": 39422,
+            "ip": 50754,
             "hash": 641,
             "domain": 2158,
-            "ssl-cert": 11413,
-            "ip-range": 1768
+            "ssl-cert": 10934,
+            "ip-range": 1766
         },
         "byVendor": {
-            "OpenPhish": 3795,
+            "OpenPhish": 3735,
             "Malware Bazaar": 476,
-            "Spamhaus DROP": 1768,
-            "CINS Army": 37756,
+            "Spamhaus DROP": 1766,
+            "CINS Army": 37336,
             "Blocklist.de": 10868,
             "URLhaus": 34528,
             "ThreatFox": 6027,
             "Feodo Tracker": 5,
-            "SSL Blacklist": 11413
+            "SSL Blacklist": 10934
         },
         "topMalware": [
             {
                 "name": "Vidar",
-                "count": 1796,
+                "count": 1686,
                 "types": [
+                    "domain",
                     "hash",
-                    "url",
                     "ssl-cert",
-                    "domain"
+                    "url"
                 ]
             },
             {
                 "name": "AsyncRAT",
-                "count": 1629,
+                "count": 1618,
                 "types": [
-                    "hash",
                     "domain",
-                    "ip",
-                    "ssl-cert"
+                    "hash",
+                    "ssl-cert",
+                    "ip"
                 ]
             },
             {
                 "name": "Cobalt Strike",
                 "count": 1183,
                 "types": [
-                    "hash",
                     "domain",
+                    "hash",
                     "ip"
                 ]
             },
@@ -63,14 +63,6 @@ window.threatIntelData = {
                 "name": "Dridex",
                 "count": 737,
                 "types": [
-                    "ssl-cert"
-                ]
-            },
-            {
-                "name": "QuasarRAT",
-                "count": 732,
-                "types": [
-                    "hash",
                     "ssl-cert"
                 ]
             },
@@ -83,15 +75,8 @@ window.threatIntelData = {
                 ]
             },
             {
-                "name": "OffLoader",
-                "count": 589,
-                "types": [
-                    "ssl-cert"
-                ]
-            },
-            {
-                "name": "ConnectWise",
-                "count": 561,
+                "name": "QuasarRAT",
+                "count": 707,
                 "types": [
                     "hash",
                     "ssl-cert"
@@ -99,14 +84,29 @@ window.threatIntelData = {
             },
             {
                 "name": "LummaStealer",
-                "count": 558,
+                "count": 552,
                 "types": [
                     "ssl-cert"
                 ]
             },
             {
+                "name": "OffLoader",
+                "count": 522,
+                "types": [
+                    "ssl-cert"
+                ]
+            },
+            {
+                "name": "ConnectWise",
+                "count": 503,
+                "types": [
+                    "hash",
+                    "ssl-cert"
+                ]
+            },
+            {
                 "name": "PureRAT",
-                "count": 461,
+                "count": 454,
                 "types": [
                     "ip",
                     "ssl-cert"
@@ -114,7 +114,7 @@ window.threatIntelData = {
             },
             {
                 "name": "Malware",
-                "count": 447,
+                "count": 432,
                 "types": [
                     "ssl-cert"
                 ]
@@ -127,17 +127,17 @@ window.threatIntelData = {
                 ]
             },
             {
-                "name": "DCRat",
-                "count": 351,
+                "name": "Gozi",
+                "count": 349,
                 "types": [
-                    "ip",
                     "ssl-cert"
                 ]
             },
             {
-                "name": "Gozi",
-                "count": 349,
+                "name": "DCRat",
+                "count": 346,
                 "types": [
+                    "ip",
                     "ssl-cert"
                 ]
             },
@@ -154,16 +154,16 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "162[.]243[.]103[.]246",
                 "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Feodo Tracker",
                 "sourceUrl": "https://feodotracker.abuse.ch/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "botnet",
                     "c2",
                     "banking-trojan"
                 ],
-                "addedAt": "2026-12-20T04:26:36.291684+05:30",
+                "addedAt": "2026-12-20T10:16:09.261437+05:30",
                 "campaign": "Banking Malware C2",
                 "confidence": "High (Active C2)"
             },
@@ -171,16 +171,16 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "178[.]62[.]3[.]223",
                 "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Feodo Tracker",
                 "sourceUrl": "https://feodotracker.abuse.ch/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "botnet",
                     "c2",
                     "banking-trojan"
                 ],
-                "addedAt": "2026-12-20T04:26:36.291684+05:30",
+                "addedAt": "2026-12-20T10:16:09.261437+05:30",
                 "campaign": "Banking Malware C2",
                 "confidence": "High (Active C2)"
             },
@@ -188,16 +188,16 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "27[.]133[.]154[.]218",
                 "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Feodo Tracker",
                 "sourceUrl": "https://feodotracker.abuse.ch/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "botnet",
                     "c2",
                     "banking-trojan"
                 ],
-                "addedAt": "2026-12-20T04:26:36.291684+05:30",
+                "addedAt": "2026-12-20T10:16:09.261437+05:30",
                 "campaign": "Banking Malware C2",
                 "confidence": "High (Active C2)"
             },
@@ -205,16 +205,16 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "34[.]204[.]119[.]63",
                 "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Feodo Tracker",
                 "sourceUrl": "https://feodotracker.abuse.ch/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "botnet",
                     "c2",
                     "banking-trojan"
                 ],
-                "addedAt": "2026-12-20T04:26:36.291684+05:30",
+                "addedAt": "2026-12-20T10:16:09.261437+05:30",
                 "campaign": "Banking Malware C2",
                 "confidence": "High (Active C2)"
             },
@@ -222,16 +222,16 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "50[.]16[.]16[.]211",
                 "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Feodo Tracker",
                 "sourceUrl": "https://feodotracker.abuse.ch/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "botnet",
                     "c2",
                     "banking-trojan"
                 ],
-                "addedAt": "2026-12-20T04:26:36.291684+05:30",
+                "addedAt": "2026-12-20T10:16:09.261437+05:30",
                 "campaign": "Banking Malware C2",
                 "confidence": "High (Active C2)"
             },
@@ -239,15 +239,15 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "1[.]1[.]220[.]166",
                 "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Blocklist.de",
                 "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "ssh",
                     "brute-force"
                 ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
                 "campaign": "SSH Attacks",
                 "confidence": "Medium (Automated Report)"
             },
@@ -255,15 +255,15 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "1[.]12[.]55[.]80",
                 "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Blocklist.de",
                 "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "ssh",
                     "brute-force"
                 ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
                 "campaign": "SSH Attacks",
                 "confidence": "Medium (Automated Report)"
             },
@@ -271,15 +271,15 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "1[.]14[.]43[.]237",
                 "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Blocklist.de",
                 "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "ssh",
                     "brute-force"
                 ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
                 "campaign": "SSH Attacks",
                 "confidence": "Medium (Automated Report)"
             },
@@ -287,31 +287,15 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "1[.]14[.]60[.]125",
                 "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Blocklist.de",
                 "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "ssh",
                     "brute-force"
                 ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
-                "campaign": "SSH Attacks",
-                "confidence": "Medium (Automated Report)"
-            },
-            {
-                "type": "ip",
-                "indicator": "1[.]15[.]231[.]179",
-                "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
-                "source": "Blocklist.de",
-                "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
-                "tags": [
-                    "ssh",
-                    "brute-force"
-                ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
                 "campaign": "SSH Attacks",
                 "confidence": "Medium (Automated Report)"
             },
@@ -319,15 +303,15 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "1[.]162[.]221[.]138",
                 "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Blocklist.de",
                 "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "ssh",
                     "brute-force"
                 ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
                 "campaign": "SSH Attacks",
                 "confidence": "Medium (Automated Report)"
             },
@@ -335,15 +319,15 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "1[.]165[.]67[.]107",
                 "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Blocklist.de",
                 "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "ssh",
                     "brute-force"
                 ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
                 "campaign": "SSH Attacks",
                 "confidence": "Medium (Automated Report)"
             },
@@ -351,15 +335,15 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "1[.]2[.]187[.]234",
                 "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Blocklist.de",
                 "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "ssh",
                     "brute-force"
                 ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
                 "campaign": "SSH Attacks",
                 "confidence": "Medium (Automated Report)"
             },
@@ -367,15 +351,15 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "1[.]20[.]178[.]157",
                 "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Blocklist.de",
                 "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "ssh",
                     "brute-force"
                 ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
                 "campaign": "SSH Attacks",
                 "confidence": "Medium (Automated Report)"
             },
@@ -383,15 +367,15 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "1[.]214[.]214[.]114",
                 "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Blocklist.de",
                 "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "ssh",
                     "brute-force"
                 ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
                 "campaign": "SSH Attacks",
                 "confidence": "Medium (Automated Report)"
             },
@@ -399,15 +383,15 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "1[.]220[.]198[.]126",
                 "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Blocklist.de",
                 "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "ssh",
                     "brute-force"
                 ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
                 "campaign": "SSH Attacks",
                 "confidence": "Medium (Automated Report)"
             },
@@ -415,15 +399,15 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "1[.]222[.]42[.]237",
                 "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Blocklist.de",
                 "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "ssh",
                     "brute-force"
                 ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
                 "campaign": "SSH Attacks",
                 "confidence": "Medium (Automated Report)"
             },
@@ -431,15 +415,15 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "1[.]222[.]80[.]212",
                 "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Blocklist.de",
                 "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "ssh",
                     "brute-force"
                 ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
                 "campaign": "SSH Attacks",
                 "confidence": "Medium (Automated Report)"
             },
@@ -447,15 +431,15 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "1[.]234[.]27[.]159",
                 "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Blocklist.de",
                 "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "ssh",
                     "brute-force"
                 ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
                 "campaign": "SSH Attacks",
                 "confidence": "Medium (Automated Report)"
             },
@@ -463,36 +447,52 @@ window.threatIntelData = {
                 "type": "ip",
                 "indicator": "1[.]234[.]53[.]65",
                 "description": "SSH brute-force attacker",
-                "timestamp": "2026-12-20 04:26 UTC",
+                "timestamp": "2026-12-20 10:16 UTC",
                 "source": "Blocklist.de",
                 "sourceUrl": "https://www.blocklist.de/",
-                "analysisTime": "2026-12-20 04:26 IST",
+                "analysisTime": "2026-12-20 10:16 IST",
                 "tags": [
                     "ssh",
                     "brute-force"
                 ],
-                "addedAt": "2026-12-20T04:26:34.246596+05:30",
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
+                "campaign": "SSH Attacks",
+                "confidence": "Medium (Automated Report)"
+            },
+            {
+                "type": "ip",
+                "indicator": "1[.]234[.]75[.]76",
+                "description": "SSH brute-force attacker",
+                "timestamp": "2026-12-20 10:16 UTC",
+                "source": "Blocklist.de",
+                "sourceUrl": "https://www.blocklist.de/",
+                "analysisTime": "2026-12-20 10:16 IST",
+                "tags": [
+                    "ssh",
+                    "brute-force"
+                ],
+                "addedAt": "2026-12-20T10:16:07.268163+05:30",
                 "campaign": "SSH Attacks",
                 "confidence": "Medium (Automated Report)"
             }
         ],
-        "lastUpdated": "2026-12-20T04:26:40.305477+05:30",
-        "lastUpdatedFormatted": "Dec 20, 2026 at 04:26 AM IST",
-        "lastUpdatedUtc": "2026-12-19 22:56 UTC"
+        "lastUpdated": "2026-12-20T10:16:13.070112+05:30",
+        "lastUpdatedFormatted": "Dec 20, 2026 at 10:16 AM IST",
+        "lastUpdatedUtc": "2026-12-20 04:46 UTC"
     },
     "vendors": {
         "OpenPhish": {
             "description": "Real-time phishing URL feed updated every 15 minutes. Tracks active phishing sites targeting major brands and financial institutions.",
             "website": "https://openphish.com/",
             "updateFrequency": "Every 15 minutes",
-            "iocCount": 3795,
+            "iocCount": 3735,
             "iocDataUrl": "https://thehgtech.com/ioc-data/openphish.json",
             "isStale": false,
             "feedStatus": "active",
             "stats": {
-                "total": 3795,
+                "total": 3735,
                 "newInLastHour": 300,
-                "lastUpdate": "2026-12-19 22:56 UTC",
+                "lastUpdate": "2026-12-20 04:46 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -500,11 +500,11 @@ window.threatIntelData = {
                 "url"
             ],
             "sampleIndicators": [
-                "hxxp://spetrummail[.]weebly[.]com/",
-                "hxxp://id1004[.]business-partner-platform[.]com/",
-                "hxxp://bt-internet-106744[.]weeblysite[.]com/",
-                "hxxp://uranus-725[.]synology[.]me/wordpress/wp-includes/spp/sp/redirect/p",
-                "hxxp://www[.]comcastxfinity6467[.]weebly[.]com/"
+                "hxxps://binance[.]crn452t99[.]support/",
+                "hxxps://www[.]roblox[.]com[.]ss/communities/3086969899/GiveawayGroup",
+                "hxxp://www[.]tailwind-facebook-project[.]vercel[.]app/",
+                "hxxp://www[.]facebook-eight-orcin[.]vercel[.]app/",
+                "hxxps://microsoft-customer-center[.]gitbook[.]io/"
             ]
         },
         "Malware Bazaar": {
@@ -518,7 +518,7 @@ window.threatIntelData = {
             "stats": {
                 "total": 476,
                 "newInLastHour": 0,
-                "lastUpdate": "2026-12-19 22:56 UTC",
+                "lastUpdate": "2026-12-20 04:46 UTC",
                 "isStale": true,
                 "feedStatus": "stale"
             },
@@ -537,14 +537,14 @@ window.threatIntelData = {
             "description": "Don't Route Or Peer - hijacked/leased IP ranges controlled by criminals. Industry-standard malicious IP blocklist.",
             "website": "https://www.spamhaus.org/",
             "updateFrequency": "Daily",
-            "iocCount": 1768,
+            "iocCount": 1766,
             "iocDataUrl": "https://thehgtech.com/ioc-data/spamhaus-drop.json",
             "isStale": false,
             "feedStatus": "active",
             "stats": {
-                "total": 1768,
+                "total": 1766,
                 "newInLastHour": 0,
-                "lastUpdate": "2026-12-19 22:56 UTC",
+                "lastUpdate": "2026-12-20 04:46 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -563,14 +563,14 @@ window.threatIntelData = {
             "description": "Malicious IPs from CINS Army threat intelligence. Fast-updating list of confirmed attackers.",
             "website": "http://cinsscore.com/",
             "updateFrequency": "Every 15 minutes",
-            "iocCount": 37756,
+            "iocCount": 37336,
             "iocDataUrl": "https://thehgtech.com/ioc-data/cins-army.json",
             "isStale": false,
             "feedStatus": "active",
             "stats": {
-                "total": 37756,
+                "total": 37336,
                 "newInLastHour": 15000,
-                "lastUpdate": "2026-12-19 22:56 UTC",
+                "lastUpdate": "2026-12-20 04:46 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -580,7 +580,7 @@ window.threatIntelData = {
             "sampleIndicators": [
                 "1[.]117[.]58[.]78",
                 "1[.]14[.]3[.]170",
-                "1[.]189[.]37[.]53",
+                "1[.]189[.]42[.]52",
                 "1[.]192[.]129[.]106",
                 "1[.]193[.]63[.]131"
             ]
@@ -595,8 +595,8 @@ window.threatIntelData = {
             "feedStatus": "active",
             "stats": {
                 "total": 10868,
-                "newInLastHour": 4692,
-                "lastUpdate": "2026-12-19 22:56 UTC",
+                "newInLastHour": 4541,
+                "lastUpdate": "2026-12-20 04:46 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -608,7 +608,7 @@ window.threatIntelData = {
                 "1[.]12[.]55[.]80",
                 "1[.]14[.]43[.]237",
                 "1[.]14[.]60[.]125",
-                "1[.]15[.]231[.]179"
+                "1[.]162[.]221[.]138"
             ]
         },
         "URLhaus": {
@@ -622,7 +622,7 @@ window.threatIntelData = {
             "stats": {
                 "total": 34528,
                 "newInLastHour": 0,
-                "lastUpdate": "2026-12-19 22:56 UTC",
+                "lastUpdate": "2026-12-20 04:46 UTC",
                 "isStale": true,
                 "feedStatus": "stale"
             },
@@ -648,15 +648,15 @@ window.threatIntelData = {
             "stats": {
                 "total": 6027,
                 "newInLastHour": 0,
-                "lastUpdate": "2026-12-19 22:56 UTC",
+                "lastUpdate": "2026-12-20 04:46 UTC",
                 "isStale": true,
                 "feedStatus": "stale"
             },
             "types": [
+                "domain",
                 "hash",
-                "url",
                 "ip",
-                "domain"
+                "url"
             ],
             "sampleIndicators": [
                 "b4ec1ea1528a1cf690b1067a214751cfee1ef0eca037c7989b4bef17fbf6b53b",
@@ -677,7 +677,7 @@ window.threatIntelData = {
             "stats": {
                 "total": 5,
                 "newInLastHour": 5,
-                "lastUpdate": "2026-12-19 22:56 UTC",
+                "lastUpdate": "2026-12-20 04:46 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -696,14 +696,14 @@ window.threatIntelData = {
             "description": "Malicious SSL certificates used by botnet C2 servers. Helps detect encrypted malware communications.",
             "website": "https://sslbl.abuse.ch/",
             "updateFrequency": "Daily",
-            "iocCount": 11413,
+            "iocCount": 10934,
             "iocDataUrl": "https://thehgtech.com/ioc-data/ssl-blacklist.json",
             "isStale": false,
             "feedStatus": "active",
             "stats": {
-                "total": 11413,
+                "total": 10934,
                 "newInLastHour": 0,
-                "lastUpdate": "2026-12-19 22:56 UTC",
+                "lastUpdate": "2026-12-20 04:46 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -724,16 +724,16 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "162[.]243[.]103[.]246",
             "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Feodo Tracker",
             "sourceUrl": "https://feodotracker.abuse.ch/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "botnet",
                 "c2",
                 "banking-trojan"
             ],
-            "addedAt": "2026-12-20T04:26:36.291684+05:30",
+            "addedAt": "2026-12-20T10:16:09.261437+05:30",
             "campaign": "Banking Malware C2",
             "confidence": "High (Active C2)"
         },
@@ -741,16 +741,16 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "178[.]62[.]3[.]223",
             "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Feodo Tracker",
             "sourceUrl": "https://feodotracker.abuse.ch/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "botnet",
                 "c2",
                 "banking-trojan"
             ],
-            "addedAt": "2026-12-20T04:26:36.291684+05:30",
+            "addedAt": "2026-12-20T10:16:09.261437+05:30",
             "campaign": "Banking Malware C2",
             "confidence": "High (Active C2)"
         },
@@ -758,16 +758,16 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "27[.]133[.]154[.]218",
             "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Feodo Tracker",
             "sourceUrl": "https://feodotracker.abuse.ch/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "botnet",
                 "c2",
                 "banking-trojan"
             ],
-            "addedAt": "2026-12-20T04:26:36.291684+05:30",
+            "addedAt": "2026-12-20T10:16:09.261437+05:30",
             "campaign": "Banking Malware C2",
             "confidence": "High (Active C2)"
         },
@@ -775,16 +775,16 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "34[.]204[.]119[.]63",
             "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Feodo Tracker",
             "sourceUrl": "https://feodotracker.abuse.ch/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "botnet",
                 "c2",
                 "banking-trojan"
             ],
-            "addedAt": "2026-12-20T04:26:36.291684+05:30",
+            "addedAt": "2026-12-20T10:16:09.261437+05:30",
             "campaign": "Banking Malware C2",
             "confidence": "High (Active C2)"
         },
@@ -792,16 +792,16 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "50[.]16[.]16[.]211",
             "description": "Botnet C2 server (Dridex/Emotet/TrickBot/QakBot/BazarLoader)",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Feodo Tracker",
             "sourceUrl": "https://feodotracker.abuse.ch/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "botnet",
                 "c2",
                 "banking-trojan"
             ],
-            "addedAt": "2026-12-20T04:26:36.291684+05:30",
+            "addedAt": "2026-12-20T10:16:09.261437+05:30",
             "campaign": "Banking Malware C2",
             "confidence": "High (Active C2)"
         },
@@ -809,15 +809,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]1[.]220[.]166",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -825,15 +825,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]12[.]55[.]80",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -841,15 +841,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]14[.]43[.]237",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -857,31 +857,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]14[.]60[.]125",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
-            "campaign": "SSH Attacks",
-            "confidence": "Medium (Automated Report)"
-        },
-        {
-            "type": "ip",
-            "indicator": "1[.]15[.]231[.]179",
-            "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
-            "source": "Blocklist.de",
-            "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
-            "tags": [
-                "ssh",
-                "brute-force"
-            ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -889,15 +873,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]162[.]221[.]138",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -905,15 +889,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]165[.]67[.]107",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -921,15 +905,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]2[.]187[.]234",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -937,15 +921,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]20[.]178[.]157",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -953,15 +937,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]214[.]214[.]114",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -969,15 +953,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]220[.]198[.]126",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -985,15 +969,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]222[.]42[.]237",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1001,15 +985,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]222[.]80[.]212",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1017,15 +1001,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]234[.]27[.]159",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1033,15 +1017,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]234[.]53[.]65",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1049,31 +1033,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]234[.]75[.]76",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
-            "campaign": "SSH Attacks",
-            "confidence": "Medium (Automated Report)"
-        },
-        {
-            "type": "ip",
-            "indicator": "1[.]235[.]183[.]146",
-            "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
-            "source": "Blocklist.de",
-            "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
-            "tags": [
-                "ssh",
-                "brute-force"
-            ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1081,31 +1049,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]235[.]192[.]130",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
-            "campaign": "SSH Attacks",
-            "confidence": "Medium (Automated Report)"
-        },
-        {
-            "type": "ip",
-            "indicator": "1[.]235[.]192[.]214",
-            "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
-            "source": "Blocklist.de",
-            "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
-            "tags": [
-                "ssh",
-                "brute-force"
-            ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1113,15 +1065,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]238[.]106[.]229",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1129,47 +1081,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]241[.]236[.]117",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
-            "campaign": "SSH Attacks",
-            "confidence": "Medium (Automated Report)"
-        },
-        {
-            "type": "ip",
-            "indicator": "1[.]250[.]67[.]114",
-            "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
-            "source": "Blocklist.de",
-            "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
-            "tags": [
-                "ssh",
-                "brute-force"
-            ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
-            "campaign": "SSH Attacks",
-            "confidence": "Medium (Automated Report)"
-        },
-        {
-            "type": "ip",
-            "indicator": "1[.]52[.]78[.]121",
-            "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
-            "source": "Blocklist.de",
-            "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
-            "tags": [
-                "ssh",
-                "brute-force"
-            ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1177,15 +1097,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]71[.]13[.]41",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1193,15 +1113,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]92[.]78[.]200",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1209,31 +1129,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "1[.]94[.]223[.]99",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
-            "campaign": "SSH Attacks",
-            "confidence": "Medium (Automated Report)"
-        },
-        {
-            "type": "ip",
-            "indicator": "100[.]27[.]199[.]247",
-            "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
-            "source": "Blocklist.de",
-            "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
-            "tags": [
-                "ssh",
-                "brute-force"
-            ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1241,31 +1145,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "100[.]27[.]219[.]222",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
-            "campaign": "SSH Attacks",
-            "confidence": "Medium (Automated Report)"
-        },
-        {
-            "type": "ip",
-            "indicator": "101[.]100[.]194[.]252",
-            "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
-            "source": "Blocklist.de",
-            "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
-            "tags": [
-                "ssh",
-                "brute-force"
-            ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1273,15 +1161,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]126[.]4[.]215",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1289,15 +1177,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]126[.]43[.]201",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1305,15 +1193,31 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]126[.]55[.]95",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]126[.]64[.]76",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-20 10:16 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-20 10:16 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1321,31 +1225,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]126[.]67[.]70",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
-            "campaign": "SSH Attacks",
-            "confidence": "Medium (Automated Report)"
-        },
-        {
-            "type": "ip",
-            "indicator": "101[.]126[.]69[.]201",
-            "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
-            "source": "Blocklist.de",
-            "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
-            "tags": [
-                "ssh",
-                "brute-force"
-            ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1353,31 +1241,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]126[.]70[.]177",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
-            "campaign": "SSH Attacks",
-            "confidence": "Medium (Automated Report)"
-        },
-        {
-            "type": "ip",
-            "indicator": "101[.]13[.]1[.]58",
-            "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
-            "source": "Blocklist.de",
-            "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
-            "tags": [
-                "ssh",
-                "brute-force"
-            ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1385,47 +1257,31 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]13[.]3[.]207",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
         {
             "type": "ip",
-            "indicator": "101[.]13[.]4[.]124",
+            "indicator": "101[.]13[.]5[.]49",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
-            "campaign": "SSH Attacks",
-            "confidence": "Medium (Automated Report)"
-        },
-        {
-            "type": "ip",
-            "indicator": "101[.]13[.]5[.]88",
-            "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
-            "source": "Blocklist.de",
-            "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
-            "tags": [
-                "ssh",
-                "brute-force"
-            ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1433,15 +1289,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]168[.]10[.]42",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1449,15 +1305,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]182[.]71[.]135",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1465,15 +1321,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]200[.]243[.]197",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1481,15 +1337,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]201[.]71[.]54",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1497,15 +1353,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]227[.]203[.]162",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1513,15 +1369,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]227[.]23[.]221",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1529,15 +1385,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]32[.]189[.]19",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1545,15 +1401,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]32[.]216[.]220",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1561,15 +1417,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]32[.]240[.]31",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1577,15 +1433,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]32[.]241[.]122",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1593,31 +1449,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]32[.]73[.]141",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
-            "campaign": "SSH Attacks",
-            "confidence": "Medium (Automated Report)"
-        },
-        {
-            "type": "ip",
-            "indicator": "101[.]32[.]97[.]208",
-            "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
-            "source": "Blocklist.de",
-            "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
-            "tags": [
-                "ssh",
-                "brute-force"
-            ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1625,15 +1465,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]32[.]97[.]216",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1641,15 +1481,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]34[.]248[.]254",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1657,15 +1497,31 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]34[.]58[.]213",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]34[.]92[.]159",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-20 10:16 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-20 10:16 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1673,15 +1529,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]35[.]19[.]129",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1689,15 +1545,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]35[.]229[.]50",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1705,15 +1561,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]35[.]231[.]141",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1721,15 +1577,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]36[.]108[.]123",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1737,15 +1593,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]36[.]112[.]247",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1753,15 +1609,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]36[.]116[.]204",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1769,15 +1625,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]36[.]118[.]49",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1785,15 +1641,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]36[.]119[.]203",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1801,15 +1657,31 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]36[.]121[.]238",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]36[.]122[.]32",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-20 10:16 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-20 10:16 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1817,15 +1689,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]36[.]124[.]73",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1833,15 +1705,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]36[.]127[.]11",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1849,15 +1721,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]36[.]228[.]201",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1865,15 +1737,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]36[.]97[.]70",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1881,15 +1753,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]37[.]156[.]70",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1897,15 +1769,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]42[.]116[.]161",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1913,31 +1785,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]47[.]12[.]35",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
-            "campaign": "SSH Attacks",
-            "confidence": "Medium (Automated Report)"
-        },
-        {
-            "type": "ip",
-            "indicator": "101[.]47[.]13[.]207",
-            "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
-            "source": "Blocklist.de",
-            "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
-            "tags": [
-                "ssh",
-                "brute-force"
-            ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1945,15 +1801,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]47[.]158[.]56",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1961,15 +1817,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]47[.]20[.]56",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1977,15 +1833,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]47[.]78[.]134",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -1993,15 +1849,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]47[.]8[.]113",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2009,15 +1865,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]47[.]8[.]188",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2025,15 +1881,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]66[.]165[.]103",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2041,15 +1897,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]71[.]121[.]24",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2057,15 +1913,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]82[.]144[.]168",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2073,15 +1929,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]82[.]187[.]149",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2089,15 +1945,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]82[.]245[.]168",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2105,15 +1961,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]82[.]247[.]223",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2121,15 +1977,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]89[.]141[.]184",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2137,15 +1993,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]89[.]148[.]7",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2153,15 +2009,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]89[.]182[.]189",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2169,31 +2025,31 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]89[.]76[.]249",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
         {
             "type": "ip",
-            "indicator": "101[.]91[.]126[.]150",
+            "indicator": "101[.]91[.]114[.]194",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2201,15 +2057,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]96[.]193[.]145",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2217,15 +2073,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]96[.]193[.]183",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2233,15 +2089,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]96[.]195[.]17",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2249,15 +2105,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]96[.]195[.]253",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2265,15 +2121,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]96[.]196[.]243",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2281,31 +2137,15 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]96[.]202[.]48",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
-            "campaign": "SSH Attacks",
-            "confidence": "Medium (Automated Report)"
-        },
-        {
-            "type": "ip",
-            "indicator": "101[.]96[.]203[.]141",
-            "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
-            "source": "Blocklist.de",
-            "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
-            "tags": [
-                "ssh",
-                "brute-force"
-            ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         },
@@ -2313,25 +2153,185 @@ window.threatIntelData = {
             "type": "ip",
             "indicator": "101[.]96[.]206[.]202",
             "description": "SSH brute-force attacker",
-            "timestamp": "2026-12-20 04:26 UTC",
+            "timestamp": "2026-12-20 10:16 UTC",
             "source": "Blocklist.de",
             "sourceUrl": "https://www.blocklist.de/",
-            "analysisTime": "2026-12-20 04:26 IST",
+            "analysisTime": "2026-12-20 10:16 IST",
             "tags": [
                 "ssh",
                 "brute-force"
             ],
-            "addedAt": "2026-12-20T04:26:34.246596+05:30",
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]208[.]243",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-20 10:16 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-20 10:16 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]218[.]210",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-20 10:16 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-20 10:16 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]221[.]200",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-20 10:16 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-20 10:16 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]227[.]188",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-20 10:16 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-20 10:16 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]229[.]2",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-20 10:16 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-20 10:16 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "101[.]96[.]230[.]56",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-20 10:16 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-20 10:16 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]140[.]97[.]134",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-20 10:16 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-20 10:16 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]159[.]100[.]22",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-20 10:16 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-20 10:16 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]16[.]127[.]245",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-20 10:16 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-20 10:16 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
+            "campaign": "SSH Attacks",
+            "confidence": "Medium (Automated Report)"
+        },
+        {
+            "type": "ip",
+            "indicator": "102[.]16[.]80[.]54",
+            "description": "SSH brute-force attacker",
+            "timestamp": "2026-12-20 10:16 UTC",
+            "source": "Blocklist.de",
+            "sourceUrl": "https://www.blocklist.de/",
+            "analysisTime": "2026-12-20 10:16 IST",
+            "tags": [
+                "ssh",
+                "brute-force"
+            ],
+            "addedAt": "2026-12-20T10:16:07.268163+05:30",
             "campaign": "SSH Attacks",
             "confidence": "Medium (Automated Report)"
         }
     ],
     "dailySummary": {
         "stats": {
-            "totalIndicators": 106636,
+            "totalIndicators": 105675,
             "activeSources": 9,
-            "criticalAlerts": 47008,
-            "activeCampaigns": 224
+            "criticalAlerts": 46529,
+            "activeCampaigns": 221
         },
         "topThreats": [
             {
@@ -2342,9 +2342,9 @@ window.threatIntelData = {
             },
             {
                 "category": "C2",
-                "count": 11658,
+                "count": 11179,
                 "trend": "stable",
-                "percentage": 0
+                "percentage": -4
             },
             {
                 "category": "Botnet",
@@ -2354,9 +2354,9 @@ window.threatIntelData = {
             },
             {
                 "category": "Phishing",
-                "count": 3798,
+                "count": 3738,
                 "trend": "stable",
-                "percentage": 0
+                "percentage": -1
             }
         ],
         "targetedSectors": [
@@ -2380,14 +2380,14 @@ window.threatIntelData = {
         "campaigns": [
             {
                 "name": "CINS Threat List",
-                "count": 37756,
+                "count": 37336,
                 "types": [
                     "ip"
                 ],
                 "sampleIndicators": [
                     "1[.]117[.]58[.]78",
                     "1[.]14[.]3[.]170",
-                    "1[.]189[.]37[.]53"
+                    "1[.]189[.]42[.]52"
                 ]
             },
             {
@@ -2416,34 +2416,19 @@ window.threatIntelData = {
             },
             {
                 "name": "Generic Phishing",
-                "count": 3768,
+                "count": 3705,
                 "types": [
                     "url"
                 ],
                 "sampleIndicators": [
-                    "hxxp://spetrummail[.]weebly[.]com/",
-                    "hxxp://id1004[.]business-partner-platform[.]com/",
-                    "hxxp://bt-internet-106744[.]weeblysite[.]com/"
-                ]
-            },
-            {
-                "name": "Vidar",
-                "count": 1796,
-                "types": [
-                    "hash",
-                    "url",
-                    "ssl-cert",
-                    "domain"
-                ],
-                "sampleIndicators": [
-                    "963c8d952db068f9cd6b76e2313e69296ca6124f57755eeaa8c008ee05d349be",
-                    "99b335ac5caf5249edc3223b100517d72f4fec0c6012955e3efc8d56c96880ef",
-                    "6f38c0aedf5d1163cca3bf5721acb71cb54bf387a69827c8ccdc59064a19d6ed"
+                    "hxxps://binance[.]crn452t99[.]support/",
+                    "hxxps://www[.]roblox[.]com[.]ss/communities/3086969899/GiveawayGroup",
+                    "hxxp://www[.]tailwind-facebook-project[.]vercel[.]app/"
                 ]
             },
             {
                 "name": "Spamhaus DROP List",
-                "count": 1768,
+                "count": 1766,
                 "types": [
                     "ip-range"
                 ],
@@ -2454,13 +2439,28 @@ window.threatIntelData = {
                 ]
             },
             {
-                "name": "AsyncRAT",
-                "count": 1629,
+                "name": "Vidar",
+                "count": 1686,
                 "types": [
-                    "hash",
                     "domain",
-                    "ip",
-                    "ssl-cert"
+                    "hash",
+                    "ssl-cert",
+                    "url"
+                ],
+                "sampleIndicators": [
+                    "963c8d952db068f9cd6b76e2313e69296ca6124f57755eeaa8c008ee05d349be",
+                    "99b335ac5caf5249edc3223b100517d72f4fec0c6012955e3efc8d56c96880ef",
+                    "6f38c0aedf5d1163cca3bf5721acb71cb54bf387a69827c8ccdc59064a19d6ed"
+                ]
+            },
+            {
+                "name": "AsyncRAT",
+                "count": 1618,
+                "types": [
+                    "domain",
+                    "hash",
+                    "ssl-cert",
+                    "ip"
                 ],
                 "sampleIndicators": [
                     "195fec1204186bb02fde9ac09f5a45add84dde09533400a354a2d97fd6b20acd",
@@ -2472,8 +2472,8 @@ window.threatIntelData = {
                 "name": "Cobalt Strike",
                 "count": 1183,
                 "types": [
-                    "hash",
                     "domain",
+                    "hash",
                     "ip"
                 ],
                 "sampleIndicators": [
@@ -2495,16 +2495,16 @@ window.threatIntelData = {
                 ]
             },
             {
-                "name": "QuasarRAT",
-                "count": 732,
+                "name": "IClickFix",
+                "count": 708,
                 "types": [
-                    "hash",
-                    "ssl-cert"
+                    "domain",
+                    "url"
                 ],
                 "sampleIndicators": [
-                    "898a138ef42c7846cd641bd8406a9ec940991b26113389bbc847648a76cf104c",
-                    "0d04a50138c74a1ecfa1a7b4a3afddeb2a4be571",
-                    "5c8922ff90e264e8d6c22b3c7d6c1c27d5a62d61"
+                    "kaizentekacademy[.]com",
+                    "locandaskansen[.]it",
+                    "polymathconsultant[.]com"
                 ]
             }
         ]
@@ -2512,8 +2512,8 @@ window.threatIntelData = {
     "snapshotMetrics": {
         "topAttackVector": "Malicious IPs",
         "mostTargetedRegion": "North America",
-        "fastestRisingThreat": "CINS Threat List",
-        "totalAttacksThisHour": 19997,
-        "lastCalculated": "2026-12-20 04:26 IST"
+        "fastestRisingThreat": "Financial Phishing",
+        "totalAttacksThisHour": 19846,
+        "lastCalculated": "2026-12-20 10:16 IST"
     }
 };
