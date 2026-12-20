@@ -1,567 +1,23 @@
 {
-  "last_updated": "2026-12-20T04:52:24.055542+00:00",
-  "last_updated_formatted": "Dec 20, 2026 04:52 UTC",
+  "last_updated": "2026-12-20T17:15:34.596574+00:00",
+  "last_updated_formatted": "Dec 20, 2026 17:15 UTC",
   "period": "Last 7 days",
   "provenance": "Aggregated dark web extortion notices via Ransomware.live telemetry",
   "verification_note": "Disclosures reflect claimed victim notices published by ransomware groups on dark web leak sites and aggregated via Ransomware.live. These notices are not independently verified breaches.",
   "total_groups": 44,
   "total_victims": 200,
   "disclosures_24h": 28,
-  "disclosures_today": 1,
-  "top_threat_actor": "2027 Dataleaks",
+  "disclosures_today": 14,
+  "top_threat_actor": "Thegentlemen",
   "top_target_sector": "Professional Services",
-  "top_target_sector_sub": "15 disclosures (39% unclassified)",
+  "top_target_sector_sub": "14 disclosures (40% unclassified)",
   "sector_coverage": {
     "total_records": 200,
-    "classified_count": 122,
-    "unclassified_count": 78,
-    "unclassified_percent": 39.0
+    "classified_count": 121,
+    "unclassified_count": 79,
+    "unclassified_percent": 39.5
   },
   "groups": [
-    {
-      "name": "2027 Dataleaks",
-      "count": 32,
-      "victims": [
-        {
-          "id": "51ca058b1f7a",
-          "group_name": "2027 dataleaks",
-          "victim_name": "Chiomenti",
-          "discovered": "2026-12-18T20:50:22+00:00",
-          "discovered_date": "2026-12-18",
-          "post_url": "https://www.ransomware.live/id/Q2hpb21lbnRpQDIwMjcgRGF0YWxlYWtz",
-          "country": "Italy",
-          "country_code": "IT",
-          "sector": "Professional Services",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Chiomenti’s archive exposes a live acquisition machine: shopping-centre sale drafts, transitional handover requirements, tenant-contract reviews and tax analysis moving through legal and commercial wo",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "11009e385564",
-          "group_name": "2027 dataleaks",
-          "victim_name": "iqvia.com",
-          "discovered": "2026-12-18T14:20:26+00:00",
-          "discovered_date": "2026-12-18",
-          "post_url": "https://www.ransomware.live/id/aXF2aWEuY29tQDIwMjcgRGF0YWxlYWtz",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Healthcare",
-          "domain": "iqvia.com",
-          "status": null,
-          "description_snippet": "IQVIA’s archive exposes global workforce, clinical and commercial operations at scale. One employee-migration export contains 56,934 populated personnel rows, with more than 55,000 distinct employee I",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "d632f05dbc98",
-          "group_name": "2027 dataleaks",
-          "victim_name": "knightsplc.com",
-          "discovered": "2026-12-18T13:20:26+00:00",
-          "discovered_date": "2026-12-18",
-          "post_url": "https://www.ransomware.live/id/a25pZ2h0c3BsYy5jb21AMjAyNyBEYXRhbGVha3M",
-          "country": "United Kingdom",
-          "country_code": "GB",
-          "sector": "Financial Services",
-          "domain": "knightsplc.com",
-          "status": null,
-          "description_snippet": "Knights’ archive exposes the firm’s own operations alongside private-client affairs, historical practice records and confidential client work. A health-linked divorce matter asks a nursing home for a ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "94fa49e7f08a",
-          "group_name": "2027 dataleaks",
-          "victim_name": "kmkconsultinginc.com",
-          "discovered": "2026-12-16T23:29:45+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/a21rY29uc3VsdGluZ2luYy5jb21AMjAyNyBEYXRhbGVha3M",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Professional Services",
-          "domain": "kmkconsultinginc.com",
-          "status": null,
-          "description_snippet": "KMK Consulting has 5,147 files spanning pharmaceutical research, health-data analysis and client work. One prescription-claim analysis contains 169,145 populated rows, each carrying a distinct pseudon",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "c73aba1b1fa6",
-          "group_name": "2027 dataleaks",
-          "victim_name": "kolster.fi",
-          "discovered": "2026-12-16T23:29:23+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/a29sc3Rlci5maUAyMDI3IERhdGFsZWFrcw",
-          "country": "Finland",
-          "country_code": "FI",
-          "sector": "Technology",
-          "domain": "kolster.fi",
-          "status": null,
-          "description_snippet": "Kolster’s 12,539 files expose far more than published patents and trademark registrations. Client-system exports include 86,029 unbilled work entries and more than 20,000 client and applicant records,",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "e46ea3dfb2d8",
-          "group_name": "2027 dataleaks",
-          "victim_name": "legacyhealthllc.com",
-          "discovered": "2026-12-16T23:29:00+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/bGVnYWN5aGVhbHRobGxjLmNvbUAyMDI3IERhdGFsZWFrcw",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Healthcare",
-          "domain": "legacyhealthllc.com",
-          "status": null,
-          "description_snippet": "Legacy Health’s 1,930 files expose a hospital revenue-cycle operation in unusually close detail. Just two monthly exports from October and November 2026 contain 227,318 revenue entries with patient na",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "5b7cad219026",
-          "group_name": "2027 dataleaks",
-          "victim_name": "legalaid.nsw.gov.au",
-          "discovered": "2026-12-16T23:28:38+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/bGVnYWxhaWQubnN3Lmdvdi5hdUAyMDI3IERhdGFsZWFrcw",
-          "country": "Australia",
-          "country_code": "AU",
-          "sector": "Government & Defense",
-          "domain": "legalaid.nsw.gov.au",
-          "status": null,
-          "description_snippet": "Legal Aid NSW’s 6,763-file archive exposes 264 trust-payment emails covering 126 numbered requests. Of these, 209 messages populate the client, file and payment total, while a separate receipts-and-pa",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "069e6d6e2146",
-          "group_name": "2027 dataleaks",
-          "victim_name": "liakaslaw.com",
-          "discovered": "2026-12-16T23:28:14+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/bGlha2FzbGF3LmNvbUAyMDI3IERhdGFsZWFrcw",
-          "country": "Greece",
-          "country_code": "GR",
-          "sector": "Professional Services",
-          "domain": "liakaslaw.com",
-          "status": null,
-          "description_snippet": "Liakas Law’s archive exposes 812 named matters in its Platinum working case lists, with 499 entries containing injury or treatment details and 236 containing insurance-coverage information. Clients’ a",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "97ae1aeffa0f",
-          "group_name": "2027 dataleaks",
-          "victim_name": "lifespacecommunities.com",
-          "discovered": "2026-12-16T23:27:51+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/bGlmZXNwYWNlY29tbXVuaXRpZXMuY29tQDIwMjcgRGF0YWxlYWtz",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Healthcare",
-          "domain": "lifespacecommunities.com",
-          "status": null,
-          "description_snippet": "LifeSpace Communities’ 14,146-file archive exposes 17,489 populated therapy records across 95 monthly spreadsheets, tying resident names and medical record numbers to diagnoses, treatment dates and in",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "5d3343eeb4b4",
-          "group_name": "2027 dataleaks",
-          "victim_name": "majesticcare.com",
-          "discovered": "2026-12-16T23:27:28+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/bWFqZXN0aWNjYXJlLmNvbUAyMDI3IERhdGFsZWFrcw",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Healthcare",
-          "domain": "majesticcare.com",
-          "status": null,
-          "description_snippet": "Majestic Care’s 5,473-file archive exposes 3,740 populated clinical-summary entries across 378 spreadsheets, placing resident names beside medication changes, falls, treatment refusals and nursing fol",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "d235479d4656",
-          "group_name": "2027 dataleaks",
-          "victim_name": "manniksmithgroup.com",
-          "discovered": "2026-12-16T23:26:52+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/bWFubmlrc21pdGhncm91cC5jb21AMjAyNyBEYXRhbGVha3M",
-          "country": "United Kingdom",
-          "country_code": "GB",
-          "sector": "Professional Services",
-          "domain": "manniksmithgroup.com",
-          "status": null,
-          "description_snippet": "Mannik & Smith Group’s internal reporting exposes staff utilization and newly opened work for government agencies, manufacturers, developers and healthcare organizations. Forward pursuit records map m",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "fc6e58b55675",
-          "group_name": "2027 dataleaks",
-          "victim_name": "marylandattorneygeneral.gov",
-          "discovered": "2026-12-16T23:26:29+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/bWFyeWxhbmRhdHRvcm5leWdlbmVyYWwuZ292QDIwMjcgRGF0YWxlYWtz",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Government & Defense",
-          "domain": "marylandattorneygeneral.gov",
-          "status": null,
-          "description_snippet": "The Maryland Attorney General’s 5,598-file archive exposes 4,233 open and closed claim records naming alleged victims, injuries, state agencies and court cases. Its most sensitive slice includes 490 o",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "3c3de197d70c",
-          "group_name": "2027 dataleaks",
-          "victim_name": "metrofin.com.au",
-          "discovered": "2026-12-16T23:26:07+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/bWV0cm9maW4uY29tLmF1QDIwMjcgRGF0YWxlYWtz",
-          "country": "Australia",
-          "country_code": "AU",
-          "sector": "Financial Services",
-          "domain": "metrofin.com.au",
-          "status": null,
-          "description_snippet": "Metro Finance’s leak exposes 688,623 dated payment and refund entries tied to 81,483 loan accounts, alongside 118,836 detailed account records containing borrower names, addresses, financed amounts, b",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "138ea319ac68",
-          "group_name": "2027 dataleaks",
-          "victim_name": "miorthosurgeons.com",
-          "discovered": "2026-12-16T23:25:44+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/bWlvcnRob3N1cmdlb25zLmNvbUAyMDI3IERhdGFsZWFrcw",
-          "country": null,
-          "country_code": null,
-          "sector": "Healthcare",
-          "domain": "miorthosurgeons.com",
-          "status": null,
-          "description_snippet": "Michigan Orthopaedic Surgeons’ 15,961-file archive exposes 19,443 joint-injection billing entries tied to 8,417 distinct patient identifiers, including 12,980 entries with both patient name fields. Pr",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "2758301057d9",
-          "group_name": "2027 dataleaks",
-          "victim_name": "muh.org.au",
-          "discovered": "2026-12-16T23:25:21+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/bXVoLm9yZy5hdUAyMDI3IERhdGFsZWFrcw",
-          "country": "Australia",
-          "country_code": "AU",
-          "sector": "Not Found",
-          "domain": "muh.org.au",
-          "status": null,
-          "description_snippet": "Macquarie University Hospital's archive contains 7,969 files, led by 146,218 populated expense transactions tying employees to dates, vendors, purposes, amounts and approval or payment status. A separ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "f1e985d21884",
-          "group_name": "2027 dataleaks",
-          "victim_name": "nayax.com",
-          "discovered": "2026-12-16T23:24:58+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/bmF5YXguY29tQDIwMjcgRGF0YWxlYWtz",
-          "country": "Israel",
-          "country_code": "IL",
-          "sector": null,
-          "domain": "nayax.com",
-          "status": null,
-          "description_snippet": "Nayax's archive contains 9,303 files, exposing 19,095 merchant-onboarding records, including 17,060 with email addresses, 9,961 with phone numbers and 10,579 with postal addresses. Merchant identities",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "0fff84b56138",
-          "group_name": "2027 dataleaks",
-          "victim_name": "nshorehc.com",
-          "discovered": "2026-12-16T23:24:35+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/bnNob3JlaGMuY29tQDIwMjcgRGF0YWxlYWtz",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "nshorehc.com",
-          "status": null,
-          "description_snippet": "North Shore Healthcare's archive contains 12,649 files, including 9,469 populated dated clinical entries recording residents' diagnoses, wounds, laboratory monitoring, medication concerns, therapy and",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "abb672a14ab7",
-          "group_name": "2027 dataleaks",
-          "victim_name": "pageexecutive.com",
-          "discovered": "2026-12-16T23:24:12+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/cGFnZWV4ZWN1dGl2ZS5jb21AMjAyNyBEYXRhbGVha3M",
-          "country": "United Kingdom",
-          "country_code": "GB",
-          "sector": null,
-          "domain": "pageexecutive.com",
-          "status": null,
-          "description_snippet": "Page Executive's archive contains 14,987 files, led by a placement ledger containing 78,352 rows naming candidates, employers, hiring contacts and salary or fee values across Europe. A related executi",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "f84627015f3e",
-          "group_name": "2027 dataleaks",
-          "victim_name": "parkhill.com",
-          "discovered": "2026-12-16T23:23:49+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/cGFya2hpbGwuY29tQDIwMjcgRGF0YWxlYWtz",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "parkhill.com",
-          "status": null,
-          "description_snippet": "Parkhill’s project register contains 26,958 rows, including 4,641 marked active, joining client names and project managers to fees, status and creation dates. Financial workbooks add project-level rev",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "363a6ca16589",
-          "group_name": "2027 dataleaks",
-          "victim_name": "patria.com",
-          "discovered": "2026-12-16T23:23:25+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/cGF0cmlhLmNvbUAyMDI3IERhdGFsZWFrcw",
-          "country": "Mexico",
-          "country_code": "MX",
-          "sector": null,
-          "domain": "patria.com",
-          "status": null,
-          "description_snippet": "Patria Investments’ current portfolio export contains 3,597 populated fund and investor-account records spanning 1,502 distinct fund names and more than 370 investor accounts. Commitments, capital cal",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "4e1b692f296d",
-          "group_name": "2027 dataleaks",
-          "victim_name": "ramboll.com",
-          "discovered": "2026-12-16T23:23:02+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/cmFtYm9sbC5jb21AMjAyNyBEYXRhbGVha3M",
-          "country": "Denmark",
-          "country_code": "DK",
-          "sector": null,
-          "domain": "ramboll.com",
-          "status": null,
-          "description_snippet": "Ramboll’s internal project workbooks expose monthly fee revenue, labour and external-service costs for a closed London property development, monthly commercial figures for a Middle Eastern port redeve",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "9cd2f54adc8e",
-          "group_name": "2027 dataleaks",
-          "victim_name": "rouse.com",
-          "discovered": "2026-12-16T23:22:38+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/cm91c2UuY29tQDIwMjcgRGF0YWxlYWtz",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "rouse.com",
-          "status": null,
-          "description_snippet": "Rouse’s archive contains 33,551 files spanning its international intellectual-property practice. A client-matter register holds 6,997 distinct matters, including 2,331 involving disputes, investigatio",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "ef873dbfb1b6",
-          "group_name": "2027 dataleaks",
-          "victim_name": "rwkgoodman.com",
-          "discovered": "2026-12-16T23:22:15+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/cndrZ29vZG1hbi5jb21AMjAyNyBEYXRhbGVha3M",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "rwkgoodman.com",
-          "status": null,
-          "description_snippet": "RWK Goodman’s clinical-negligence records expose confidential claims involving brain and spinal injuries, wrongful birth and severe impairment, alongside named fee earners, medical evidence, litigatio",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "392ab6311514",
-          "group_name": "2027 dataleaks",
-          "victim_name": "schellman.com",
-          "discovered": "2026-12-16T23:21:52+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/c2NoZWxsbWFuLmNvbUAyMDI3IERhdGFsZWFrcw",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "schellman.com",
-          "status": null,
-          "description_snippet": "Schellman’s 5,489-file archive contains 1,065,409 detailed accounting journal lines across two annual exports. More than 600,000 lines carry project references and more than 500,000 carry customer ref",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "8d531c8e0465",
-          "group_name": "2027 dataleaks",
-          "victim_name": "slatergordon.co.uk",
-          "discovered": "2026-12-16T23:21:29+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/c2xhdGVyZ29yZG9uLmNvLnVrQDIwMjcgRGF0YWxlYWtz",
-          "country": "United Kingdom",
-          "country_code": "GB",
-          "sector": null,
-          "domain": "slatergordon.co.uk",
-          "status": null,
-          "description_snippet": "Slater and Gordon’s exposed archive contains 14,370 files. Its case-linked financial records include 296,726 ledger rows connecting matters, departments, claim types and disbursement values, alongside",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "f354970b21ee",
-          "group_name": "2027 dataleaks",
-          "victim_name": "stmarysmaine.com",
-          "discovered": "2026-12-16T23:20:54+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/c3RtYXJ5c21haW5lLmNvbUAyMDI3IERhdGFsZWFrcw",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "stmarysmaine.com",
-          "status": null,
-          "description_snippet": "St Mary’s Maine and Covenant Health’s shared archive contains 10,806 files from Maine and New Hampshire operations. A 2026 patient-retention export contains 116,903 distinct patient identifiers with a",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "44d434d37ed5",
-          "group_name": "2027 dataleaks",
-          "victim_name": "tailoredmanagement.com",
-          "discovered": "2026-12-16T23:20:19+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/dGFpbG9yZWRtYW5hZ2VtZW50LmNvbUAyMDI3IERhdGFsZWFrcw",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "tailoredmanagement.com",
-          "status": null,
-          "description_snippet": "Tailored Management’s exposed archive contains 10,012 files. One financial workbook holds 509,036 weekly rows from 2018 through 2026, tying workers and client sites to hours, pay costs, billings and m",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "78d434f52ee8",
-          "group_name": "2027 dataleaks",
-          "victim_name": "transova.com",
-          "discovered": "2026-12-16T19:28:43+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/dHJhbnNvdmEuY29tQDIwMjcgRGF0YWxlYWtz",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "transova.com",
-          "status": null,
-          "description_snippet": "Transova’s files expose a customer list containing 1,381 rows of producer names, addresses and payment terms, alongside client-by-client billing for genetics, embryo, calf and reproductive services. T",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "d0bd7b4509eb",
-          "group_name": "2027 dataleaks",
-          "victim_name": "tutera.com",
-          "discovered": "2026-12-16T19:28:20+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/dHV0ZXJhLmNvbUAyMDI3IERhdGFsZWFrcw",
-          "country": "Mexico",
-          "country_code": "MX",
-          "sector": null,
-          "domain": "tutera.com",
-          "status": null,
-          "description_snippet": "Tutera’s 8,823-file archive exposes the private details of life inside its care facilities: residents’ names, rooms, medications, diagnoses, hospice and code status, hospital transfers, falls, wounds ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "edba4d71f387",
-          "group_name": "2027 dataleaks",
-          "victim_name": "upwardhealth.com",
-          "discovered": "2026-12-16T19:27:46+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/dXB3YXJkaGVhbHRoLmNvbUAyMDI3IERhdGFsZWFrcw",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "upwardhealth.com",
-          "status": null,
-          "description_snippet": "Upward Health’s 13,989-file archive contains large patient and health-plan member datasets. One risk-adjustment outreach workbook has 39,953 data rows; names, birth dates, home addresses, phone number",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "0d0565aac097",
-          "group_name": "2027 dataleaks",
-          "victim_name": "urologyaustin.com",
-          "discovered": "2026-12-16T19:27:12+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/dXJvbG9neWF1c3Rpbi5jb21AMjAyNyBEYXRhbGVha3M",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "urologyaustin.com",
-          "status": null,
-          "description_snippet": "Urology Austin’s archive contains 6,569 files, including material from a multi-site urology and radiation-oncology operation in Texas. A radiation near-miss log records three 2024 incidents: imaging w",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "f48100e762dd",
-          "group_name": "2027 dataleaks",
-          "victim_name": "vocovision.com",
-          "discovered": "2026-12-16T19:26:38+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/dm9jb3Zpc2lvbi5jb21AMjAyNyBEYXRhbGVha3M",
-          "country": "Germany",
-          "country_code": "DE",
-          "sector": null,
-          "domain": "vocovision.com",
-          "status": null,
-          "description_snippet": "US staffing business VocoVision’s archive contains 8,109 files, including 2,889 in its personnel area. Among résumés, licences and credentialing material are completed records with unusually intrusive",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Financial Services",
-        "Government & Defense",
-        "Healthcare",
-        "Not Found",
-        "Professional Services",
-        "Technology"
-      ],
-      "countries": [
-        "Australia",
-        "Denmark",
-        "Finland",
-        "Germany",
-        "Greece",
-        "Israel",
-        "Italy",
-        "Mexico",
-        "United Kingdom",
-        "United States"
-      ],
-      "country_codes": [
-        "AU",
-        "DE",
-        "DK",
-        "FI",
-        "GB",
-        "GR",
-        "IL",
-        "IT",
-        "MX",
-        "US"
-      ],
-      "trend": "up",
-      "trend_label": "Accelerating",
-      "recent_velocity": {
-        "last_3_days": 32,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        29,
-        0,
-        3,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "first_seen": "2026-12-16T19:26:38+00:00",
-      "last_seen": "2026-12-18T20:50:22+00:00"
-    },
     {
       "name": "Thegentlemen",
       "count": 31,
@@ -1069,11 +525,11 @@
         "TW",
         "US"
       ],
-      "trend": "up",
-      "trend_label": "Accelerating",
+      "trend": "down",
+      "trend_label": "Decelerating",
       "recent_velocity": {
-        "last_3_days": 31,
-        "prior_3_days": 0
+        "last_3_days": 0,
+        "prior_3_days": 31
       },
       "daily_counts": [
         0,
@@ -1095,6 +551,472 @@
       ],
       "first_seen": "2026-12-17T00:35:37+00:00",
       "last_seen": "2026-12-17T00:43:40+00:00"
+    },
+    {
+      "name": "2027 Dataleaks",
+      "count": 27,
+      "victims": [
+        {
+          "id": "51ca058b1f7a",
+          "group_name": "2027 dataleaks",
+          "victim_name": "Chiomenti",
+          "discovered": "2026-12-18T20:50:22+00:00",
+          "discovered_date": "2026-12-18",
+          "post_url": "https://www.ransomware.live/id/Q2hpb21lbnRpQDIwMjcgRGF0YWxlYWtz",
+          "country": "Italy",
+          "country_code": "IT",
+          "sector": "Professional Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Chiomenti’s archive exposes a live acquisition machine: shopping-centre sale drafts, transitional handover requirements, tenant-contract reviews and tax analysis moving through legal and commercial wo",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "11009e385564",
+          "group_name": "2027 dataleaks",
+          "victim_name": "iqvia.com",
+          "discovered": "2026-12-18T14:20:26+00:00",
+          "discovered_date": "2026-12-18",
+          "post_url": "https://www.ransomware.live/id/aXF2aWEuY29tQDIwMjcgRGF0YWxlYWtz",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Healthcare",
+          "domain": "iqvia.com",
+          "status": null,
+          "description_snippet": "IQVIA’s archive exposes global workforce, clinical and commercial operations at scale. One employee-migration export contains 56,934 populated personnel rows, with more than 55,000 distinct employee I",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "d632f05dbc98",
+          "group_name": "2027 dataleaks",
+          "victim_name": "knightsplc.com",
+          "discovered": "2026-12-18T13:20:26+00:00",
+          "discovered_date": "2026-12-18",
+          "post_url": "https://www.ransomware.live/id/a25pZ2h0c3BsYy5jb21AMjAyNyBEYXRhbGVha3M",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "sector": "Financial Services",
+          "domain": "knightsplc.com",
+          "status": null,
+          "description_snippet": "Knights’ archive exposes the firm’s own operations alongside private-client affairs, historical practice records and confidential client work. A health-linked divorce matter asks a nursing home for a ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "94fa49e7f08a",
+          "group_name": "2027 dataleaks",
+          "victim_name": "kmkconsultinginc.com",
+          "discovered": "2026-12-16T23:29:45+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/a21rY29uc3VsdGluZ2luYy5jb21AMjAyNyBEYXRhbGVha3M",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Professional Services",
+          "domain": "kmkconsultinginc.com",
+          "status": null,
+          "description_snippet": "KMK Consulting has 5,147 files spanning pharmaceutical research, health-data analysis and client work. One prescription-claim analysis contains 169,145 populated rows, each carrying a distinct pseudon",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "c73aba1b1fa6",
+          "group_name": "2027 dataleaks",
+          "victim_name": "kolster.fi",
+          "discovered": "2026-12-16T23:29:23+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/a29sc3Rlci5maUAyMDI3IERhdGFsZWFrcw",
+          "country": "Finland",
+          "country_code": "FI",
+          "sector": "Technology",
+          "domain": "kolster.fi",
+          "status": null,
+          "description_snippet": "Kolster’s 12,539 files expose far more than published patents and trademark registrations. Client-system exports include 86,029 unbilled work entries and more than 20,000 client and applicant records,",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "e46ea3dfb2d8",
+          "group_name": "2027 dataleaks",
+          "victim_name": "legacyhealthllc.com",
+          "discovered": "2026-12-16T23:29:00+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/bGVnYWN5aGVhbHRobGxjLmNvbUAyMDI3IERhdGFsZWFrcw",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Healthcare",
+          "domain": "legacyhealthllc.com",
+          "status": null,
+          "description_snippet": "Legacy Health’s 1,930 files expose a hospital revenue-cycle operation in unusually close detail. Just two monthly exports from October and November 2026 contain 227,318 revenue entries with patient na",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "5b7cad219026",
+          "group_name": "2027 dataleaks",
+          "victim_name": "legalaid.nsw.gov.au",
+          "discovered": "2026-12-16T23:28:38+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/bGVnYWxhaWQubnN3Lmdvdi5hdUAyMDI3IERhdGFsZWFrcw",
+          "country": "Australia",
+          "country_code": "AU",
+          "sector": "Government & Defense",
+          "domain": "legalaid.nsw.gov.au",
+          "status": null,
+          "description_snippet": "Legal Aid NSW’s 6,763-file archive exposes 264 trust-payment emails covering 126 numbered requests. Of these, 209 messages populate the client, file and payment total, while a separate receipts-and-pa",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "069e6d6e2146",
+          "group_name": "2027 dataleaks",
+          "victim_name": "liakaslaw.com",
+          "discovered": "2026-12-16T23:28:14+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/bGlha2FzbGF3LmNvbUAyMDI3IERhdGFsZWFrcw",
+          "country": "Greece",
+          "country_code": "GR",
+          "sector": "Professional Services",
+          "domain": "liakaslaw.com",
+          "status": null,
+          "description_snippet": "Liakas Law’s archive exposes 812 named matters in its Platinum working case lists, with 499 entries containing injury or treatment details and 236 containing insurance-coverage information. Clients’ a",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "97ae1aeffa0f",
+          "group_name": "2027 dataleaks",
+          "victim_name": "lifespacecommunities.com",
+          "discovered": "2026-12-16T23:27:51+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/bGlmZXNwYWNlY29tbXVuaXRpZXMuY29tQDIwMjcgRGF0YWxlYWtz",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "lifespacecommunities.com",
+          "status": null,
+          "description_snippet": "LifeSpace Communities’ 14,146-file archive exposes 17,489 populated therapy records across 95 monthly spreadsheets, tying resident names and medical record numbers to diagnoses, treatment dates and in",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "5d3343eeb4b4",
+          "group_name": "2027 dataleaks",
+          "victim_name": "majesticcare.com",
+          "discovered": "2026-12-16T23:27:28+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/bWFqZXN0aWNjYXJlLmNvbUAyMDI3IERhdGFsZWFrcw",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "majesticcare.com",
+          "status": null,
+          "description_snippet": "Majestic Care’s 5,473-file archive exposes 3,740 populated clinical-summary entries across 378 spreadsheets, placing resident names beside medication changes, falls, treatment refusals and nursing fol",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "d235479d4656",
+          "group_name": "2027 dataleaks",
+          "victim_name": "manniksmithgroup.com",
+          "discovered": "2026-12-16T23:26:52+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/bWFubmlrc21pdGhncm91cC5jb21AMjAyNyBEYXRhbGVha3M",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "sector": null,
+          "domain": "manniksmithgroup.com",
+          "status": null,
+          "description_snippet": "Mannik & Smith Group’s internal reporting exposes staff utilization and newly opened work for government agencies, manufacturers, developers and healthcare organizations. Forward pursuit records map m",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "fc6e58b55675",
+          "group_name": "2027 dataleaks",
+          "victim_name": "marylandattorneygeneral.gov",
+          "discovered": "2026-12-16T23:26:29+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/bWFyeWxhbmRhdHRvcm5leWdlbmVyYWwuZ292QDIwMjcgRGF0YWxlYWtz",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "marylandattorneygeneral.gov",
+          "status": null,
+          "description_snippet": "The Maryland Attorney General’s 5,598-file archive exposes 4,233 open and closed claim records naming alleged victims, injuries, state agencies and court cases. Its most sensitive slice includes 490 o",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "3c3de197d70c",
+          "group_name": "2027 dataleaks",
+          "victim_name": "metrofin.com.au",
+          "discovered": "2026-12-16T23:26:07+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/bWV0cm9maW4uY29tLmF1QDIwMjcgRGF0YWxlYWtz",
+          "country": "Australia",
+          "country_code": "AU",
+          "sector": null,
+          "domain": "metrofin.com.au",
+          "status": null,
+          "description_snippet": "Metro Finance’s leak exposes 688,623 dated payment and refund entries tied to 81,483 loan accounts, alongside 118,836 detailed account records containing borrower names, addresses, financed amounts, b",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "138ea319ac68",
+          "group_name": "2027 dataleaks",
+          "victim_name": "miorthosurgeons.com",
+          "discovered": "2026-12-16T23:25:44+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/bWlvcnRob3N1cmdlb25zLmNvbUAyMDI3IERhdGFsZWFrcw",
+          "country": null,
+          "country_code": null,
+          "sector": null,
+          "domain": "miorthosurgeons.com",
+          "status": null,
+          "description_snippet": "Michigan Orthopaedic Surgeons’ 15,961-file archive exposes 19,443 joint-injection billing entries tied to 8,417 distinct patient identifiers, including 12,980 entries with both patient name fields. Pr",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "2758301057d9",
+          "group_name": "2027 dataleaks",
+          "victim_name": "muh.org.au",
+          "discovered": "2026-12-16T23:25:21+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/bXVoLm9yZy5hdUAyMDI3IERhdGFsZWFrcw",
+          "country": "Australia",
+          "country_code": "AU",
+          "sector": null,
+          "domain": "muh.org.au",
+          "status": null,
+          "description_snippet": "Macquarie University Hospital's archive contains 7,969 files, led by 146,218 populated expense transactions tying employees to dates, vendors, purposes, amounts and approval or payment status. A separ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "f1e985d21884",
+          "group_name": "2027 dataleaks",
+          "victim_name": "nayax.com",
+          "discovered": "2026-12-16T23:24:58+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/bmF5YXguY29tQDIwMjcgRGF0YWxlYWtz",
+          "country": "Israel",
+          "country_code": "IL",
+          "sector": null,
+          "domain": "nayax.com",
+          "status": null,
+          "description_snippet": "Nayax's archive contains 9,303 files, exposing 19,095 merchant-onboarding records, including 17,060 with email addresses, 9,961 with phone numbers and 10,579 with postal addresses. Merchant identities",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "0fff84b56138",
+          "group_name": "2027 dataleaks",
+          "victim_name": "nshorehc.com",
+          "discovered": "2026-12-16T23:24:35+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/bnNob3JlaGMuY29tQDIwMjcgRGF0YWxlYWtz",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "nshorehc.com",
+          "status": null,
+          "description_snippet": "North Shore Healthcare's archive contains 12,649 files, including 9,469 populated dated clinical entries recording residents' diagnoses, wounds, laboratory monitoring, medication concerns, therapy and",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "abb672a14ab7",
+          "group_name": "2027 dataleaks",
+          "victim_name": "pageexecutive.com",
+          "discovered": "2026-12-16T23:24:12+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/cGFnZWV4ZWN1dGl2ZS5jb21AMjAyNyBEYXRhbGVha3M",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "sector": null,
+          "domain": "pageexecutive.com",
+          "status": null,
+          "description_snippet": "Page Executive's archive contains 14,987 files, led by a placement ledger containing 78,352 rows naming candidates, employers, hiring contacts and salary or fee values across Europe. A related executi",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "f84627015f3e",
+          "group_name": "2027 dataleaks",
+          "victim_name": "parkhill.com",
+          "discovered": "2026-12-16T23:23:49+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/cGFya2hpbGwuY29tQDIwMjcgRGF0YWxlYWtz",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "parkhill.com",
+          "status": null,
+          "description_snippet": "Parkhill’s project register contains 26,958 rows, including 4,641 marked active, joining client names and project managers to fees, status and creation dates. Financial workbooks add project-level rev",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "363a6ca16589",
+          "group_name": "2027 dataleaks",
+          "victim_name": "patria.com",
+          "discovered": "2026-12-16T23:23:25+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/cGF0cmlhLmNvbUAyMDI3IERhdGFsZWFrcw",
+          "country": "Mexico",
+          "country_code": "MX",
+          "sector": null,
+          "domain": "patria.com",
+          "status": null,
+          "description_snippet": "Patria Investments’ current portfolio export contains 3,597 populated fund and investor-account records spanning 1,502 distinct fund names and more than 370 investor accounts. Commitments, capital cal",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "4e1b692f296d",
+          "group_name": "2027 dataleaks",
+          "victim_name": "ramboll.com",
+          "discovered": "2026-12-16T23:23:02+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/cmFtYm9sbC5jb21AMjAyNyBEYXRhbGVha3M",
+          "country": "Denmark",
+          "country_code": "DK",
+          "sector": null,
+          "domain": "ramboll.com",
+          "status": null,
+          "description_snippet": "Ramboll’s internal project workbooks expose monthly fee revenue, labour and external-service costs for a closed London property development, monthly commercial figures for a Middle Eastern port redeve",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "9cd2f54adc8e",
+          "group_name": "2027 dataleaks",
+          "victim_name": "rouse.com",
+          "discovered": "2026-12-16T23:22:38+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/cm91c2UuY29tQDIwMjcgRGF0YWxlYWtz",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "rouse.com",
+          "status": null,
+          "description_snippet": "Rouse’s archive contains 33,551 files spanning its international intellectual-property practice. A client-matter register holds 6,997 distinct matters, including 2,331 involving disputes, investigatio",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "ef873dbfb1b6",
+          "group_name": "2027 dataleaks",
+          "victim_name": "rwkgoodman.com",
+          "discovered": "2026-12-16T23:22:15+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/cndrZ29vZG1hbi5jb21AMjAyNyBEYXRhbGVha3M",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "rwkgoodman.com",
+          "status": null,
+          "description_snippet": "RWK Goodman’s clinical-negligence records expose confidential claims involving brain and spinal injuries, wrongful birth and severe impairment, alongside named fee earners, medical evidence, litigatio",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "392ab6311514",
+          "group_name": "2027 dataleaks",
+          "victim_name": "schellman.com",
+          "discovered": "2026-12-16T23:21:52+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/c2NoZWxsbWFuLmNvbUAyMDI3IERhdGFsZWFrcw",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "schellman.com",
+          "status": null,
+          "description_snippet": "Schellman’s 5,489-file archive contains 1,065,409 detailed accounting journal lines across two annual exports. More than 600,000 lines carry project references and more than 500,000 carry customer ref",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "8d531c8e0465",
+          "group_name": "2027 dataleaks",
+          "victim_name": "slatergordon.co.uk",
+          "discovered": "2026-12-16T23:21:29+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/c2xhdGVyZ29yZG9uLmNvLnVrQDIwMjcgRGF0YWxlYWtz",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "sector": null,
+          "domain": "slatergordon.co.uk",
+          "status": null,
+          "description_snippet": "Slater and Gordon’s exposed archive contains 14,370 files. Its case-linked financial records include 296,726 ledger rows connecting matters, departments, claim types and disbursement values, alongside",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "f354970b21ee",
+          "group_name": "2027 dataleaks",
+          "victim_name": "stmarysmaine.com",
+          "discovered": "2026-12-16T23:20:54+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/c3RtYXJ5c21haW5lLmNvbUAyMDI3IERhdGFsZWFrcw",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "stmarysmaine.com",
+          "status": null,
+          "description_snippet": "St Mary’s Maine and Covenant Health’s shared archive contains 10,806 files from Maine and New Hampshire operations. A 2026 patient-retention export contains 116,903 distinct patient identifiers with a",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "44d434d37ed5",
+          "group_name": "2027 dataleaks",
+          "victim_name": "tailoredmanagement.com",
+          "discovered": "2026-12-16T23:20:19+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/dGFpbG9yZWRtYW5hZ2VtZW50LmNvbUAyMDI3IERhdGFsZWFrcw",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "tailoredmanagement.com",
+          "status": null,
+          "description_snippet": "Tailored Management’s exposed archive contains 10,012 files. One financial workbook holds 509,036 weekly rows from 2018 through 2026, tying workers and client sites to hours, pay costs, billings and m",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Financial Services",
+        "Government & Defense",
+        "Healthcare",
+        "Professional Services",
+        "Technology"
+      ],
+      "countries": [
+        "Australia",
+        "Denmark",
+        "Finland",
+        "Greece",
+        "Israel",
+        "Italy",
+        "Mexico",
+        "United Kingdom",
+        "United States"
+      ],
+      "country_codes": [
+        "AU",
+        "DK",
+        "FI",
+        "GB",
+        "GR",
+        "IL",
+        "IT",
+        "MX",
+        "US"
+      ],
+      "trend": "down",
+      "trend_label": "Decelerating",
+      "recent_velocity": {
+        "last_3_days": 3,
+        "prior_3_days": 24
+      },
+      "daily_counts": [
+        0,
+        0,
+        24,
+        0,
+        3,
+        0,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "first_seen": "2026-12-16T23:20:19+00:00",
+      "last_seen": "2026-12-18T20:50:22+00:00"
     },
     {
       "name": "N0N",
@@ -1814,295 +1736,178 @@
       "last_seen": "2026-12-18T07:44:50+00:00"
     },
     {
-      "name": "Sanguis",
-      "count": 7,
+      "name": "Rhysida",
+      "count": 9,
       "victims": [
         {
-          "id": "68303d4211f2",
-          "group_name": "Sanguis",
-          "victim_name": "ISCKSA",
-          "discovered": "2026-12-19T23:31:46+00:00",
-          "discovered_date": "2026-12-19",
-          "post_url": "https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM",
+          "id": "57969d40af26",
+          "group_name": "Rhysida",
+          "victim_name": "Neptune Marine",
+          "discovered": "2026-12-20T15:16:39+00:00",
+          "discovered_date": "2026-12-20",
+          "post_url": "https://www.ransomware.live/id/TmVwdHVuZSBNYXJpbmVAcmh5c2lkYQ",
           "country": null,
           "country_code": null,
-          "sector": "Not Found",
+          "sector": null,
           "domain": null,
           "status": null,
-          "description_snippet": "CASE-14. The maintenance portal for a Saudi contracting group handed back full user rows from its own forgot-password endpoint â MD5 hashes and reset keys included. Resetting without mailbox access ",
+          "description_snippet": "Neptune Marine 315,097 files, 867 GBStructure: complete project archive, complete HR archive, completemanagement reporting, financial administration of 15+ legal entities,e-mail archive of the Co-CEO.",
           "source": "ransomware.live/rss"
         },
         {
-          "id": "c28d49aef715",
-          "group_name": "Sanguis",
-          "victim_name": "NAZIH GROUP",
-          "discovered": "2026-12-19T23:31:10+00:00",
-          "discovered_date": "2026-12-19",
-          "post_url": "https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw",
-          "country": null,
-          "country_code": null,
-          "sector": "Other",
+          "id": "5484a3ac05fe",
+          "group_name": "Rhysida",
+          "victim_name": "First Community Credit Union",
+          "discovered": "2026-12-20T14:19:16+00:00",
+          "discovered_date": "2026-12-20",
+          "post_url": "https://www.ransomware.live/id/Rmlyc3QgQ29tbXVuaXR5IENyZWRpdCBVbmlvbkByaHlzaWRh",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
           "domain": null,
           "status": null,
-          "description_snippet": "CASE-13. An Odoo 8 estate with six production databases fell to a NUL-byte authentication bypass. The result is uid 1 â superuser â across HR, ecommerce, the IT ERP, the live service centre and fl",
+          "description_snippet": "First Community Credit Union 73,476 files. 1,176 GB.First Community Credit Union is the largest credit union in North Dakota: 27 offices in North Dakota and western Minnesota, 1.53 billion dollars in ",
           "source": "ransomware.live/rss"
         },
         {
-          "id": "11d791d38dec",
-          "group_name": "Sanguis",
-          "victim_name": "CIRSA",
-          "discovered": "2026-12-19T23:30:23+00:00",
-          "discovered_date": "2026-12-19",
-          "post_url": "https://www.ransomware.live/id/Q0lSU0FAU2FuZ3Vpcw",
-          "country": "Spain",
-          "country_code": "ES",
+          "id": "4e8c4871e413",
+          "group_name": "Rhysida",
+          "victim_name": "Hotel Central GmbH",
+          "discovered": "2026-12-20T10:09:50+00:00",
+          "discovered_date": "2026-12-20",
+          "post_url": "https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE",
+          "country": "Austria",
+          "country_code": "AT",
           "sector": "Hospitality",
           "domain": null,
           "status": null,
-          "description_snippet": "CASE-12. The workforce platform behind a multinational gaming group answered to an unsigned SAML assertion. One POST to the production SSO callback returned a SuperAdmin session, and with it the time,",
+          "description_snippet": "Hotel Central GmbH Passports and ID cards of the whole family: Martin (1961), Anita (1960),Jil (1997), Mark (1991), Daniel (Serbia), Peter (1999); plus the childIda's medical record.Staff passports (B",
           "source": "ransomware.live/rss"
         },
         {
-          "id": "a1a4478d40fb",
-          "group_name": "Sanguis",
-          "victim_name": "MEDXJORDAN +10% sample",
-          "discovered": "2026-12-19T21:29:39+00:00",
-          "discovered_date": "2026-12-19",
-          "post_url": "https://www.ransomware.live/id/TUVEWEpPUkRBTiArMTAlIHNhbXBsZUBTYW5ndWlz",
-          "country": "Jordan",
-          "country_code": "JO",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "CASE-04. We hold the complete database and live admin sessions of Medxjordan. This includes 118,479 records, 7,955 admin hashes, and 958 live admin tokens. The archive will be sold to the highest bidd",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "7b77974c25ee",
-          "group_name": "Sanguis",
-          "victim_name": "BSH BAHRAIN HOSPITAL +10% sample",
-          "discovered": "2026-12-19T21:29:00+00:00",
-          "discovered_date": "2026-12-19",
-          "post_url": "https://www.ransomware.live/id/QlNIIEJBSFJBSU4gSE9TUElUQUwgKzEwJSBzYW1wbGVAU2FuZ3Vpcw",
-          "country": "Bahrain",
-          "country_code": "BH",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "CASE-02. We hold the complete patient database of Bahrain Specialist Hospital. This includes 21,642 patient files, 13,694 CPR/National IDs, and 424 royal/high-profile records. The archive will be sold",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "01e2f8b66c1d",
-          "group_name": "Sanguis",
-          "victim_name": "BIOLAB / PAYFORT +10% sample",
-          "discovered": "2026-12-19T21:28:23+00:00",
-          "discovered_date": "2026-12-19",
-          "post_url": "https://www.ransomware.live/id/QklPTEFCIC8gUEFZRk9SVCArMTAlIHNhbXBsZUBTYW5ndWlz",
+          "id": "c5849f867d34",
+          "group_name": "Rhysida",
+          "victim_name": "AidKit",
+          "discovered": "2026-12-18T21:17:30+00:00",
+          "discovered_date": "2026-12-18",
+          "post_url": "https://www.ransomware.live/id/QWlkS2l0QHJoeXNpZGE",
           "country": null,
           "country_code": null,
-          "sector": null,
+          "sector": "Healthcare",
           "domain": null,
           "status": null,
-          "description_snippet": "CASE-01. We hold the complete production databases of Biolab (MySQL) and PayFort (Oracle). This includes 179,124 diagnosed patients and 89,918 full cardholder records. The archive will be sold to the ",
+          "description_snippet": "AidKit Profiles of 38,704 applicants: name, date of birth, full address, phone, e-mail,income band, race, ethnicity, pregnancy status and due date. applicantinfo holdsabout 80 million key-value rows, ",
           "source": "ransomware.live/rss"
         },
         {
-          "id": "0d6305a267c7",
-          "group_name": "Sanguis",
-          "victim_name": "FTI · UHNW FIDUCIARY",
-          "discovered": "2026-12-17T06:27:49+00:00",
+          "id": "9a1d05cd5c71",
+          "group_name": "Rhysida",
+          "victim_name": "Levitt-Safety",
+          "discovered": "2026-12-18T21:16:57+00:00",
+          "discovered_date": "2026-12-18",
+          "post_url": "https://www.ransomware.live/id/TGV2aXR0LVNhZmV0eUByaHlzaWRh",
+          "country": "Canada",
+          "country_code": "CA",
+          "sector": "Manufacturing",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Levitt-Safety 218,954 files, 1,030.8 GB63 department shares (HR, Accounting, Audit, Bids & Tenders,Quality Assurance, Service Record Keeping, Fort McMurray, etc.);IT_Folder: passwords, licences, polic",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "383be2a414f8",
+          "group_name": "Rhysida",
+          "victim_name": "Shelby County, Indiana",
+          "discovered": "2026-12-18T09:10:27+00:00",
+          "discovered_date": "2026-12-18",
+          "post_url": "https://www.ransomware.live/id/U2hlbGJ5IENvdW50eSwgSW5kaWFuYUByaHlzaWRh",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Government & Defense",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Shelby County, Indiana 837,489 files. 978 GB.Shelby County sits in central Indiana; its county seat is Shelbyville. The archive comes from the county's own servers: the Circuit Court and Superior cour",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "3c1c215c9eac",
+          "group_name": "Rhysida",
+          "victim_name": "Nanc Contabilidade",
+          "discovered": "2026-12-18T08:14:04+00:00",
+          "discovered_date": "2026-12-18",
+          "post_url": "https://www.ransomware.live/id/TmFuYyBDb250YWJpbGlkYWRlQHJoeXNpZGE",
+          "country": "Brazil",
+          "country_code": "BR",
+          "sector": "Professional Services",
+          "domain": "nanc.com.br",
+          "status": null,
+          "description_snippet": "Nanc Contabilidade 3,438,660 files, 613.9 GB.78 Outlook archives (.pst) - 199.0 GB; tens of thousands of e-mails with allclients and staff (rh@nanc.com.br alone: 45,566 messages);148,259 PDF files (90",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "339c74834caa",
+          "group_name": "Rhysida",
+          "victim_name": "Chesterfield Township",
+          "discovered": "2026-12-17T06:09:09+00:00",
           "discovered_date": "2026-12-17",
-          "post_url": "https://www.ransomware.live/id/RlRJIMK3IFVITlcgRklEVUNJQVJZQFNhbmd1aXM",
+          "post_url": "https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwQHJoeXNpZGE",
           "country": null,
           "country_code": null,
+          "sector": "Government & Defense",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Chesterfield Township 19,863 PDFs: letters, applications, permits, court papers, scans3,376 DOCX, 1,161 DOC, 2,471 XLSX, 595 XLS, 116 PPTX - working documents1,794 images: scanned IDs, licences, birth",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "c69cde437449",
+          "group_name": "Rhysida",
+          "victim_name": "Braip",
+          "discovered": "2026-12-16T21:09:42+00:00",
+          "discovered_date": "2026-12-16",
+          "post_url": "https://www.ransomware.live/id/QnJhaXBAcmh5c2lkYQ",
+          "country": "Brazil",
+          "country_code": "BR",
           "sector": null,
           "domain": null,
           "status": null,
-          "description_snippet": "CASE-11. We hold the private-wealth backbone of a global advisory: 192,632 files , 4,614 named ultra-high-net-worth clients , and the live sessions of the staff who service them. Nothing in the client",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Hospitality",
-        "Not Found",
-        "Other"
-      ],
-      "countries": [
-        "Bahrain",
-        "Jordan",
-        "Spain"
-      ],
-      "country_codes": [
-        "BH",
-        "ES",
-        "JO"
-      ],
-      "trend": "up",
-      "trend_label": "Accelerating",
-      "recent_velocity": {
-        "last_3_days": 7,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        1,
-        0,
-        6,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "first_seen": "2026-12-17T06:27:49+00:00",
-      "last_seen": "2026-12-19T23:31:46+00:00"
-    },
-    {
-      "name": "Ven0M",
-      "count": 7,
-      "victims": [
-        {
-          "id": "ceb2df57da2b",
-          "group_name": "Ven0m",
-          "victim_name": "Kimai Valais",
-          "discovered": "2026-12-19T22:15:26+00:00",
-          "discovered_date": "2026-12-19",
-          "post_url": "https://www.ransomware.live/id/S2ltYWkgVmFsYWlzQHZlbjBt",
-          "country": "Switzerland",
-          "country_code": "CH",
-          "sector": "Other",
-          "domain": "jmco.ch",
-          "status": null,
-          "description_snippet": "Sector: Misc | Status: FULL | Data size: 2 MB\nWHO EARNS WHAT — STAFF TIME & EARNINGS DATABASES (6 companies, 2 municipalities, a tunnel) Part of the JMCO.ch leak — the hosted time-tracking system of a",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "eae66780ea1b",
-          "group_name": "Ven0m",
-          "victim_name": "BTEE Airport Leak",
-          "discovered": "2026-12-19T21:18:59+00:00",
-          "discovered_date": "2026-12-19",
-          "post_url": "https://www.ransomware.live/id/QlRFRSBBaXJwb3J0IExlYWtAdmVuMG0",
-          "country": "Switzerland",
-          "country_code": "CH",
-          "sector": "Transportation",
-          "domain": "app.bteesa.com",
-          "status": null,
-          "description_snippet": "Sector: Airports Full leak | Status: FULL | Data size: 14 GB\nBTEE SA — AIRPORT WILDLIFE SAFETY, WEAPONS & TRAINING (full leak) The complete database of 62 airports — aircraft-wildlife collisions, fire",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "31a8b47ff737",
-          "group_name": "Ven0m",
-          "victim_name": "Letunnel.com",
-          "discovered": "2026-12-19T21:18:38+00:00",
-          "discovered_date": "2026-12-19",
-          "post_url": "https://www.ransomware.live/id/TGV0dW5uZWwuY29tQHZlbjBt",
-          "country": "Switzerland",
-          "country_code": "CH",
-          "sector": "Technology",
-          "domain": "smtp.office365.com",
-          "status": null,
-          "description_snippet": "Sector: Tunnel Operator | Status: FULL | Data size: 30 MB\nGRAND-SAINT-BERNARD TUNNEL — CONTROL-ROOM SYSTEM LEAK (TGSB/SISEX, letunnel.com) Part of the JMCO.ch leak — the maintenance system of a binati",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "99e73793b73a",
-          "group_name": "Ven0m",
-          "victim_name": "City of Liddes",
-          "discovered": "2026-12-19T21:18:18+00:00",
-          "discovered_date": "2026-12-19",
-          "post_url": "https://www.ransomware.live/id/Q2l0eSBvZiBMaWRkZXNAdmVuMG0",
-          "country": "Switzerland",
-          "country_code": "CH",
-          "sector": "Government & Defense",
-          "domain": "liddes.ch",
-          "status": null,
-          "description_snippet": "Sector: City | Status: FULL | Data size: 2.9 GB\nSWISS MUNICIPALITY — CITIZEN REGISTER LEAK (Commune de Liddes, Valais) Part of the JMCO.ch leak — a full village registry: every resident, every landown",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "82f0308bbdaa",
-          "group_name": "Ven0m",
-          "victim_name": "Valais State Employee Union",
-          "discovered": "2026-12-19T21:17:58+00:00",
-          "discovered_date": "2026-12-19",
-          "post_url": "https://www.ransomware.live/id/VmFsYWlzIFN0YXRlIEVtcGxveWVlIFVuaW9uQHZlbjBt",
-          "country": "Switzerland",
-          "country_code": "CH",
-          "sector": "Government & Defense",
-          "domain": "edu.vs.ch",
-          "status": null,
-          "description_snippet": "Sector: State Organization | Status: FULL | Data size: 180 MB\nVALAIS STATE EMPLOYEES' UNION — FULL MEMBER DATABASE LEAK (FMEP) Part of the JMCO.ch leak — the membership rolls of a cantonal employees' ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "ea07ec9b3b8f",
-          "group_name": "Ven0m",
-          "victim_name": "JMCO Full Festivals",
-          "discovered": "2026-12-19T20:36:27+00:00",
-          "discovered_date": "2026-12-19",
-          "post_url": "https://www.ransomware.live/id/Sk1DTyBGdWxsIEZlc3RpdmFsc0B2ZW4wbQ",
-          "country": "Switzerland",
-          "country_code": "CH",
-          "sector": "Hospitality",
-          "domain": "jm-contactless.ch",
-          "status": null,
-          "description_snippet": "Sector: Events and Festivals | Status: FULL | Data size: 4 GB\nSWISS EVENT PLATFORM + FESTIVAL AD-BOOKET (JMCO + Carnet) Part of the JMCO.ch leak — the cashless event platform and its festival advertis",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "6a7415731882",
-          "group_name": "Ven0m",
-          "victim_name": "Cens",
-          "discovered": "2026-12-19T15:13:53+00:00",
-          "discovered_date": "2026-12-19",
-          "post_url": "https://www.ransomware.live/id/Q2Vuc0B2ZW4wbQ",
-          "country": "Switzerland",
-          "country_code": "CH",
-          "sector": "Not Found",
-          "domain": "cense.com",
-          "status": null,
-          "description_snippet": "Sector: Cantonal Site | Status: FULL | Data size: 1 GB\nMore details about this listing will be provided shortly.",
+          "description_snippet": "Braip GMV 2019�2022: R$ 2,043,456,945.93 over 12,399,132 salesPlatform fee: R$ 156,664,336.20 (7.67%)Average ticket: R$ 164.81User payouts1,101,944 withdrawal requests, R$ 2,086,347,833.64 (2018�2026)",
           "source": "ransomware.live/rss"
         }
       ],
       "industries": [
         "Government & Defense",
+        "Healthcare",
         "Hospitality",
-        "Not Found",
-        "Other",
-        "Technology",
-        "Transportation"
+        "Manufacturing",
+        "Professional Services"
       ],
       "countries": [
-        "Switzerland"
+        "Austria",
+        "Brazil",
+        "Canada",
+        "United States"
       ],
       "country_codes": [
-        "CH"
+        "AT",
+        "BR",
+        "CA",
+        "US"
       ],
       "trend": "up",
       "trend_label": "Accelerating",
       "recent_velocity": {
-        "last_3_days": 7,
-        "prior_3_days": 0
+        "last_3_days": 8,
+        "prior_3_days": 1
       },
       "daily_counts": [
         0,
         0,
+        1,
+        1,
+        4,
         0,
-        0,
-        0,
-        7,
-        0
+        3
       ],
       "daily_labels": [
         "2026-12-14",
@@ -2113,13 +1918,28 @@
         "2026-12-19",
         "2026-12-20"
       ],
-      "first_seen": "2026-12-19T15:13:53+00:00",
-      "last_seen": "2026-12-19T22:15:26+00:00"
+      "first_seen": "2026-12-16T21:09:42+00:00",
+      "last_seen": "2026-12-20T15:16:39+00:00"
     },
     {
       "name": "Qilin",
-      "count": 6,
+      "count": 7,
       "victims": [
+        {
+          "id": "2ec97bf411cf",
+          "group_name": "Qilin",
+          "victim_name": "Greater Augusta Utility District",
+          "discovered": "2026-12-20T15:15:43+00:00",
+          "discovered_date": "2026-12-20",
+          "post_url": "https://www.ransomware.live/id/R3JlYXRlciBBdWd1c3RhIFV0aWxpdHkgRGlzdHJpY3RAcWlsaW4",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "N/A",
+          "source": "ransomware.live/rss"
+        },
         {
           "id": "793e42d712ab",
           "group_name": "Qilin",
@@ -2229,7 +2049,7 @@
       "trend": "up",
       "trend_label": "Accelerating",
       "recent_velocity": {
-        "last_3_days": 6,
+        "last_3_days": 7,
         "prior_3_days": 0
       },
       "daily_counts": [
@@ -2239,7 +2059,7 @@
         4,
         0,
         2,
-        0
+        1
       ],
       "daily_labels": [
         "2026-12-14",
@@ -2251,7 +2071,157 @@
         "2026-12-20"
       ],
       "first_seen": "2026-12-17T12:53:04+00:00",
-      "last_seen": "2026-12-19T23:16:24+00:00"
+      "last_seen": "2026-12-20T15:15:43+00:00"
+    },
+    {
+      "name": "Ven0M",
+      "count": 7,
+      "victims": [
+        {
+          "id": "ceb2df57da2b",
+          "group_name": "Ven0m",
+          "victim_name": "Kimai Valais",
+          "discovered": "2026-12-19T22:15:26+00:00",
+          "discovered_date": "2026-12-19",
+          "post_url": "https://www.ransomware.live/id/S2ltYWkgVmFsYWlzQHZlbjBt",
+          "country": "Switzerland",
+          "country_code": "CH",
+          "sector": "Other",
+          "domain": "jmco.ch",
+          "status": null,
+          "description_snippet": "Sector: Misc | Status: FULL | Data size: 2 MB\nWHO EARNS WHAT — STAFF TIME & EARNINGS DATABASES (6 companies, 2 municipalities, a tunnel) Part of the JMCO.ch leak — the hosted time-tracking system of a",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "eae66780ea1b",
+          "group_name": "Ven0m",
+          "victim_name": "BTEE Airport Leak",
+          "discovered": "2026-12-19T21:18:59+00:00",
+          "discovered_date": "2026-12-19",
+          "post_url": "https://www.ransomware.live/id/QlRFRSBBaXJwb3J0IExlYWtAdmVuMG0",
+          "country": "Switzerland",
+          "country_code": "CH",
+          "sector": "Transportation",
+          "domain": "app.bteesa.com",
+          "status": null,
+          "description_snippet": "Sector: Airports Full leak | Status: FULL | Data size: 14 GB\nBTEE SA — AIRPORT WILDLIFE SAFETY, WEAPONS & TRAINING (full leak) The complete database of 62 airports — aircraft-wildlife collisions, fire",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "31a8b47ff737",
+          "group_name": "Ven0m",
+          "victim_name": "Letunnel.com",
+          "discovered": "2026-12-19T21:18:38+00:00",
+          "discovered_date": "2026-12-19",
+          "post_url": "https://www.ransomware.live/id/TGV0dW5uZWwuY29tQHZlbjBt",
+          "country": "Switzerland",
+          "country_code": "CH",
+          "sector": "Technology",
+          "domain": "smtp.office365.com",
+          "status": null,
+          "description_snippet": "Sector: Tunnel Operator | Status: FULL | Data size: 30 MB\nGRAND-SAINT-BERNARD TUNNEL — CONTROL-ROOM SYSTEM LEAK (TGSB/SISEX, letunnel.com) Part of the JMCO.ch leak — the maintenance system of a binati",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "99e73793b73a",
+          "group_name": "Ven0m",
+          "victim_name": "City of Liddes",
+          "discovered": "2026-12-19T21:18:18+00:00",
+          "discovered_date": "2026-12-19",
+          "post_url": "https://www.ransomware.live/id/Q2l0eSBvZiBMaWRkZXNAdmVuMG0",
+          "country": "Switzerland",
+          "country_code": "CH",
+          "sector": "Government & Defense",
+          "domain": "liddes.ch",
+          "status": null,
+          "description_snippet": "Sector: City | Status: FULL | Data size: 2.9 GB\nSWISS MUNICIPALITY — CITIZEN REGISTER LEAK (Commune de Liddes, Valais) Part of the JMCO.ch leak — a full village registry: every resident, every landown",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "82f0308bbdaa",
+          "group_name": "Ven0m",
+          "victim_name": "Valais State Employee Union",
+          "discovered": "2026-12-19T21:17:58+00:00",
+          "discovered_date": "2026-12-19",
+          "post_url": "https://www.ransomware.live/id/VmFsYWlzIFN0YXRlIEVtcGxveWVlIFVuaW9uQHZlbjBt",
+          "country": "Switzerland",
+          "country_code": "CH",
+          "sector": "Government & Defense",
+          "domain": "edu.vs.ch",
+          "status": null,
+          "description_snippet": "Sector: State Organization | Status: FULL | Data size: 180 MB\nVALAIS STATE EMPLOYEES' UNION — FULL MEMBER DATABASE LEAK (FMEP) Part of the JMCO.ch leak — the membership rolls of a cantonal employees' ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "ea07ec9b3b8f",
+          "group_name": "Ven0m",
+          "victim_name": "JMCO Full Festivals",
+          "discovered": "2026-12-19T20:36:27+00:00",
+          "discovered_date": "2026-12-19",
+          "post_url": "https://www.ransomware.live/id/Sk1DTyBGdWxsIEZlc3RpdmFsc0B2ZW4wbQ",
+          "country": "Switzerland",
+          "country_code": "CH",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Sector: Events and Festivals | Status: FULL | Data size: 4 GB\nSWISS EVENT PLATFORM + FESTIVAL AD-BOOKET (JMCO + Carnet) Part of the JMCO.ch leak — the cashless event platform and its festival advertis",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "6a7415731882",
+          "group_name": "Ven0m",
+          "victim_name": "Cens",
+          "discovered": "2026-12-19T15:13:53+00:00",
+          "discovered_date": "2026-12-19",
+          "post_url": "https://www.ransomware.live/id/Q2Vuc0B2ZW4wbQ",
+          "country": "Switzerland",
+          "country_code": "CH",
+          "sector": "Not Found",
+          "domain": "cense.com",
+          "status": null,
+          "description_snippet": "Sector: Cantonal Site | Status: FULL | Data size: 1 GB\nMore details about this listing will be provided shortly.",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Government & Defense",
+        "Not Found",
+        "Other",
+        "Technology",
+        "Transportation"
+      ],
+      "countries": [
+        "Switzerland"
+      ],
+      "country_codes": [
+        "CH"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 7,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "first_seen": "2026-12-19T15:13:53+00:00",
+      "last_seen": "2026-12-19T22:15:26+00:00"
     },
     {
       "name": "Metaencryptor",
@@ -2389,144 +2359,6 @@
       ],
       "first_seen": "2026-12-17T12:51:50+00:00",
       "last_seen": "2026-12-19T12:11:58+00:00"
-    },
-    {
-      "name": "Rhysida",
-      "count": 6,
-      "victims": [
-        {
-          "id": "c5849f867d34",
-          "group_name": "Rhysida",
-          "victim_name": "AidKit",
-          "discovered": "2026-12-18T21:17:30+00:00",
-          "discovered_date": "2026-12-18",
-          "post_url": "https://www.ransomware.live/id/QWlkS2l0QHJoeXNpZGE",
-          "country": null,
-          "country_code": null,
-          "sector": "Healthcare",
-          "domain": null,
-          "status": null,
-          "description_snippet": "AidKit Profiles of 38,704 applicants: name, date of birth, full address, phone, e-mail,income band, race, ethnicity, pregnancy status and due date. applicantinfo holdsabout 80 million key-value rows, ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "9a1d05cd5c71",
-          "group_name": "Rhysida",
-          "victim_name": "Levitt-Safety",
-          "discovered": "2026-12-18T21:16:57+00:00",
-          "discovered_date": "2026-12-18",
-          "post_url": "https://www.ransomware.live/id/TGV2aXR0LVNhZmV0eUByaHlzaWRh",
-          "country": "Canada",
-          "country_code": "CA",
-          "sector": "Manufacturing",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Levitt-Safety 218,954 files, 1,030.8 GB63 department shares (HR, Accounting, Audit, Bids & Tenders,Quality Assurance, Service Record Keeping, Fort McMurray, etc.);IT_Folder: passwords, licences, polic",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "383be2a414f8",
-          "group_name": "Rhysida",
-          "victim_name": "Shelby County, Indiana",
-          "discovered": "2026-12-18T09:10:27+00:00",
-          "discovered_date": "2026-12-18",
-          "post_url": "https://www.ransomware.live/id/U2hlbGJ5IENvdW50eSwgSW5kaWFuYUByaHlzaWRh",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Government & Defense",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Shelby County, Indiana 837,489 files. 978 GB.Shelby County sits in central Indiana; its county seat is Shelbyville. The archive comes from the county's own servers: the Circuit Court and Superior cour",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "3c1c215c9eac",
-          "group_name": "Rhysida",
-          "victim_name": "Nanc Contabilidade",
-          "discovered": "2026-12-18T08:14:04+00:00",
-          "discovered_date": "2026-12-18",
-          "post_url": "https://www.ransomware.live/id/TmFuYyBDb250YWJpbGlkYWRlQHJoeXNpZGE",
-          "country": "Brazil",
-          "country_code": "BR",
-          "sector": "Professional Services",
-          "domain": "nanc.com.br",
-          "status": null,
-          "description_snippet": "Nanc Contabilidade 3,438,660 files, 613.9 GB.78 Outlook archives (.pst) - 199.0 GB; tens of thousands of e-mails with allclients and staff (rh@nanc.com.br alone: 45,566 messages);148,259 PDF files (90",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "339c74834caa",
-          "group_name": "Rhysida",
-          "victim_name": "Chesterfield Township",
-          "discovered": "2026-12-17T06:09:09+00:00",
-          "discovered_date": "2026-12-17",
-          "post_url": "https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwQHJoeXNpZGE",
-          "country": null,
-          "country_code": null,
-          "sector": "Government & Defense",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Chesterfield Township 19,863 PDFs: letters, applications, permits, court papers, scans3,376 DOCX, 1,161 DOC, 2,471 XLSX, 595 XLS, 116 PPTX - working documents1,794 images: scanned IDs, licences, birth",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "c69cde437449",
-          "group_name": "Rhysida",
-          "victim_name": "Braip",
-          "discovered": "2026-12-16T21:09:42+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/QnJhaXBAcmh5c2lkYQ",
-          "country": "Brazil",
-          "country_code": "BR",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Braip GMV 2019�2022: R$ 2,043,456,945.93 over 12,399,132 salesPlatform fee: R$ 156,664,336.20 (7.67%)Average ticket: R$ 164.81User payouts1,101,944 withdrawal requests, R$ 2,086,347,833.64 (2018�2026)",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Government & Defense",
-        "Healthcare",
-        "Manufacturing",
-        "Professional Services"
-      ],
-      "countries": [
-        "Brazil",
-        "Canada",
-        "United States"
-      ],
-      "country_codes": [
-        "BR",
-        "CA",
-        "US"
-      ],
-      "trend": "up",
-      "trend_label": "Accelerating",
-      "recent_velocity": {
-        "last_3_days": 6,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        1,
-        1,
-        4,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "first_seen": "2026-12-16T21:09:42+00:00",
-      "last_seen": "2026-12-18T21:17:30+00:00"
     },
     {
       "name": "Nightspire",
@@ -2672,8 +2504,8 @@
           "post_url": "https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I",
           "country": null,
           "country_code": null,
-          "sector": null,
-          "domain": null,
+          "sector": "Transportation",
+          "domain": "gojitsu.com",
           "status": null,
           "description_snippet": "Jitsu (formerly AxleHire) US last-mile delivery carrier rebranded in 2024, running parcels for HelloFresh, EveryPlate, Factor 75 and similar brands out of its own routing and tracking stack.\n\nWe hold ",
           "source": "ransomware.live/rss"
@@ -2741,7 +2573,8 @@
       ],
       "industries": [
         "Financial Services",
-        "Technology"
+        "Technology",
+        "Transportation"
       ],
       "countries": [
         "Cyprus",
@@ -2781,113 +2614,305 @@
       "last_seen": "2026-12-20T02:22:51+00:00"
     },
     {
-      "name": "Play",
-      "count": 5,
+      "name": "Barracuda",
+      "count": 4,
       "victims": [
         {
-          "id": "a88436de7a38",
-          "group_name": "Play",
-          "victim_name": "MTW Solutions",
-          "discovered": "2026-12-17T20:49:25+00:00",
-          "discovered_date": "2026-12-17",
-          "post_url": "https://www.ransomware.live/id/TVRXIFNvbHV0aW9uc0BwbGF5",
-          "country": "Germany",
-          "country_code": "DE",
-          "sector": "Not Found",
-          "domain": "www.mtwsolutions.com",
+          "id": "17accdb5f8f1",
+          "group_name": "Barracuda",
+          "victim_name": "Rocky View County",
+          "discovered": "2026-12-20T13:51:57+00:00",
+          "discovered_date": "2026-12-20",
+          "post_url": "https://www.ransomware.live/id/Um9ja3kgVmlldyBDb3VudHlAQmFycmFjdWRh",
+          "country": "Canada",
+          "country_code": "CA",
+          "sector": null,
+          "domain": null,
           "status": null,
-          "description_snippet": "United States",
+          "description_snippet": "Neglect of cybersecurity within the municipal administration of Rocky View County, Canada, has resulted in a massive data breach and a complete shutdown of infrastructure.\nThe administration has refus",
           "source": "ransomware.live/rss"
         },
         {
-          "id": "95cb9734170c",
-          "group_name": "Play",
-          "victim_name": "Tridus",
-          "discovered": "2026-12-17T20:48:52+00:00",
-          "discovered_date": "2026-12-17",
-          "post_url": "https://www.ransomware.live/id/VHJpZHVzQHBsYXk",
-          "country": null,
-          "country_code": null,
-          "sector": "Technology",
-          "domain": "www.tridus.com",
-          "status": null,
-          "description_snippet": "United States",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "24fd9c71afc8",
-          "group_name": "Play",
-          "victim_name": "eGain",
-          "discovered": "2026-12-17T20:48:18+00:00",
-          "discovered_date": "2026-12-17",
-          "post_url": "https://www.ransomware.live/id/ZUdhaW5AcGxheQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Technology",
-          "domain": "www.egain.com",
-          "status": null,
-          "description_snippet": "United States",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "c94778aa3364",
-          "group_name": "Play",
-          "victim_name": "SLM Facilities",
-          "discovered": "2026-12-17T20:47:44+00:00",
-          "discovered_date": "2026-12-17",
-          "post_url": "https://www.ransomware.live/id/U0xNIEZhY2lsaXRpZXNAcGxheQ",
-          "country": "United Kingdom",
-          "country_code": "GB",
-          "sector": "Professional Services",
-          "domain": "www.slmfacilities.com",
-          "status": null,
-          "description_snippet": "United States",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "ff1da654c314",
-          "group_name": "Play",
-          "victim_name": "Rhode Island Novelty",
-          "discovered": "2026-12-16T21:08:40+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/UmhvZGUgSXNsYW5kIE5vdmVsdHlAcGxheQ",
+          "id": "f1e980a78dd7",
+          "group_name": "Barracuda",
+          "victim_name": "Standish-Sterling Community Schools",
+          "discovered": "2026-12-20T13:51:25+00:00",
+          "discovered_date": "2026-12-20",
+          "post_url": "https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh",
           "country": "United States",
           "country_code": "US",
           "sector": null,
           "domain": null,
           "status": null,
-          "description_snippet": "United States",
+          "description_snippet": "In a data breach at Standish-Sterling Community Schools, student data, grants, financial records and employee records were stolen.\nManagement refused to resolve the incident.\nAvailable for purchase.\nL",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "01f2decf9f6f",
+          "group_name": "Barracuda",
+          "victim_name": "Barton Kramer Inc.",
+          "discovered": "2026-12-20T13:50:54+00:00",
+          "discovered_date": "2026-12-20",
+          "post_url": "https://www.ransomware.live/id/QmFydG9uIEtyYW1lciBJbmMuQEJhcnJhY3VkYQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "bartonkramer.com",
+          "status": null,
+          "description_snippet": "Internal Barton Kramer databases, information on sales, purchasing and production.\n153,258 Files\nTarget website: https://bartonkramer.com/\nSCREENTECH.txt | Status: selling | $30,000",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "d74b91b5a211",
+          "group_name": "Barracuda",
+          "victim_name": "Industrial Louvers, Inc.",
+          "discovered": "2026-12-19T13:20:46+00:00",
+          "discovered_date": "2026-12-19",
+          "post_url": "https://www.ransomware.live/id/SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Manufacturing",
+          "domain": "www.industriallouvers.com",
+          "status": null,
+          "description_snippet": "Industrial Louvers, Inc. is an American manufacturer specializing in custom architectural metal products for commercial construction.\nIts products include:\nArchitectural louvers and vents\nDecorative m",
           "source": "ransomware.live/rss"
         }
       ],
       "industries": [
-        "Not Found",
-        "Professional Services",
-        "Technology"
+        "Manufacturing"
       ],
       "countries": [
-        "Germany",
-        "United Kingdom",
+        "Canada",
         "United States"
       ],
       "country_codes": [
-        "DE",
-        "GB",
+        "CA",
         "US"
       ],
       "trend": "up",
       "trend_label": "Accelerating",
       "recent_velocity": {
-        "last_3_days": 5,
+        "last_3_days": 4,
         "prior_3_days": 0
       },
       "daily_counts": [
         0,
         0,
+        0,
+        0,
+        0,
         1,
-        4,
+        3
+      ],
+      "daily_labels": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "first_seen": "2026-12-19T13:20:46+00:00",
+      "last_seen": "2026-12-20T13:51:57+00:00"
+    },
+    {
+      "name": "Lockbit5",
+      "count": 4,
+      "victims": [
+        {
+          "id": "b3d5ba0daa6a",
+          "group_name": "Lockbit5",
+          "victim_name": "catalyst.com",
+          "discovered": "2026-12-20T11:46:59+00:00",
+          "discovered_date": "2026-12-20",
+          "post_url": "https://www.ransomware.live/id/Y2F0YWx5c3QuY29tQGxvY2tiaXQ1",
+          "country": null,
+          "country_code": null,
+          "sector": "Technology",
+          "domain": "catalyst.com",
+          "status": null,
+          "description_snippet": "We partner with B2B companies at the inflection point from startup to expansion.",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "105d013d745c",
+          "group_name": "Lockbit5",
+          "victim_name": "lonsmith.com",
+          "discovered": "2026-12-17T17:43:19+00:00",
+          "discovered_date": "2026-12-17",
+          "post_url": "https://www.ransomware.live/id/bG9uc21pdGguY29tQGxvY2tiaXQ1",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "sector": "Not Found",
+          "domain": "lonsmith.com",
+          "status": null,
+          "description_snippet": "Lon Smith Roofing is a highly-rated roofing company based in Dallas and Fort Worth, Texas, with over...",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "1e9097c9510a",
+          "group_name": "Lockbit5",
+          "victim_name": "mommyhappy.com",
+          "discovered": "2026-12-17T17:42:39+00:00",
+          "discovered_date": "2026-12-17",
+          "post_url": "https://www.ransomware.live/id/bW9tbXloYXBweS5jb21AbG9ja2JpdDU",
+          "country": null,
+          "country_code": null,
+          "sector": "Retail & E-Commerce",
+          "domain": "mommyhappy.com",
+          "status": null,
+          "description_snippet": "MommyHappy (媽咪樂) is a Taiwanese company specializing in professional residential cleaning and househ...",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "04f1302c7f6d",
+          "group_name": "Lockbit5",
+          "victim_name": "aumund.com",
+          "discovered": "2026-12-17T17:41:16+00:00",
+          "discovered_date": "2026-12-17",
+          "post_url": "https://www.ransomware.live/id/YXVtdW5kLmNvbUBsb2NrYml0NQ",
+          "country": "Germany",
+          "country_code": "DE",
+          "sector": "Manufacturing",
+          "domain": "aumund.com",
+          "status": null,
+          "description_snippet": "AUMUND Group specializes in bulk material handling solutions across various industries including cem...",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Manufacturing",
+        "Not Found",
+        "Retail & E-Commerce",
+        "Technology"
+      ],
+      "countries": [
+        "Germany",
+        "United Kingdom"
+      ],
+      "country_codes": [
+        "DE",
+        "GB"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 4,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
         0,
         0,
+        0,
+        3,
+        0,
+        0,
+        1
+      ],
+      "daily_labels": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "first_seen": "2026-12-17T17:41:16+00:00",
+      "last_seen": "2026-12-20T11:46:59+00:00"
+    },
+    {
+      "name": "Sanguis",
+      "count": 4,
+      "victims": [
+        {
+          "id": "68303d4211f2",
+          "group_name": "Sanguis",
+          "victim_name": "ISCKSA",
+          "discovered": "2026-12-19T23:31:46+00:00",
+          "discovered_date": "2026-12-19",
+          "post_url": "https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM",
+          "country": null,
+          "country_code": null,
+          "sector": "Not Found",
+          "domain": null,
+          "status": null,
+          "description_snippet": "CASE-14. The maintenance portal for a Saudi contracting group handed back full user rows from its own forgot-password endpoint â MD5 hashes and reset keys included. Resetting without mailbox access ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "c28d49aef715",
+          "group_name": "Sanguis",
+          "victim_name": "NAZIH GROUP",
+          "discovered": "2026-12-19T23:31:10+00:00",
+          "discovered_date": "2026-12-19",
+          "post_url": "https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw",
+          "country": "United Arab Emirates",
+          "country_code": "AE",
+          "sector": "Other",
+          "domain": "nazihgroup.com",
+          "status": null,
+          "description_snippet": "CASE-13. An Odoo 8 estate with six production databases fell to a NUL-byte authentication bypass. The result is uid 1 â superuser â across HR, ecommerce, the IT ERP, the live service centre and fl",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "11d791d38dec",
+          "group_name": "Sanguis",
+          "victim_name": "CIRSA",
+          "discovered": "2026-12-19T23:30:23+00:00",
+          "discovered_date": "2026-12-19",
+          "post_url": "https://www.ransomware.live/id/Q0lSU0FAU2FuZ3Vpcw",
+          "country": "Spain",
+          "country_code": "ES",
+          "sector": "Hospitality",
+          "domain": null,
+          "status": null,
+          "description_snippet": "CASE-12. The workforce platform behind a multinational gaming group answered to an unsigned SAML assertion. One POST to the production SSO callback returned a SuperAdmin session, and with it the time,",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "0d6305a267c7",
+          "group_name": "Sanguis",
+          "victim_name": "FTI · UHNW FIDUCIARY",
+          "discovered": "2026-12-17T06:27:49+00:00",
+          "discovered_date": "2026-12-17",
+          "post_url": "https://www.ransomware.live/id/RlRJIMK3IFVITlcgRklEVUNJQVJZQFNhbmd1aXM",
+          "country": null,
+          "country_code": null,
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "CASE-11. We hold the private-wealth backbone of a global advisory: 192,632 files , 4,614 named ultra-high-net-worth clients , and the live sessions of the staff who service them. Nothing in the client",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Hospitality",
+        "Not Found",
+        "Other"
+      ],
+      "countries": [
+        "Spain",
+        "United Arab Emirates"
+      ],
+      "country_codes": [
+        "AE",
+        "ES"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 4,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
         0
       ],
       "daily_labels": [
@@ -2899,8 +2924,8 @@
         "2026-12-19",
         "2026-12-20"
       ],
-      "first_seen": "2026-12-16T21:08:40+00:00",
-      "last_seen": "2026-12-17T20:49:25+00:00"
+      "first_seen": "2026-12-17T06:27:49+00:00",
+      "last_seen": "2026-12-19T23:31:46+00:00"
     },
     {
       "name": "Endzone",
@@ -3082,11 +3107,11 @@
       "country_codes": [
         "ES"
       ],
-      "trend": "up",
-      "trend_label": "Accelerating",
+      "trend": "stable",
+      "trend_label": "Steady",
       "recent_velocity": {
-        "last_3_days": 4,
-        "prior_3_days": 0
+        "last_3_days": 2,
+        "prior_3_days": 2
       },
       "daily_counts": [
         0,
@@ -3108,6 +3133,204 @@
       ],
       "first_seen": "2026-12-17T02:28:03+00:00",
       "last_seen": "2026-12-18T06:25:36+00:00"
+    },
+    {
+      "name": "Play",
+      "count": 4,
+      "victims": [
+        {
+          "id": "a88436de7a38",
+          "group_name": "Play",
+          "victim_name": "MTW Solutions",
+          "discovered": "2026-12-17T20:49:25+00:00",
+          "discovered_date": "2026-12-17",
+          "post_url": "https://www.ransomware.live/id/TVRXIFNvbHV0aW9uc0BwbGF5",
+          "country": "Germany",
+          "country_code": "DE",
+          "sector": "Not Found",
+          "domain": "www.mtwsolutions.com",
+          "status": null,
+          "description_snippet": "United States",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "95cb9734170c",
+          "group_name": "Play",
+          "victim_name": "Tridus",
+          "discovered": "2026-12-17T20:48:52+00:00",
+          "discovered_date": "2026-12-17",
+          "post_url": "https://www.ransomware.live/id/VHJpZHVzQHBsYXk",
+          "country": null,
+          "country_code": null,
+          "sector": "Technology",
+          "domain": "www.tridus.com",
+          "status": null,
+          "description_snippet": "United States",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "24fd9c71afc8",
+          "group_name": "Play",
+          "victim_name": "eGain",
+          "discovered": "2026-12-17T20:48:18+00:00",
+          "discovered_date": "2026-12-17",
+          "post_url": "https://www.ransomware.live/id/ZUdhaW5AcGxheQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Technology",
+          "domain": "www.egain.com",
+          "status": null,
+          "description_snippet": "United States",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "c94778aa3364",
+          "group_name": "Play",
+          "victim_name": "SLM Facilities",
+          "discovered": "2026-12-17T20:47:44+00:00",
+          "discovered_date": "2026-12-17",
+          "post_url": "https://www.ransomware.live/id/U0xNIEZhY2lsaXRpZXNAcGxheQ",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "sector": "Professional Services",
+          "domain": "www.slmfacilities.com",
+          "status": null,
+          "description_snippet": "United States",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Not Found",
+        "Professional Services",
+        "Technology"
+      ],
+      "countries": [
+        "Germany",
+        "United Kingdom",
+        "United States"
+      ],
+      "country_codes": [
+        "DE",
+        "GB",
+        "US"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 4,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "first_seen": "2026-12-17T20:47:44+00:00",
+      "last_seen": "2026-12-17T20:49:25+00:00"
+    },
+    {
+      "name": "Incransom",
+      "count": 3,
+      "victims": [
+        {
+          "id": "974f3443be0a",
+          "group_name": "Incransom",
+          "victim_name": "scigage",
+          "discovered": "2026-12-20T07:15:12+00:00",
+          "discovered_date": "2026-12-20",
+          "post_url": "https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Technology",
+          "domain": "scigage.com",
+          "status": null,
+          "description_snippet": "100GB (including: drawings/diagrams from individual clients, contracts and etc)\n\nhttps://www.scigage.com/ \nStandard Components, LLC, a privately owned business, specializes in the design, build, and c",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "32f977c1ec64",
+          "group_name": "Incransom",
+          "victim_name": "issep.be",
+          "discovered": "2026-12-18T08:11:06+00:00",
+          "discovered_date": "2026-12-18",
+          "post_url": "https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t",
+          "country": "Belgium",
+          "country_code": "BE",
+          "sector": "Education",
+          "domain": "issep.be",
+          "status": null,
+          "description_snippet": "About ISSeP\n\nISSeP (Scientific Institute of Public Service) is a public scientific and technical research institute based in Liège, Wallonia, Belgium.\n\nEstablished in 1990, ISSeP is a leading regional",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "11006715f02e",
+          "group_name": "Incransom",
+          "victim_name": "kreiskrankenhaus-greiz.de",
+          "discovered": "2026-12-18T06:38:47+00:00",
+          "discovered_date": "2026-12-18",
+          "post_url": "https://www.ransomware.live/id/a3JlaXNrcmFua2VuaGF1cy1ncmVpei5kZUBpbmNyYW5zb20",
+          "country": "Germany",
+          "country_code": "DE",
+          "sector": null,
+          "domain": "kreiskrankenhaus-greiz.de",
+          "status": null,
+          "description_snippet": "Wir, die MitarbeiterInnen der 2022 fusionierten kommunalen Krankenhäuser Greiz und Ronneburg sowie der Tochtergesellschaften sind stolz nach dem gemeinsam erarbeiteten Leitbild zu leben. Wir sehen uns",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Education",
+        "Technology"
+      ],
+      "countries": [
+        "Belgium",
+        "Germany",
+        "United States"
+      ],
+      "country_codes": [
+        "BE",
+        "DE",
+        "US"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 3,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "daily_labels": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "first_seen": "2026-12-18T06:38:47+00:00",
+      "last_seen": "2026-12-20T07:15:12+00:00"
     },
     {
       "name": "Sub-Rosa",
@@ -3196,168 +3419,63 @@
       "last_seen": "2026-12-19T20:16:16+00:00"
     },
     {
-      "name": "Lockbit5",
-      "count": 3,
+      "name": "Pear",
+      "count": 2,
       "victims": [
         {
-          "id": "105d013d745c",
-          "group_name": "Lockbit5",
-          "victim_name": "lonsmith.com",
-          "discovered": "2026-12-17T17:43:19+00:00",
-          "discovered_date": "2026-12-17",
-          "post_url": "https://www.ransomware.live/id/bG9uc21pdGguY29tQGxvY2tiaXQ1",
-          "country": "United Kingdom",
-          "country_code": "GB",
+          "id": "df3a550ba62d",
+          "group_name": "Pear",
+          "victim_name": "Zalutsky & Pinski, Ltd",
+          "discovered": "2026-12-20T11:14:37+00:00",
+          "discovered_date": "2026-12-20",
+          "post_url": "https://www.ransomware.live/id/WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy",
+          "country": "United States",
+          "country_code": "US",
           "sector": "Not Found",
-          "domain": "lonsmith.com",
+          "domain": "zapbillsnow.com",
           "status": null,
-          "description_snippet": "Lon Smith Roofing is a highly-rated roofing company based in Dallas and Fort Worth, Texas, with over...",
+          "description_snippet": "Leading law firm with over 50 years of experience in bankruptcy law",
           "source": "ransomware.live/rss"
         },
         {
-          "id": "1e9097c9510a",
-          "group_name": "Lockbit5",
-          "victim_name": "mommyhappy.com",
-          "discovered": "2026-12-17T17:42:39+00:00",
+          "id": "8ec8e4ac65b3",
+          "group_name": "Pear",
+          "victim_name": "E Ink Holdings Inc.",
+          "discovered": "2026-12-17T11:16:44+00:00",
           "discovered_date": "2026-12-17",
-          "post_url": "https://www.ransomware.live/id/bW9tbXloYXBweS5jb21AbG9ja2JpdDU",
-          "country": null,
-          "country_code": null,
-          "sector": "Retail & E-Commerce",
-          "domain": "mommyhappy.com",
+          "post_url": "https://www.ransomware.live/id/RSBJbmsgSG9sZGluZ3MgSW5jLkBwZWFy",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
           "status": null,
-          "description_snippet": "MommyHappy (媽咪樂) is a Taiwanese company specializing in professional residential cleaning and househ...",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "04f1302c7f6d",
-          "group_name": "Lockbit5",
-          "victim_name": "aumund.com",
-          "discovered": "2026-12-17T17:41:16+00:00",
-          "discovered_date": "2026-12-17",
-          "post_url": "https://www.ransomware.live/id/YXVtdW5kLmNvbUBsb2NrYml0NQ",
-          "country": "Germany",
-          "country_code": "DE",
-          "sector": "Manufacturing",
-          "domain": "aumund.com",
-          "status": null,
-          "description_snippet": "AUMUND Group specializes in bulk material handling solutions across various industries including cem...",
+          "description_snippet": "Global technology company specializing in electronic paper (ePaper) and electrophoretic display technology",
           "source": "ransomware.live/rss"
         }
       ],
       "industries": [
-        "Manufacturing",
-        "Not Found",
-        "Retail & E-Commerce"
+        "Not Found"
       ],
       "countries": [
-        "Germany",
-        "United Kingdom"
-      ],
-      "country_codes": [
-        "DE",
-        "GB"
-      ],
-      "trend": "up",
-      "trend_label": "Accelerating",
-      "recent_velocity": {
-        "last_3_days": 3,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        3,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "first_seen": "2026-12-17T17:41:16+00:00",
-      "last_seen": "2026-12-17T17:43:19+00:00"
-    },
-    {
-      "name": "Anubis",
-      "count": 3,
-      "victims": [
-        {
-          "id": "3962627bd166",
-          "group_name": "Anubis",
-          "victim_name": "R. S. & Associates, CPA-PSC",
-          "discovered": "2026-12-16T19:39:47+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/Ui4gUy4gJiBBc3NvY2lhdGVzLCBDUEEtUFNDQGFudWJpcw",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Weak passwords, serious financial data.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "68b4c619eb80",
-          "group_name": "Anubis",
-          "victim_name": "R. S. & Associates, CPA-PSC.",
-          "discovered": "2026-12-16T19:38:51+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/Ui4gUy4gJiBBc3NvY2lhdGVzLCBDUEEtUFNDLkBhbnViaXM",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Weak passwords, serious financial data.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "45a475fedc5a",
-          "group_name": "Anubis",
-          "victim_name": "IRCCS Ospedale San Raffaele",
-          "discovered": "2026-12-16T19:37:56+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/SVJDQ1MgT3NwZWRhbGUgU2FuIFJhZmZhZWxlQGFudWJpcw",
-          "country": "Italy",
-          "country_code": "IT",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "A small breach with a big privacy problem.",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [],
-      "countries": [
-        "Italy",
         "United States"
       ],
       "country_codes": [
-        "IT",
         "US"
       ],
-      "trend": "up",
-      "trend_label": "Accelerating",
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
       "recent_velocity": {
-        "last_3_days": 3,
+        "last_3_days": 2,
         "prior_3_days": 0
       },
       "daily_counts": [
         0,
         0,
-        3,
+        0,
+        1,
         0,
         0,
-        0,
-        0
+        1
       ],
       "daily_labels": [
         "2026-12-14",
@@ -3368,8 +3486,82 @@
         "2026-12-19",
         "2026-12-20"
       ],
-      "first_seen": "2026-12-16T19:37:56+00:00",
-      "last_seen": "2026-12-16T19:39:47+00:00"
+      "first_seen": "2026-12-17T11:16:44+00:00",
+      "last_seen": "2026-12-20T11:14:37+00:00"
+    },
+    {
+      "name": "Syntax",
+      "count": 2,
+      "victims": [
+        {
+          "id": "910252a28d49",
+          "group_name": "Syntax",
+          "victim_name": "Bolttech",
+          "discovered": "2026-12-20T06:30:15+00:00",
+          "discovered_date": "2026-12-20",
+          "post_url": "https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4",
+          "country": "Singapore",
+          "country_code": "SG",
+          "sector": "Financial Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "A global insurtech company that helps businesses offer embedded insurance and protection products. (450k+ records)",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "e3e5b825bfd8",
+          "group_name": "Syntax",
+          "victim_name": "Digitec Galaxus",
+          "discovered": "2026-12-17T14:28:03+00:00",
+          "discovered_date": "2026-12-17",
+          "post_url": "https://www.ransomware.live/id/RGlnaXRlYyBHYWxheHVzQFN5bnRheA",
+          "country": "Switzerland",
+          "country_code": "CH",
+          "sector": "Retail & E-Commerce",
+          "domain": null,
+          "status": null,
+          "description_snippet": "a Swiss online store specializing in electronics, computers, and other tech products. (450k+ records)",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Financial Services",
+        "Retail & E-Commerce"
+      ],
+      "countries": [
+        "Singapore",
+        "Switzerland"
+      ],
+      "country_codes": [
+        "CH",
+        "SG"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 2,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "daily_labels": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "first_seen": "2026-12-17T14:28:03+00:00",
+      "last_seen": "2026-12-20T06:30:15+00:00"
     },
     {
       "name": "Shiba",
@@ -3657,79 +3849,6 @@
       "last_seen": "2026-12-18T08:21:49+00:00"
     },
     {
-      "name": "Incransom",
-      "count": 2,
-      "victims": [
-        {
-          "id": "32f977c1ec64",
-          "group_name": "Incransom",
-          "victim_name": "issep.be",
-          "discovered": "2026-12-18T08:11:06+00:00",
-          "discovered_date": "2026-12-18",
-          "post_url": "https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t",
-          "country": "Belgium",
-          "country_code": "BE",
-          "sector": "Education",
-          "domain": "issep.be",
-          "status": null,
-          "description_snippet": "About ISSeP\n\nISSeP (Scientific Institute of Public Service) is a public scientific and technical research institute based in Liège, Wallonia, Belgium.\n\nEstablished in 1990, ISSeP is a leading regional",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "11006715f02e",
-          "group_name": "Incransom",
-          "victim_name": "kreiskrankenhaus-greiz.de",
-          "discovered": "2026-12-18T06:38:47+00:00",
-          "discovered_date": "2026-12-18",
-          "post_url": "https://www.ransomware.live/id/a3JlaXNrcmFua2VuaGF1cy1ncmVpei5kZUBpbmNyYW5zb20",
-          "country": "Germany",
-          "country_code": "DE",
-          "sector": null,
-          "domain": "kreiskrankenhaus-greiz.de",
-          "status": null,
-          "description_snippet": "Wir, die MitarbeiterInnen der 2022 fusionierten kommunalen Krankenhäuser Greiz und Ronneburg sowie der Tochtergesellschaften sind stolz nach dem gemeinsam erarbeiteten Leitbild zu leben. Wir sehen uns",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Education"
-      ],
-      "countries": [
-        "Belgium",
-        "Germany"
-      ],
-      "country_codes": [
-        "BE",
-        "DE"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 2,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "first_seen": "2026-12-18T06:38:47+00:00",
-      "last_seen": "2026-12-18T08:11:06+00:00"
-    },
-    {
       "name": "Ailock",
       "count": 2,
       "victims": [
@@ -3802,33 +3921,31 @@
       "last_seen": "2026-12-17T13:20:35+00:00"
     },
     {
-      "name": "Barracuda",
+      "name": "Kazu",
       "count": 1,
       "victims": [
         {
-          "id": "d74b91b5a211",
-          "group_name": "Barracuda",
-          "victim_name": "Industrial Louvers, Inc.",
-          "discovered": "2026-12-19T13:20:46+00:00",
-          "discovered_date": "2026-12-19",
-          "post_url": "https://www.ransomware.live/id/SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Manufacturing",
-          "domain": "www.industriallouvers.com",
+          "id": "edd2a8f47aa8",
+          "group_name": "Kazu",
+          "victim_name": "HOY-VOY: Driving Education Platform",
+          "discovered": "2026-12-20T13:39:05+00:00",
+          "discovered_date": "2026-12-20",
+          "post_url": "https://www.ransomware.live/id/SE9ZLVZPWTogRHJpdmluZyBFZHVjYXRpb24gUGxhdGZvcm1Aa2F6dQ",
+          "country": "Spain",
+          "country_code": "ES",
+          "sector": null,
+          "domain": null,
           "status": null,
-          "description_snippet": "Industrial Louvers, Inc. is an American manufacturer specializing in custom architectural metal products for commercial construction.\nIts products include:\nArchitectural louvers and vents\nDecorative m",
+          "description_snippet": "Spanish driving school company that provides flexible and innovative driver education. It offers theoretical and practical driving lessons for cars and motorcycles, refresher driving courses, and prof",
           "source": "ransomware.live/rss"
         }
       ],
-      "industries": [
-        "Manufacturing"
-      ],
+      "industries": [],
       "countries": [
-        "United States"
+        "Spain"
       ],
       "country_codes": [
-        "US"
+        "ES"
       ],
       "trend": "insufficient_data",
       "trend_label": "Limited Data",
@@ -3842,8 +3959,8 @@
         0,
         0,
         0,
-        1,
-        0
+        0,
+        1
       ],
       "daily_labels": [
         "2026-12-14",
@@ -3854,8 +3971,60 @@
         "2026-12-19",
         "2026-12-20"
       ],
-      "first_seen": "2026-12-19T13:20:46+00:00",
-      "last_seen": "2026-12-19T13:20:46+00:00"
+      "first_seen": "2026-12-20T13:39:05+00:00",
+      "last_seen": "2026-12-20T13:39:05+00:00"
+    },
+    {
+      "name": "Panzer",
+      "count": 1,
+      "victims": [
+        {
+          "id": "6785623b86d6",
+          "group_name": "Panzer",
+          "victim_name": "MC Real Estate Investments",
+          "discovered": "2026-12-20T05:55:23+00:00",
+          "discovered_date": "2026-12-20",
+          "post_url": "https://www.ransomware.live/id/TUMgUmVhbCBFc3RhdGUgSW52ZXN0bWVudHNAUGFuemVy",
+          "country": null,
+          "country_code": null,
+          "sector": "Other",
+          "domain": null,
+          "status": null,
+          "description_snippet": "MC Inversiones Inmobiliarias was founded in Lima in 2008 by Carlos Manuel Martínez Milón. Since then, the company has specialized in developing residential projects in the city's most established dist",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Other"
+      ],
+      "countries": [],
+      "country_codes": [],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 1,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "daily_labels": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "first_seen": "2026-12-20T05:55:23+00:00",
+      "last_seen": "2026-12-20T05:55:23+00:00"
     },
     {
       "name": "Thecabal",
@@ -4472,62 +4641,6 @@
       "last_seen": "2026-12-17T16:18:09+00:00"
     },
     {
-      "name": "Syntax",
-      "count": 1,
-      "victims": [
-        {
-          "id": "e3e5b825bfd8",
-          "group_name": "Syntax",
-          "victim_name": "Digitec Galaxus",
-          "discovered": "2026-12-17T14:28:03+00:00",
-          "discovered_date": "2026-12-17",
-          "post_url": "https://www.ransomware.live/id/RGlnaXRlYyBHYWxheHVzQFN5bnRheA",
-          "country": "Switzerland",
-          "country_code": "CH",
-          "sector": "Retail & E-Commerce",
-          "domain": null,
-          "status": null,
-          "description_snippet": "a Swiss online store specializing in electronics, computers, and other tech products. (450k+ records)",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Retail & E-Commerce"
-      ],
-      "countries": [
-        "Switzerland"
-      ],
-      "country_codes": [
-        "CH"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 1,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "first_seen": "2026-12-17T14:28:03+00:00",
-      "last_seen": "2026-12-17T14:28:03+00:00"
-    },
-    {
       "name": "M3Rx",
       "count": 1,
       "victims": [
@@ -4694,60 +4807,6 @@
       "last_seen": "2026-12-17T11:21:05+00:00"
     },
     {
-      "name": "Pear",
-      "count": 1,
-      "victims": [
-        {
-          "id": "8ec8e4ac65b3",
-          "group_name": "Pear",
-          "victim_name": "E Ink Holdings Inc.",
-          "discovered": "2026-12-17T11:16:44+00:00",
-          "discovered_date": "2026-12-17",
-          "post_url": "https://www.ransomware.live/id/RSBJbmsgSG9sZGluZ3MgSW5jLkBwZWFy",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Global technology company specializing in electronic paper (ePaper) and electrophoretic display technology",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [],
-      "countries": [
-        "United States"
-      ],
-      "country_codes": [
-        "US"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 1,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "first_seen": "2026-12-17T11:16:44+00:00",
-      "last_seen": "2026-12-17T11:16:44+00:00"
-    },
-    {
       "name": "Silentransomgroup",
       "count": 1,
       "victims": [
@@ -4887,8 +4946,8 @@
       "trend": "insufficient_data",
       "trend_label": "Limited Data",
       "recent_velocity": {
-        "last_3_days": 1,
-        "prior_3_days": 0
+        "last_3_days": 0,
+        "prior_3_days": 1
       },
       "daily_counts": [
         0,
@@ -4910,63 +4969,204 @@
       ],
       "first_seen": "2026-12-17T01:47:43+00:00",
       "last_seen": "2026-12-17T01:47:43+00:00"
-    },
-    {
-      "name": "Whitearmor",
-      "count": 1,
-      "victims": [
-        {
-          "id": "644de4d36269",
-          "group_name": "Whitearmor",
-          "victim_name": "Ardian",
-          "discovered": "2026-12-16T19:36:43+00:00",
-          "discovered_date": "2026-12-16",
-          "post_url": "https://www.ransomware.live/id/QXJkaWFuQFdoaXRlYXJtb3I",
-          "country": "France",
-          "country_code": "FR",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Ardian is a French private investment house and world leader in private equity secondaries, managing around $160 billion in assets. Founded in 1996, it invests across private equity, infrastructure, r",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [],
-      "countries": [
-        "France"
-      ],
-      "country_codes": [
-        "FR"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 1,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "first_seen": "2026-12-16T19:36:43+00:00",
-      "last_seen": "2026-12-16T19:36:43+00:00"
     }
   ],
   "victims": [
+    {
+      "id": "57969d40af26",
+      "group_name": "Rhysida",
+      "victim_name": "Neptune Marine",
+      "discovered": "2026-12-20T15:16:39+00:00",
+      "discovered_date": "2026-12-20",
+      "post_url": "https://www.ransomware.live/id/TmVwdHVuZSBNYXJpbmVAcmh5c2lkYQ",
+      "country": null,
+      "country_code": null,
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Neptune Marine 315,097 files, 867 GBStructure: complete project archive, complete HR archive, completemanagement reporting, financial administration of 15+ legal entities,e-mail archive of the Co-CEO.",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "2ec97bf411cf",
+      "group_name": "Qilin",
+      "victim_name": "Greater Augusta Utility District",
+      "discovered": "2026-12-20T15:15:43+00:00",
+      "discovered_date": "2026-12-20",
+      "post_url": "https://www.ransomware.live/id/R3JlYXRlciBBdWd1c3RhIFV0aWxpdHkgRGlzdHJpY3RAcWlsaW4",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "N/A",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "5484a3ac05fe",
+      "group_name": "Rhysida",
+      "victim_name": "First Community Credit Union",
+      "discovered": "2026-12-20T14:19:16+00:00",
+      "discovered_date": "2026-12-20",
+      "post_url": "https://www.ransomware.live/id/Rmlyc3QgQ29tbXVuaXR5IENyZWRpdCBVbmlvbkByaHlzaWRh",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "First Community Credit Union 73,476 files. 1,176 GB.First Community Credit Union is the largest credit union in North Dakota: 27 offices in North Dakota and western Minnesota, 1.53 billion dollars in ",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "17accdb5f8f1",
+      "group_name": "Barracuda",
+      "victim_name": "Rocky View County",
+      "discovered": "2026-12-20T13:51:57+00:00",
+      "discovered_date": "2026-12-20",
+      "post_url": "https://www.ransomware.live/id/Um9ja3kgVmlldyBDb3VudHlAQmFycmFjdWRh",
+      "country": "Canada",
+      "country_code": "CA",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Neglect of cybersecurity within the municipal administration of Rocky View County, Canada, has resulted in a massive data breach and a complete shutdown of infrastructure.\nThe administration has refus",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "f1e980a78dd7",
+      "group_name": "Barracuda",
+      "victim_name": "Standish-Sterling Community Schools",
+      "discovered": "2026-12-20T13:51:25+00:00",
+      "discovered_date": "2026-12-20",
+      "post_url": "https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "In a data breach at Standish-Sterling Community Schools, student data, grants, financial records and employee records were stolen.\nManagement refused to resolve the incident.\nAvailable for purchase.\nL",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "01f2decf9f6f",
+      "group_name": "Barracuda",
+      "victim_name": "Barton Kramer Inc.",
+      "discovered": "2026-12-20T13:50:54+00:00",
+      "discovered_date": "2026-12-20",
+      "post_url": "https://www.ransomware.live/id/QmFydG9uIEtyYW1lciBJbmMuQEJhcnJhY3VkYQ",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": "bartonkramer.com",
+      "status": null,
+      "description_snippet": "Internal Barton Kramer databases, information on sales, purchasing and production.\n153,258 Files\nTarget website: https://bartonkramer.com/\nSCREENTECH.txt | Status: selling | $30,000",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "edd2a8f47aa8",
+      "group_name": "Kazu",
+      "victim_name": "HOY-VOY: Driving Education Platform",
+      "discovered": "2026-12-20T13:39:05+00:00",
+      "discovered_date": "2026-12-20",
+      "post_url": "https://www.ransomware.live/id/SE9ZLVZPWTogRHJpdmluZyBFZHVjYXRpb24gUGxhdGZvcm1Aa2F6dQ",
+      "country": "Spain",
+      "country_code": "ES",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Spanish driving school company that provides flexible and innovative driver education. It offers theoretical and practical driving lessons for cars and motorcycles, refresher driving courses, and prof",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "b3d5ba0daa6a",
+      "group_name": "Lockbit5",
+      "victim_name": "catalyst.com",
+      "discovered": "2026-12-20T11:46:59+00:00",
+      "discovered_date": "2026-12-20",
+      "post_url": "https://www.ransomware.live/id/Y2F0YWx5c3QuY29tQGxvY2tiaXQ1",
+      "country": null,
+      "country_code": null,
+      "sector": "Technology",
+      "domain": "catalyst.com",
+      "status": null,
+      "description_snippet": "We partner with B2B companies at the inflection point from startup to expansion.",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "df3a550ba62d",
+      "group_name": "Pear",
+      "victim_name": "Zalutsky & Pinski, Ltd",
+      "discovered": "2026-12-20T11:14:37+00:00",
+      "discovered_date": "2026-12-20",
+      "post_url": "https://www.ransomware.live/id/WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Not Found",
+      "domain": "zapbillsnow.com",
+      "status": null,
+      "description_snippet": "Leading law firm with over 50 years of experience in bankruptcy law",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "4e8c4871e413",
+      "group_name": "Rhysida",
+      "victim_name": "Hotel Central GmbH",
+      "discovered": "2026-12-20T10:09:50+00:00",
+      "discovered_date": "2026-12-20",
+      "post_url": "https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE",
+      "country": "Austria",
+      "country_code": "AT",
+      "sector": "Hospitality",
+      "domain": null,
+      "status": null,
+      "description_snippet": "Hotel Central GmbH Passports and ID cards of the whole family: Martin (1961), Anita (1960),Jil (1997), Mark (1991), Daniel (Serbia), Peter (1999); plus the childIda's medical record.Staff passports (B",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "974f3443be0a",
+      "group_name": "Incransom",
+      "victim_name": "scigage",
+      "discovered": "2026-12-20T07:15:12+00:00",
+      "discovered_date": "2026-12-20",
+      "post_url": "https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Technology",
+      "domain": "scigage.com",
+      "status": null,
+      "description_snippet": "100GB (including: drawings/diagrams from individual clients, contracts and etc)\n\nhttps://www.scigage.com/ \nStandard Components, LLC, a privately owned business, specializes in the design, build, and c",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "910252a28d49",
+      "group_name": "Syntax",
+      "victim_name": "Bolttech",
+      "discovered": "2026-12-20T06:30:15+00:00",
+      "discovered_date": "2026-12-20",
+      "post_url": "https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4",
+      "country": "Singapore",
+      "country_code": "SG",
+      "sector": "Financial Services",
+      "domain": null,
+      "status": null,
+      "description_snippet": "A global insurtech company that helps businesses offer embedded insurance and protection products. (450k+ records)",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "6785623b86d6",
+      "group_name": "Panzer",
+      "victim_name": "MC Real Estate Investments",
+      "discovered": "2026-12-20T05:55:23+00:00",
+      "discovered_date": "2026-12-20",
+      "post_url": "https://www.ransomware.live/id/TUMgUmVhbCBFc3RhdGUgSW52ZXN0bWVudHNAUGFuemVy",
+      "country": null,
+      "country_code": null,
+      "sector": "Other",
+      "domain": null,
+      "status": null,
+      "description_snippet": "MC Inversiones Inmobiliarias was founded in Lima in 2008 by Carlos Manuel Martínez Milón. Since then, the company has specialized in developing residential projects in the city's most established dist",
+      "source": "ransomware.live/rss"
+    },
     {
       "id": "878d4b988597",
       "group_name": "Emperador",
@@ -4976,8 +5176,8 @@
       "post_url": "https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I",
       "country": null,
       "country_code": null,
-      "sector": null,
-      "domain": null,
+      "sector": "Transportation",
+      "domain": "gojitsu.com",
       "status": null,
       "description_snippet": "Jitsu (formerly AxleHire) US last-mile delivery carrier rebranded in 2024, running parcels for HelloFresh, EveryPlate, Factor 75 and similar brands out of its own routing and tracking stack.\n\nWe hold ",
       "source": "ransomware.live/rss"
@@ -5004,10 +5204,10 @@
       "discovered": "2026-12-19T23:31:10+00:00",
       "discovered_date": "2026-12-19",
       "post_url": "https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw",
-      "country": null,
-      "country_code": null,
+      "country": "United Arab Emirates",
+      "country_code": "AE",
       "sector": "Other",
-      "domain": null,
+      "domain": "nazihgroup.com",
       "status": null,
       "description_snippet": "CASE-13. An Odoo 8 estate with six production databases fell to a NUL-byte authentication bypass. The result is uid 1 â superuser â across HR, ecommerce, the IT ERP, the live service centre and fl",
       "source": "ransomware.live/rss"
@@ -5070,51 +5270,6 @@
       "domain": "jmco.ch",
       "status": null,
       "description_snippet": "Sector: Misc | Status: FULL | Data size: 2 MB\nWHO EARNS WHAT — STAFF TIME & EARNINGS DATABASES (6 companies, 2 municipalities, a tunnel) Part of the JMCO.ch leak — the hosted time-tracking system of a",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "a1a4478d40fb",
-      "group_name": "Sanguis",
-      "victim_name": "MEDXJORDAN +10% sample",
-      "discovered": "2026-12-19T21:29:39+00:00",
-      "discovered_date": "2026-12-19",
-      "post_url": "https://www.ransomware.live/id/TUVEWEpPUkRBTiArMTAlIHNhbXBsZUBTYW5ndWlz",
-      "country": "Jordan",
-      "country_code": "JO",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "CASE-04. We hold the complete database and live admin sessions of Medxjordan. This includes 118,479 records, 7,955 admin hashes, and 958 live admin tokens. The archive will be sold to the highest bidd",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "7b77974c25ee",
-      "group_name": "Sanguis",
-      "victim_name": "BSH BAHRAIN HOSPITAL +10% sample",
-      "discovered": "2026-12-19T21:29:00+00:00",
-      "discovered_date": "2026-12-19",
-      "post_url": "https://www.ransomware.live/id/QlNIIEJBSFJBSU4gSE9TUElUQUwgKzEwJSBzYW1wbGVAU2FuZ3Vpcw",
-      "country": "Bahrain",
-      "country_code": "BH",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "CASE-02. We hold the complete patient database of Bahrain Specialist Hospital. This includes 21,642 patient files, 13,694 CPR/National IDs, and 424 royal/high-profile records. The archive will be sold",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "01e2f8b66c1d",
-      "group_name": "Sanguis",
-      "victim_name": "BIOLAB / PAYFORT +10% sample",
-      "discovered": "2026-12-19T21:28:23+00:00",
-      "discovered_date": "2026-12-19",
-      "post_url": "https://www.ransomware.live/id/QklPTEFCIC8gUEFZRk9SVCArMTAlIHNhbXBsZUBTYW5ndWlz",
-      "country": null,
-      "country_code": null,
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "CASE-01. We hold the complete production databases of Biolab (MySQL) and PayFort (Oracle). This includes 179,124 diagnosed patients and 89,918 full cardholder records. The archive will be sold to the ",
       "source": "ransomware.live/rss"
     },
     {
@@ -5186,8 +5341,8 @@
       "post_url": "https://www.ransomware.live/id/Sk1DTyBGdWxsIEZlc3RpdmFsc0B2ZW4wbQ",
       "country": "Switzerland",
       "country_code": "CH",
-      "sector": "Hospitality",
-      "domain": "jm-contactless.ch",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "Sector: Events and Festivals | Status: FULL | Data size: 4 GB\nSWISS EVENT PLATFORM + FESTIVAL AD-BOOKET (JMCO + Carnet) Part of the JMCO.ch leak — the cashless event platform and its festival advertis",
       "source": "ransomware.live/rss"
@@ -7526,7 +7681,7 @@
       "post_url": "https://www.ransomware.live/id/bGlmZXNwYWNlY29tbXVuaXRpZXMuY29tQDIwMjcgRGF0YWxlYWtz",
       "country": "United States",
       "country_code": "US",
-      "sector": "Healthcare",
+      "sector": null,
       "domain": "lifespacecommunities.com",
       "status": null,
       "description_snippet": "LifeSpace Communities’ 14,146-file archive exposes 17,489 populated therapy records across 95 monthly spreadsheets, tying resident names and medical record numbers to diagnoses, treatment dates and in",
@@ -7541,7 +7696,7 @@
       "post_url": "https://www.ransomware.live/id/bWFqZXN0aWNjYXJlLmNvbUAyMDI3IERhdGFsZWFrcw",
       "country": "United States",
       "country_code": "US",
-      "sector": "Healthcare",
+      "sector": null,
       "domain": "majesticcare.com",
       "status": null,
       "description_snippet": "Majestic Care’s 5,473-file archive exposes 3,740 populated clinical-summary entries across 378 spreadsheets, placing resident names beside medication changes, falls, treatment refusals and nursing fol",
@@ -7556,7 +7711,7 @@
       "post_url": "https://www.ransomware.live/id/bWFubmlrc21pdGhncm91cC5jb21AMjAyNyBEYXRhbGVha3M",
       "country": "United Kingdom",
       "country_code": "GB",
-      "sector": "Professional Services",
+      "sector": null,
       "domain": "manniksmithgroup.com",
       "status": null,
       "description_snippet": "Mannik & Smith Group’s internal reporting exposes staff utilization and newly opened work for government agencies, manufacturers, developers and healthcare organizations. Forward pursuit records map m",
@@ -7571,7 +7726,7 @@
       "post_url": "https://www.ransomware.live/id/bWFyeWxhbmRhdHRvcm5leWdlbmVyYWwuZ292QDIwMjcgRGF0YWxlYWtz",
       "country": "United States",
       "country_code": "US",
-      "sector": "Government & Defense",
+      "sector": null,
       "domain": "marylandattorneygeneral.gov",
       "status": null,
       "description_snippet": "The Maryland Attorney General’s 5,598-file archive exposes 4,233 open and closed claim records naming alleged victims, injuries, state agencies and court cases. Its most sensitive slice includes 490 o",
@@ -7586,7 +7741,7 @@
       "post_url": "https://www.ransomware.live/id/bWV0cm9maW4uY29tLmF1QDIwMjcgRGF0YWxlYWtz",
       "country": "Australia",
       "country_code": "AU",
-      "sector": "Financial Services",
+      "sector": null,
       "domain": "metrofin.com.au",
       "status": null,
       "description_snippet": "Metro Finance’s leak exposes 688,623 dated payment and refund entries tied to 81,483 loan accounts, alongside 118,836 detailed account records containing borrower names, addresses, financed amounts, b",
@@ -7601,7 +7756,7 @@
       "post_url": "https://www.ransomware.live/id/bWlvcnRob3N1cmdlb25zLmNvbUAyMDI3IERhdGFsZWFrcw",
       "country": null,
       "country_code": null,
-      "sector": "Healthcare",
+      "sector": null,
       "domain": "miorthosurgeons.com",
       "status": null,
       "description_snippet": "Michigan Orthopaedic Surgeons’ 15,961-file archive exposes 19,443 joint-injection billing entries tied to 8,417 distinct patient identifiers, including 12,980 entries with both patient name fields. Pr",
@@ -7616,7 +7771,7 @@
       "post_url": "https://www.ransomware.live/id/bXVoLm9yZy5hdUAyMDI3IERhdGFsZWFrcw",
       "country": "Australia",
       "country_code": "AU",
-      "sector": "Not Found",
+      "sector": null,
       "domain": "muh.org.au",
       "status": null,
       "description_snippet": "Macquarie University Hospital's archive contains 7,969 files, led by 146,218 populated expense transactions tying employees to dates, vendors, purposes, amounts and approval or payment status. A separ",
@@ -7815,156 +7970,6 @@
       "domain": null,
       "status": null,
       "description_snippet": "Braip GMV 2019�2022: R$ 2,043,456,945.93 over 12,399,132 salesPlatform fee: R$ 156,664,336.20 (7.67%)Average ticket: R$ 164.81User payouts1,101,944 withdrawal requests, R$ 2,086,347,833.64 (2018�2026)",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "ff1da654c314",
-      "group_name": "Play",
-      "victim_name": "Rhode Island Novelty",
-      "discovered": "2026-12-16T21:08:40+00:00",
-      "discovered_date": "2026-12-16",
-      "post_url": "https://www.ransomware.live/id/UmhvZGUgSXNsYW5kIE5vdmVsdHlAcGxheQ",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "United States",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "3962627bd166",
-      "group_name": "Anubis",
-      "victim_name": "R. S. & Associates, CPA-PSC",
-      "discovered": "2026-12-16T19:39:47+00:00",
-      "discovered_date": "2026-12-16",
-      "post_url": "https://www.ransomware.live/id/Ui4gUy4gJiBBc3NvY2lhdGVzLCBDUEEtUFNDQGFudWJpcw",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Weak passwords, serious financial data.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "68b4c619eb80",
-      "group_name": "Anubis",
-      "victim_name": "R. S. & Associates, CPA-PSC.",
-      "discovered": "2026-12-16T19:38:51+00:00",
-      "discovered_date": "2026-12-16",
-      "post_url": "https://www.ransomware.live/id/Ui4gUy4gJiBBc3NvY2lhdGVzLCBDUEEtUFNDLkBhbnViaXM",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Weak passwords, serious financial data.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "45a475fedc5a",
-      "group_name": "Anubis",
-      "victim_name": "IRCCS Ospedale San Raffaele",
-      "discovered": "2026-12-16T19:37:56+00:00",
-      "discovered_date": "2026-12-16",
-      "post_url": "https://www.ransomware.live/id/SVJDQ1MgT3NwZWRhbGUgU2FuIFJhZmZhZWxlQGFudWJpcw",
-      "country": "Italy",
-      "country_code": "IT",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "A small breach with a big privacy problem.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "644de4d36269",
-      "group_name": "Whitearmor",
-      "victim_name": "Ardian",
-      "discovered": "2026-12-16T19:36:43+00:00",
-      "discovered_date": "2026-12-16",
-      "post_url": "https://www.ransomware.live/id/QXJkaWFuQFdoaXRlYXJtb3I",
-      "country": "France",
-      "country_code": "FR",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Ardian is a French private investment house and world leader in private equity secondaries, managing around $160 billion in assets. Founded in 1996, it invests across private equity, infrastructure, r",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "78d434f52ee8",
-      "group_name": "2027 dataleaks",
-      "victim_name": "transova.com",
-      "discovered": "2026-12-16T19:28:43+00:00",
-      "discovered_date": "2026-12-16",
-      "post_url": "https://www.ransomware.live/id/dHJhbnNvdmEuY29tQDIwMjcgRGF0YWxlYWtz",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": "transova.com",
-      "status": null,
-      "description_snippet": "Transova’s files expose a customer list containing 1,381 rows of producer names, addresses and payment terms, alongside client-by-client billing for genetics, embryo, calf and reproductive services. T",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "d0bd7b4509eb",
-      "group_name": "2027 dataleaks",
-      "victim_name": "tutera.com",
-      "discovered": "2026-12-16T19:28:20+00:00",
-      "discovered_date": "2026-12-16",
-      "post_url": "https://www.ransomware.live/id/dHV0ZXJhLmNvbUAyMDI3IERhdGFsZWFrcw",
-      "country": "Mexico",
-      "country_code": "MX",
-      "sector": null,
-      "domain": "tutera.com",
-      "status": null,
-      "description_snippet": "Tutera’s 8,823-file archive exposes the private details of life inside its care facilities: residents’ names, rooms, medications, diagnoses, hospice and code status, hospital transfers, falls, wounds ",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "edba4d71f387",
-      "group_name": "2027 dataleaks",
-      "victim_name": "upwardhealth.com",
-      "discovered": "2026-12-16T19:27:46+00:00",
-      "discovered_date": "2026-12-16",
-      "post_url": "https://www.ransomware.live/id/dXB3YXJkaGVhbHRoLmNvbUAyMDI3IERhdGFsZWFrcw",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": "upwardhealth.com",
-      "status": null,
-      "description_snippet": "Upward Health’s 13,989-file archive contains large patient and health-plan member datasets. One risk-adjustment outreach workbook has 39,953 data rows; names, birth dates, home addresses, phone number",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "0d0565aac097",
-      "group_name": "2027 dataleaks",
-      "victim_name": "urologyaustin.com",
-      "discovered": "2026-12-16T19:27:12+00:00",
-      "discovered_date": "2026-12-16",
-      "post_url": "https://www.ransomware.live/id/dXJvbG9neWF1c3Rpbi5jb21AMjAyNyBEYXRhbGVha3M",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": "urologyaustin.com",
-      "status": null,
-      "description_snippet": "Urology Austin’s archive contains 6,569 files, including material from a multi-site urology and radiation-oncology operation in Texas. A radiation near-miss log records three 2024 incidents: imaging w",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "f48100e762dd",
-      "group_name": "2027 dataleaks",
-      "victim_name": "vocovision.com",
-      "discovered": "2026-12-16T19:26:38+00:00",
-      "discovered_date": "2026-12-16",
-      "post_url": "https://www.ransomware.live/id/dm9jb3Zpc2lvbi5jb21AMjAyNyBEYXRhbGVha3M",
-      "country": "Germany",
-      "country_code": "DE",
-      "sector": null,
-      "domain": "vocovision.com",
-      "status": null,
-      "description_snippet": "US staffing business VocoVision’s archive contains 8,109 files, including 2,889 in its personnel area. Among résumés, licences and credentialing material are completed records with unusually intrusive",
       "source": "ransomware.live/rss"
     }
   ]
