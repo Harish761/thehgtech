@@ -1,62 +1,62 @@
 // Auto-Generated Threat Intel (Multi-Vendor Dashboard)
-// Updated: 2026-12-20T19:52:29.196587+05:30 IST (2026-12-20 14:22 UTC)
+// Updated: 2026-12-21T01:27:17.515557+05:30 IST (2026-12-20 19:57 UTC)
 // Sources: OpenPhish, Malware Bazaar, Spamhaus DROP, CINS Army, Blocklist.de, URLhaus, ThreatFox, Feodo Tracker, SSL Blacklist
 // NOTE: Full IOC lists are stored in GitHub Pages (ioc-data/) and loaded on-demand
 
 window.threatIntelData = {
-    "lastUpdated": "2026-12-20T19:52:28.456118+05:30",
-    "lastUpdatedFormatted": "Dec 20, 2026 at 07:52 PM IST",
-    "lastUpdatedUtc": "2026-12-20 14:22 UTC",
-    "comparisonPeriod": "Dec 19 \u2013 Dec 20, 2026",
+    "lastUpdated": "2026-12-21T01:27:16.886574+05:30",
+    "lastUpdatedFormatted": "Dec 21, 2026 at 01:27 AM IST",
+    "lastUpdatedUtc": "2026-12-20 19:57 UTC",
+    "comparisonPeriod": "Dec 20 \u2013 Dec 21, 2026",
     "stats": {
-        "totalIOCs": 103251,
+        "totalIOCs": 106249,
         "byType": {
             "url": 39225,
-            "ip": 50056,
+            "ip": 51048,
             "hash": 641,
             "domain": 2158,
-            "ssl-cert": 10637,
-            "ip-range": 534
+            "ssl-cert": 11413,
+            "ip-range": 1764
         },
         "byVendor": {
             "OpenPhish": 3538,
             "Malware Bazaar": 476,
-            "Spamhaus DROP": 534,
-            "CINS Army": 36919,
-            "Blocklist.de": 10587,
+            "Spamhaus DROP": 1764,
+            "CINS Army": 37665,
+            "Blocklist.de": 10833,
             "URLhaus": 34528,
             "ThreatFox": 6027,
             "Feodo Tracker": 5,
-            "SSL Blacklist": 10637
+            "SSL Blacklist": 11413
         },
         "topMalware": [
             {
-                "name": "AsyncRAT",
-                "count": 1594,
+                "name": "Vidar",
+                "count": 1796,
                 "types": [
                     "ssl-cert",
-                    "domain",
-                    "ip",
-                    "hash"
+                    "url",
+                    "hash",
+                    "domain"
                 ]
             },
             {
-                "name": "Vidar",
-                "count": 1581,
+                "name": "AsyncRAT",
+                "count": 1629,
                 "types": [
+                    "ip",
                     "ssl-cert",
-                    "domain",
-                    "url",
-                    "hash"
+                    "hash",
+                    "domain"
                 ]
             },
             {
                 "name": "Cobalt Strike",
                 "count": 1183,
                 "types": [
-                    "domain",
                     "ip",
-                    "hash"
+                    "hash",
+                    "domain"
                 ]
             },
             {
@@ -64,6 +64,14 @@ window.threatIntelData = {
                 "count": 737,
                 "types": [
                     "ssl-cert"
+                ]
+            },
+            {
+                "name": "QuasarRAT",
+                "count": 732,
+                "types": [
+                    "ssl-cert",
+                    "hash"
                 ]
             },
             {
@@ -75,8 +83,15 @@ window.threatIntelData = {
                 ]
             },
             {
-                "name": "QuasarRAT",
-                "count": 686,
+                "name": "OffLoader",
+                "count": 589,
+                "types": [
+                    "ssl-cert"
+                ]
+            },
+            {
+                "name": "ConnectWise",
+                "count": 561,
                 "types": [
                     "ssl-cert",
                     "hash"
@@ -84,37 +99,22 @@ window.threatIntelData = {
             },
             {
                 "name": "LummaStealer",
-                "count": 550,
-                "types": [
-                    "ssl-cert"
-                ]
-            },
-            {
-                "name": "ConnectWise",
-                "count": 506,
-                "types": [
-                    "ssl-cert",
-                    "hash"
-                ]
-            },
-            {
-                "name": "OffLoader",
-                "count": 499,
+                "count": 558,
                 "types": [
                     "ssl-cert"
                 ]
             },
             {
                 "name": "PureRAT",
-                "count": 427,
+                "count": 461,
                 "types": [
-                    "ssl-cert",
-                    "ip"
+                    "ip",
+                    "ssl-cert"
                 ]
             },
             {
                 "name": "Malware",
-                "count": 409,
+                "count": 447,
                 "types": [
                     "ssl-cert"
                 ]
@@ -128,10 +128,10 @@ window.threatIntelData = {
             },
             {
                 "name": "DCRat",
-                "count": 349,
+                "count": 351,
                 "types": [
-                    "ssl-cert",
-                    "ip"
+                    "ip",
+                    "ssl-cert"
                 ]
             },
             {
@@ -152,348 +152,348 @@ window.threatIntelData = {
         "recentIOCs": [
             {
                 "type": "ssl-cert",
-                "indicator": "ca762af05d70b15789214db60a0f775de37c7b29",
-                "description": "Malicious SSL certificate - Malware C&C",
-                "timestamp": "2026-11-27 07:07:22",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
-                "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
-                ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "Malware",
-                "confidence": "High"
-            },
-            {
-                "type": "ssl-cert",
-                "indicator": "46cd17fe66d9e90a333b3d8544ad6e1ac3ced580",
-                "description": "Malicious SSL certificate - FunStealer C&C",
-                "timestamp": "2026-11-19 19:26:13",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
-                "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
-                ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "FunStealer",
-                "confidence": "High"
-            },
-            {
-                "type": "ssl-cert",
-                "indicator": "1fcc1376b18842bcd8ce9078371843dc9b55ea2b",
-                "description": "Malicious SSL certificate - FunStealer C&C",
-                "timestamp": "2026-11-19 19:26:12",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
-                "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
-                ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "FunStealer",
-                "confidence": "High"
-            },
-            {
-                "type": "ssl-cert",
-                "indicator": "47f4d9c4606c19ddd4c053e84b27e76965058fe8",
-                "description": "Malicious SSL certificate - FunStealer C&C",
-                "timestamp": "2026-11-19 19:25:01",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
-                "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
-                ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "FunStealer",
-                "confidence": "High"
-            },
-            {
-                "type": "ssl-cert",
-                "indicator": "58af3cc8f1ab7b9b4d02c23b5ac169d498cbddbc",
-                "description": "Malicious SSL certificate - SheetRAT C&C",
-                "timestamp": "2026-11-19 15:04:01",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
-                "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
-                ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "SheetRAT",
-                "confidence": "High"
-            },
-            {
-                "type": "ssl-cert",
-                "indicator": "ede2b62ea65aa4d5b6751f6fdb3702f7f55f730a",
-                "description": "Malicious SSL certificate - Malware C&C",
-                "timestamp": "2026-11-19 15:01:31",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
-                "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
-                ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "Malware",
-                "confidence": "High"
-            },
-            {
-                "type": "ssl-cert",
-                "indicator": "70e1fb9b59e223a1d2e45d12b8dbb7f4dd28d1ac",
-                "description": "Malicious SSL certificate - RevStealer C&C",
-                "timestamp": "2026-11-19 14:57:55",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
-                "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
-                ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "RevStealer",
-                "confidence": "High"
-            },
-            {
-                "type": "ssl-cert",
-                "indicator": "ffd76c5a5ab1a81486a34ea5532ba2d5acef9995",
-                "description": "Malicious SSL certificate - RevStealer C&C",
-                "timestamp": "2026-11-19 14:47:34",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
-                "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
-                ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "RevStealer",
-                "confidence": "High"
-            },
-            {
-                "type": "ssl-cert",
-                "indicator": "4815c51736189179ad892b69abe7f44560919e45",
-                "description": "Malicious SSL certificate - RevStealer C&C",
-                "timestamp": "2026-11-19 14:46:41",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
-                "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
-                ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "RevStealer",
-                "confidence": "High"
-            },
-            {
-                "type": "ssl-cert",
-                "indicator": "592d114b8c8f239bc3e0cc38f7e458a07290fa86",
-                "description": "Malicious SSL certificate - DCRat C&C",
-                "timestamp": "2026-11-19 14:40:59",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
-                "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
-                ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "DCRat",
-                "confidence": "High"
-            },
-            {
-                "type": "ssl-cert",
-                "indicator": "4fd67b1aa3023f5b6af9caa4437d22d61100a3a3",
-                "description": "Malicious SSL certificate - OffLoader C&C",
-                "timestamp": "2026-11-19 14:40:36",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
-                "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
-                ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "OffLoader",
-                "confidence": "High"
-            },
-            {
-                "type": "ssl-cert",
-                "indicator": "6c2bc0ebdd7952188d93e5a37784fd1463518ed4",
-                "description": "Malicious SSL certificate - OffLoader C&C",
-                "timestamp": "2026-11-19 14:39:51",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
-                "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
-                ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "OffLoader",
-                "confidence": "High"
-            },
-            {
-                "type": "ssl-cert",
-                "indicator": "1db9370892739b6e96aca4c7474e4f2acb01ba1d",
+                "indicator": "611441266f8dfe1b47f0f7e6aa504617e1f4d981",
                 "description": "Malicious SSL certificate - Vidar C&C",
-                "timestamp": "2026-11-19 14:38:47",
+                "timestamp": "2026-11-28 07:28:04",
                 "source": "SSL Blacklist",
                 "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
+                "analysisTime": "2026-12-21 01:27 IST",
                 "tags": [
                     "ssl",
                     "certificate",
                     "c2"
                 ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
                 "campaign": "Vidar",
                 "confidence": "High"
             },
             {
                 "type": "ssl-cert",
-                "indicator": "38d87ea5d7bfa642d74712be1d9be179ad76fead",
-                "description": "Malicious SSL certificate - PureLogsStealer C&C",
-                "timestamp": "2026-11-19 14:38:41",
+                "indicator": "8602c6e50940880e8f3ba1d9f53ad97b481c1617",
+                "description": "Malicious SSL certificate - Malware distribution",
+                "timestamp": "2026-11-21 07:59:31",
                 "source": "SSL Blacklist",
                 "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
+                "analysisTime": "2026-12-21 01:27 IST",
                 "tags": [
                     "ssl",
                     "certificate",
                     "c2"
                 ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "Malware",
+                "confidence": "High"
+            },
+            {
+                "type": "ssl-cert",
+                "indicator": "d66a7599fc875b9ca6633470adadfa8cc5b9c04f",
+                "description": "Malicious SSL certificate - Malware C&C",
+                "timestamp": "2026-11-20 09:57:04",
+                "source": "SSL Blacklist",
+                "sourceUrl": "https://sslbl.abuse.ch/",
+                "analysisTime": "2026-12-21 01:27 IST",
+                "tags": [
+                    "ssl",
+                    "certificate",
+                    "c2"
+                ],
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "Malware",
+                "confidence": "High"
+            },
+            {
+                "type": "ssl-cert",
+                "indicator": "391c96cd00389c4b285f60567adb3a3531009fc9",
+                "description": "Malicious SSL certificate - Malware C&C",
+                "timestamp": "2026-11-20 09:54:36",
+                "source": "SSL Blacklist",
+                "sourceUrl": "https://sslbl.abuse.ch/",
+                "analysisTime": "2026-12-21 01:27 IST",
+                "tags": [
+                    "ssl",
+                    "certificate",
+                    "c2"
+                ],
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "Malware",
+                "confidence": "High"
+            },
+            {
+                "type": "ssl-cert",
+                "indicator": "b80e467af83941a4aa1ebfd18d737059e6ade74f",
+                "description": "Malicious SSL certificate - Malware C&C",
+                "timestamp": "2026-11-20 09:50:52",
+                "source": "SSL Blacklist",
+                "sourceUrl": "https://sslbl.abuse.ch/",
+                "analysisTime": "2026-12-21 01:27 IST",
+                "tags": [
+                    "ssl",
+                    "certificate",
+                    "c2"
+                ],
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "Malware",
+                "confidence": "High"
+            },
+            {
+                "type": "ssl-cert",
+                "indicator": "c333a3d828305b2a8f6d4f5646774ee30f0be065",
+                "description": "Malicious SSL certificate - OffLoader C&C",
+                "timestamp": "2026-11-20 08:20:10",
+                "source": "SSL Blacklist",
+                "sourceUrl": "https://sslbl.abuse.ch/",
+                "analysisTime": "2026-12-21 01:27 IST",
+                "tags": [
+                    "ssl",
+                    "certificate",
+                    "c2"
+                ],
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "OffLoader",
+                "confidence": "High"
+            },
+            {
+                "type": "ssl-cert",
+                "indicator": "c3c9181f153a966d5e57ac0da2caa02ee0268451",
+                "description": "Malicious SSL certificate - Vidar C&C",
+                "timestamp": "2026-11-20 08:19:15",
+                "source": "SSL Blacklist",
+                "sourceUrl": "https://sslbl.abuse.ch/",
+                "analysisTime": "2026-12-21 01:27 IST",
+                "tags": [
+                    "ssl",
+                    "certificate",
+                    "c2"
+                ],
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "Vidar",
+                "confidence": "High"
+            },
+            {
+                "type": "ssl-cert",
+                "indicator": "d07fefbb493d25b4e602bd75a5f847a76ce8817a",
+                "description": "Malicious SSL certificate - Vidar C&C",
+                "timestamp": "2026-11-20 08:18:44",
+                "source": "SSL Blacklist",
+                "sourceUrl": "https://sslbl.abuse.ch/",
+                "analysisTime": "2026-12-21 01:27 IST",
+                "tags": [
+                    "ssl",
+                    "certificate",
+                    "c2"
+                ],
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "Vidar",
+                "confidence": "High"
+            },
+            {
+                "type": "ssl-cert",
+                "indicator": "162ae181924c0382ac8c4d1b59bd2a5ab71d68f2",
+                "description": "Malicious SSL certificate - Malware distribution",
+                "timestamp": "2026-11-20 08:18:25",
+                "source": "SSL Blacklist",
+                "sourceUrl": "https://sslbl.abuse.ch/",
+                "analysisTime": "2026-12-21 01:27 IST",
+                "tags": [
+                    "ssl",
+                    "certificate",
+                    "c2"
+                ],
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "Malware",
+                "confidence": "High"
+            },
+            {
+                "type": "ssl-cert",
+                "indicator": "6e5c85d2f880211cfc2b36d1e5140890c1a26399",
+                "description": "Malicious SSL certificate - PureLogsStealer C&C",
+                "timestamp": "2026-11-20 08:17:49",
+                "source": "SSL Blacklist",
+                "sourceUrl": "https://sslbl.abuse.ch/",
+                "analysisTime": "2026-12-21 01:27 IST",
+                "tags": [
+                    "ssl",
+                    "certificate",
+                    "c2"
+                ],
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
                 "campaign": "PureLogsStealer",
                 "confidence": "High"
             },
             {
                 "type": "ssl-cert",
-                "indicator": "bcf99cb2b7ea392a9942e31d37f86140eb712e1a",
-                "description": "Malicious SSL certificate - Malware C&C",
-                "timestamp": "2026-11-19 14:37:51",
-                "source": "SSL Blacklist",
-                "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
-                "tags": [
-                    "ssl",
-                    "certificate",
-                    "c2"
-                ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "Malware",
-                "confidence": "High"
-            },
-            {
-                "type": "ssl-cert",
-                "indicator": "6cdd0a6d904b5b82cf3bd1f07c29d7f1a0d40b22",
+                "indicator": "09d1e05f957a313204823679e8b23199ddfd85d1",
                 "description": "Malicious SSL certificate - Vidar C&C",
-                "timestamp": "2026-11-19 14:35:02",
+                "timestamp": "2026-11-20 08:17:46",
                 "source": "SSL Blacklist",
                 "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
+                "analysisTime": "2026-12-21 01:27 IST",
                 "tags": [
                     "ssl",
                     "certificate",
                     "c2"
                 ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
                 "campaign": "Vidar",
                 "confidence": "High"
             },
             {
                 "type": "ssl-cert",
-                "indicator": "d54dc8d59374d75ec7cd457b990eeb31dd4593a8",
-                "description": "Malicious SSL certificate - Vidar C&C",
-                "timestamp": "2026-11-19 14:34:35",
+                "indicator": "311d90972082954ffd0a2da52a40209f4ded4de8",
+                "description": "Malicious SSL certificate - RemusStealer C&C",
+                "timestamp": "2026-11-20 07:58:06",
                 "source": "SSL Blacklist",
                 "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
+                "analysisTime": "2026-12-21 01:27 IST",
                 "tags": [
                     "ssl",
                     "certificate",
                     "c2"
                 ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "Vidar",
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "RemusStealer",
                 "confidence": "High"
             },
             {
                 "type": "ssl-cert",
-                "indicator": "3c7781a932aaafc44552a9ba67d2d4cece68df70",
-                "description": "Malicious SSL certificate - AsyncRAT C&C",
-                "timestamp": "2026-11-19 14:34:14",
+                "indicator": "d41dff333ce19bcd2d80a26d9df47718e65e421a",
+                "description": "Malicious SSL certificate - RemusStealer C&C",
+                "timestamp": "2026-11-20 07:58:05",
                 "source": "SSL Blacklist",
                 "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
+                "analysisTime": "2026-12-21 01:27 IST",
                 "tags": [
                     "ssl",
                     "certificate",
                     "c2"
                 ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "AsyncRAT",
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "RemusStealer",
                 "confidence": "High"
             },
             {
                 "type": "ssl-cert",
-                "indicator": "bfab9cec77144e041b46102221b3449737c24d4a",
-                "description": "Malicious SSL certificate - Vidar C&C",
-                "timestamp": "2026-11-19 14:29:10",
+                "indicator": "3978f94a567a7ef1f78b59b404b3794a724bd7da",
+                "description": "Malicious SSL certificate - RemusStealer C&C",
+                "timestamp": "2026-11-20 07:58:04",
                 "source": "SSL Blacklist",
                 "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
+                "analysisTime": "2026-12-21 01:27 IST",
                 "tags": [
                     "ssl",
                     "certificate",
                     "c2"
                 ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "Vidar",
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "RemusStealer",
                 "confidence": "High"
             },
             {
                 "type": "ssl-cert",
-                "indicator": "b87450ca105a8f7fe1936ac4a8690d7d8c549aab",
-                "description": "Malicious SSL certificate - Vidar C&C",
-                "timestamp": "2026-11-19 14:26:56",
+                "indicator": "c18c0c3de038ac37fee18f385a8396789ffe7867",
+                "description": "Malicious SSL certificate - FunStealer C&C",
+                "timestamp": "2026-11-13 19:52:03",
                 "source": "SSL Blacklist",
                 "sourceUrl": "https://sslbl.abuse.ch/",
-                "analysisTime": "2026-12-20 19:52 IST",
+                "analysisTime": "2026-12-21 01:27 IST",
                 "tags": [
                     "ssl",
                     "certificate",
                     "c2"
                 ],
-                "addedAt": "2026-12-20T19:52:25.652655+05:30",
-                "campaign": "Vidar",
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "FunStealer",
+                "confidence": "High"
+            },
+            {
+                "type": "ssl-cert",
+                "indicator": "6627379996ae380572b3d2893ff2f2f377def6ec",
+                "description": "Malicious SSL certificate - FunStealer C&C",
+                "timestamp": "2026-11-13 19:52:01",
+                "source": "SSL Blacklist",
+                "sourceUrl": "https://sslbl.abuse.ch/",
+                "analysisTime": "2026-12-21 01:27 IST",
+                "tags": [
+                    "ssl",
+                    "certificate",
+                    "c2"
+                ],
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "FunStealer",
+                "confidence": "High"
+            },
+            {
+                "type": "ssl-cert",
+                "indicator": "262c1f81aee686adb3f6fc3a17951096265bf1b0",
+                "description": "Malicious SSL certificate - FunStealer C&C",
+                "timestamp": "2026-11-13 19:50:49",
+                "source": "SSL Blacklist",
+                "sourceUrl": "https://sslbl.abuse.ch/",
+                "analysisTime": "2026-12-21 01:27 IST",
+                "tags": [
+                    "ssl",
+                    "certificate",
+                    "c2"
+                ],
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "FunStealer",
+                "confidence": "High"
+            },
+            {
+                "type": "ssl-cert",
+                "indicator": "9c24fe0ff6b7d2e3cd6fba2446f7ba0e4d18b737",
+                "description": "Malicious SSL certificate - FunStealer C&C",
+                "timestamp": "2026-11-13 13:26:25",
+                "source": "SSL Blacklist",
+                "sourceUrl": "https://sslbl.abuse.ch/",
+                "analysisTime": "2026-12-21 01:27 IST",
+                "tags": [
+                    "ssl",
+                    "certificate",
+                    "c2"
+                ],
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "FunStealer",
+                "confidence": "High"
+            },
+            {
+                "type": "ssl-cert",
+                "indicator": "0799f487e606540102c11948be32f12439eee1ec",
+                "description": "Malicious SSL certificate - FunStealer C&C",
+                "timestamp": "2026-11-13 13:26:24",
+                "source": "SSL Blacklist",
+                "sourceUrl": "https://sslbl.abuse.ch/",
+                "analysisTime": "2026-12-21 01:27 IST",
+                "tags": [
+                    "ssl",
+                    "certificate",
+                    "c2"
+                ],
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "FunStealer",
+                "confidence": "High"
+            },
+            {
+                "type": "ssl-cert",
+                "indicator": "9d0751a9eab469ff9a399a086ea2531b3c22dc30",
+                "description": "Malicious SSL certificate - OffLoader C&C",
+                "timestamp": "2026-11-13 08:31:07",
+                "source": "SSL Blacklist",
+                "sourceUrl": "https://sslbl.abuse.ch/",
+                "analysisTime": "2026-12-21 01:27 IST",
+                "tags": [
+                    "ssl",
+                    "certificate",
+                    "c2"
+                ],
+                "addedAt": "2026-12-21T01:27:14.535640+05:30",
+                "campaign": "OffLoader",
                 "confidence": "High"
             }
         ],
-        "lastUpdated": "2026-12-20T19:52:28.456118+05:30",
-        "lastUpdatedFormatted": "Dec 20, 2026 at 07:52 PM IST",
-        "lastUpdatedUtc": "2026-12-20 14:22 UTC"
+        "lastUpdated": "2026-12-21T01:27:16.886574+05:30",
+        "lastUpdatedFormatted": "Dec 21, 2026 at 01:27 AM IST",
+        "lastUpdatedUtc": "2026-12-20 19:57 UTC"
     },
     "vendors": {
         "OpenPhish": {
@@ -507,7 +507,7 @@ window.threatIntelData = {
             "stats": {
                 "total": 3538,
                 "newInLastHour": 300,
-                "lastUpdate": "2026-12-20 14:22 UTC",
+                "lastUpdate": "2026-12-20 19:57 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -533,7 +533,7 @@ window.threatIntelData = {
             "stats": {
                 "total": 476,
                 "newInLastHour": 0,
-                "lastUpdate": "2026-12-20 14:22 UTC",
+                "lastUpdate": "2026-12-20 19:57 UTC",
                 "isStale": true,
                 "feedStatus": "stale"
             },
@@ -552,14 +552,14 @@ window.threatIntelData = {
             "description": "Don't Route Or Peer - hijacked/leased IP ranges controlled by criminals. Industry-standard malicious IP blocklist.",
             "website": "https://www.spamhaus.org/",
             "updateFrequency": "Daily",
-            "iocCount": 534,
+            "iocCount": 1764,
             "iocDataUrl": "https://thehgtech.com/ioc-data/spamhaus-drop.json",
             "isStale": false,
             "feedStatus": "active",
             "stats": {
-                "total": 534,
-                "newInLastHour": 2,
-                "lastUpdate": "2026-12-20 14:22 UTC",
+                "total": 1764,
+                "newInLastHour": 1230,
+                "lastUpdate": "2026-12-20 19:57 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -567,25 +567,25 @@ window.threatIntelData = {
                 "ip-range"
             ],
             "sampleIndicators": [
+                "1.10.16.0/20",
+                "1.19.0.0/16",
+                "1.32.128.0/18",
                 "2.26.75.0/24",
-                "2.27.5.0/24",
-                "2.58.56.0/24",
-                "2.59.152.0/24",
-                "2.59.153.0/24"
+                "2.27.5.0/24"
             ]
         },
         "CINS Army": {
             "description": "Malicious IPs from CINS Army threat intelligence. Fast-updating list of confirmed attackers.",
             "website": "http://cinsscore.com/",
             "updateFrequency": "Every 15 minutes",
-            "iocCount": 36919,
+            "iocCount": 37665,
             "iocDataUrl": "https://thehgtech.com/ioc-data/cins-army.json",
             "isStale": false,
             "feedStatus": "active",
             "stats": {
-                "total": 36919,
+                "total": 37665,
                 "newInLastHour": 15000,
-                "lastUpdate": "2026-12-20 14:22 UTC",
+                "lastUpdate": "2026-12-20 19:57 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -595,23 +595,23 @@ window.threatIntelData = {
             "sampleIndicators": [
                 "1[.]117[.]58[.]78",
                 "1[.]13[.]79[.]252",
-                "1[.]193[.]63[.]233",
-                "1[.]193[.]63[.]41",
-                "1[.]199[.]73[.]34"
+                "1[.]14[.]3[.]170",
+                "1[.]15[.]14[.]29",
+                "1[.]193[.]63[.]125"
             ]
         },
         "Blocklist.de": {
             "description": "IPs conducting SSH brute-force attacks. Community-reported attackers targeting SSH services.",
             "website": "https://www.blocklist.de/",
             "updateFrequency": "Hourly",
-            "iocCount": 10587,
+            "iocCount": 10833,
             "iocDataUrl": "https://thehgtech.com/ioc-data/blocklist-de.json",
             "isStale": false,
             "feedStatus": "active",
             "stats": {
-                "total": 10587,
-                "newInLastHour": 4543,
-                "lastUpdate": "2026-12-20 14:22 UTC",
+                "total": 10833,
+                "newInLastHour": 4649,
+                "lastUpdate": "2026-12-20 19:57 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -637,7 +637,7 @@ window.threatIntelData = {
             "stats": {
                 "total": 34528,
                 "newInLastHour": 0,
-                "lastUpdate": "2026-12-20 14:22 UTC",
+                "lastUpdate": "2026-12-20 19:57 UTC",
                 "isStale": true,
                 "feedStatus": "stale"
             },
@@ -663,15 +663,15 @@ window.threatIntelData = {
             "stats": {
                 "total": 6027,
                 "newInLastHour": 0,
-                "lastUpdate": "2026-12-20 14:22 UTC",
+                "lastUpdate": "2026-12-20 19:57 UTC",
                 "isStale": true,
                 "feedStatus": "stale"
             },
             "types": [
-                "url",
-                "domain",
                 "ip",
-                "hash"
+                "url",
+                "hash",
+                "domain"
             ],
             "sampleIndicators": [
                 "b4ec1ea1528a1cf690b1067a214751cfee1ef0eca037c7989b4bef17fbf6b53b",
@@ -692,7 +692,7 @@ window.threatIntelData = {
             "stats": {
                 "total": 5,
                 "newInLastHour": 5,
-                "lastUpdate": "2026-12-20 14:22 UTC",
+                "lastUpdate": "2026-12-20 19:57 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -711,14 +711,14 @@ window.threatIntelData = {
             "description": "Malicious SSL certificates used by botnet C2 servers. Helps detect encrypted malware communications.",
             "website": "https://sslbl.abuse.ch/",
             "updateFrequency": "Daily",
-            "iocCount": 10637,
+            "iocCount": 11413,
             "iocDataUrl": "https://thehgtech.com/ioc-data/ssl-blacklist.json",
             "isStale": false,
             "feedStatus": "active",
             "stats": {
-                "total": 10637,
-                "newInLastHour": 479,
-                "lastUpdate": "2026-12-20 14:22 UTC",
+                "total": 11413,
+                "newInLastHour": 776,
+                "lastUpdate": "2026-12-20 19:57 UTC",
                 "isStale": false,
                 "feedStatus": "active"
             },
@@ -737,1711 +737,1711 @@ window.threatIntelData = {
     "overview": [
         {
             "type": "ssl-cert",
-            "indicator": "ca762af05d70b15789214db60a0f775de37c7b29",
-            "description": "Malicious SSL certificate - Malware C&C",
-            "timestamp": "2026-11-27 07:07:22",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Malware",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "46cd17fe66d9e90a333b3d8544ad6e1ac3ced580",
-            "description": "Malicious SSL certificate - FunStealer C&C",
-            "timestamp": "2026-11-19 19:26:13",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "FunStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "1fcc1376b18842bcd8ce9078371843dc9b55ea2b",
-            "description": "Malicious SSL certificate - FunStealer C&C",
-            "timestamp": "2026-11-19 19:26:12",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "FunStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "47f4d9c4606c19ddd4c053e84b27e76965058fe8",
-            "description": "Malicious SSL certificate - FunStealer C&C",
-            "timestamp": "2026-11-19 19:25:01",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "FunStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "58af3cc8f1ab7b9b4d02c23b5ac169d498cbddbc",
-            "description": "Malicious SSL certificate - SheetRAT C&C",
-            "timestamp": "2026-11-19 15:04:01",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "SheetRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "ede2b62ea65aa4d5b6751f6fdb3702f7f55f730a",
-            "description": "Malicious SSL certificate - Malware C&C",
-            "timestamp": "2026-11-19 15:01:31",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Malware",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "70e1fb9b59e223a1d2e45d12b8dbb7f4dd28d1ac",
-            "description": "Malicious SSL certificate - RevStealer C&C",
-            "timestamp": "2026-11-19 14:57:55",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "RevStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "ffd76c5a5ab1a81486a34ea5532ba2d5acef9995",
-            "description": "Malicious SSL certificate - RevStealer C&C",
-            "timestamp": "2026-11-19 14:47:34",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "RevStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "4815c51736189179ad892b69abe7f44560919e45",
-            "description": "Malicious SSL certificate - RevStealer C&C",
-            "timestamp": "2026-11-19 14:46:41",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "RevStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "592d114b8c8f239bc3e0cc38f7e458a07290fa86",
-            "description": "Malicious SSL certificate - DCRat C&C",
-            "timestamp": "2026-11-19 14:40:59",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "DCRat",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "4fd67b1aa3023f5b6af9caa4437d22d61100a3a3",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-11-19 14:40:36",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "6c2bc0ebdd7952188d93e5a37784fd1463518ed4",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-11-19 14:39:51",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "1db9370892739b6e96aca4c7474e4f2acb01ba1d",
+            "indicator": "611441266f8dfe1b47f0f7e6aa504617e1f4d981",
             "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-19 14:38:47",
+            "timestamp": "2026-11-28 07:28:04",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "Vidar",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "38d87ea5d7bfa642d74712be1d9be179ad76fead",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-11-19 14:38:41",
+            "indicator": "8602c6e50940880e8f3ba1d9f53ad97b481c1617",
+            "description": "Malicious SSL certificate - Malware distribution",
+            "timestamp": "2026-11-21 07:59:31",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Malware",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "d66a7599fc875b9ca6633470adadfa8cc5b9c04f",
+            "description": "Malicious SSL certificate - Malware C&C",
+            "timestamp": "2026-11-20 09:57:04",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Malware",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "391c96cd00389c4b285f60567adb3a3531009fc9",
+            "description": "Malicious SSL certificate - Malware C&C",
+            "timestamp": "2026-11-20 09:54:36",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Malware",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "b80e467af83941a4aa1ebfd18d737059e6ade74f",
+            "description": "Malicious SSL certificate - Malware C&C",
+            "timestamp": "2026-11-20 09:50:52",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Malware",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "c333a3d828305b2a8f6d4f5646774ee30f0be065",
+            "description": "Malicious SSL certificate - OffLoader C&C",
+            "timestamp": "2026-11-20 08:20:10",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "OffLoader",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "c3c9181f153a966d5e57ac0da2caa02ee0268451",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-11-20 08:19:15",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "d07fefbb493d25b4e602bd75a5f847a76ce8817a",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-11-20 08:18:44",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "162ae181924c0382ac8c4d1b59bd2a5ab71d68f2",
+            "description": "Malicious SSL certificate - Malware distribution",
+            "timestamp": "2026-11-20 08:18:25",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Malware",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "6e5c85d2f880211cfc2b36d1e5140890c1a26399",
+            "description": "Malicious SSL certificate - PureLogsStealer C&C",
+            "timestamp": "2026-11-20 08:17:49",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "PureLogsStealer",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "bcf99cb2b7ea392a9942e31d37f86140eb712e1a",
-            "description": "Malicious SSL certificate - Malware C&C",
-            "timestamp": "2026-11-19 14:37:51",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Malware",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "6cdd0a6d904b5b82cf3bd1f07c29d7f1a0d40b22",
+            "indicator": "09d1e05f957a313204823679e8b23199ddfd85d1",
             "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-19 14:35:02",
+            "timestamp": "2026-11-20 08:17:46",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "Vidar",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "d54dc8d59374d75ec7cd457b990eeb31dd4593a8",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-19 14:34:35",
+            "indicator": "311d90972082954ffd0a2da52a40209f4ded4de8",
+            "description": "Malicious SSL certificate - RemusStealer C&C",
+            "timestamp": "2026-11-20 07:58:06",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "RemusStealer",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "3c7781a932aaafc44552a9ba67d2d4cece68df70",
-            "description": "Malicious SSL certificate - AsyncRAT C&C",
-            "timestamp": "2026-11-19 14:34:14",
+            "indicator": "d41dff333ce19bcd2d80a26d9df47718e65e421a",
+            "description": "Malicious SSL certificate - RemusStealer C&C",
+            "timestamp": "2026-11-20 07:58:05",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "AsyncRAT",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "RemusStealer",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "bfab9cec77144e041b46102221b3449737c24d4a",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-19 14:29:10",
+            "indicator": "3978f94a567a7ef1f78b59b404b3794a724bd7da",
+            "description": "Malicious SSL certificate - RemusStealer C&C",
+            "timestamp": "2026-11-20 07:58:04",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "RemusStealer",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "b87450ca105a8f7fe1936ac4a8690d7d8c549aab",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-19 14:26:56",
+            "indicator": "c18c0c3de038ac37fee18f385a8396789ffe7867",
+            "description": "Malicious SSL certificate - FunStealer C&C",
+            "timestamp": "2026-11-13 19:52:03",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "FunStealer",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "dacd0b341a6ba567988cec40c37f01ef29c68d07",
+            "indicator": "6627379996ae380572b3d2893ff2f2f377def6ec",
+            "description": "Malicious SSL certificate - FunStealer C&C",
+            "timestamp": "2026-11-13 19:52:01",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "FunStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "262c1f81aee686adb3f6fc3a17951096265bf1b0",
+            "description": "Malicious SSL certificate - FunStealer C&C",
+            "timestamp": "2026-11-13 19:50:49",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "FunStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "9c24fe0ff6b7d2e3cd6fba2446f7ba0e4d18b737",
+            "description": "Malicious SSL certificate - FunStealer C&C",
+            "timestamp": "2026-11-13 13:26:25",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "FunStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "0799f487e606540102c11948be32f12439eee1ec",
+            "description": "Malicious SSL certificate - FunStealer C&C",
+            "timestamp": "2026-11-13 13:26:24",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "FunStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "9d0751a9eab469ff9a399a086ea2531b3c22dc30",
+            "description": "Malicious SSL certificate - OffLoader C&C",
+            "timestamp": "2026-11-13 08:31:07",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "OffLoader",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "955d88cd421ad19859f6015a6ba3ea81e07b510c",
+            "description": "Malicious SSL certificate - PureLogsStealer C&C",
+            "timestamp": "2026-11-13 08:30:13",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "PureLogsStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "45972ca5b00612d1f51e51325f7662d60cdd7860",
             "description": "Malicious SSL certificate - WARDENStealer C&C",
-            "timestamp": "2026-11-19 08:46:59",
+            "timestamp": "2026-11-13 08:28:49",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "WARDENStealer",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "781fbc5f21c8ee7fcf30f9a1418121dba1967a84",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-19 08:32:05",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "bbc92da2f65ac8416cfa1cf1796a8c77b7d6702f",
-            "description": "Malicious SSL certificate - WeedStealer C&C",
-            "timestamp": "2026-11-19 08:30:49",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "WeedStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "099d0aa13d2c75b25f09bb1315ea83bef301a26c",
-            "description": "Malicious SSL certificate - WeedStealer C&C",
-            "timestamp": "2026-11-19 08:30:05",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "WeedStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "ef3db89846fa204ef65b0c88ca2b3ced5705ba11",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-19 07:18:51",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "81d9dfcd66de9aa45077d1ab1ecd683e2963a277",
+            "indicator": "adc24b6b9445798ed026d417fe423b72aa290ebc",
             "description": "Malicious SSL certificate - WARDENStealer C&C",
-            "timestamp": "2026-11-19 07:08:17",
+            "timestamp": "2026-11-13 08:28:46",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "WARDENStealer",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "c197cc60215219ca6d3781953e16ed060be8ed9a",
-            "description": "Malicious SSL certificate - ACRStealer C&C",
-            "timestamp": "2026-11-12 09:40:02",
+            "indicator": "041028a7248ce181b5c083d17d31ef9443364b70",
+            "description": "Malicious SSL certificate - WARDENStealer C&C",
+            "timestamp": "2026-11-13 08:28:43",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "ACRStealer",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "WARDENStealer",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "5961621983c7a3175a43032505457983fd0422f5",
-            "description": "Malicious SSL certificate - ACRStealer C&C",
-            "timestamp": "2026-11-12 09:38:17",
+            "indicator": "0335d3d009c55ea6f49e57aeb54fbdb84e5def8e",
+            "description": "Malicious SSL certificate - FunStealer C&C",
+            "timestamp": "2026-11-13 08:27:01",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "ACRStealer",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "FunStealer",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "206699fd6ec97741dcdfe7d8ff2a066f1788a3f7",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-11-12 09:33:43",
+            "indicator": "d313c92a2c0c535a7b60359f758b0032db60b99b",
+            "description": "Malicious SSL certificate - FunStealer C&C",
+            "timestamp": "2026-11-13 08:27:00",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "ConnectWise",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "FunStealer",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "0f01c1b3f102f81f42772aed3893c2c9e0f48fb7",
-            "description": "Malicious SSL certificate - ACRStealer C&C",
-            "timestamp": "2026-11-12 09:09:12",
+            "indicator": "187d60de02b8184158547240aec75f31b8e93a27",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-11-13 07:31:05",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "ACRStealer",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "8850bca458b507876f7d39297d44bdb1634ba915",
+            "indicator": "e637e68e3a9cdbe38b1c1c3ca411596797a0fd66",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-11-13 07:29:45",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "07e76b646820ea12065b4aa925d2a7e31f2b0841",
+            "description": "Malicious SSL certificate - RevStealer C&C",
+            "timestamp": "2026-11-06 10:47:34",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "RevStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "662893890b7e8b8f238a39783415f9f744e29175",
+            "description": "Malicious SSL certificate - RevStealer C&C",
+            "timestamp": "2026-11-06 10:46:49",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "RevStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "0afd01382371c84a699766d7f0b736e9440faee6",
             "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-11-12 09:05:56",
+            "timestamp": "2026-11-06 10:45:19",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "PureLogsStealer",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "2d5618f557611ad38b3addcb60b3e7424006b79b",
+            "indicator": "7b10bb2a42505df013247e7fde6b36f4f60ee924",
             "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-12 09:05:33",
+            "timestamp": "2026-11-06 10:42:29",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "Vidar",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "7cf49de496a65869f8cf0c0b6a12c6fa5ab1c70f",
+            "indicator": "de47608bc00bb94984b4e123585b7e8be37bf8b4",
             "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-12 09:04:22",
+            "timestamp": "2026-11-06 10:42:11",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "Vidar",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "d81ba5307163e9ab6460623840036fff7d856104",
+            "indicator": "043d265d8ee6e5c1c8954108716125c638f33752",
             "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-12 09:00:57",
+            "timestamp": "2026-11-06 07:05:29",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "Vidar",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "3c9cf61da071dea44abcb047a6290104588fb791",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-12 09:00:22",
+            "indicator": "063a72d2da624ba373a1afe5323a674af705bd02",
+            "description": "Malicious SSL certificate - RevStealer C&C",
+            "timestamp": "2026-11-06 06:47:58",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "RevStealer",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "dc26a2f39a41b1f6341aea0fb4cdbe57ff564917",
+            "indicator": "e3d64b032db0b875f594b12eb9ad7a624e768383",
             "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-12 07:31:43",
+            "timestamp": "2026-11-06 06:41:47",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "Vidar",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "69a2602395b7cf2a39cb87cd82a4ce6c5a65b590",
+            "indicator": "788de1386a4226d0993c1434a2d820bc1259b88e",
+            "description": "Malicious SSL certificate - PureLogsStealer C&C",
+            "timestamp": "2026-11-05 16:25:51",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "PureLogsStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "8fa5d5b8ff264dcc0eb6b1d29b5520beeba1e81f",
             "description": "Malicious SSL certificate - Malware C&C",
-            "timestamp": "2026-11-04 18:56:21",
+            "timestamp": "2026-11-05 09:16:07",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "Malware",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "2d10340053833d2b9662dcde0e36b4fee06991b3",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-11-04 18:40:06",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "4ac16d400d5a82f25683361c46f69fbebcbc746a",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-04 15:59:41",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "6b16ed3bacf20a5cb798f5aeafddfdf98936ad33",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-11-04 15:53:12",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "4006b8b2e5cc903cf34d104d4a9557c9cd72474a",
+            "indicator": "dc7784a75bdb59bd6427e9c2a23384e2094dbba0",
             "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-11-04 10:42:28",
+            "timestamp": "2026-11-05 09:11:29",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "PureRAT",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "f40c3e5760bab5d2d8839c0e55a18f660fbbcd94",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-11-04 10:40:41",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "c1079d2e32f2c06188ae5eca7e1d65735358b0b8",
-            "description": "Malicious SSL certificate - doxbin.cy",
-            "timestamp": "2026-11-04 10:32:59",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "doxbin.cy",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "98cb8edce9e85d99286177ce41e08642663800bb",
-            "description": "Malicious SSL certificate - Malware C&C",
-            "timestamp": "2026-11-04 10:32:58",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Malware",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "2bc2251b18372479069949ab4554d0309d34be18",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-11-04 10:28:07",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "345306210bfbe41b06d2222a5a6025a355bd05fa",
+            "indicator": "07c4dd65867a3724a96f2525f6ebcf0d2e3dbbf6",
             "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-04 10:24:34",
+            "timestamp": "2026-11-05 09:08:25",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "Vidar",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "5663d22f630385239855507aac3fbb3b9e775b56",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-11-04 10:23:36",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "e10fe9007408391e4c3a808ae4b7c4cb6e7df1a3",
-            "description": "Malicious SSL certificate - OnyxC2 C&C",
-            "timestamp": "2026-10-20 16:02:55",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "OnyxC2",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "e6c0468f46efe40f3127d33641bfc3df8b2e5c7d",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-10-13 07:58:17",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "4664c47d412c00bf067a325ffa9790db75efbe75",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-10-13 06:59:39",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "b3c1e060a727e4db1cf6131f1eb6e9bcca2ffb5d",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-10-13 06:17:05",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "2c32691ea854fdd88474aec7283283c4e4fe9d10",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-10-06 06:52:06",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "d6b483d29d98e74b22cf0275061f76fbb0574176",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-10-06 06:29:07",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "ConnectWise",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "0446b968d2664c7d195cb91e4938bf6b92d819da",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-10-06 06:28:46",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "ConnectWise",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "85eeedf7693129c522860142f2eb0c84f5fb355e",
-            "description": "Malicious SSL certificate - ConnectWise C&C",
-            "timestamp": "2026-10-06 06:20:57",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "ConnectWise",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "6917195681c5f23ea6ebabed360e26ab7ff93a67",
-            "description": "Malicious SSL certificate - DCAgentRMM C&C",
-            "timestamp": "2026-10-06 06:19:25",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "DCAgentRMM",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "120de53c383886e618516713331d4b91f87cd855",
+            "indicator": "47477bdad9212d35e0ad21867e929825d5c668a7",
             "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-10-06 06:18:40",
+            "timestamp": "2026-10-30 19:12:16",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "OffLoader",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "604d5a356e733c294284f85139f3da71d2ee3f34",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-10-06 06:17:32",
+            "indicator": "c66e709b5d5107c52235593e2e70293f810817e0",
+            "description": "Malicious SSL certificate - PureRAT C&C",
+            "timestamp": "2026-10-30 19:12:00",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "PureLogsStealer",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "PureRAT",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "65959355ba118cbe669682caf104b2f3466d12f7",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-10-06 06:16:28",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "99c899767c5745e980b27cf06025ab1e3b2e33d7",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-10-06 06:15:16",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "7a9913813778b16a5bf57aeb7dea4c93340c79c0",
+            "indicator": "7f7f0cc383cc408a31be236f521a474f9fa955bf",
             "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-10-06 05:31:43",
+            "timestamp": "2026-10-30 19:11:51",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "Vidar",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "adcff1c66a3ba1c9446886eb9f6efdbec4f17688",
-            "description": "Malicious SSL certificate - ACRStealer C&C",
-            "timestamp": "2026-09-21 16:26:12",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "ACRStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "99500e5de097a58d95775e1f9da85597851bdb71",
+            "indicator": "c81dfb846d72043d82cfedada7b5fbc3f1ed956d",
             "description": "Malicious SSL certificate - AsyncRAT C&C",
-            "timestamp": "2026-09-21 15:49:25",
+            "timestamp": "2026-10-30 07:11:53",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "AsyncRAT",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "54e1ddda090bff894e88ccc2a784f0e9f4c46d97",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-09-21 15:48:46",
+            "indicator": "de045f977bb3fcb870a7c70433ec3c4055b4df56",
+            "description": "Malicious SSL certificate - AokigaharaStealer C&C",
+            "timestamp": "2026-10-30 07:06:01",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "AokigaharaStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "794a98bb8dfb1c8707541d2f1136fc7c1faa123f",
+            "description": "Malicious SSL certificate - Malware C&C",
+            "timestamp": "2026-10-30 06:51:16",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Malware",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "aebfe1d6a7db6458477771a467698c52ec1cd181",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-30 06:47:55",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "b8b817853b031f3c2ef9ff332422a2f75cdafb14",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-30 06:47:42",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "8bc6b066cdd4399e5217c58236bb0f32971a4d49",
+            "description": "Malicious SSL certificate - OffLoader C&C",
+            "timestamp": "2026-10-29 15:13:09",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "OffLoader",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "9b798f7d87edcf42680454660f593afd696ef8ca",
+            "indicator": "a3e3e53c9b5eb4d1d1197181c599f07ca61b3c9e",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-29 14:49:27",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "d7d1025725506635e295b7a5eb61c2162f2a1f93",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-29 14:49:18",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "88dfcb0baeaaec06b4973eeb6b8bf76e7ff16315",
+            "description": "Malicious SSL certificate - ConnectWise C&C",
+            "timestamp": "2026-10-29 09:44:22",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "ConnectWise",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "8439a45334bfd81293cf20abb44f3e20843131db",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-29 06:58:49",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "32facbb63422b11875f949b45ceb306e4673a3b7",
+            "description": "Malicious SSL certificate - Malware C&C",
+            "timestamp": "2026-10-28 16:05:31",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Malware",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "db1370abc2fbcfc4d9dc332b56f0d2e91deb9d23",
+            "description": "Malicious SSL certificate - PureLogsStealer C&C",
+            "timestamp": "2026-10-28 09:25:25",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "PureLogsStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "840910d1faf7f934326f08cd5424862ca50646d5",
+            "description": "Malicious SSL certificate - OffLoader C&C",
+            "timestamp": "2026-10-28 09:25:17",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "OffLoader",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "b843ff0bf989bbda8086054a9d9ce65e885e4845",
+            "description": "Malicious SSL certificate - RevStealer C&C",
+            "timestamp": "2026-10-28 09:00:00",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "RevStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "62ddff80b88f12d3ca6ba44eb09b5e7ba9e2f390",
+            "description": "Malicious SSL certificate - RevStealer C&C",
+            "timestamp": "2026-10-28 08:59:01",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "RevStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "4623e7174a6917c16402029733c2aaa14d2f83dd",
+            "description": "Malicious SSL certificate - RevStealer C&C",
+            "timestamp": "2026-10-28 08:55:17",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "RevStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "3a2dc08faa4e47e147c1293b240d7502efa7db48",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-28 08:51:12",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "be3eba6ce90c5d19ee1e986170e96323108d092d",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-28 08:50:53",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "2444b1d1f72da59dc3bcc0191170509822344090",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-28 08:50:11",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "875a92bb886a52699413fb2e4370adc03c1eda37",
             "description": "Malicious SSL certificate - QuasarRAT C&C",
-            "timestamp": "2026-09-21 13:21:04",
+            "timestamp": "2026-10-28 08:49:10",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "QuasarRAT",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "e20ecba521fd923644d154963d32d5cd29f4c0b1",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-09-21 07:57:31",
+            "indicator": "f8ac3547b3ec163234ebcb90d325eec86069a42f",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-23 12:50:39",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "3c99c5d67f2afafad06b3da29af5d1ab97bf5273",
+            "description": "Malicious SSL certificate - PureLogsStealer C&C",
+            "timestamp": "2026-10-23 11:43:19",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "PureLogsStealer",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "9028baa7a4f17d812e2c497cdc6dbe5594780325",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-09-21 07:53:24",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "31ce37e696cdff32d3042b1f9be493c1e43b4b6e",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-09-21 07:53:19",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "ea74c0bba5834a0445661f91c3a220811eb965a3",
+            "indicator": "4bba6041d3bd00dd1eb5d436f7d17c7e786eb5ee",
             "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-09-21 07:53:12",
+            "timestamp": "2026-10-23 11:28:26",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "PureLogsStealer",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "4385dfcee56c1ede34b61cbc84666afe4946cf2a",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-09-21 07:52:50",
+            "indicator": "e8e1ee53a4b01fe4d284f3edf82c0dfd5b6c63cf",
+            "description": "Malicious SSL certificate - CobaltStrike C&C",
+            "timestamp": "2026-10-23 08:28:22",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "CobaltStrike",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "d0cbe76e7158ac0762ebaf34f37e8a357cdfb6b2",
+            "description": "Malicious SSL certificate - OffLoader C&C",
+            "timestamp": "2026-10-23 06:49:54",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "OffLoader",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "3eba611997b2a74274fd3974dad68bd2d64a936d",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-23 06:46:48",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "6f89137efd938f732c38a20125c58d0248016909",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-23 06:45:59",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "fe097ea5a213100162ccf6811a78483695f0f8a5",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-23 06:45:31",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "b5b9054786b6c3877c16c507e4589388e3f2d08c",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-23 06:44:32",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "79928c5b3aaa3ea9d05750ba6b2af2aa6cbea154",
+            "description": "Malicious SSL certificate - PureRAT C&C",
+            "timestamp": "2026-10-22 06:54:29",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "PureRAT",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "0bf61cf448206d51a0b7a0cdece647df3ea1196f",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-09-21 07:52:03",
+            "indicator": "7a5cbff9325f0ca3de3f020b3ba02e51390807cf",
+            "description": "Malicious SSL certificate - Malware C&C",
+            "timestamp": "2026-10-22 04:23:04",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "a7bc5bdb50a33449b1f9c6037a703e58caa406bf",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-09-21 07:50:23",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "198fea94392f134f8578e6057c3b6679243e58c3",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-09-21 07:50:00",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "e458b2ccf8647aee41d64e46d1baadfc49e9e853",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-09-14 15:24:00",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "14bc0ce6c63bf1c1554b4cd1772c60b57c38ab09",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-09-14 06:36:14",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "7bc298ef18b49cfd44b5b429209035207250e25e",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-09-14 06:35:59",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "d8f9205907b3bd3de4fb0513e5c53f167064a452",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-09-14 06:35:25",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "b5daf66c6f8a99f2d6fe3fc678264598ec140049",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-09-07 06:44:32",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "b7c32dab3a4cd691ddcfee4bc1fed6d1d6f81c18",
-            "description": "Malicious SSL certificate - AsyncRAT C&C",
-            "timestamp": "2026-09-07 06:44:09",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "AsyncRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "206850b799a53982b73accdefec94083f2094a6e",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-09-07 06:43:14",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "e00005ae100b2af24cf6d7f71b7cd123f8b916be",
-            "description": "Malicious SSL certificate - DCRat C&C",
-            "timestamp": "2026-09-07 06:43:05",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "DCRat",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "2a2c44f91a961c0b573d1e823f314fb4ffbc88dd",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-09-07 06:41:53",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "7d7d8f52b3aee2d5233b2f8cc838cd08a6036c1d",
-            "description": "Malicious SSL certificate - OffLoader C&C",
-            "timestamp": "2026-09-07 06:40:42",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "OffLoader",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "a974b9d90161d8c5221961c65a975d81959cdb40",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-08-30 17:53:11",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "0034d3f66acca402e4ae3d683e435f10d513006a",
-            "description": "Malicious SSL certificate - ACRStealer C&C",
-            "timestamp": "2026-08-08 20:40:06",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "ACRStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "1ab7aaf074b1e925322cd328b4d1343f46f4f91b",
-            "description": "Malicious SSL certificate - PureLogsStealer C&C",
-            "timestamp": "2026-08-08 20:37:37",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "PureLogsStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "45bbc5ebc131cca9663c35c95459564007049d07",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-07-25 12:04:12",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "1e5253b44aa68a4b31f0dfc07df48b31798debca",
-            "description": "Malicious SSL certificate - ACRStealer C&C",
-            "timestamp": "2026-07-18 18:09:52",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "ACRStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "7f563e6df9b87f615f2d492ba68d5df373a6ca26",
-            "description": "Malicious SSL certificate - ACRStealer C&C",
-            "timestamp": "2026-07-18 17:51:37",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "ACRStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "a133ce088d9ead15855e1343b8e643736d47d7d9",
-            "description": "Malicious SSL certificate - ACRStealer C&C",
-            "timestamp": "2026-07-11 07:17:27",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "ACRStealer",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "dcbc383f1a16d4b8baa7bfca1bb023f7f65c36f7",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-07-11 06:54:46",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "22cb3cb6d7b5b158d2156b1bd4018db8b5433ea7",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-07-11 06:54:09",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "1199461c382373b4645960ca6875028d7c96ce16",
-            "description": "Malicious SSL certificate - PureRAT C&C",
-            "timestamp": "2026-07-11 06:53:57",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "PureRAT",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "2516492455c882b6a07fbcb076f31a06b2a71963",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-07-11 06:52:13",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "Vidar",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "8b6153391f8b6caaad5e0c11054a98ff35e4b605",
-            "description": "Malicious SSL certificate - ZigClipper C&C",
-            "timestamp": "2026-07-11 06:52:02",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "ZigClipper",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "b0e16234706cee8e6f50f6397b88aab1d6ee4345",
-            "description": "Malicious SSL certificate - ZigClipper C&C",
-            "timestamp": "2026-07-11 06:52:00",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "ZigClipper",
-            "confidence": "High"
-        },
-        {
-            "type": "ssl-cert",
-            "indicator": "6852cc75937e2d30455d30257da88d19e57d5ef2",
-            "description": "Malicious SSL certificate - Malware distribution",
-            "timestamp": "2026-07-11 06:51:52",
-            "source": "SSL Blacklist",
-            "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
-            "tags": [
-                "ssl",
-                "certificate",
-                "c2"
-            ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "Malware",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "ee36218aaa01a8d8f352e02bc851092fbcf1f1a2",
-            "description": "Malicious SSL certificate - Vidar C&C",
-            "timestamp": "2026-07-11 06:51:33",
+            "indicator": "7ed29169b508169575d0d26850aca8a93044067c",
+            "description": "Malicious SSL certificate - QuasarRAT C&C",
+            "timestamp": "2026-10-22 04:17:21",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "QuasarRAT",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "082cdbff4a21322dcf87bbc200976465f072ae6e",
+            "description": "Malicious SSL certificate - QuasarRAT C&C",
+            "timestamp": "2026-10-22 04:05:14",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "QuasarRAT",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "a546ecee7425b15ec2b0b63cd012b897d627cdc9",
+            "description": "Malicious SSL certificate - ConnectWise C&C",
+            "timestamp": "2026-10-22 04:04:56",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "ConnectWise",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "815ef869856dfa28c55e7c5e07f1d0cce6a4e426",
+            "description": "Malicious SSL certificate - ConnectWise C&C",
+            "timestamp": "2026-10-22 04:04:27",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "ConnectWise",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "9eabf92b1ca6728e2a32c3a090b11c177ac686c3",
+            "description": "Malicious SSL certificate - ConnectWise C&C",
+            "timestamp": "2026-10-22 04:03:59",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "ConnectWise",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "ad4757ff933072cc46f34e8c2935df4a2835905f",
+            "description": "Malicious SSL certificate - OffLoader C&C",
+            "timestamp": "2026-10-22 04:03:38",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "OffLoader",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "be6dd6d95188274b338310b78e2bc1315a90f64f",
+            "description": "Malicious SSL certificate - PureLogsStealer C&C",
+            "timestamp": "2026-10-22 04:02:41",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "PureLogsStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "c5dac4c5a4feb2fec8886ae4e28e8c9bb87b19e9",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-22 03:53:27",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
             "campaign": "Vidar",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "01dcaf71bc0dc821c2df145680dee05578368355",
-            "description": "Malicious SSL certificate - KongTuke C&C",
-            "timestamp": "2026-06-19 13:51:31",
+            "indicator": "e4c69c59c688b6b22688718fd601e7a3bc6e2c8a",
+            "description": "Malicious SSL certificate - OffLoader C&C",
+            "timestamp": "2026-10-21 15:55:24",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "KongTuke",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "OffLoader",
             "confidence": "High"
         },
         {
             "type": "ssl-cert",
-            "indicator": "e81bedd0d62805a9bcad2b1cd652435cd9a59bcc",
-            "description": "Malicious SSL certificate - KongTuke C&C",
-            "timestamp": "2026-06-12 06:18:44",
+            "indicator": "c2cc28a75ec95c7f4109d6af0e02b9c1273fb774",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-21 11:43:21",
             "source": "SSL Blacklist",
             "sourceUrl": "https://sslbl.abuse.ch/",
-            "analysisTime": "2026-12-20 19:52 IST",
+            "analysisTime": "2026-12-21 01:27 IST",
             "tags": [
                 "ssl",
                 "certificate",
                 "c2"
             ],
-            "addedAt": "2026-12-20T19:52:25.652655+05:30",
-            "campaign": "KongTuke",
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "ee44c0aa609918ca30691fe0f49b87945d450bcd",
+            "description": "Malicious SSL certificate - Malware C&C",
+            "timestamp": "2026-10-21 09:43:46",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Malware",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "3f00a128af6109bb4ba928f2a73caeb1820f561d",
+            "description": "Malicious SSL certificate - Malware C&C",
+            "timestamp": "2026-10-21 09:43:11",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Malware",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "e86dd566921f2733639879ecd1a3be715644cec6",
+            "description": "Malicious SSL certificate - PureLogsStealer C&C",
+            "timestamp": "2026-10-21 09:42:36",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "PureLogsStealer",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "5c5c6ce618ac3209dcb239bafd6151d86ca490b4",
+            "description": "Malicious SSL certificate - OffLoader C&C",
+            "timestamp": "2026-10-21 09:34:40",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "OffLoader",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "107c3b396e9e46f137c02484e2fdcf9b59d99daa",
+            "description": "Malicious SSL certificate - QuasarRAT C&C",
+            "timestamp": "2026-10-21 08:51:41",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "QuasarRAT",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "498a4921e2950bf327566b8bc94ebe88188ba48e",
+            "description": "Malicious SSL certificate - Meterpreter C&C",
+            "timestamp": "2026-10-21 07:24:45",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Meterpreter",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "c0af8a04dbfca38a9c436cac6afe37edf603a2a8",
+            "description": "Malicious SSL certificate - Malware C&C",
+            "timestamp": "2026-10-21 07:22:34",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Malware",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "891676e8c7f77b79942835d2079e1ea1bcb6a7ae",
+            "description": "Malicious SSL certificate - PureRAT C&C",
+            "timestamp": "2026-10-21 07:21:19",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "PureRAT",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "4c39539092e64bddb231466dd8cce629b0ab53fc",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-21 07:19:03",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "f142b6f4bf3a29d39c2491bdca1e7f7bf5a06d1b",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-21 06:40:04",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "700d7a5261f2ea5f9f4777e37cf2cb68518ae919",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-21 06:39:43",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "1c7f33ad355642475fd0ce679cd224ea3b2709ab",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-21 06:38:59",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "09545cca9c36c76f4982c4b648041a1606799b53",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-14 05:49:58",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "d333c0b7e380afd2f156555b8110c00177b62e5d",
+            "description": "Malicious SSL certificate - Vidar C&C",
+            "timestamp": "2026-10-14 05:48:36",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "Vidar",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "6355bba335e57be21b44a9ed609f549cb1384167",
+            "description": "Malicious SSL certificate - OverlordRAT C&C",
+            "timestamp": "2026-10-08 19:25:07",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "OverlordRAT",
+            "confidence": "High"
+        },
+        {
+            "type": "ssl-cert",
+            "indicator": "09a025b75e698c89b1731847a757ccbc00244f42",
+            "description": "Malicious SSL certificate - OffLoader C&C",
+            "timestamp": "2026-10-08 18:36:35",
+            "source": "SSL Blacklist",
+            "sourceUrl": "https://sslbl.abuse.ch/",
+            "analysisTime": "2026-12-21 01:27 IST",
+            "tags": [
+                "ssl",
+                "certificate",
+                "c2"
+            ],
+            "addedAt": "2026-12-21T01:27:14.535640+05:30",
+            "campaign": "OffLoader",
             "confidence": "High"
         }
     ],
     "dailySummary": {
         "stats": {
-            "totalIndicators": 103251,
+            "totalIndicators": 106249,
             "activeSources": 9,
-            "criticalAlerts": 46232,
-            "activeCampaigns": 217
+            "criticalAlerts": 47008,
+            "activeCampaigns": 224
         },
         "topThreats": [
             {
@@ -2452,9 +2452,9 @@ window.threatIntelData = {
             },
             {
                 "category": "C2",
-                "count": 10882,
+                "count": 11658,
                 "trend": "stable",
-                "percentage": -2
+                "percentage": 7
             },
             {
                 "category": "Botnet",
@@ -2466,7 +2466,7 @@ window.threatIntelData = {
                 "category": "Phishing",
                 "count": 3541,
                 "trend": "stable",
-                "percentage": -5
+                "percentage": 0
             }
         ],
         "targetedSectors": [
@@ -2490,14 +2490,14 @@ window.threatIntelData = {
         "campaigns": [
             {
                 "name": "CINS Threat List",
-                "count": 36919,
+                "count": 37665,
                 "types": [
                     "ip"
                 ],
                 "sampleIndicators": [
                     "1[.]117[.]58[.]78",
                     "1[.]13[.]79[.]252",
-                    "1[.]193[.]63[.]233"
+                    "1[.]14[.]3[.]170"
                 ]
             },
             {
@@ -2514,7 +2514,7 @@ window.threatIntelData = {
             },
             {
                 "name": "SSH Attacks",
-                "count": 10587,
+                "count": 10833,
                 "types": [
                     "ip"
                 ],
@@ -2537,28 +2537,13 @@ window.threatIntelData = {
                 ]
             },
             {
-                "name": "AsyncRAT",
-                "count": 1594,
-                "types": [
-                    "ssl-cert",
-                    "domain",
-                    "ip",
-                    "hash"
-                ],
-                "sampleIndicators": [
-                    "195fec1204186bb02fde9ac09f5a45add84dde09533400a354a2d97fd6b20acd",
-                    "46[.]246[.]4[.]16",
-                    "34[.]51[.]206[.]15"
-                ]
-            },
-            {
                 "name": "Vidar",
-                "count": 1581,
+                "count": 1796,
                 "types": [
                     "ssl-cert",
-                    "domain",
                     "url",
-                    "hash"
+                    "hash",
+                    "domain"
                 ],
                 "sampleIndicators": [
                     "963c8d952db068f9cd6b76e2313e69296ca6124f57755eeaa8c008ee05d349be",
@@ -2567,12 +2552,39 @@ window.threatIntelData = {
                 ]
             },
             {
+                "name": "Spamhaus DROP List",
+                "count": 1764,
+                "types": [
+                    "ip-range"
+                ],
+                "sampleIndicators": [
+                    "1.10.16.0/20",
+                    "1.19.0.0/16",
+                    "1.32.128.0/18"
+                ]
+            },
+            {
+                "name": "AsyncRAT",
+                "count": 1629,
+                "types": [
+                    "ip",
+                    "ssl-cert",
+                    "hash",
+                    "domain"
+                ],
+                "sampleIndicators": [
+                    "195fec1204186bb02fde9ac09f5a45add84dde09533400a354a2d97fd6b20acd",
+                    "46[.]246[.]4[.]16",
+                    "34[.]51[.]206[.]15"
+                ]
+            },
+            {
                 "name": "Cobalt Strike",
                 "count": 1183,
                 "types": [
-                    "domain",
                     "ip",
-                    "hash"
+                    "hash",
+                    "domain"
                 ],
                 "sampleIndicators": [
                     "4d12d57d6db212de40d9b28811b1e19b",
@@ -2593,21 +2605,8 @@ window.threatIntelData = {
                 ]
             },
             {
-                "name": "IClickFix",
-                "count": 708,
-                "types": [
-                    "url",
-                    "domain"
-                ],
-                "sampleIndicators": [
-                    "kaizentekacademy[.]com",
-                    "locandaskansen[.]it",
-                    "polymathconsultant[.]com"
-                ]
-            },
-            {
                 "name": "QuasarRAT",
-                "count": 686,
+                "count": 732,
                 "types": [
                     "ssl-cert",
                     "hash"
@@ -2623,8 +2622,8 @@ window.threatIntelData = {
     "snapshotMetrics": {
         "topAttackVector": "Malicious IPs",
         "mostTargetedRegion": "North America",
-        "fastestRisingThreat": "RatonRAT",
-        "totalAttacksThisHour": 20329,
-        "lastCalculated": "2026-12-20 19:52 IST"
+        "fastestRisingThreat": "Spamhaus DROP List",
+        "totalAttacksThisHour": 21960,
+        "lastCalculated": "2026-12-21 01:27 IST"
     }
 };
