@@ -11871,6 +11871,26 @@
       "Description": "In May 2016, <a href=\"http://motherboard.vice.com/read/neopets-hack-another-day-another-hack-tens-of-millions-of-neopets-accounts\" target=\"_blank\" rel=\"noopener\">a set of breached data originating from the virtual pet website \"Neopets\" was found being traded online</a>. Allegedly hacked \"several years earlier\", the data contains sensitive personal information including birthdates, genders and names as well as almost 27 million unique email addresses. Passwords were stored in plain text and IP addresses were also present in the breach."
     }
   ],
+  "nestle.com": [
+    {
+      "Name": "Nestle",
+      "Title": "Nestlé",
+      "BreachDate": "2026-12-07",
+      "AddedDate": "2026-12-20T07:18:08Z",
+      "PwnCount": 1048287,
+      "DataClasses": [
+        "Email addresses",
+        "Employers",
+        "Geographic locations",
+        "Job titles",
+        "Names",
+        "Phone numbers"
+      ],
+      "IsVerified": true,
+      "IsFabricated": false,
+      "Description": "In December 2026, <a href=\"https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/\" target=\"_blank\" rel=\"noopener\">reports emerged of a data breach at Swiss food and beverage company Nestlé</a>. The extortion group The Cabal subsequently published a copy of Nestlé's Microsoft Entra ID directory containing almost 1M employee and external guest accounts. The data included over 1M unique email addresses along with names, job titles, phone numbers, employers and geographic locations. In their <a href=\"https://www.nestle.com/media/news/cyber-security-incident-december-2026\" target=\"_blank\" rel=\"noopener\">disclosure statement</a>, Nestlé advised that the breach contained \"information on employees as well as certain consumer and partner data\"."
+    }
+  ],
   "163.com": [
     {
       "Name": "NetEase",
