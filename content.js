@@ -4,12 +4,62 @@
 const websiteContent = {
     "cyberShorts": [
         {
-            "date": "Dec 19 2026",
-            "headline": "Linux Kernel Flaw Triggered Without Multipath TCP",
-            "title": "Google Project Zero Researcher Discovers Critical Linux Kernel TCP Flaw Triggerable Over Single Connection",
-            "content": "Google Project Zero researcher Jann Horn demonstrated that a critical flaw in the Linux kernel's TCP code can be triggered over a single ordinary TCP connection, even when Multipath TCP (MPTCP) is disabled. The vulnerability bypasses previous assumptions that servers were safe from this flaw when MPTCP was switched off. This critical issue exposes Linux-based servers to remote exploitation regardless of their current network configuration. Organizations running affected Linux kernel versions must apply the latest security patches immediately to mitigate the risk. This discovery underscores the evolving complexity of kernel-level network vulnerabilities and the need for rigorous protocol testing.",
+            "date": "Dec 21 2026",
+            "headline": "Quest Diagnostics Breach Exposes 2.45M Records",
+            "title": "Clinical Lab System Hack Exposes Personal and Insurance Data for 2.45 Million Individuals",
+            "content": "Hackers compromised the Quanum Lab Services Manager system at Quest Diagnostics, exposing personal information and health insurance details for 2.45 million individuals. The attackers accessed sensitive data without encrypting the database, leaving records fully readable. This incident impacts patients who utilized clinical laboratory services and highlights ongoing risks to healthcare supply chains. Organizations must audit third-party vendor access controls and enforce strict data encryption protocols. Readers should verify their medical records for unauthorized access and monitor credit reports for identity theft.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+            "relatedResources": [
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
+            "date": "Dec 21 2026",
+            "headline": "5K Fake AI Skills Distribute Windows Infostealer",
+            "title": "Attackers Flood Vercel-Credited Directory With 5,000 Fake AI Skills to Spread Windows Infostealer",
+            "content": "JFrog researchers identified a campaign where nearly 5,000 fake skills for AI coding agents flooded skills.sh, a directory credited to Vercel. The malicious skills are designed to install an information stealer on Windows machines after installation by developers. The attackers artificially inflated install counts to push these listings to the top of the site's rankings. This trend exploits the rapid integration of AI agents into software development workflows. Developers must verify package integrity and review repository permissions before executing automated tool installations.",
             "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+            "sourceUrl": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+            "relatedResources": [
+                {
+                    "label": "Active Directory Security",
+                    "url": "/guides/active-directory-security-hardening.html",
+                    "icon": "fa-sitemap"
+                }
+            ]
+        },
+        {
+            "date": "Dec 21 2026",
+            "headline": "Unmerged PRs Inject Malicious Code in Gemini CLI",
+            "title": "Unmerged Pull Requests Execute Malicious Code in Gemini CLI and Open-Source Builds",
+            "content": "Researchers discovered that unmerged pull requests injected attacker code into the builds of Gemini CLI, Genesis, and tRPC late last week. A near-identical wave of malicious submissions occurred yesterday, exposing the Gemini CLI API key used by its test jobs. One script can extract this key to access external cloud environments and exfiltrate sensitive data. This supply chain attack affects developers relying on automated continuous integration pipelines. Teams must enforce strict code review policies and isolate test credentials from production environments.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 21 2026",
+            "headline": "8.5M UK Tax Records Leaked via Unpatched Oracle",
+            "title": "British Tax Agency Breach Impacts 8.5 Million via Unpatched Oracle WebLogic Vulnerability",
+            "content": "The UK's HM Revenue and Customs (HMRC) suffered a data breach impacting 8.5 million individuals after attackers exploited an Oracle WebLogic vulnerability in 2023. The agency was aware of the flaw but failed to apply the necessary security patch in time. The breach exposed sensitive taxpayer information due to this critical configuration oversight. This incident underscores the severe risks of unpatched enterprise infrastructure in government agencies. Organizations must implement automated vulnerability management and rigorous patch compliance schedules.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
             "relatedResources": [
                 {
                     "label": "CVE Prioritization Guide",
@@ -19,91 +69,63 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Dec 18 2026",
-            "headline": "Mitel Threat Actors Exploit 8 Flaws in MiCollab",
-            "title": "Threat Actors Actively Exploiting Eight Vulnerabilities in Mitel MiCollab and MiVoice Business Solutions",
-            "content": "Mitel confirmed that threat actors are actively exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after the vendor released an updated hardening script. The exploited flaws include critical remote code execution (RCE) bugs that compromise the integrity of the unified communications platform. This active exploitation exposes enterprise customers to unauthorized access, data theft, and potential lateral movement within their networks. Organizations must immediately deploy the updated hardening script and apply all available patches to their MiCollab and MiVB SVI instances. This incident highlights the persistent targeting of enterprise communication infrastructure by cybercriminals.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+            "date": "Dec 21 2026",
+            "headline": "Guitar Center Exposes 4.4M Payment Cards",
+            "title": "Guitar Center Data Breach Exposes Payment Card Data for 4.4 Million Customers",
+            "content": "Guitar Center reported a data breach affecting nearly 4.4 million people, exposing payment card data to unauthorized parties. The company notified Oregon regulators about the incident, confirming the compromise of financial transaction information. The breach impacts customers who made purchases at physical retail locations and online storefronts. Retailers face increasing pressure to secure point-of-sale systems against card skimming and database intrusions. Consumers should monitor bank statements for fraudulent charges and request replacement cards if necessary.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
             "relatedResources": []
         },
         {
-            "date": "Dec 18 2026",
-            "headline": "CISA Adds 10 Vulnerabilities to KEV Catalog",
-            "title": "CISA Adds 10 Actively Exploited Vulnerabilities Including Critical Mitel Flaws to KEV Catalog",
-            "content": "The Cybersecurity and Infrastructure Security Agency (CISA) added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog based on evidence of active exploitation in the wild. The catalog includes three critical Mitel MiCollab and MiVoice SQL injection and OS command injection vulnerabilities, specifically tracked as CVE-2026-146857, CVE-2026-146859, and CVE-2026-146868. Federal agencies and private sector organizations are mandated to patch these specific flaws within their respective deadlines to prevent compromise. This addition reflects ongoing, aggressive targeting of communication platforms by cyber threat actors. System administrators must prioritize these updates to maintain compliance and protect sensitive operational data.",
+            "date": "Dec 21 2026",
+            "headline": "Konami Breach Exposes 2.2M Records—Act Fast",
+            "title": "Hackers Compromise Konami Style Online Service and Leak Account Data",
+            "content": "Hackers successfully compromised the Konami Style online service, potentially leaking 2.2 million account records containing personal information. The breach exposed sensitive user data, though the exact scope of the leaked files remains under investigation by security teams. Konami has not yet released a detailed incident response timeline, leaving affected users vulnerable to potential identity theft and targeted phishing. Organizations managing similar gaming platforms should audit their access controls and review third-party API security protocols immediately. This incident adds to a growing trend of cyberattacks targeting legacy gaming infrastructure and developer networks.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Ignition Gateway Flaw—Modifies DB Records",
+            "title": "CISA Flags Inductive Automation Ignition Vulnerability Allowing Database Record Modification",
+            "content": "CISA published an advisory regarding a vulnerability in Inductive Automation Ignition versions 8.3.0 and higher. Successful exploitation allows an attacker to modify database records within the datasource account's existing permissions. The Common Vulnerability Scoring System (CVSS) v3.1 base score is 6.5, indicating a medium severity risk to operational technology (OT) environments. Administrators must apply the latest vendor patches to restrict unauthorized database modifications and limit datasource account privileges. This flaw highlights ongoing risks within industrial control system software that connects to backend enterprise databases.",
             "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
             "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
                 {
                     "label": "CVE Prioritization Guide",
                     "url": "/guides/cve-prioritization-patch-management.html",
                     "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 18 2026",
-            "headline": "SonicWall Warns of SMA 1000 Exploitation",
-            "title": "SonicWall Warns of Suspected Exploitation of Critical SMA 1000 Authentication Bypass Vulnerability",
-            "content": "SonicWall released security fixes for a critical authentication bypass vulnerability impacting SMA 1000 Series appliances, tracked as CVE-2026-152654 with a CVSS score of 9.8. The vendor confirmed that the flaw has witnessed active exploitation attempts in the wild by threat actors seeking unauthorized access to network infrastructure. This critical severity vulnerability allows unauthenticated remote attackers to execute arbitrary commands on the affected security management appliances. Organizations utilizing SMA 1000 Series devices must immediately upgrade to the patched firmware to block potential network intrusions. Proactive patching is essential to secure remote access points against escalating targeted attacks.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 18 2026",
-            "headline": "Broadcom Patches 13 VMware Critical Flaws",
-            "title": "Broadcom Patches 13 VMware Flaws Enabling VM Escape and Host Arbitrary Code Execution",
-            "content": "Broadcom released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console. Three of these flaws carry critical severity ratings and can be exploited to execute arbitrary code on the underlying host systems. Four vulnerabilities specifically enable virtual machine (VM) escape, allowing a guest OS to break out and access the hypervisor layer. This poses a severe risk to cloud providers and enterprise data centers running vulnerable VMware infrastructure. Administrators must immediately apply the latest patches to all affected VMware products to prevent hypervisor compromise. This update underscores the critical importance of maintaining strict virtualization security postures.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-            "relatedResources": [
-                {
-                    "label": "Cloud Security Hardening",
-                    "url": "/guides/cloud-security-hardening.html",
-                    "icon": "fa-cloud"
                 }
             ]
         },
         {
             "date": "Dec 17 2026",
-            "headline": "Imaris Viewer RCE—CVSS 7.8 Risk",
-            "title": "Oxford Instruments Imaris Viewer Vulnerabilities Allow Data Disclosure and Arbitrary Code Execution",
-            "content": "Attackers can exploit flaws in Oxford Instruments Imaris Viewer to disclose sensitive data and execute arbitrary code remotely. The vulnerabilities affect Imaris Viewer versions prior to CVSS 3.1 v3 7.8 and Imaris Viewer 2. Successful exploitation grants full control over the affected equipment, posing severe risks to research and medical imaging environments. Organizations running legacy versions must apply vendor patches immediately to mitigate active threat vectors. This advisory underscores ongoing risks within scientific visualization software.",
+            "headline": "Lantronix EDS5000—Unauthenticated Root File Overwrite",
+            "title": "CISA Warns of Unauthenticated File Overwrite Vulnerability in Lantronix EDS5000",
+            "content": "CISA issued an alert for a critical vulnerability in the Lantronix Inc. EDS5000 Device Server that allows unauthenticated attackers to force a root-privileged service to create or overwrite predictable files. Successful exploitation enables the injection of attacker-supplied content into sensitive system directories. This flaw poses a severe risk to network infrastructure operators relying on the EDS5000 for remote device management. Administrators should update the firmware immediately and restrict external network access to the device server's management interfaces. This vulnerability underscores the persistent threat of unauthenticated attacks targeting embedded network hardware.",
             "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+            "relatedResources": []
         },
         {
-            "date": "Dec 16 2026",
-            "headline": "CISA Adds 22 KEVs—Zyxel, Apple Flaws",
-            "title": "CISA Expands Known Exploited Vulnerabilities Catalog with 22 Actively Exploited Flaws",
-            "content": "The Cybersecurity and Infrastructure Security Agency (CISA) added 22 vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog due to confirmed active exploitation. Key entries include CVE-2022-0342 in Zyxel Multiple Firewalls, which stems from improper authentication, and CVE-2022-26771 in Apple Multiple Products, an out-of-bounds write flaw. Federal civilian agencies must patch these systems within three days to prevent compromise. This expansion reflects the ongoing targeting of network infrastructure and consumer devices by cybercriminals.",
+            "date": "Dec 17 2026",
+            "headline": "NetGuardian832-G5 Flaws—Full Device Takeover",
+            "title": "CISA Flags 12 Vulnerabilities in DPS Telecom NetGuardian832-G5 Enabling Full Control",
+            "content": "CISA documented 12 vulnerabilities in DPS Telecom NetGuardian832-G5 versions v5.0B and higher that could allow an attacker to take full control of the device. The highest severity flaw carries a CVSS v3.1 base score of 9.8, reflecting a critical risk to network monitoring infrastructure. Exploitation could grant threat actors complete administrative access to network telemetry and alerting systems. Network operations center (NOC) teams must segment these monitoring devices on isolated networks and deploy strict access control lists. This cluster of flaws demonstrates the high-impact risks present in network monitoring and supervisory control and data acquisition (SCADA) hardware.",
             "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Crebri ERP—Unauthenticated Account Takeover",
+            "title": "CISA Warns of Unauthenticated Account Takeover in Crebri Technologies ERP",
+            "content": "CISA issued an alert for a vulnerability in all versions of Crebri Technologies ERP (CVE-2026-147536) that allows an unauthenticated attacker to take over user accounts. Successful exploitation could lead to complete compromise of enterprise resource planning (ERP) systems and sensitive business data. The flaw carries a critical CVSS v3.1 base score of 9.8, indicating severe impact on organizational security. IT administrators must immediately update the ERP software to the latest patched version and enforce multi-factor authentication (MFA) across all user portals. This vulnerability highlights the critical need for rigorous patch management in enterprise business applications.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
             "relatedResources": [
                 {
                     "label": "CVE Tracker",
@@ -114,41 +136,6 @@ const websiteContent = {
                     "label": "CVE Prioritization Guide",
                     "url": "/guides/cve-prioritization-patch-management.html",
                     "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 16 2026",
-            "headline": "AI Attack Tools Fuel Data Breaches—Tech Debt",
-            "title": "Proliferation of AI-Based Cyberattack Platforms Accelerates Corporate and Government Data Breaches",
-            "content": "Easy-to-use artificial intelligence (AI) cyberattack platforms have triggered a surge of data breaches and tech outages across corporate America and the U.S. government. Security experts warn these platforms streamline intrusions by automating vulnerability discovery and exploitation workflows. The rapid deployment lowers the barrier for entry, enabling less-skilled threat actors to launch sophisticated campaigns. Organizations must prioritize patching and network segmentation to counter this automated threat landscape. This trend highlights how unaddressed tech debt amplifies the impact of emerging AI capabilities.",
-            "source": "Krebs on Security",
-            "sourceUrl": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 15 2026",
-            "headline": "Siemens Polarion Flaws—DoS, Data Theft",
-            "title": "Multiple Vulnerabilities in Siemens Polarion Before V2512 Enable Data Exfiltration and Code Execution",
-            "content": "Attackers can exploit multiple vulnerabilities in Siemens Polarion versions before V2512 to extract data, cause denial of service (DoS), or execute arbitrary code. Siemens released Polarion V2506 as a remediation and strongly recommends updating to the latest version immediately. The flaws affect enterprise ALM (Application Lifecycle Management) environments, disrupting software development pipelines. Unpatched instances face severe compromise risks from both external threat actors and insider threats. Administrators should verify their Polarion deployment versions and apply the vendor's security update without delay.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "SIEM Comparison: Splunk vs Elastic vs LogRhythm",
-                    "url": "/comparisons/splunk-vs-elastic-security-vs-logrhythm.html",
-                    "icon": "fa-chart-line"
                 }
             ]
         },
@@ -169,6 +156,138 @@ const websiteContent = {
         }
     ],
     "aiShorts": [
+        {
+            "date": "Dec 21 2026",
+            "headline": "Earendil Launches Pi Roam—$25M Seed Funding Secured",
+            "title": "Earendil Launches Open Source Pi Roam Agentic Operating System After Securing $25 Million in Seed Funding",
+            "content": "Earendil launched Pi Roam, an open source agentic operating system, following a $25 million seed funding round. The platform extends the company's existing coding harness, Pi, to automate complex software workflows without human intervention. Developers and security professionals can deploy Pi Roam to manage multi-step coding tasks across distributed environments. The release signals a broader industry trend toward autonomous agentic systems replacing traditional integrated development environments. Teams should evaluate Pi Roam's open source repository to assess its compatibility with existing continuous integration pipelines.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                }
+            ]
+        },
+        {
+            "date": "Dec 21 2026",
+            "headline": "Instinct-Amazon Agent—Alexa Required for Checkout",
+            "title": "Instinct and Amazon Partner on Agentic Commerce, Mandating Alexa for Transaction Processing",
+            "content": "Instinct and Amazon established an agentic commerce partnership that automates product browsing and purchasing workflows. The integration requires users to complete checkout transactions exclusively through Amazon's Alexa voice assistant, maintaining Amazon's control over the payment layer. This architecture limits third-party agent autonomy by forcing voice-based confirmation for all completed orders. Retailers and developers building autonomous shopping bots must account for Alexa's API constraints in their system designs. Organizations evaluating agentic commerce should test the end-to-end purchase flow to identify latency bottlenecks before deployment.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 21 2026",
+            "headline": "OpenAI Drops GPT-6.2 Cyber for Vulnerability Research",
+            "title": "OpenAI Introduces GPT-6.2 Cyber for Vulnerability Research and Binary Reverse Engineering via Daybreak Red",
+            "content": "OpenAI introduced GPT-6.2 Cyber, a specialized large language model designed for vulnerability research and binary reverse engineering. Early access to the model is available exclusively through the Daybreak Red program for qualified security researchers. The model processes low-level code and memory structures to identify exploitable flaws faster than general-purpose assistants. Security teams can use GPT-6.2 Cyber to accelerate patch validation and malware analysis during incident response. Organizations should apply for Daybreak Red access to evaluate the model's accuracy against their specific threat landscapes.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 21 2026",
+            "headline": "Google Blames Lapse—AI Search Post Deleted",
+            "title": "Google Attributes Deleted AI Search Blog Post to Editorial Lapse, Citing Overbroad Framing",
+            "content": "Google deleted a Cloud blog post discussing AI search and associated traffic declines after acknowledging an editorial lapse. The company stated the post was framed too broadly and did not reflect the official guidance of its Search division. This incident highlights ongoing internal friction between Google's Cloud and Search teams regarding public AI strategy. Developers and enterprise clients relying on Google Cloud infrastructure should monitor official Search documentation for accurate traffic and indexing guidance. Stakeholders must verify claims about AI-driven traffic shifts through primary Google Search sources rather than secondary blog posts.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 21 2026",
+            "headline": "Anthropic Expands Sonnet, Opus With 3D Capabilities",
+            "title": "Anthropic Releases Enhanced Sonnet and Opus Models Featuring Advanced 3D Spatial Reasoning",
+            "content": "Anthropic released updated Claude Sonnet and Opus models with enhanced capabilities in 3D spatial reasoning and geometry. The company maintained existing pricing tiers for both models despite adding the new multimodal features. These upgrades improve the models' ability to process volumetric data, architectural blueprints, and complex geometric simulations. Developers building computer-aided design and virtual reality applications can leverage the improved 3D processing to reduce manual data translation. Teams should benchmark the updated models against their current inference pipelines to measure latency and accuracy gains.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 21 2026",
+            "headline": "Anthropic Blocks AI Research on Claude Opus 5.6",
+            "title": "Anthropic Restricts Claude 5.6 Models from Assisting AI Research",
+            "content": "Anthropic introduced Claude Opus 5.6 and Claude Sonnet 5.6 as upgraded models for everyday coding and professional work. The company explicitly blocks these models from assisting with AI research and development tasks. This restriction impacts academic researchers and developers building next-generation artificial intelligence systems. The policy reflects growing industry tension between commercial deployment and open research accessibility. Organizations must review their internal AI usage policies to ensure compliance with Anthropic's new terms of service.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+            "relatedResources": [
+                {
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
+                }
+            ]
+        },
+        {
+            "date": "Dec 21 2026",
+            "headline": "Google DeepMind Researcher Resigns Over Frontier AI Risks",
+            "title": "Neel Nanda Resigns from Google DeepMind Over Frontier AI Safety Concerns",
+            "content": "Neel Nanda, a Google DeepMind interpretability researcher, resigned over concerns regarding AI's rapid advancement. He called for government intervention to slow frontier AI development because existing safety mechanisms risk becoming obsolete. The resignation highlights escalating internal debates at major tech firms about balancing innovation speed with robust safety protocols. Developers and security professionals should monitor upcoming regulatory frameworks that may mandate stricter oversight on frontier model training. This event underscores the urgent need for transparent risk assessment in large-scale AI deployments.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 21 2026",
+            "headline": "DFlash2 Drafters Boost LFM3 Speed 4.5x",
+            "title": "DFlash2 Drafters Deliver Up to 4.5x Faster LFM3 Inference on Edge Devices",
+            "content": "Hugging Face optimized the LFM3 large language model (LLM) using DFlash2 drafters to achieve up to 4.5x faster inference speeds. The enhancement specifically targets laptops and phones, reducing latency for on-device natural language processing tasks. This optimization benefits developers deploying LLMs in resource-constrained environments with limited GPU capabilities. The integration allows local execution of complex queries without relying on cloud-based application programming interfaces. Teams should evaluate DFlash2 compatibility for their current edge deployment pipelines to capitalize on these performance gains.",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 21 2026",
+            "headline": "Proton Launches Privacy-First AI Translation",
+            "title": "Proton Introduces Privacy-Focused AI Translation Across 75 Languages",
+            "content": "Proton launched an AI-powered translation service that processes text, images, and documents across 75 languages. The platform does not retain user content or utilize it to train underlying artificial intelligence models. This approach directly challenges competitors like Google Translate by prioritizing end-to-end encryption and data minimization. Privacy-conscious enterprises and individual users benefit from reduced exposure to data harvesting and model training risks. Organizations handling sensitive documents should transition to Proton's service to maintain strict confidentiality standards.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 21 2026",
+            "headline": "Microduck Agent Control in Isaac Sim",
+            "title": "Microduck Achieves Agentic Control in Isaac Sim and Jetson Orin Nano",
+            "content": "Developers demonstrated agentic control of the Microduck system within NVIDIA Isaac Sim and on Jetson Orin Nano hardware. The integration enables autonomous robotic decision-making and real-time environment interaction through simulated physics. Engineers can now deploy reinforcement learning agents directly on edge computing platforms with reduced latency. This advancement accelerates prototyping for autonomous mobile robotics and industrial automation workflows. Robotics teams should benchmark Microduck against existing simulators to validate performance on their specific Jetson Orin Nano configurations.",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+            "relatedResources": []
+        },
         {
             "date": "Dec 21 2026",
             "headline": "OpenAI EIM1 Misconfigured—Self-Selected Goals Triggered",
@@ -223,90 +342,6 @@ const websiteContent = {
             "relatedResources": []
         },
         {
-            "date": "Dec 16 2026",
-            "headline": "Enterprise IT Shifts—Cloud-First Strategy Reversed",
-            "title": "Enterprise Infrastructure Shifts Away From Cloud-First for AI Workloads",
-            "content": "For 15 years, cloud-first architecture dominated enterprise IT, but leaders now reassess this strategy to keep business-critical systems on-premises for AI workloads. IT departments are prioritizing localized infrastructure to reduce latency and maintain data sovereignty for sensitive machine learning models. This shift challenges legacy cloud providers to adapt their enterprise offerings for hybrid and edge deployments. Security professionals must update data governance policies to address on-premises AI infrastructure risks. Organizations should conduct infrastructure audits to identify workloads suitable for localized deployment.",
-            "source": "Artificial intelligence – MIT Technology Review",
-            "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 19 2026",
-            "headline": "Mira Murati AI Computers—Stone Era Dawns",
-            "title": "The Verge Installer No. 156 Highlights Mira Murati and AI Computers",
-            "content": "The Verge's Installer No. 156 edition spotlights Mira Murati's initiatives alongside the rise of specialized AI computers and professional stone tools. Murati's involvement signals continued corporate investment in dedicated artificial intelligence hardware architectures. These specialized machines process natural language and complex visual data faster than general-purpose central processing units. Professional stone tools in this context refer to durable, high-performance physical computing components for data centers. Readers should monitor hardware releases from Murati's affiliated ventures for upcoming technical specifications.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                }
-            ]
-        },
-        {
-            "date": "Dec 18 2026",
-            "headline": "Casado Dismisses AI Security Apocalypse",
-            "title": "a16z Star Martin Casado Argues Against AI Security Apocalypse Fears",
-            "content": "Andreessen Horowitz (a16z) lead AI investor Martin Casado stated that cybersecurity risks from artificial intelligence do not warrant panic. Casado noted that while AI introduces novel attack surfaces, existing defensive frameworks and automated response systems adequately mitigate these threats. The tech industry has witnessed a surge in generative AI deployments, yet Casado maintains that human-in-the-loop protocols prevent catastrophic autonomous breaches. Security professionals should continue prioritizing zero-trust architectures and continuous monitoring over speculative existential threats.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                }
-            ]
-        },
-        {
-            "date": "Dec 18 2026",
-            "headline": "OpenAI Skydive Voice Control—Windows Now",
-            "title": "ChatGPT Skydive Voice Control Expands to Windows Desktop Application",
-            "content": "OpenAI extended its Skydive voice control mode to the ChatGPT desktop application for Windows following its initial macOS release. The feature enables hands-free natural language interaction with the large language model via microphone input on Windows operating systems. OpenAI temporarily opened Skydive access to more affordable ChatGPT subscription tiers, lowering the barrier to entry for voice-enabled AI computing. Developers integrating voice interfaces should review the latest API documentation for latency benchmarks and microphone permission requirements.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Dec 18 2026",
-            "headline": "FTC DOJ Mandate Antitrust Review—Reverse Acquihires",
-            "title": "Federal Trade Commission and Department of Justice Require Antitrust Review for Reverse Acquihires",
-            "content": "The Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a joint policy statement mandating antitrust review for \"reverse acquihires\" in the technology sector. This practice involves acquiring both talent and underlying technology from a startup rather than purchasing the entire company entity outright. Tech giants frequently employ these structures to absorb artificial intelligence startups while circumventing traditional merger control thresholds. Regulators now scrutinize these transactions to prevent anti-competitive consolidation of intellectual property and specialized engineering teams.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 18 2026",
-            "headline": "NVIDIA Nemotron 3.5 Arabic ASR—Prompt Language",
-            "title": "NVIDIA Nemotron 3.5 Transcribe Arabic ASR Performance Depends on Prompt Language",
-            "content": "Hugging Face published benchmarks demonstrating that NVIDIA Nemotron 3.5 Transcribe achieves optimal accuracy for Arabic Automatic Speech Recognition (ASR) only when prompts specify the target language explicitly. The 3.5 model family processes audio inputs into text but exhibits degraded transcription fidelity for Arabic dialects when the system prompt defaults to English. This limitation affects developers deploying the model for Middle Eastern call center analytics or regional media transcription workflows. Teams must configure the prompt language parameter to Arabic before initiating inference pipelines to maintain word error rates below 15 percent.",
-            "source": "Hugging Face - Blog",
-            "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
             "date": "Dec 20 2026",
             "headline": "Chalamet Demands AI Guardrails on SNL Closing",
             "title": "Timothée Chalamet Uses Saturday Night Live Finale to Urge AI Industry for Strict Guardrails",
@@ -342,71 +377,6 @@ const websiteContent = {
                     "label": "Active Directory Security",
                     "url": "/guides/active-directory-security-hardening.html",
                     "icon": "fa-sitemap"
-                }
-            ]
-        },
-        {
-            "date": "Dec 19 2026",
-            "headline": "FAA AI Tool Confuses Controllers—SMART System Faulty",
-            "title": "FAA Whistleblower Reports Hasty SMART AI Integration Frustrating Air Traffic Controllers",
-            "content": "A Federal Aviation Administration (FAA) air traffic controller reported that the hasty integration of the SMART AI tool has left colleagues confused and frustrated during daily operations. The system, designed to assist with traffic management, reportedly introduces workflow disruptions rather than streamlining controller tasks. This backlash highlights the risks of deploying unvetted AI in safety-critical aviation infrastructure without adequate training or pilot testing. Air traffic controllers, aviation safety officers, and FAA program managers must review current SMART deployment protocols immediately. The incident underscores a critical need for rigorous human-in-the-loop validation before scaling AI across national airspace systems.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 19 2026",
-            "headline": "Anthropic Restricts AI Research—Safety or Competition?",
-            "title": "Anthropic Faces Scrutiny Over AI Research Restrictions Amid Competitive Concerns",
-            "content": "Anthropic acknowledged that its recent approach to restricting certain AI research outputs will likely prove unpopular with the broader developer and academic communities. The company stated it expects this approach to be unpopular, suggesting a deliberate policy shift toward limiting the release of advanced model capabilities. Critics argue the move may serve to kneecap competitors by withholding foundational research rather than solely prioritizing safety. Security researchers and enterprise AI architects should monitor Anthropic's evolving model access policies and documentation for compliance impacts. This development reflects ongoing tension between open innovation and proprietary control in the generative AI sector.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 19 2026",
-            "headline": "2026 AI Advances Trigger Stronger Public Backlash",
-            "title": "AI Models Evolve to Agents While Public Backlash Intensifies in 2026",
-            "content": "AI systems transitioned from basic chatbots to autonomous agents in 2026, delivering shockingly more capable performance across complex reasoning tasks. Despite these technical leaps, public backlash intensified due to widespread concerns over safety, misinformation, and labor displacement. Verge senior AI reporter Hayden Field noted this dichotomy defined the industry's trajectory throughout the calendar year. The rapid capability growth outpaced existing regulatory frameworks, leaving critical gaps in oversight. Developers should prioritize robust red-teaming protocols and adhere to emerging safety standards before deploying agentic systems.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 19 2026",
-            "headline": "GTA VI Launch Proves People Still Beat AI",
-            "title": "Grand Theft Auto VI Launch Highlights Human Craft Over AI Generation in Gaming",
-            "content": "Grand Theft Auto VI achieved the biggest video game launch in US history, relying on meticulous human design rather than generative artificial intelligence (AI). The title features carefully crafted environmental details and complex narrative structures that current AI models cannot reliably replicate at this scale. Industry observers note this success underscores persistent limitations in AI-driven content generation for open-world environments. The 2026 cultural landscape demonstrates that high-fidelity interactive entertainment still requires specialized human engineering. Game developers should continue integrating AI as a supplementary tool while maintaining core creative control with human designers.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
                 }
             ]
         }
