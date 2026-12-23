@@ -1,0 +1,1791 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://t.fullres.net" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <!-- Production SEO Meta Tags & Canonical URL -->
+    <title>Ivanti ITSM Breach (Storm-3429) &amp; iCIMS Outage Analysis | TheHGTech</title>
+    <meta name="description" content="Evidence-based analysis of Ivanti’s December 2026 global ITSM Cloud suspension, ARTEX agentic tooling, Storm-3429 Entra ID/Graph abuse, and the parallel December 17 iCIMS auth outage. Includes KQL hunts and Exchange RBAC hardening.">
+    <meta name="keywords" content="Ivanti ITSM Cloud breach, Storm-3429, ARTEX framework, CVE-2026-126124, CVE-2026-126125, CVE-2026-126126, iCIMS outage December 2026, Microsoft Graph hunting KQL, AADServicePrincipalSignInLogs, Non-Human Identity NHI, SaaS supply chain security">
+    <meta name="author" content="Harish G">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://thehgtech.com/articles/ivanti-itsm-storm-3429-icims-saas-killswitch-2026.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://thehgtech.com/articles/ivanti-itsm-storm-3429-icims-saas-killswitch-2026.html">
+    <meta property="og:title" content="The December 2026 SaaS Kill-Switch: Ivanti ITSM Breach (Storm-3429) &amp; iCIMS Auth Outage">
+    <meta property="og:description" content="Evidence-based technical investigation into Ivanti’s global ITSM Cloud suspension, ARTEX agentic tooling, Storm-3429 Entra ID/Microsoft Graph abuse, and the parallel December 17 iCIMS third-party authentication shutdown.">
+    <meta property="og:image" content="https://thehgtech.com/images/articles/ivanti-icims-saas-killswitch-storm-3429-2026.jpg">
+    <meta property="og:image:width" content="1344">
+    <meta property="og:image:height" content="756">
+    <meta property="og:image:alt" content="The December 2026 SaaS Kill-Switch: Ivanti ITSM Cloud global suspension (Storm-3429, Entra ID, Microsoft Graph, ARTEX framework) and iCIMS Talent Cloud December 17 third-party authentication containment shutdown.">
+    <meta property="og:site_name" content="TheHGTech">
+    <meta property="article:published_time" content="2026-12-22T17:30:00Z">
+    <meta property="article:modified_time" content="2026-12-22T17:30:00Z">
+    <meta property="article:section" content="Threat Intelligence">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@thehgtech">
+    <meta name="twitter:title" content="Ivanti ITSM Breach (Storm-3429), ARTEX &amp; iCIMS Outage Analysis">
+    <meta name="twitter:description" content="Zero-speculation technical deep dive into Ivanti’s AI-driven ITSM Cloud breach (Storm-3429), the parallel Dec 17 iCIMS outage, 4 KQL Graph hunts, and Exchange RBAC hardening.">
+    <meta name="twitter:image" content="https://thehgtech.com/images/articles/ivanti-icims-saas-killswitch-storm-3429-2026.jpg">
+    <meta name="twitter:image:alt" content="The December 2026 SaaS Kill-Switch: Ivanti ITSM Cloud global suspension (Storm-3429, Entra ID, Microsoft Graph, ARTEX framework) and iCIMS Talent Cloud December 17 third-party authentication containment shutdown.">
+
+    <!-- Structured Data (NewsArticle, BreadcrumbList & FAQPage) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "The December 2026 SaaS Kill-Switch: Inside Ivanti’s AI-Driven ITSM Breach (Storm-3429), the iCIMS Auth Outage, and Enterprise Identity Blast Radius",
+  "alternativeHeadline": "ARTEX Agentic Exploitation, Microsoft Entra ID Service Principal Hijacking, and Third-Party Auth Containment Outages",
+  "description": "Evidence-based technical analysis of Ivanti’s December 2026 global ITSM Cloud suspension, ARTEX agentic exploitation, Microsoft Storm-3429 Entra ID/Graph abuse, and the parallel December 17 iCIMS third-party authentication shutdown. Includes 4 KQL hunting queries and Exchange RBAC hardening.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://thehgtech.com/about.html#harish-g",
+    "name": "Harish G",
+    "url": "https://thehgtech.com/about.html",
+    "sameAs": [
+      "https://www.linkedin.com/in/harish-g-2216955b/",
+      "https://harishg.com",
+      "https://x.com/thehgtech"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://thehgtech.com/#organization",
+    "name": "TheHGTech",
+    "url": "https://thehgtech.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://thehgtech.com/logo-dark.png"
+    }
+  },
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://thehgtech.com/articles/ivanti-itsm-storm-3429-icims-saas-killswitch-2026.html"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://thehgtech.com/images/articles/ivanti-icims-saas-killswitch-storm-3429-2026.jpg",
+    "width": 1344,
+    "height": 756
+  },
+  "articleSection": "Threat Intelligence",
+  "keywords": [
+    "Ivanti ITSM Cloud breach",
+    "Storm-3429",
+    "ARTEX framework",
+    "CVE-2026-126124",
+    "CVE-2026-126125",
+    "CVE-2026-126126",
+    "iCIMS outage December 2026",
+    "Microsoft Entra ID",
+    "Microsoft Graph hunting KQL",
+    "AADServicePrincipalSignInLogs",
+    "Non-Human Identity NHI",
+    "SaaS supply chain security"
+  ],
+  "wordCount": 5301
+}
+</script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://thehgtech.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Articles",
+      "item": "https://thehgtech.com/articles.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Ivanti ITSM Breach (Storm-3429) & iCIMS Outage Analysis",
+      "item": "https://thehgtech.com/articles/ivanti-itsm-storm-3429-icims-saas-killswitch-2026.html"
+    }
+  ]
+}
+</script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Are the Ivanti ITSM Cloud breach and the iCIMS outage linked?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Despite both timelines beginning on December 17, 2026, primary disclosures describe two completely different events: a confirmed AI-assisted credential-harvesting intrusion inside Ivanti ITSM Cloud (leading to Microsoft’s Storm-3429 campaign) versus a precautionary shutdown at iCIMS tied to investigating a third-party authentication service, with no confirmed data breach."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "If we only use Ivanti EPMM, Connect Secure VPN, or On-Premises ITSM, are our Entra ID secrets exposed in the cloud breach?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ivanti stated the December 17–21 cloud breach and service suspension were isolated specifically to cloud-hosted Ivanti ITSM environments. However, if you run on-premises Ivanti Neurons for ITSM (2025.3–2026.2), you must immediately verify installation of the December 8, 2026 patches for CVE-2026-126124 (CVSS 10.0) and CVE-2026-126125/126126 (CVSS 8.8) and hunt local IIS/SQL logs for exploitation attempts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is simply generating a new Entra ID client secret not enough during Storm-3429 response?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Adding a new secret without deleting the compromised secret leaves the attacker’s credential valid. Furthermore, OAuth access tokens already minted prior to secret deletion remain valid until their token lifetime expires (typically 60–90 minutes), and attackers who already ran Storm-3429 Graph calls may have registered a second secret or certificate on your application or another app. You must delete the old credential, audit AuditLogs for rogue credentials/owners, and scope permissions via Exchange RBAC and Workload Identity Conditional Access."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should enterprises using iCIMS do right now while waiting for full service restoration?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Audit your corporate IdP sign-in logs for your federated iCIMS SAML/OIDC enterprise app as a routine precaution, monitor official iCIMS status updates rather than unverified social posts, warn HR teams against phishing lures impersonating iCIMS support or authentication resets during the outage window, and enforce strict access controls over temporary offline Recruiting Continuity Toolkit spreadsheets containing applicant PII."
+      }
+    }
+  ]
+}
+</script>
+
+    <!-- Approved Brand Identity Favicon & App Icons -->
+    <link rel="icon" href="/assets/brand/favicon/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/favicon/favicon-16x16.png">
+    <link rel="apple-touch-icon" href="/assets/brand/favicon/apple-touch-icon.png">
+
+    <!-- Preload Critical Fonts -->
+    <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/fonts.css">
+
+    <!-- Canonical Site Chrome & Unified Editorial Article Stylesheet -->
+    <link rel="stylesheet" href="/header.css">
+    <link rel="stylesheet" href="/header-dropdown.min.css?v=1">
+    <link rel="stylesheet" href="/light-mode.css">
+    <link rel="stylesheet" href="/theme-toggle.css">
+    <link rel="stylesheet" href="/command-palette.css">
+    <link rel="stylesheet" href="/m-core.min.css?v=4.4">
+    <link rel="stylesheet" href="/m-layout.min.css?v=3.4">
+    <link rel="stylesheet" href="/m-components.min.css?v=3.0">
+    <link rel="stylesheet" href="/mobile-nav.css">
+    <link rel="stylesheet" href="/print.css" media="print">
+    <link rel="stylesheet" href="/css/article-editorial.css?v=1.0">
+
+    <!-- Non-blocking FontAwesome & Interaction Bar Stylesheet -->
+    <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="/interaction-bar.css?v=20251207-0041">
+
+    <!-- Pre-render Theme Initialization -->
+    <script>
+        (function () {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var forced = params.get("theme");
+                var saved = localStorage.getItem("theme");
+                var mode = (forced === "light" || forced === "dark") ? forced : saved;
+                if (mode === "light") {
+                    document.documentElement.setAttribute("data-theme", "light");
+                    document.addEventListener("DOMContentLoaded", function () {
+                        document.body.classList.add("light-mode");
+                    });
+                } else if (forced === "dark") {
+                    document.documentElement.removeAttribute("data-theme");
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="/css/footer.css">
+    <style>
+        /* Scoped editorial cover masthead, attribution tags & practitioner code blocks */
+        .pa-masthead {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.9rem;
+            flex-wrap: wrap;
+            margin: 0 0 1rem 0;
+            padding-bottom: 0.85rem;
+            border-bottom: 1px solid var(--ap-border-subtle);
+            width: 100%;
+        }
+        .pa-masthead-logo {
+            height: 26px;
+            width: auto;
+            display: block;
+            border: none !important;
+            box-shadow: none !important;
+            border-radius: 0 !important;
+            background: transparent !important;
+        }
+        .pa-masthead-logo-light { display: none; }
+        html[data-theme="light"] .pa-masthead-logo-dark,
+        body.light-mode .pa-masthead-logo-dark { display: none; }
+        html[data-theme="light"] .pa-masthead-logo-light,
+        body.light-mode .pa-masthead-logo-light { display: block; }
+        .pa-masthead-divider {
+            width: 1px;
+            height: 18px;
+            background: var(--ap-border-strong, rgba(148, 163, 184, 0.35));
+            flex-shrink: 0;
+        }
+        .pa-masthead-tagline {
+            font-family: var(--ap-font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--ap-ink-secondary);
+        }
+        .pa-deck-tagline {
+            font-size: 0.95rem;
+            font-style: italic;
+            color: var(--ap-ink-muted);
+            margin: -0.5rem 0 1.4rem 0;
+            letter-spacing: 0.01em;
+        }
+        .pa-hero-wrap {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            max-height: 760px !important;
+            background: #07090f;
+        }
+        .pa-hero-wrap picture,
+        .pa-hero-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: center;
+            display: block;
+            border: none !important;
+            box-shadow: none !important;
+        }
+        .pa-stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0 1.75rem 0;
+        }
+        .pa-stat-card {
+            background: var(--ap-bg-surface);
+            border: 1px solid var(--ap-border-subtle);
+            border-top: 2px solid var(--ap-brand-red);
+            border-radius: 6px;
+            padding: 1rem 1.15rem;
+        }
+        .pa-stat-card.amber-top { border-top-color: #f59e0b; }
+        .pa-stat-card.cyan-top { border-top-color: #0ea5e9; }
+        .pa-stat-val {
+            font-size: 1.55rem;
+            font-weight: 800;
+            letter-spacing: -0.025em;
+            color: var(--ap-ink-primary);
+            line-height: 1.15;
+            margin-bottom: 0.3rem;
+        }
+        .pa-stat-label {
+            font-family: var(--ap-font-mono);
+            font-size: 0.68rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--ap-brand-red);
+            font-weight: 700;
+            margin-bottom: 0.35rem;
+        }
+        .pa-stat-card.amber-top .pa-stat-label { color: #f59e0b; }
+        .pa-stat-card.cyan-top .pa-stat-label { color: #0ea5e9; }
+        .pa-stat-note {
+            font-size: 0.82rem;
+            line-height: 1.45;
+            color: var(--ap-ink-secondary);
+            margin: 0;
+        }
+        /* Source-attribution inline tags */
+        .pa-tag {
+            display: inline-block;
+            font-family: var(--ap-font-mono);
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 0.14rem 0.48rem;
+            border-radius: 4px;
+            margin-right: 0.4rem;
+            vertical-align: 1px;
+        }
+        .pa-tag-kev { background: rgba(239, 68, 68, 0.16); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.4); }
+        .pa-tag-pan { background: rgba(249, 115, 22, 0.16); color: #fb923c; border: 1px solid rgba(249, 115, 22, 0.4); }
+        .pa-tag-ftnt { background: rgba(234, 179, 8, 0.16); color: #facc15; border: 1px solid rgba(234, 179, 8, 0.38); }
+        .pa-tag-cert { background: rgba(16, 185, 129, 0.16); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.38); }
+        .pa-tag-rep { background: rgba(59, 130, 246, 0.14); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.34); }
+        .pa-tag-calc { background: rgba(6, 182, 212, 0.15); color: #22d3ee; border: 1px solid rgba(6, 182, 212, 0.36); }
+        .pa-tag-unk { background: rgba(148, 163, 184, 0.14); color: #94a3b8; border: 1px solid rgba(148, 163, 184, 0.32); }
+        .pa-tag-op { background: rgba(245, 158, 11, 0.18); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.45); }
+        html[data-theme="light"] .pa-tag-kev, body.light-mode .pa-tag-kev { color: #b91c1c; background: rgba(239, 68, 68, 0.1); }
+        html[data-theme="light"] .pa-tag-pan, body.light-mode .pa-tag-pan { color: #c2410c; background: rgba(249, 115, 22, 0.1); }
+        html[data-theme="light"] .pa-tag-ftnt, body.light-mode .pa-tag-ftnt { color: #a16207; background: rgba(234, 179, 8, 0.12); }
+        html[data-theme="light"] .pa-tag-cert, body.light-mode .pa-tag-cert { color: #047857; background: rgba(16, 185, 129, 0.1); }
+        html[data-theme="light"] .pa-tag-rep, body.light-mode .pa-tag-rep { color: #1d4ed8; background: rgba(59, 130, 246, 0.1); }
+        html[data-theme="light"] .pa-tag-calc, body.light-mode .pa-tag-calc { color: #0e7490; background: rgba(6, 182, 212, 0.1); }
+        html[data-theme="light"] .pa-tag-unk, body.light-mode .pa-tag-unk { color: #475569; background: rgba(100, 116, 139, 0.12); }
+        html[data-theme="light"] .pa-tag-op, body.light-mode .pa-tag-op { color: #b45309; background: rgba(245, 158, 11, 0.14); }
+        /* Forensic timeline */
+        .pa-timeline {
+            position: relative;
+            padding-left: 1.4rem;
+            border-left: 2px solid var(--ap-border-subtle);
+            margin: 1.5rem 0 2rem;
+        }
+        .pa-timeline-item {
+            position: relative;
+            padding: 0 0 1.4rem 1.25rem;
+        }
+        .pa-timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -1.78rem;
+            top: 0.42rem;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--ap-brand-red);
+            box-shadow: 0 0 0 3px var(--ap-bg-canvas);
+        }
+        .pa-timeline-item.amber::before { background: #f59e0b; }
+        .pa-timeline-item.cyan::before { background: #00d9ff; }
+        .pa-timeline-date {
+            font-family: var(--ap-font-mono);
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--ap-brand-red);
+            margin-bottom: 0.2rem;
+        }
+        .pa-timeline-item.amber .pa-timeline-date { color: #f59e0b; }
+        .pa-timeline-item.cyan .pa-timeline-date { color: #0ea5e9; }
+        /* Quarantined Editorial Opinion Zone */
+        .pa-opinion-zone {
+            background: linear-gradient(180deg, rgba(245, 158, 11, 0.07) 0%, var(--ap-bg-surface) 100%);
+            border: 1px solid rgba(245, 158, 11, 0.4);
+            border-left: 4px solid #f59e0b;
+            border-radius: 10px;
+            padding: 1.75rem 1.85rem;
+            margin: 2.25rem 0;
+        }
+        .pa-opinion-zone > h2 {
+            margin-top: 0 !important;
+            color: #f59e0b !important;
+        }
+        html[data-theme="light"] .pa-opinion-zone, body.light-mode .pa-opinion-zone {
+            background: linear-gradient(180deg, rgba(245, 158, 11, 0.09) 0%, #fffbeb 100%);
+        }
+        html[data-theme="light"] .pa-opinion-zone > h2, body.light-mode .pa-opinion-zone > h2 {
+            color: #b45309 !important;
+        }
+        .pa-hypothesis-card {
+            background: var(--ap-bg-canvas);
+            border: 1px solid var(--ap-border-subtle);
+            border-left: 3px solid #f59e0b;
+            border-radius: 8px;
+            padding: 1.25rem 1.4rem;
+            margin: 1.25rem 0;
+        }
+        .pa-hypothesis-card h3 { margin-top: 0.35rem !important; }
+        .pa-verdict-pill {
+            display: inline-block;
+            font-family: var(--ap-font-mono);
+            font-size: 0.68rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            padding: 0.2rem 0.55rem;
+            border-radius: 4px;
+        }
+        .pa-verdict-unproven { background: rgba(255, 61, 61, 0.14); color: #f87171; border: 1px solid rgba(255, 61, 61, 0.35); }
+        .pa-verdict-mixed { background: rgba(245, 158, 11, 0.16); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.38); }
+        .pa-verdict-strong { background: rgba(14, 165, 233, 0.15); color: #38bdf8; border: 1px solid rgba(14, 165, 233, 0.38); }
+        html[data-theme="light"] .pa-verdict-unproven, body.light-mode .pa-verdict-unproven { color: #b91c1c; }
+        html[data-theme="light"] .pa-verdict-mixed, body.light-mode .pa-verdict-mixed { color: #b45309; }
+        html[data-theme="light"] .pa-verdict-strong, body.light-mode .pa-verdict-strong { color: #0369a1; }
+        /* Attack surface cards & SOC playbook code blocks */
+        .pa-surface-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1rem;
+            margin: 1.35rem 0 1.75rem;
+        }
+        .pa-surface-card {
+            background: var(--ap-bg-surface);
+            border: 1px solid var(--ap-border-subtle);
+            border-radius: 8px;
+            padding: 1.15rem 1.25rem;
+        }
+        .pa-surface-card h4 {
+            margin: 0 0 0.45rem !important;
+            font-size: 0.98rem;
+            color: var(--ap-ink-primary);
+        }
+        .pa-surface-card p {
+            margin: 0;
+            font-size: 0.88rem;
+            line-height: 1.55;
+            color: var(--ap-ink-secondary);
+        }
+        .pa-code-block {
+            background: #0b101b;
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            border-radius: 8px;
+            margin: 1.1rem 0 1.45rem;
+            overflow: hidden;
+        }
+        .pa-code-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 0.95rem;
+            background: rgba(148, 163, 184, 0.08);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+            font-family: var(--ap-font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #94a3b8;
+        }
+        .pa-code-block pre {
+            margin: 0 !important;
+            padding: 1rem 1.1rem !important;
+            overflow-x: auto;
+            background: transparent !important;
+            border: none !important;
+        }
+        .pa-code-block code {
+            font-family: var(--ap-font-mono);
+            font-size: 0.82rem;
+            line-height: 1.55;
+            color: #e2e8f0;
+            background: transparent !important;
+            padding: 0 !important;
+        }
+        /* Primary quote & FAQ */
+        .pa-primary-quote {
+            background: var(--ap-bg-surface);
+            border-left: 4px solid var(--ap-brand-red);
+            margin: 1.35rem 0;
+            padding: 1.15rem 1.45rem;
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+            color: var(--ap-ink-primary);
+        }
+        .pa-primary-quote cite {
+            display: block;
+            margin-top: 0.6rem;
+            font-style: normal;
+            font-family: var(--ap-font-mono);
+            font-size: 0.76rem;
+            color: var(--ap-ink-muted);
+        }
+        .pa-faq-item {
+            background: var(--ap-bg-surface);
+            border: 1px solid var(--ap-border-subtle);
+            border-radius: 8px;
+            padding: 1.15rem 1.35rem;
+            margin-bottom: 0.9rem;
+        }
+        .pa-faq-item h3 { margin: 0 0 0.55rem !important; font-size: 1.02rem !important; }
+        .pa-faq-item p { margin: 0 !important; font-size: 0.94rem; }
+        @media (max-width: 720px) {
+            .pa-hero-wrap { aspect-ratio: 16 / 9; }
+            .pa-opinion-zone { padding: 1.25rem 1.15rem; }
+        }
+    
+        /* Scoped components for Ivanti / Storm-3429 / iCIMS monograph */
+        .label-tag {
+            display: inline-block;
+            font-family: var(--ap-font-mono);
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 0.14rem 0.5rem;
+            border-radius: 4px;
+            margin-right: 0.42rem;
+            vertical-align: 1px;
+        }
+        .label-ivanti { background: rgba(239, 68, 68, 0.16); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.4); }
+        .label-microsoft { background: rgba(14, 165, 233, 0.16); color: #38bdf8; border: 1px solid rgba(14, 165, 233, 0.4); }
+        .label-icims { background: rgba(245, 158, 11, 0.16); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.4); }
+        .label-nvd { background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.38); }
+        .label-analysis { background: rgba(168, 85, 247, 0.16); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.4); }
+        .label-unknown { background: rgba(148, 163, 184, 0.15); color: #cbd5e1; border: 1px solid rgba(148, 163, 184, 0.35); }
+        html[data-theme="light"] .label-ivanti, body.light-mode .label-ivanti { color: #b91c1c; }
+        html[data-theme="light"] .label-microsoft, body.light-mode .label-microsoft { color: #0369a1; }
+        html[data-theme="light"] .label-icims, body.light-mode .label-icims { color: #b45309; }
+        html[data-theme="light"] .label-nvd, body.light-mode .label-nvd { color: #047857; }
+        html[data-theme="light"] .label-analysis, body.light-mode .label-analysis { color: #7e22ce; }
+        html[data-theme="light"] .label-unknown, body.light-mode .label-unknown { color: #475569; }
+        .warning-box, .bluf-box, .technical-box, .editorial-box, .source-transparency, .flow-box, .faq-item {
+            background: var(--ap-bg-surface);
+            border: 1px solid var(--ap-border-subtle);
+            border-radius: 8px;
+            padding: 1.35rem 1.5rem;
+            margin: 1.75rem 0;
+        }
+        .warning-box { border-left: 4px solid #ef4444; }
+        .bluf-box { border-left: 4px solid #0ea5e9; }
+        .technical-box { border-left: 4px solid #10b981; }
+        .editorial-box { border-left: 4px solid #f59e0b; }
+        .warning-box h3, .bluf-box h3, .technical-box h3, .editorial-box h3, .source-transparency h3, .flow-box h4 {
+            margin: 0 0 0.85rem !important;
+            font-size: 1rem !important;
+            letter-spacing: 0.03em;
+        }
+        .technical-box pre, .article-content pre {
+            background: #0d1117;
+            border: 1px solid rgba(148, 163, 184, 0.2);
+            border-radius: 6px;
+            padding: 1rem 1.15rem;
+            overflow-x: auto;
+            margin: 1rem 0 0;
+        }
+        .technical-box pre code, .article-content pre code {
+            font-family: var(--ap-font-mono);
+            font-size: 0.82rem;
+            line-height: 1.55;
+            color: #e2e8f0;
+            background: transparent !important;
+            padding: 0 !important;
+        }
+        .timeline {
+            position: relative;
+            padding-left: 1.5rem;
+            border-left: 2px solid var(--ap-border-subtle);
+            margin: 1.75rem 0;
+        }
+        .timeline-item {
+            position: relative;
+            padding: 0 0 1.25rem 1rem;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -1.85rem;
+            top: 0.35rem;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #0ea5e9;
+        }
+        .timeline-item.critical::before { background: #ef4444; }
+        .timeline-item.amber::before { background: #f59e0b; }
+        .timeline-date {
+            font-family: var(--ap-font-mono);
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #0ea5e9;
+            margin-bottom: 0.25rem;
+        }
+        .timeline-item.critical .timeline-date { color: #ef4444; }
+        .timeline-item.amber .timeline-date { color: #f59e0b; }
+        .flow-step { display: flex; gap: 0.9rem; align-items: flex-start; margin: 0.45rem 0; }
+        .flow-step-num {
+            min-width: 26px; height: 26px; border-radius: 50%;
+            background: rgba(14, 165, 233, 0.16); color: #38bdf8;
+            display: inline-flex; align-items: center; justify-content: center;
+            font-family: var(--ap-font-mono); font-size: 0.78rem; font-weight: 700; flex-shrink: 0;
+        }
+        html[data-theme="light"] .flow-step-num, body.light-mode .flow-step-num { color: #0369a1; }
+        .flow-arrow { color: #0ea5e9; font-weight: 700; padding-left: 0.45rem; }
+        .faq-item h3 { margin: 0 0 0.55rem !important; font-size: 1.02rem !important; }
+        .faq-item p { margin: 0 !important; font-size: 0.94rem; }
+    </style>
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XL6RCXZJE2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-XL6RCXZJE2');
+    </script>
+    <!-- Fullres Analytics -->
+    <script>
+        (function () {
+            var fullres = document.createElement('script');
+            fullres.async = true;
+            fullres.src = 'https://t.fullres.net/thehgtech.js?' + (new Date() - new Date() % 43200000);
+            document.head.appendChild(fullres);
+        })();
+    </script>
+</head>
+
+<body class="article-pilot">
+    <a href="#main-content" class="ap-skip-link">Skip to Article Content</a>
+
+    <!-- Native CSS Scroll-Driven Reading Progress Indicator -->
+    <div id="progress" class="ap-reading-progress" aria-hidden="true"></div>
+
+    <!-- Mobile Canonical Header -->
+    <header class="m-header m-only">
+        <div class="m-header__logo">
+            <a href="/" style="display: flex; align-items: center; gap: 0.75rem; text-decoration: none;">
+                <img src="/assets/brand/svg/hg-symbol.svg" alt="TheHGTech" class="m-logo-img logo-dark" style="height: 28px; width: auto; margin: 0;">
+                <img src="/assets/brand/svg/hg-symbol-light.svg" alt="TheHGTech" class="m-logo-img logo-light" style="height: 28px; width: auto; margin: 0; display: none;">
+                <span class="logo-text" style="font-size: 1.25rem;"><span class="logo-text-base">The</span><span class="logo-text-red">HG</span><span class="logo-text-base">Tech</span></span>
+            </a>
+        </div>
+        <div class="m-header__actions">
+            <button class="m-header__btn" id="m-theme-toggle-top" onclick="window.togglePilotTheme();" aria-label="Toggle Theme">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </button>
+            <button class="m-header__btn" data-action="command-palette" aria-label="Search">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            </button>
+            <button class="m-header__btn" id="m-hamburger-btn" aria-label="Menu">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Fullscreen Mobile Menu Overlay -->
+    <div class="m-menu-overlay m-only" id="m-menu-overlay">
+        <div class="m-menu-header">
+            <span style="font-size: 1.15rem; font-weight: 700;">Navigation</span>
+            <button class="m-menu-close" id="m-menu-close-btn" aria-label="Close Menu">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+            </button>
+        </div>
+        <div class="m-menu-content">
+            <div class="m-menu-section">
+                <div class="m-menu-title">Intelligence</div>
+                <a href="/threat-intel.html" class="m-menu-link">Threat Intel</a>
+                <a href="/cve-tracker.html" class="m-menu-link">CVE Tracker</a>
+                <a href="/hacker-chatter.html" class="m-menu-link">Hacker Chatter</a>
+                <a href="/ransomware-tracker.html" class="m-menu-link">Ransomware</a>
+            </div>
+            <div class="m-menu-section">
+                <div class="m-menu-title">Resources</div>
+                <a href="/articles.html" class="m-menu-link">Research Library (Articles)</a>
+                <a href="/guides/" class="m-menu-link">Security Guides</a>
+                <a href="/comparisons/" class="m-menu-link">Tool Comparisons</a>
+            </div>
+            <div class="m-menu-section">
+                <div class="m-menu-title">Tools</div>
+                <a href="/tools/grc-assessment/" class="m-menu-link">GRC Assessment</a>
+                <a href="/workflows/" class="m-menu-link">n8n Workflows</a>
+            </div>
+            <div class="m-menu-section">
+                <div class="m-menu-title">Settings</div>
+                <button class="m-menu-theme-btn" onclick="window.togglePilotTheme(); if(typeof updateMenuThemeLabel === 'function') updateMenuThemeLabel();">
+                    <span id="m-menu-theme-text">Toggle Reading Theme</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Search Overlay -->
+    <div class="m-search-overlay m-only">
+        <div class="m-search-overlay__header">
+            <input type="text" class="m-search-overlay__input" placeholder="Search news, CVEs, guides..." aria-label="Search site">
+            <button class="m-search-overlay__cancel">Cancel</button>
+        </div>
+        <div class="m-search-overlay__results"></div>
+    </div>
+
+    <!-- Desktop Canonical Header -->
+    <header class="header" role="banner">
+        <div class="header-content">
+            <div class="logo">
+                <a href="/" style="text-decoration: none; display: flex; align-items: center; gap: 0.75rem;">
+                    <img src="/assets/brand/svg/hg-symbol.svg" alt="TheHGTech Logo" class="logo-img logo-dark" width="33" height="40">
+                    <img src="/assets/brand/svg/hg-symbol-light.svg" alt="TheHGTech Logo" class="logo-img logo-light" width="33" height="40">
+                    <span class="logo-text"><span class="logo-text-base">The</span><span class="logo-text-red">HG</span><span class="logo-text-base">Tech</span></span>
+                </a>
+            </div>
+
+            <nav class="nav nav-modern" role="navigation" aria-label="Primary Navigation">
+                <a href="/">Home</a>
+
+                <div class="nav-dropdown">
+                    <span class="nav-dropdown-trigger">
+                        Intelligence
+                        <span class="nav-live-badge">LIVE</span>
+                        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:3px;" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </span>
+                    <div class="nav-dropdown-panel">
+                        <a href="/threat-intel.html" class="dropdown-item">
+                            <div class="dropdown-item-content">
+                                <div class="dropdown-item-title">Threat Intelligence <span class="dropdown-badge live">LIVE</span></div>
+                                <div class="dropdown-item-desc">Live IOCs from 9 trusted feeds, updated every 4 hours</div>
+                            </div>
+                        </a>
+                        <a href="/cve-tracker.html" class="dropdown-item">
+                            <div class="dropdown-item-content">
+                                <div class="dropdown-item-title">CVE Tracker</div>
+                                <div class="dropdown-item-desc">CISA KEV + NVD critical vulnerabilities with EPSS scores</div>
+                            </div>
+                        </a>
+                        <a href="/ransomware-tracker.html" class="dropdown-item">
+                            <div class="dropdown-item-content">
+                                <div class="dropdown-item-title">Ransomware Tracker</div>
+                                <div class="dropdown-item-desc">Track active ransomware groups and victims</div>
+                            </div>
+                        </a>
+                        <a href="/hacker-chatter.html" class="dropdown-item">
+                            <div class="dropdown-item-content">
+                                <div class="dropdown-item-title">Hacker Chatter <span class="dropdown-badge">NEW</span></div>
+                                <div class="dropdown-item-desc">Searchable data breach &amp; cyber incident database</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-dropdown">
+                    <span class="nav-dropdown-trigger">
+                        Resources
+                        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:3px;" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </span>
+                    <div class="nav-dropdown-panel">
+                        <a href="/articles.html" class="dropdown-item">
+                            <div class="dropdown-item-content">
+                                <div class="dropdown-item-title">Research Library <span class="dropdown-badge popular">197+</span></div>
+                                <div class="dropdown-item-desc">Security research, vulnerability investigations &amp; threat reports</div>
+                            </div>
+                        </a>
+                        <a href="/guides/" class="dropdown-item">
+                            <div class="dropdown-item-content">
+                                <div class="dropdown-item-title">Security Guides <span class="dropdown-badge popular">40+</span></div>
+                                <div class="dropdown-item-desc">ISO 27001, NIST, SOC2, incident response &amp; detection manuals</div>
+                            </div>
+                        </a>
+                        <a href="/workflows/" class="dropdown-item">
+                            <div class="dropdown-item-content">
+                                <div class="dropdown-item-title">n8n Workflows</div>
+                                <div class="dropdown-item-desc">Security automation templates</div>
+                            </div>
+                        </a>
+                        <a href="/comparisons/" class="dropdown-item">
+                            <div class="dropdown-item-content">
+                                <div class="dropdown-item-title">Tool Comparisons</div>
+                                <div class="dropdown-item-desc">EDR, SIEM, and security tool head-to-head reviews</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-dropdown">
+                    <span class="nav-dropdown-trigger">
+                        Tools
+                        <span class="nav-live-badge" style="background: rgba(16, 185, 129, 0.2); color: #10B981; margin-left:4px;">NEW</span>
+                        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:3px;" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </span>
+                    <div class="nav-dropdown-panel" style="min-width: 240px;">
+                        <a href="/tools/grc-assessment/" class="dropdown-item">
+                            <div class="dropdown-item-content">
+                                <div class="dropdown-item-title" style="color: #10B981;">ISO 27001 GRC Tool</div>
+                                <div class="dropdown-item-desc">Interactive scope builder &amp; gap assessment</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <a href="/about.html">About</a>
+
+                <div style="display: flex; gap: 10px; margin-left: 12px; border-left: 1px solid rgba(148,163,184,0.25); padding-left: 14px; align-items: center;">
+                    <a href="https://x.com/thehgtech" target="_blank" rel="noopener noreferrer" aria-label="Follow us on X" style="color: var(--ap-ink-secondary); display:inline-flex;">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/harish-g-2216955b/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on LinkedIn" style="color: var(--ap-ink-secondary); display:inline-flex;">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                </div>
+
+                <button class="desktop-search-btn" data-action="command-palette" aria-label="Search" title="Search (Cmd+K)" style="margin-left: 14px; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255,255,255,0.12); border-radius: 50%; color: inherit; cursor: pointer;">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                </button>
+                <button class="m-theme-toggle" id="themeToggle" onclick="window.togglePilotTheme()" aria-label="Toggle Theme" style="margin-left: 12px; display: inline-flex; position: relative; width: 54px; height: 28px; background: linear-gradient(135deg, #1a1a2e, #16213e); border: 1.5px solid rgba(255, 255, 255, 0.15); border-radius: 50px; cursor: pointer;">
+                    <span class="m-theme-toggle__thumb" style="position: absolute; top: 2px; left: 2px; width: 22px; height: 22px; background: linear-gradient(135deg, #c0c0c0, #e8e8e8); border-radius: 50%; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3); transition: all 0.3s ease;"></span>
+                </button>
+            </nav>
+
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Sticky Secondary Editorial Sub-Navigation & Reading Comfort Bar -->
+    <div class="ap-subnav-shell" role="region" aria-label="Article Navigation and Reading Controls">
+        <div class="ap-subnav-bar">
+            <div class="ap-subnav-left">
+                <a href="/articles.html" class="ap-back-library">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    <span>Research Library</span>
+                </a>
+                <span class="ap-series-tag">
+                    <span class="ap-series-dot" aria-hidden="true"></span>
+                    <span>THEHGTECH // INVESTIGATIVE CLOUD &amp; SECURITY DOSSIER</span>
+                </span>
+            </div>
+            <div class="ap-reader-toolbar" role="group" aria-label="Reading comfort controls">
+                <button type="button" class="ap-reader-btn" data-scale="compact" onclick="window.setArticleReaderScale('compact')" aria-pressed="false" title="Compact font size">A-</button>
+                <button type="button" class="ap-reader-btn active" data-scale="default" onclick="window.setArticleReaderScale('default')" aria-pressed="true" title="Default font size">A</button>
+                <button type="button" class="ap-reader-btn" data-scale="large" onclick="window.setArticleReaderScale('large')" aria-pressed="false" title="Large font size">A+</button>
+                <span class="ap-toolbar-sep" aria-hidden="true"></span>
+                <button type="button" class="ap-reader-btn" onclick="window.togglePilotTheme()" aria-label="Switch reading surface theme">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+                    <span id="apThemeLabel">Paper</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <main id="main-content" class="ap-main">
+        <article>
+            <!-- Article Header & Metadata Ledger -->
+            <header class="ap-article-header">
+                <nav aria-label="Breadcrumb">
+                    <ol class="ap-breadcrumbs">
+                        <li><a href="/">Home</a></li>
+                        <li aria-hidden="true">/</li>
+                        <li><a href="/articles.html">Research Library</a></li>
+                        <li aria-hidden="true">/</li>
+                        <li aria-current="page">Threat Intelligence</li>
+                    </ol>
+                </nav>
+
+                <div class="pa-masthead" aria-label="TheHGTech Publication Brand">
+                    <img src="/assets/brand/svg/logo-horizontal-dark.svg" alt="TheHGTech" class="pa-masthead-logo pa-masthead-logo-dark" width="100" height="26">
+                    <img src="/assets/brand/svg/logo-horizontal-light.svg" alt="TheHGTech" class="pa-masthead-logo pa-masthead-logo-light" width="100" height="26">
+                    <span class="pa-masthead-divider" aria-hidden="true"></span>
+                    <span class="pa-masthead-tagline">Deeper Insights. A Safer Tomorrow.</span>
+                </div>
+
+                <div class="ap-kicker-row">
+                    <span class="ap-pill ap-pill-category">Threat Intelligence</span>
+                    <span class="ap-pill">SaaS Supply Chain</span>
+                    <span class="ap-pill ap-pill-emerald">Evidence-Based Analysis</span>
+                </div>
+
+                <h1 class="ap-title">The December 2026 SaaS Kill-Switch: Inside Ivanti&rsquo;s AI-Driven ITSM Breach (Storm-3429), the iCIMS Auth Outage, and Enterprise Identity Blast Radius</h1>
+
+                <p class="ap-standfirst">
+                    Between December 17 and December 21, 2026, two foundational enterprise SaaS providers&mdash;Ivanti (IT Service Management Cloud) and iCIMS (Talent Cloud)&mdash;took their global cloud environments offline in separate security-triggered shutdowns. Here is the strictly verified forensic record, the mechanics of <code>Storm-3429</code>&rsquo;s Microsoft Graph pivot, and the exact detection and hardening playbook enterprise SOCs need today.
+                </p>
+
+                <p class="pa-deck-tagline">Strictly evidence-based incident analysis &mdash; primary disclosures from Ivanti, Microsoft Threat Intelligence, NVD/MITRE, and iCIMS integration partners separated explicitly from undisclosed gaps and architectural analysis.</p>
+
+                <div class="ap-byline-ledger">
+                    <div class="ap-byline-author">
+                        <div class="ap-author-avatar" aria-hidden="true">HG</div>
+                        <div class="ap-byline-cell">
+                            <span class="ap-byline-label">Lead Author</span>
+                            <span class="ap-byline-val"><a href="/about.html" rel="author">Harish G</a></span>
+                            <span class="ap-byline-sub">TheHGTech Security Research</span>
+                        </div>
+                    </div>
+                    <div class="ap-byline-cell">
+                        <span class="ap-byline-label">Published</span>
+                        <time class="ap-byline-val" datetime="2026-12-22">December 22, 2026</time>
+                        <span class="ap-byline-sub">Verified window: Dec 8&ndash;22, 2026</span>
+                    </div>
+                    <div class="ap-byline-cell">
+                        <span class="ap-byline-label">Reading Scope</span>
+                        <span class="ap-byline-val">24 min read</span>
+                        <span class="ap-byline-sub">11 Sections &bull; 4 KQL Hunts</span>
+                    </div>
+                    <div class="ap-share-cluster" role="group" aria-label="Share or print article">
+                        <button type="button" class="ap-icon-btn" onclick="window.sharePilotX(event)" aria-label="Share on X" title="Share on X">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </button>
+                        <button type="button" class="ap-icon-btn" onclick="window.sharePilotLinkedIn(event)" aria-label="Share on LinkedIn" title="Share on LinkedIn">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </button>
+                        <button type="button" class="ap-icon-btn" onclick="window.copyPilotCanonicalLink(this)" aria-label="Copy canonical link" title="Copy canonical link">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                        </button>
+                        <button type="button" class="ap-icon-btn" onclick="window.print()" aria-label="Print article" title="Print article">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- LCP-Optimized 16:9 Branded Editorial Hero Image -->
+            <figure class="ap-hero-figure">
+                <div class="ap-hero-img-wrap pa-hero-wrap">
+                    <img src="/images/articles/ivanti-icims-saas-killswitch-storm-3429-2026.jpg"
+                         alt="The December 2026 SaaS Kill-Switch: Ivanti ITSM Cloud global suspension (Storm-3429, Entra ID, Microsoft Graph, ARTEX framework) and iCIMS Talent Cloud December 17 third-party authentication containment shutdown"
+                         width="1344"
+                         height="756"
+                         fetchpriority="high"
+                         decoding="async">
+                </div>
+                <figcaption class="ap-hero-caption">
+                    <span>FIG // THE DECEMBER 2026 SAAS KILL-SWITCH &mdash; Two separate December 17 incident timelines: Ivanti ITSM Cloud&rsquo;s AI-assisted intrusion (<code>ARTEX</code> / <code>Storm-3429</code> Entra ID &amp; Microsoft Graph abuse) and iCIMS Talent Cloud&rsquo;s precautionary third-party authentication shutdown.</span>
+                    <span>THEHGTECH SECURITY INTELLIGENCE</span>
+                </figcaption>
+            </figure>
+
+            <!-- Mobile & Tablet Collapsible Table of Contents -->
+            <details class="ap-mobile-toc">
+                <summary>
+                    <span>On This Page (11 Sections)</span>
+                    <svg class="ap-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <ol class="ap-mobile-toc-list">
+                    <li><a href="#sec-1-matrix">1. Comparative Evidence Matrix: Ivanti vs. iCIMS</a></li>
+                    <li><a href="#sec-2-timeline">2. Verified Chronological Reconstruction (Dec 8&ndash;22, 2026)</a></li>
+                    <li><a href="#sec-3-ivanti-breach">3. Ivanti ITSM Cloud Breach &amp; December CVE Context</a></li>
+                    <li><a href="#sec-4-artex">4. Deconstructing the ARTEX Offensive Framework</a></li>
+                    <li><a href="#sec-5-storm-3429">5. Storm-3429, Entra ID Service Principals &amp; Graph Mail</a></li>
+                    <li><a href="#sec-6-icims">6. The iCIMS Global Shutdown &amp; Third-Party Auth Risk</a></li>
+                    <li><a href="#sec-7-killswitch">7. Why the Global SaaS Kill-Switch Is Containment Doctrine</a></li>
+                    <li><a href="#sec-8-hunting">8. Detection Engineering Playbook (4 KQL Hunts)</a></li>
+                    <li><a href="#sec-9-hardening">9. Prioritized Remediation &amp; NHI Hardening</a></li>
+                    <li><a href="#sec-10-unknowns">10. Documented Unknowns &amp; Source Transparency</a></li>
+                    <li><a href="#sec-11-faq">11. Frequently Asked Questions</a></li>
+                </ol>
+            </details>
+
+            <!-- 3-Zone Monograph Workspace (Sticky TOC + Prose + Dossier Rail) -->
+            <div class="ap-workspace">
+                <aside class="ap-toc-rail" aria-label="Article Table of Contents">
+                    <div class="ap-toc-header">
+                        <span>On This Page</span>
+                        <span id="apTocPct" class="ap-toc-pct">0%</span>
+                    </div>
+                    <div class="ap-toc-scroller">
+                        <div class="ap-sentinel-top" aria-hidden="true"></div>
+                        <div class="ap-scroll-hint-top" aria-hidden="true"></div>
+                        <nav class="ap-toc-nav" aria-label="Section links">
+                            <a href="#sec-1-matrix">1. Comparative Matrix</a>
+                            <a href="#sec-2-timeline">2. Verified Timeline</a>
+                            <a href="#sec-3-ivanti-breach">3. Ivanti Breach &amp; CVEs</a>
+                            <a href="#sec-4-artex">4. ARTEX Framework</a>
+                            <a href="#sec-5-storm-3429">5. Storm-3429 &amp; Graph</a>
+                            <a href="#sec-6-icims">6. iCIMS Auth Shutdown</a>
+                            <a href="#sec-7-killswitch">7. SaaS Kill-Switch Doctrine</a>
+                            <a href="#sec-8-hunting">8. KQL Hunting Playbook</a>
+                            <a href="#sec-9-hardening">9. Remediation &amp; RBAC</a>
+                            <a href="#sec-10-unknowns">10. Unknowns &amp; Sources</a>
+                            <a href="#sec-11-faq">11. FAQ</a>
+                        </nav>
+                        <div class="ap-scroll-hint-bottom" aria-hidden="true"></div>
+                        <div class="ap-sentinel-bottom" aria-hidden="true"></div>
+                    </div>
+                </aside>
+
+                <div class="ap-prose">
+                    <div class="article-content">
+<!-- Zero-Speculation Boundary Notice -->
+            <div class="warning-box">
+                <h3><i class="fas fa-scale-balanced" style="margin-right: 8px;"></i>Zero-Speculation Scope &amp; Evidence Boundary</h3>
+                <p style="margin-bottom: 0.75rem;">
+                    <strong>1. Two Independent Incidents:</strong> Although both Ivanti and iCIMS trace their initial December 2026 incident timelines to <strong>December 17, 2026</strong>, <strong>there is zero confirmed evidence linking the two events</strong> to a shared threat actor, vulnerability, or upstream provider. They are examined together strictly because both represent high-impact SaaS identity/integration events that forced global multi-tenant platform suspensions during the December holiday window.
+                </p>
+                <p style="margin-bottom: 0;">
+                    <strong>2. Provenance Labeling:</strong> Every claim in this report carries an explicit provenance tag—<span class="label-tag label-ivanti">Ivanti Confirmed</span> <span class="label-tag label-microsoft">Microsoft Confirmed</span> <span class="label-tag label-nvd">NVD / MITRE Confirmed</span> <span class="label-tag label-icims">iCIMS / Partner Confirmed</span> <span class="label-tag label-unknown">Undisclosed / No Evidence</span> <span class="label-tag label-analysis">TheHGTech Analysis</span>—separating primary vendor disclosures from architectural analysis and defensive hunting logic.
+                </p>
+            </div>
+
+            <!-- Key Takeaways (BLUF) -->
+            <div class="bluf-box">
+                <h3><i class="fas fa-bolt" style="margin-right: 8px;"></i>Bottom Line Up Front (Verified Facts as of December 22, 2026)</h3>
+                <ul>
+                    <li><strong>Ivanti ITSM Cloud Global Suspension:</strong> First flagged on <strong>December 17, 2026</strong> in Ivanti’s <code>WAZ</code> (Washington) cloud landscape and expanding across environments by <strong>December 20</strong> (with suspicious logins originating from Hong Kong, mainland China, and Singapore), Ivanti suspended <strong>all global cloud-hosted ITSM environments</strong> by December 21 to contain the breach.</li>
+                    <li><strong>Agentic Offensive Tooling (<code>ARTEX</code>), Not a Confirmed Zero-Day:</strong> Ivanti explicitly stated the cloud intrusion abused legitimate ITSM functionality via AI-driven automation—naming the open-source Go-based multi-agent framework <strong>ARTEX</strong>—with <strong>no evidence of a zero-day exploit</strong> in the cloud compromise (distinct from the December 8 patches for <code>CVE-2026-126124</code>, <code>CVE-2026-126125</code>, and <code>CVE-2026-126126</code>).</li>
+                    <li><strong>Downstream Microsoft 365 Exploitation (<code>Storm-3429</code>):</strong> Attackers accessed an ITSM database storing customer-supplied integration credentials (Entra ID client secrets, Exchange OAuth tokens, API keys, LDAP bind passwords, SAML/ADFS certificates). Tracked by Microsoft Threat Intelligence since <strong>December 19, 2026</strong> as <strong>Storm-3429</strong>, actors authenticated as trusted service principals—bypassing interactive user MFA—to query <strong>Microsoft Graph</strong>, search mailboxes, and establish persistence in a "handful" of downstream tenants.</li>
+                    <li><strong>iCIMS Global Talent Cloud Shutdown:</strong> Separately on <strong>December 17, 2026</strong>, enterprise recruitment provider <strong>iCIMS</strong> pulled its entire product suite (ATS, Career Sites, CRM, Text Engagement, Onboarding, and APIs) offline while investigating a potential security incident tied to a <strong>third-party authentication service</strong>. As of December 22, <strong>no customer data exfiltration or ransomware has been confirmed</strong>, with phased restoration targeted around December 24–25.</li>
+                    <li><strong>Immediate SOC Priority:</strong> Any organization that ever stored Microsoft Entra ID client secrets, Exchange OAuth tokens, or directory credentials inside Ivanti ITSM Cloud must treat those secrets as compromised, <strong>revoke and regenerate them immediately</strong>, audit <code>AADServicePrincipalSignInLogs</code> + <code>MicrosoftGraphActivityLogs</code> back to December 17, and enforce Exchange Online RBAC for Applications.</li>
+                </ul>
+            </div>
+
+            <!-- Article Body -->
+
+<h2 id="sec-1-matrix">1. Comparative Evidence Matrix: Ivanti ITSM Cloud vs. iCIMS Talent Cloud</h2>
+                <p>When two widely deployed enterprise SaaS platforms go dark within the same 96-hour pre-holiday window, secondary commentary frequently conflates operational symptoms with forensic root causes. Table 1 establishes the verified baseline across both incidents using exclusively vendor disclosures, Microsoft Threat Intelligence telemetry, NVD/MITRE records, and confirmed integration partner advisories.</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Forensic Dimension</th>
+                            <th>Ivanti Neurons for ITSM (Cloud)</th>
+                            <th>iCIMS Talent Cloud Suite</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Initial Trigger Date</strong></td>
+                            <td><span class="label-tag label-ivanti">Ivanti Confirmed</span> <strong>December 17, 2026</strong> (anomalous activity detected in <code>WAZ</code> cloud region)</td>
+                            <td><span class="label-tag label-icims">iCIMS / Partner Confirmed</span> <strong>December 17, 2026</strong> (precautionary platform-wide shutdown initiated)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Global Shutdown Scope</strong></td>
+                            <td><span class="label-tag label-ivanti">Ivanti Confirmed</span> All cloud-hosted ITSM landscapes globally suspended by <strong>December 21, 2026</strong>; core source repos segregated &amp; unaffected</td>
+                            <td><span class="label-tag label-icims">iCIMS / Partner Confirmed</span> Entire product suite offline (ATS, Career Portals, CRM, Messaging, Onboarding, Passthrough APIs)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Disclosed Root Mechanism</strong></td>
+                            <td><span class="label-tag label-ivanti">Ivanti Confirmed</span> Abuse of legitimate ITSM product functionality via AI-driven automation; <strong>no zero-day exploit identified</strong></td>
+                            <td><span class="label-tag label-icims">iCIMS / Partner Confirmed</span> Investigation of a potential security incident involving a <strong>third-party authentication/sign-in service</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Threat Cluster &amp; Tooling</strong></td>
+                            <td><span class="label-tag label-microsoft">Microsoft Confirmed</span> <strong>Storm-3429</strong> (downstream M365 campaign)<br><span class="label-tag label-ivanti">Ivanti Confirmed</span> <strong>ARTEX</strong> AI offensive framework</td>
+                            <td><span class="label-tag label-unknown">Undisclosed / No Evidence</span> No threat actor, malware family, or offensive framework publicly attributed</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Confirmed Credential / Data Exposure</strong></td>
+                            <td><span class="label-tag label-ivanti">Ivanti Confirmed</span> Hosted database containing customer integration secrets (Entra ID client secrets, Exchange OAuth tokens, API keys, LDAP binds, SAML/ADFS certs)</td>
+                            <td><span class="label-tag label-unknown">Undisclosed / No Evidence</span> <strong>No confirmed evidence</strong> of customer/candidate data theft or ransomware encryption as of Dec 22, 2026</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Observed Origin Geography</strong></td>
+                            <td><span class="label-tag label-ivanti">Ivanti Confirmed</span> Dec 20 expansion included anomalous login activity from <strong>Hong Kong, mainland China, and Singapore</strong></td>
+                            <td><span class="label-tag label-unknown">Undisclosed / No Evidence</span> Not disclosed</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Downstream Customer Pivot</strong></td>
+                            <td><span class="label-tag label-microsoft">Microsoft Confirmed</span> Confirmed in a "handful" of tenants: non-interactive Entra ID service principal sign-ins, Microsoft Graph queries, mailbox searches, persistence</td>
+                            <td><span class="label-tag label-unknown">Undisclosed / No Evidence</span> No downstream customer tenant intrusion reported; disruption limited to availability and API sync failures</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Status as of Dec 22, 2026</strong></td>
+                            <td><span class="label-tag label-ivanti">Ivanti Confirmed</span> Global ITSM Cloud suspension active during containment &amp; secret rotation</td>
+                            <td><span class="label-tag label-icims">iCIMS / Partner Confirmed</span> Intermittent HTTP <code>503</code> / maintenance portals during staged validation; partner recovery estimates target <strong>Dec 24–25</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2 id="sec-2-timeline">2. Verified Chronological Reconstruction (December 8–22, 2026)</h2>
+                <p>Understanding the operational pressure on enterprise security teams requires separating the early-December vulnerability patching cycle from the mid-December cloud containment timeline.</p>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">December 8, 2026 — Ivanti Neurons for ITSM Patch Advisory</div>
+                        <p><span class="label-tag label-nvd">NVD / MITRE Confirmed</span> Ivanti publishes critical security advisories for Ivanti Neurons for ITSM (covering cloud landscapes and on-premises branches <code>2025.3</code>, <code>2025.4</code>, <code>2026.1</code>, and <code>2026.2</code>). The bundle addresses <strong>CVE-2026-126124</strong> (<code>CWE-502</code> Deserialization of Untrusted Data enabling unauthenticated RCE, <strong>CVSS 10.0</strong>) alongside <strong>CVE-2026-126125</strong> and <strong>CVE-2026-126126</strong> (<code>CWE-89</code> authenticated SQL injection, <strong>CVSS 8.8</strong>). External threat-intelligence honeypots subsequently record automated reconnaissance against ITSM endpoints.</p>
+                    </div>
+                    <div class="timeline-item critical">
+                        <div class="timeline-date">December 17, 2026 — Ivanti Flags Initial Anomaly in WAZ Cloud Region</div>
+                        <p><span class="label-tag label-ivanti">Ivanti Confirmed</span> Ivanti detects initial suspicious activity within its cloud-hosted ITSM platform. At this stage, telemetry indicates the activity is isolated to the <code>WAZ</code> (Washington) cloud data center environment.</p>
+                    </div>
+                    <div class="timeline-item amber">
+                        <div class="timeline-date">December 17, 2026 — iCIMS Pulls Talent Cloud Offline Globally (Unrelated Incident)</div>
+                        <p><span class="label-tag label-icims">iCIMS / Partner Confirmed</span> On the same calendar day, enterprise HR and applicant tracking provider iCIMS proactively takes its entire product suite offline out of an abundance of caution. Integration partner notices (including Phenom) report the shutdown was triggered while investigating a potential security incident tied to a third-party authentication/sign-in service.</p>
+                    </div>
+                    <div class="timeline-item amber">
+                        <div class="timeline-date">December 18, 2026 — Global Career Portals Go Dark; Continuity Toolkits Issued</div>
+                        <p><span class="label-tag label-icims">iCIMS / Partner Confirmed</span> Enterprise career portals and onboarding workflows worldwide—including public job boards for organizations such as Atlassian, Publicis Groupe, and major healthcare systems—display maintenance notices or fail passthrough API syncs. iCIMS distributes offline <em>Recruiting Continuity Toolkits</em> so HR teams can track applicants manually.</p>
+                    </div>
+                    <div class="timeline-item critical">
+                        <div class="timeline-date">December 19, 2026 — Microsoft Begins Tracking Storm-3429 in Customer M365 Tenants</div>
+                        <p><span class="label-tag label-microsoft">Microsoft Confirmed</span> Microsoft Threat Intelligence observes threat actors authenticating directly into customer Microsoft Entra ID and Microsoft 365 environments using integration credentials stolen from Ivanti ITSM Cloud. Microsoft designates the downstream campaign <strong>Storm-3429</strong>, documenting automated Microsoft Graph directory reconnaissance, corporate mailbox searches, and persistence attempts.</p>
+                    </div>
+                    <div class="timeline-item critical">
+                        <div class="timeline-date">December 20, 2026 — Multi-Region Expansion Across Ivanti ITSM Cloud</div>
+                        <p><span class="label-tag label-ivanti">Ivanti Confirmed</span> Suspicious login behaviors and automated abuse of platform functionality expand beyond the <code>WAZ</code> landscape into additional Ivanti ITSM cloud environments, with anomalous traffic originating from regions including Hong Kong, mainland China, and Singapore.</p>
+                    </div>
+                    <div class="timeline-item critical">
+                        <div class="timeline-date">December 21, 2026 — Ivanti Executes Global ITSM Cloud Kill-Switch</div>
+                        <p><span class="label-tag label-ivanti">Ivanti Confirmed</span> Ivanti suspends <strong>all cloud-hosted ITSM environments worldwide</strong> as an aggressive containment measure, confirms exposure of an integration-credential database, discloses the attacker's use of AI-driven tooling including <strong>ARTEX</strong>, directly notifies a "handful" of downstream-impacted customers, and instructs all ITSM Cloud customers to rotate stored secrets immediately.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">December 22, 2026 — Active Containment, Secret Rotation &amp; Staged Verification</div>
+                        <p><span class="label-tag label-analysis">Current Operational State</span> Ivanti ITSM Cloud remains suspended while credential revocation and forensic validation continue; Microsoft Defender XDR publishes threat analytics coverage for <code>Storm-3429</code>. Simultaneously, iCIMS remains in staged verification with intermittent gateway errors (<code>503</code>) across client portals ahead of projected December 24–25 restoration windows.</p>
+                    </div>
+                </div>
+
+                <h2 id="sec-3-ivanti-breach">3. Anatomy of the Ivanti ITSM Cloud Breach &amp; the December CVE Context</h2>
+                <p>To defend against the Ivanti incident effectively, security engineers must avoid a common analytical trap: assuming that because a CVSS 10.0 vulnerability was patched nine days earlier, the cloud breach must have been a simple unpatched-server exploit—or conversely, ignoring the December 8 CVEs on on-premises infrastructure because Ivanti's cloud advisory emphasized legitimate function abuse.</p>
+
+                <h3>What Ivanti Confirmed About the Cloud Intrusion Vector</h3>
+                <p><span class="label-tag label-ivanti">Ivanti Confirmed</span> In its December 2026 incident advisory, Ivanti stated two critical forensic boundaries:</p>
+                <ol>
+                    <li><strong>Abuse of Legitimate Functionality, No Zero-Day Identified:</strong> The threat actor leveraged automated, AI-assisted tooling to abuse legitimate ITSM platform capabilities rather than exploiting a previously unknown zero-day vulnerability.</li>
+                    <li><strong>Segregation of Core Source Code:</strong> The compromise was isolated to the cloud-hosted ITSM service environment; Ivanti's internal corporate network, other product lines, and core software source-code repositories are architecturally segregated and were not affected.</li>
+                </ol>
+                <p><span class="label-tag label-unknown">Undisclosed / No Evidence</span> Ivanti has <strong>not publicly disclosed</strong> the exact initial foothold inside the <code>WAZ</code> landscape on December 17—specifically, whether initial entry involved compromised administrative/tenant credentials, token replay, or pre-patch exposure tied to earlier vulnerabilities before cloud remediation completed. Defenders must treat the initial entry vector into <code>WAZ</code> as officially undisclosed rather than speculating.</p>
+
+                <h3>Why On-Premises Teams Must Still Prioritize CVE-2026-126124, CVE-2026-126125 &amp; CVE-2026-126126</h3>
+                <p><span class="label-tag label-nvd">NVD / MITRE Confirmed</span> Regardless of how the hosted cloud intrusion began, self-hosted and hybrid <strong>Ivanti Neurons for ITSM (On-Premises)</strong> deployments across release branches <code>2025.3</code>, <code>2025.4</code>, <code>2026.1</code>, and <code>2026.2</code> face an acute, documented vulnerability surface from the December 8, 2026 advisory:</p>
+                <ul>
+                    <li><strong><code>CVE-2026-126124</code> (CVSS 10.0 — <code>CWE-502</code> Deserialization of Untrusted Data):</strong> Enables a remote, unauthenticated attacker to pass crafted serialized payloads to the .NET application layer and achieve arbitrary <strong>Remote Code Execution (RCE)</strong> in the context of the ITSM web/application service.</li>
+                    <li><strong><code>CVE-2026-126125</code> &amp; <code>CVE-2026-126126</code> (CVSS 8.8 — <code>CWE-89</code> SQL Injection):</strong> Enable an authenticated attacker to inject arbitrary SQL statements directly against the underlying ITSM relational database—the exact tier where integration tables, workflow connectors, and encrypted or encoded credential records reside.</li>
+                </ul>
+
+                <h3>Why Enterprise ITSM Databases Are Non-Human Identity (NHI) Vaults</h3>
+                <p><span class="label-tag label-analysis">TheHGTech Analysis</span> Modern ITSM platforms are no longer passive ticket trackers; they sit at the center of enterprise orchestration. To ingest support emails, auto-provision software licenses, reset user passwords, and synchronize employee attributes, administrators routinely configure persistent connectors inside ITSM platforms. When attackers accessed the hosted Ivanti ITSM integration database, they targeted high-privilege machine credentials:</p>
+                <ul>
+                    <li><strong>Microsoft Entra ID Application Client Secrets:</strong> Used by OAuth 2.0 confidential clients for Graph API directory sync, ticket enrichment, and automated user lifecycle workflows.</li>
+                    <li><strong>Exchange Online OAuth Tokens &amp; Mail Connector Secrets:</strong> Used by inbound/outbound mail listeners to read helpdesk mailboxes and dispatch ticket replies.</li>
+                    <li><strong>LDAP Bind Passwords &amp; Service Accounts:</strong> Used for hybrid Active Directory synchronization and attribute lookups.</li>
+                    <li><strong>SAML / ADFS Certificates &amp; Webhook API Keys:</strong> Used for federated SSO trust and downstream DevOps/Slack/Teams/CMDB integrations.</li>
+                </ul>
+
+                <div class="flow-box">
+                    <h4>Verified Multi-Stage Attack Progression: Ivanti ITSM Cloud → Storm-3429</h4>
+                    <div class="flow-step">
+                        <div class="flow-step-num">1</div>
+                        <div class="flow-step-content"><strong>Initial Cloud Foothold (Dec 17 — WAZ Region):</strong> Suspicious activity emerges inside Ivanti’s <code>WAZ</code> cloud ITSM landscape; automated tooling abuses legitimate platform functions (<span class="label-tag label-ivanti">Ivanti Confirmed</span>).</div>
+                    </div>
+                    <div class="flow-arrow">↓</div>
+                    <div class="flow-step">
+                        <div class="flow-step-num">2</div>
+                        <div class="flow-step-content"><strong>Agentic Orchestration &amp; Credential Harvesting (ARTEX):</strong> Multi-agent offensive automation accesses the hosted database housing customer-supplied integration credentials and extracts Entra ID secrets, Exchange OAuth tokens, API keys, and directory binds (<span class="label-tag label-ivanti">Ivanti Confirmed</span>).</div>
+                    </div>
+                    <div class="flow-arrow">↓</div>
+                    <div class="flow-step">
+                        <div class="flow-step-num">3</div>
+                        <div class="flow-step-content"><strong>Cross-Tenant Non-Interactive Authentication (Dec 19 — Storm-3429):</strong> Threat actors authenticate directly against victim Microsoft Entra ID token endpoints as trusted service principals—bypassing interactive user sign-ins and user MFA (<span class="label-tag label-microsoft">Microsoft Confirmed</span>).</div>
+                    </div>
+                    <div class="flow-arrow">↓</div>
+                    <div class="flow-step">
+                        <div class="flow-step-num">4</div>
+                        <div class="flow-step-content"><strong>Microsoft Graph Reconnaissance, Mailbox Search &amp; Persistence:</strong> Compromised service principals issue Microsoft Graph API requests to enumerate directory objects, search corporate mailboxes, and establish persistent tenant access (<span class="label-tag label-microsoft">Microsoft Confirmed</span>).</div>
+                    </div>
+                    <div class="flow-arrow">↓</div>
+                    <div class="flow-step">
+                        <div class="flow-step-num">5</div>
+                        <div class="flow-step-content"><strong>Multi-Region Expansion &amp; Global Kill-Switch (Dec 20–21):</strong> Anomalous logins expand from Hong Kong, mainland China, and Singapore across cloud landscapes; Ivanti suspends all global cloud ITSM environments to sever attacker access (<span class="label-tag label-ivanti">Ivanti Confirmed</span>).</div>
+                    </div>
+                </div>
+
+                <h2 id="sec-4-artex">4. Agentic Speed: Deconstructing the ARTEX Offensive Framework</h2>
+                <p>One of the most consequential disclosures in Ivanti’s advisory is its explicit identification of <strong>ARTEX</strong> among the AI-driven automated tools utilized during the intrusion. This marks one of the highest-profile vendor-confirmed deployments of an <strong>Agentic Offensive Framework (AOF)</strong> against multi-tenant enterprise SaaS infrastructure.</p>
+
+                <h3>Technical Architecture of ARTEX</h3>
+                <p><span class="label-tag label-analysis">Verified Threat Research (CrowdStrike / Fortinet / F5 Labs)</span> Originally released on GitHub in mid-2026 as an open-source autonomous penetration-testing project—and rapidly mirrored across underground repositories before its removal—<strong>ARTEX</strong> is engineered primarily in <strong>Go (Golang)</strong> around a hierarchical multi-agent LLM architecture:</p>
+                <ul>
+                    <li><strong>Main Coordinator Agent:</strong> Maintains global campaign state, target inventory, and objective completion criteria across discovered endpoints and API surfaces.</li>
+                    <li><strong>Planner Agent:</strong> Decomposes high-level intrusion objectives (such as extracting integration configurations or validating harvested tokens) into parallelizable sub-tasks, dynamically adapting when an API returns schema errors, rate limits, or permission boundaries.</li>
+                    <li><strong>Worker Agents:</strong> Stateless or semi-stateful execution routines written in Go that invoke HTTP requests, parse JSON/XML API responses, test harvested OAuth credentials against cloud identity endpoints, and feed structured observations back to the Planner.</li>
+                </ul>
+
+                <div class="technical-box">
+                    <h3><i class="fas fa-robot" style="margin-right: 8px;"></i>Why Agentic Frameworks Compress SaaS Post-Exploitation From Weeks to Hours</h3>
+                    <p>In a pre-agentic supply-chain breach, extracting a database of heterogeneous customer integration records created an immediate human bottleneck: operators had to manually inspect custom schema fields, distinguish expired test tokens from production secrets, identify tenant IDs, and determine what permissions each OAuth app actually held.</p>
+                    <p style="margin-bottom: 0;">An AOF like <code>ARTEX</code> eliminates that dwell-time buffer for defenders. Worker agents can autonomously parse unstructured connector payloads, match <code>client_id</code> / <code>client_secret</code> / <code>tenant_id</code> tuples, request OAuth access tokens, decode the resulting JWT <code>roles</code> claims (e.g., <code>Mail.Read</code>, <code>Directory.Read.All</code>, <code>Application.ReadWrite.All</code>), and immediately prioritize high-value downstream tenants—explaining how initial activity in <code>WAZ</code> on December 17 escalated to active downstream Microsoft Graph exploitation (<code>Storm-3429</code>) within 48 hours.</p>
+                </div>
+
+                <h2 id="sec-5-storm-3429">5. Downstream Blast Radius: Storm-3429, Entra ID Service Principals &amp; Unscoped Graph Mail Access</h2>
+                <p><span class="label-tag label-microsoft">Microsoft Confirmed</span> Beginning December 19, 2026, Microsoft Threat Intelligence tracked the downstream phase of this incident as <strong>Storm-3429</strong>. According to Microsoft’s disclosures, the actor leveraged harvested Ivanti ITSM integration credentials to authenticate into customer Microsoft 365 tenants, query Microsoft Graph for reconnaissance, search mailboxes, and establish persistence.</p>
+
+                <h3>1. Why User MFA and Interactive Conditional Access Did Not Fire</h3>
+                <p><span class="label-tag label-analysis">TheHGTech Analysis</span> Enterprise executives frequently ask how an external attacker from an unfamiliar geographic IP (such as Hong Kong, China, or Singapore) can access Microsoft 365 mailboxes when "100% of employees use phishing-resistant MFA." The answer lies in the OAuth 2.0 <strong>Client Credentials Grant</strong> (RFC 6749 Section 4.4) used by daemon/SaaS integrations:</p>
+                <pre><code>POST https://login.microsoftonline.com/{tenant-id}/oauth2/v2.0/token HTTP/1.1
+Host: login.microsoftonline.com
+Content-Type: application/x-www-form-urlencoded
+
+client_id={harvested-ivanti-app-client-id}
+&amp;scope=https%3A%2F%2Fgraph.microsoft.com%2F.default
+&amp;client_secret={harvested-ivanti-client-secret}
+&amp;grant_type=client_credentials</code></pre>
+                <p>When Entra ID validates a valid <code>client_secret</code> (or certificate assertion), it issues a bearer access token containing <code>"idtyp": "app"</code>. Because <strong>no human user is present in the authentication flow</strong>:</p>
+                <ul>
+                    <li>Events are <strong>never written to standard user <code>SigninLogs</code></strong>; they record exclusively in <strong><code>AADServicePrincipalSignInLogs</code></strong>.</li>
+                    <li>Standard user-targeted Conditional Access policies (requiring MFA, compliant Intune/Jamf devices, or blocking high-risk countries for users) <strong>do not evaluate workload identities</strong>. Only dedicated <em>Conditional Access for Workload Identities</em> policies apply to single-tenant service principals.</li>
+                </ul>
+
+                <h3>2. The Unscoped <code>Mail.Read</code> Architectural Trap in ITSM Connectors</h3>
+                <p><span class="label-tag label-analysis">TheHGTech Analysis</span> Why was a helpdesk integration credential capable of searching corporate mailboxes across a victim’s tenant during <code>Storm-3429</code>? In Microsoft Graph, there is a massive architectural difference between <strong>Delegated</strong> permissions and <strong>Application</strong> permissions:</p>
+                <ul>
+                    <li>When an IT administrator configures an ITSM cloud connector to poll <code>it-helpdesk@enterprise.com</code> via Microsoft Graph using an unattended Service Principal, the setup typically requests the Graph <strong>Application permission</strong> <code>Mail.Read</code> or <code>Mail.ReadWrite</code> (and often <code>User.Read.All</code> or <code>Directory.Read.All</code> to resolve ticket requesters).</li>
+                    <li><strong>By default in Microsoft 365, granting <code>Mail.Read</code> Application permission to a Service Principal grants it read access to EVERY mailbox in the entire Exchange Online tenant</strong>—including the CEO, CFO, General Counsel, and M&amp;A teams—not just <code>it-helpdesk@enterprise.com</code>!</li>
+                    <li>Unless the enterprise explicitly configured <strong>Exchange Online RBAC for Applications</strong> (or legacy <code>ApplicationAccessPolicy</code>) to bind that Service Principal to a restricted mail-enabled security group containing only the helpdesk mailbox, anyone holding the ITSM client secret can invoke:
+                        <br><code>GET https://graph.microsoft.com/v1.0/users/{executive-upn}/messages?$search="acquisition OR credentials OR board"</code></li>
+                </ul>
+
+                <h2 id="sec-6-icims">6. The iCIMS Global Shutdown: Third-Party Authentication Risk &amp; Containment</h2>
+                <p>While security operations teams were triaging Ivanti’s cloud landscape and <code>Storm-3429</code> alerts, HR, talent acquisition, and identity teams across hundreds of global enterprises were simultaneously managing a five-plus-day blackout of <strong>iCIMS</strong>, one of the world’s largest enterprise Applicant Tracking Systems (ATS).</p>
+
+                <h3>Verified Forensic Record on iCIMS (December 17–22, 2026)</h3>
+                <ul>
+                    <li><span class="label-tag label-icims">iCIMS / Partner Confirmed</span> <strong>Precautionary Shutdown on December 17:</strong> iCIMS took its entire platform suite offline—halting candidate career sites, internal recruiter dashboards, CRM pipelines, text recruiting tools, onboarding portals, and third-party API syncs—to investigate a potential security incident.</li>
+                    <li><span class="label-tag label-icims">iCIMS / Partner Confirmed</span> <strong>Third-Party Authentication Dependency:</strong> Disclosures communicated to integration partners (including talent experience platform <strong>Phenom</strong>) identified the root trigger as a potential security incident involving a <strong>third-party authentication/sign-in service</strong> utilized by the platform.</li>
+                    <li><span class="label-tag label-icims">iCIMS / Partner Confirmed</span> <strong>No Confirmed Exfiltration or Ransomware:</strong> Public incident reporting and partner updates through December 22, 2026 emphasize that there is <strong>no confirmed evidence of customer or candidate PII theft and no confirmed ransomware deployment</strong>.</li>
+                    <li><span class="label-tag label-icims">iCIMS / Partner Confirmed</span> <strong>Staged Recovery Window:</strong> After deploying manual <em>Recruiting Continuity Toolkits</em> for offline candidate intake, partner communications projected phased restoration around <strong>December 24–25, 2026</strong>, with intermittent HTTP <code>503</code> gateway responses and regional validation drops observed across December 21–22.</li>
+                </ul>
+
+                <h3>Why Authentication Incidents Force Total ATS Shutdowns—and Create "Shadow PII" Risk</h3>
+                <p><span class="label-tag label-analysis">TheHGTech Analysis</span> Enterprise talent clouds sit atop dense stores of regulated personally identifiable information (PII): resumes, home addresses, national ID/work-authorization metadata, offer letters, and background-check webhooks. In a multi-tenant SaaS architecture, the authentication and token-minting layer is the single enforcement boundary separating public internet job applicants, federated corporate recruiters, and tenant databases. If the integrity of a third-party authentication dependency comes into question, partial degradation is rarely viable—you cannot safely serve authenticated sessions if session issuance itself cannot be verified.</p>
+                <p>Just as critically for CISOs, extended ATS blackouts during active hiring cycles introduce a secondary compliance hazard—echoing the December 2021 Kronos/UKG holiday outage: <strong>uncontrolled offline workarounds</strong>. When recruiters shift candidate intake to emergency spreadsheets, personal email attachments, and ad-hoc shared drives via continuity toolkits, candidate PII leaves GDPR/CCPA-governed retention and access-control boundaries unless security teams immediately provide sanctioned, access-controlled intake repositories.</p>
+
+                <h2 id="sec-7-killswitch">7. Architectural Analysis: Why the "Global SaaS Kill-Switch" Is Now Containment Doctrine</h2>
+                <p><span class="label-tag label-analysis">TheHGTech Analysis</span> Stepping back from the individual timelines of Ivanti and iCIMS reveals a decisive shift in cloud incident response in late 2026. Historically, multi-tenant SaaS vendors resisted global service suspensions at almost any cost due to SLA penalties, surgically isolating single VMs or silently rotating backend keys while keeping production traffic live.</p>
+                <p>Two structural forces have changed that calculus:</p>
+                <ol>
+                    <li><strong>Machine-Speed Lateral Velocity (<code>ARTEX</code>):</strong> When an adversary uses multi-agent automation to enumerate environments and weaponize harvested OAuth secrets faster than human responders can trace per-tenant blast radius, attempting "live-surgery" containment while cloud APIs remain reachable allows lateral expansion—precisely what unfolded between Ivanti’s <code>WAZ</code> detection on December 17 and multi-environment expansion by December 20.</li>
+                    <li><strong>Transitive Identity Blast Radius:</strong> Compromising a SaaS application today rarely ends inside that SaaS vendor’s database. Because enterprise SaaS platforms hold persistent non-human identities into <em>every customer’s core identity plane</em> (Entra ID, Exchange Online, Okta, Active Directory), keeping a compromised SaaS control plane online keeps a live bridge open into thousands of downstream enterprises. Pulling the global kill-switch severs command-and-control and automated harvesting immediately, buying defenders a clean forensic cutoff timestamp.</li>
+                </ol>
+
+                <h2 id="sec-8-hunting">8. Detection Engineering Playbook: Sentinel / Defender XDR KQL &amp; Graph Auditing</h2>
+                <div class="editorial-box">
+                    <h3><i class="fas fa-crosshairs" style="margin-right: 8px;"></i>Detection Provenance Note</h3>
+                    <p style="margin-bottom: 0;">Neither Ivanti nor Microsoft has published a complete public list of attacker IP addresses for <code>Storm-3429</code> (Microsoft customers with Defender XDR should also consult the in-portal <em>Storm-3429 Threat Analytics Report</em>). The KQL queries and PowerShell scripts below are <span class="label-tag label-analysis">Defensive Hunting Guidance</span> engineered specifically against the vendor-confirmed TTPs of <code>Storm-3429</code> and Go-based agentic frameworks like <code>ARTEX</code> across <code>AADServicePrincipalSignInLogs</code>, <code>MicrosoftGraphActivityLogs</code>, and <code>AuditLogs</code>.</p>
+                </div>
+
+                <p><strong>Prerequisite Check:</strong> Verify that <code>AADServicePrincipalSignInLogs</code> and <code>MicrosoftGraphActivityLogs</code> are enabled in <strong>Microsoft Entra Diagnostic Settings</strong> and streaming to your Microsoft Sentinel / Log Analytics workspace. Standard user <code>SigninLogs</code> will <strong>not</strong> capture <code>Storm-3429</code> service principal authentications.</p>
+
+                <h3>Hunt 1: Correlating Service Principal Sign-Ins With Microsoft Graph Mailbox &amp; Directory Queries</h3>
+                <p>By joining <code>UniqueTokenIdentifier</code> in <code>AADServicePrincipalSignInLogs</code> to <code>SignInActivityId</code> in <code>MicrosoftGraphActivityLogs</code>, defenders can tie every post-authentication Graph API request—especially mailbox searches (<code>/messages</code>, <code>/mailFolders</code>) and directory enumeration (<code>/users</code>, <code>/servicePrincipals</code>)—back to the exact IP address and country that minted the token since December 17, 2026:</p>
+                <div class="technical-box">
+                    <h3><i class="fas fa-terminal" style="margin-right: 8px;"></i>KQL — Service Principal Auth-to-Graph Correlation (Storm-3429 TTPs)</h3>
+                    <pre><code>// DEFENSIVE HUNTING GUIDANCE — Storm-3429 / Ivanti ITSM Integration Abuse
+// Correlates non-interactive Service Principal sign-ins with Microsoft Graph API actions since Dec 17, 2026
+let IncidentStart = datetime(2026-12-17T00:00:00Z);
+let SuspiciousRegions = dynamic(["HK", "CN", "SG"]); // Ivanti-disclosed anomalous login regions (note: actors pivot via proxies)
+let SpSignIns = AADServicePrincipalSignInLogs
+    | where TimeGenerated &gt;= IncidentStart
+    | where ResultType == 0
+    | project
+        SignInTime = TimeGenerated,
+        AppId,
+        ServicePrincipalId,
+        ServicePrincipalName,
+        SignInIP = IPAddress,
+        Location,
+        ASN = AutonomousSystemNumber,
+        UniqueTokenIdentifier;
+SpSignIns
+| join kind=inner (
+    MicrosoftGraphActivityLogs
+    | where TimeGenerated &gt;= IncidentStart
+    | where RequestUri has_any (
+        "/messages", "/mailFolders", "/sendMail",
+        "/users", "/groups", "/servicePrincipals",
+        "/directoryRoles", "/oauth2PermissionGrants", "/applications"
+    )
+    | project
+        GraphTime = TimeGenerated,
+        RequestMethod,
+        RequestUri,
+        ResponseStatusCode,
+        ResponseSizeBytes,
+        UserAgent,
+        GraphIP = IpAddress,
+        SignInActivityId
+) on $left.UniqueTokenIdentifier == $right.SignInActivityId
+| extend IsFlaggedRegion = Location in (SuspiciousRegions)
+| summarize
+    TotalGraphCalls = count(),
+    MailboxCalls = countif(RequestUri has_any ("/messages", "/mailFolders")),
+    DirectoryEnumCalls = countif(RequestUri has_any ("/users", "/groups", "/servicePrincipals", "/directoryRoles")),
+    Throttled429Count = countif(ResponseStatusCode == 429),
+    TotalBytesReturned = sum(ResponseSizeBytes),
+    FirstActivity = min(GraphTime),
+    LastActivity = max(GraphTime),
+    ObservedCountries = make_set(Location, 10),
+    ObservedIPs = make_set(SignInIP, 15),
+    UserAgents = make_set(UserAgent, 10),
+    SampleUris = make_set(RequestUri, 15)
+    by AppId, ServicePrincipalName, ServicePrincipalId, IsFlaggedRegion
+| sort by IsFlaggedRegion desc, MailboxCalls desc, TotalGraphCalls desc</code></pre>
+                </div>
+
+                <h3>Hunt 2: Detecting Go-Based / Automated Agentic User-Agents &amp; Burst Enumeration</h3>
+                <p>Because <code>ARTEX</code> worker modules are written in Go (whose standard <code>net/http</code> library defaults to <code>Go-http-client/1.1</code> or <code>Go-http-client/2.0</code> unless explicitly spoofed) and agentic reconnaissance loops frequently generate burst calls or HTTP <code>429</code> throttling events, hunt <code>MicrosoftGraphActivityLogs</code> for sudden User-Agent shifts on established ITSM service principals:</p>
+                <div class="technical-box">
+                    <h3><i class="fas fa-terminal" style="margin-right: 8px;"></i>KQL — Anomalous Scripted / Go HTTP Clients on Service Principals</h3>
+                    <pre><code>// DEFENSIVE HUNTING GUIDANCE — Hunts for Go-http-client (default Go net/http UA) &amp; scripted tooling on Service Principals
+let IncidentStart = datetime(2026-12-17T00:00:00Z);
+let BaselineStart = datetime(2026-12-01T00:00:00Z);
+let HistoricalUAs = MicrosoftGraphActivityLogs
+    | where TimeGenerated between (BaselineStart .. IncidentStart)
+    | where isnotempty(ServicePrincipalId)
+    | summarize KnownUAs = make_set(UserAgent) by ServicePrincipalId;
+MicrosoftGraphActivityLogs
+| where TimeGenerated &gt;= IncidentStart
+| where isnotempty(ServicePrincipalId)
+| where UserAgent has_any ("Go-http-client", "python", "curl", "wget", "axios", "aiohttp")
+    or ResponseStatusCode == 429
+| join kind=leftouter HistoricalUAs on ServicePrincipalId
+| where isempty(KnownUAs) or not(set_has_element(KnownUAs, UserAgent))
+| summarize
+    RequestCount = count(),
+    Throttled429 = countif(ResponseStatusCode == 429),
+    Forbidden403 = countif(ResponseStatusCode == 403),
+    UniqueEndpoints = dcount(RequestUri),
+    IPs = make_set(IpAddress, 10),
+    SampleEndpoints = make_set(RequestUri, 10)
+    by AppId, ServicePrincipalId, UserAgent
+| sort by RequestCount desc</code></pre>
+                </div>
+
+                <h3>Hunt 3: Detecting Storm-3429 Persistence in Entra ID <code>AuditLogs</code></h3>
+                <p>Microsoft confirmed that <code>Storm-3429</code> sought to establish persistent access within targeted tenants. When operating as a compromised Service Principal (or after escalating via application ownership / directory permissions), persistence typically involves registering secondary client secrets, uploading rogue X.509 certificates, or granting new OAuth app roles:</p>
+                <div class="technical-box">
+                    <h3><i class="fas fa-terminal" style="margin-right: 8px;"></i>KQL — Service Principal Credential Injection &amp; Privilege Persistence</h3>
+                    <pre><code>// DEFENSIVE HUNTING GUIDANCE — Detects new secrets, certs, owners, or app role grants since Dec 17, 2026
+AuditLogs
+| where TimeGenerated &gt;= datetime(2026-12-17T00:00:00Z)
+| where OperationName in (
+    "Add service principal credentials",
+    "Update application – Certificates and secrets management ",
+    "Update application - Certificates and secrets management",
+    "Update service principal",
+    "Add owner to service principal",
+    "Add owner to application",
+    "Add app role assignment to service principal",
+    "Add delegated permission grant"
+)
+| extend InitiatorApp = tostring(InitiatedBy.app.displayName),
+         InitiatorSPId = tostring(InitiatedBy.app.servicePrincipalId),
+         InitiatorUPN = tostring(InitiatedBy.user.userPrincipalName),
+         InitiatorIP = tostring(coalesce(InitiatedBy.user.ipAddress, InitiatedBy.app.ipAddress)),
+         TargetName = tostring(TargetResources[0].displayName),
+         TargetId = tostring(TargetResources[0].id),
+         ModifiedProps = tostring(TargetResources[0].modifiedProperties)
+| project TimeGenerated, OperationName, Result, InitiatorApp, InitiatorSPId, InitiatorUPN, InitiatorIP, TargetName, TargetId, ModifiedProps
+| sort by TimeGenerated desc</code></pre>
+                </div>
+
+                <h3>Hunt 4: Exchange Online Mailbox Audit (<code>CloudAppEvents</code> Fallback)</h3>
+                <p>If <code>MicrosoftGraphActivityLogs</code> was not enabled prior to December 17, inspect Microsoft Purview / Defender XDR <code>CloudAppEvents</code> for non-owner <code>MailItemsAccessed</code> operations performed by application identities:</p>
+                <div class="technical-box">
+                    <h3><i class="fas fa-terminal" style="margin-right: 8px;"></i>KQL — Application-Driven MailItemsAccessed Fallback Hunt</h3>
+                    <pre><code>// DEFENSIVE HUNTING GUIDANCE — Fallback mailbox access hunt when Graph Activity Logs were not pre-enabled
+CloudAppEvents
+| where Timestamp &gt;= datetime(2026-12-17T00:00:00Z)
+| where ActionType == "MailItemsAccessed"
+| extend Raw = parse_json(RawEventData)
+| extend ClientInfo = tostring(Raw.ClientInfoString),
+         AppId = tostring(Raw.AppId),
+         MailboxOwner = tostring(Raw.MailboxOwnerUPN),
+         LogonType = tostring(Raw.LogonType)
+| where isnotempty(AppId) and ClientInfo has "REST"
+| summarize
+    AccessedEvents = count(),
+    DistinctMailboxesTouched = dcount(MailboxOwner),
+    Mailboxes = make_set(MailboxOwner, 25),
+    IPs = make_set(IPAddress, 10)
+    by AppId, AccountDisplayName
+| where DistinctMailboxesTouched &gt; 1 // Helpdesk connector touching &gt;1 mailbox is an immediate red flag!
+| sort by DistinctMailboxesTouched desc</code></pre>
+                </div>
+
+                <h2 id="sec-9-hardening">9. Prioritized Remediation &amp; Non-Human Identity (NHI) Hardening</h2>
+
+                <h3>Phase 1: Immediate Emergency Containment (0–24 Hours)</h3>
+                <ol>
+                    <li><strong>Inventory &amp; Revoke Every Secret Shared With Ivanti ITSM Cloud:</strong> Do not wait for individual breach notification emails. Identify every Entra ID App Registration / Enterprise Application, Exchange Online OAuth connector, LDAP bind account, SAML/ADFS signing certificate, and third-party REST API token (Slack, Teams, Jira, ServiceNow bridges, CMDBs) ever stored in Ivanti ITSM Cloud:
+                        <ul>
+                            <li>Delete exposed <code>passwordCredentials</code> and <code>keyCredentials</code> on the Entra ID App Registration first, <strong>then</strong> call Microsoft Graph <code>revokeSignInSessions</code> / rotate downstream tokens, and store replacement secrets only after Ivanti confirms clean landscape restoration.</li>
+                            <li>Reset passwords and enforce strict source-IP firewall ACLs on any on-premises Active Directory LDAP bind accounts previously reachable from Ivanti cloud egress IPs—and verify those bind accounts do not hold Domain Admin or write permissions in AD.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Patch On-Premises Ivanti Neurons for ITSM Immediately:</strong> Verify all self-hosted instances across <code>2025.3</code>, <code>2025.4</code>, <code>2026.1</code>, and <code>2026.2</code> have applied the December 8, 2026 security update remediating <code>CVE-2026-126124</code> (CVSS 10.0), <code>CVE-2026-126125</code>, and <code>CVE-2026-126126</code>. Inspect IIS logs and Windows Event Logs for unhandled <code>System.Runtime.Serialization</code> / .NET deserialization exceptions prior to patch installation.</li>
+                    <li><strong>Govern iCIMS Offline Continuity Data &amp; Federated SSO:</strong> For enterprises impacted by the iCIMS outage:
+                        <ul>
+                            <li>Audit your IdP (Entra ID / Okta / Ping) sign-in logs for your federated iCIMS SAML/OIDC enterprise application from December 16–22 to confirm zero anomalous assertion or token activity.</li>
+                            <li>Mandate that HR teams store any temporary <em>Recruiting Continuity Toolkit</em> spreadsheets and candidate resumes inside a single encrypted, DLP-monitored SharePoint/OneDrive or internal vault folder—with a mandatory purge/ingestion schedule once iCIMS restores production access.</li>
+                        </ul>
+                    </li>
+                </ol>
+
+                <h3>Phase 2: Architectural Hardening — Eliminating Tenant-Wide Blast Radius (7–30 Days)</h3>
+                <p>Even if an external SaaS database is breached tomorrow, a stolen ITSM secret should <strong>never</strong> be usable from arbitrary internet IPs or capable of reading executive mailboxes. Implement two concrete Entra ID / Exchange Online controls immediately:</p>
+
+                <div class="technical-box">
+                    <h3><i class="fas fa-lock" style="margin-right: 8px;"></i>Hardening Control 1: Scope ITSM Mail Permissions via Exchange Online RBAC for Applications</h3>
+                    <p>Constrain your ITSM Service Principal so that even with Microsoft Graph <code>Mail.Read</code> Application permissions, Exchange Online cryptographically denies access to every mailbox except your designated helpdesk intake mailbox(es):</p>
+                    <pre><code># Connect to Exchange Online PowerShell (EXO V3)
+Connect-ExchangeOnline
+
+# 1. Register the Entra ID ITSM Service Principal inside Exchange RBAC
+New-ServicePrincipal `
+    -AppId "&lt;IVANTI-ENTRA-APP-ID&gt;" `
+    -ObjectId "&lt;IVANTI-ENTERPRISE-APP-SERVICE-PRINCIPAL-OBJECT-ID&gt;" `
+    -DisplayName "Ivanti-ITSM-Mail-Connector-SP"
+
+# 2. Create an Exclusive Management Scope limited strictly to the Helpdesk mailbox (or a dedicated mail-enabled security group)
+New-ManagementScope `
+    -Name "ITSM-Helpdesk-Mailboxes-Only" `
+    -RecipientRestrictionFilter "PrimarySmtpAddress -eq 'helpdesk@yourdomain.com'"
+
+# 3. Bind the Application Mail.Read role strictly to that Management Scope
+New-ManagementRoleAssignment `
+    -Name "Restrict-Ivanti-ITSM-MailRead" `
+    -App "&lt;IVANTI-ENTRA-APP-ID&gt;" `
+    -Role "Application Mail.Read" `
+    -CustomResourceScope "ITSM-Helpdesk-Mailboxes-Only"
+
+# 4. Verify enforcement: Test against an executive mailbox (Expected result: Denied)
+Test-ServicePrincipalAuthorization `
+    -Identity "&lt;IVANTI-ENTRA-APP-ID&gt;" `
+    -Resource "ceo@yourdomain.com"</code></pre>
+                </div>
+
+                <div class="technical-box">
+                    <h3><i class="fas fa-network-wired" style="margin-right: 8px;"></i>Hardening Control 2: Enforce Conditional Access for Workload Identities</h3>
+                    <p>Configure <strong>Microsoft Entra Workload ID Conditional Access</strong> on all single-tenant SaaS integration service principals:</p>
+                    <ul>
+                        <li><strong>Named Location Pinning:</strong> Define a Named IP Location containing only the SaaS vendor’s documented static outbound NAT egress IP ranges. Create a Conditional Access policy targeting the ITSM Service Principal that <strong>Blocks access from all locations except that Named Location</strong>. Had a stolen client secret been replayed from external infrastructure in Hong Kong, China, or Singapore under this policy, Entra ID would have rejected token issuance with error <code>AADSTS53003</code> before a single Graph API call could execute.</li>
+                        <li><strong>Risk-Based Auto-Block:</strong> Add a second Workload Identity policy blocking sign-in whenever <em>Service Principal Risk</em> is evaluated as Medium or High by Entra ID Protection.</li>
+                    </ul>
+                </div>
+
+                <h2 id="sec-10-unknowns">10. Documented Unknowns &amp; Primary Source Transparency</h2>
+                <p>To uphold strict analytical integrity, Table 2 documents every material question that remains unconfirmed across primary sources as of December 22, 2026.</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Unresolved Forensic Question</th>
+                            <th>Current Evidence Status (Dec 22, 2026)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Exact initial entry mechanism into Ivanti’s <code>WAZ</code> cloud environment on December 17</td>
+                            <td><span class="label-tag label-unknown">Undisclosed</span> Ivanti stated legitimate functionality was abused and no zero-day was identified, but has not published the exact initial authentication or access vector.</td>
+                        </tr>
+                        <tr>
+                            <td>Exact count and identities of the "handful" of downstream organizations compromised by <code>Storm-3429</code></td>
+                            <td><span class="label-tag label-unknown">Undisclosed</span> Ivanti and Microsoft have notified impacted tenants privately; public victim lists have not been released.</td>
+                        </tr>
+                        <tr>
+                            <td>Encryption/hashing posture of the integration secrets table inside Ivanti ITSM Cloud</td>
+                            <td><span class="label-tag label-unknown">Undisclosed</span> Because OAuth client secrets and LDAP bind passwords require reversible decryption by the ITSM application to authenticate outbound, plaintext recovery is possible whenever application decryption keys are co-accessible—however, Ivanti has not published internal key-management specifics.</td>
+                        </tr>
+                        <tr>
+                            <td>Identity of the third-party authentication service investigated by iCIMS</td>
+                            <td><span class="label-tag label-unknown">Undisclosed</span> Partner notices confirm a third-party authentication/sign-in service was involved, but neither iCIMS nor partners have publicly named the vendor.</td>
+                        </tr>
+                        <tr>
+                            <td>Full post-incident forensic report from iCIMS confirming zero unauthorized access</td>
+                            <td><span class="label-tag label-unknown">Pending Investigation</span> No data theft or ransomware has been confirmed to date, while formal investigation and staged restoration remain active.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="source-transparency">
+                    <h3><i class="fas fa-landmark" style="margin-right: 8px;"></i>Source Transparency &amp; Verification Record</h3>
+                    <ul>
+                        <li><strong>Ivanti Official Incident &amp; Security Advisories (December 8 &amp; December 21, 2026):</strong> Verified <code>WAZ</code> detection date (Dec 17), multi-region expansion (Dec 20; HK/CN/SG login origins), global ITSM Cloud suspension, database integration-secret exposure, explicit citation of <code>ARTEX</code> AI-driven tooling, absence of zero-day evidence in the cloud event, and December 8 CVE patch metrics.</li>
+                        <li><strong>Microsoft Threat Intelligence (<code>Storm-3429</code> Disclosures):</strong> Verified campaign tracking start date (Dec 19, 2026), Entra ID service principal abuse, Microsoft Graph directory and mailbox search TTPs, persistence behavior, and Defender XDR threat analytics availability.</li>
+                        <li><strong>NIST NVD &amp; MITRE CVE Records:</strong> Verified <code>CVE-2026-126124</code> (<code>CWE-502</code>, CVSS 10.0), <code>CVE-2026-126125</code> (<code>CWE-89</code>, CVSS 8.8), and <code>CVE-2026-126126</code> (<code>CWE-89</code>, CVSS 8.8) affecting Ivanti Neurons for ITSM.</li>
+                        <li><strong>iCIMS Status Communications &amp; Integration Partner Disclosures (Phenom / Enterprise Career Portals):</strong> Verified December 17 precautionary shutdown, affected Talent Cloud modules, third-party authentication service trigger, Recruiting Continuity Toolkit rollout, absence of confirmed data exfiltration/ransomware, and projected late-December phased recovery window.</li>
+                        <li><strong>Offensive Framework Research (CrowdStrike, Fortinet, F5 Labs):</strong> Verified architecture of the Go-based multi-agent <code>ARTEX</code> penetration-testing framework.</li>
+                    </ul>
+                </div>
+
+                <h2 id="sec-11-faq">11. Frequently Asked Questions</h2>
+
+                <div class="faq-item">
+                    <h3>Are the Ivanti ITSM Cloud breach and the iCIMS outage linked?</h3>
+                    <p><span class="label-tag label-unknown">No Evidence of Link</span> No. Despite both timelines beginning on December 17, 2026, primary disclosures describe two completely different events: a confirmed AI-assisted credential-harvesting intrusion inside Ivanti ITSM Cloud (leading to Microsoft’s <code>Storm-3429</code> campaign) versus a precautionary shutdown at iCIMS tied to investigating a third-party authentication service, with no confirmed data breach.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>If we only use Ivanti EPMM, Connect Secure VPN, or On-Premises ITSM, are our Entra ID secrets exposed in the cloud breach?</h3>
+                    <p><span class="label-tag label-ivanti">Ivanti Confirmed</span> Ivanti stated the December 17–21 cloud breach and service suspension were isolated specifically to <strong>cloud-hosted Ivanti ITSM environments</strong>. However, if you run <strong>on-premises Ivanti Neurons for ITSM</strong> (<code>2025.3</code>–<code>2026.2</code>), you must immediately verify installation of the December 8, 2026 patches for <code>CVE-2026-126124</code> (CVSS 10.0) and <code>CVE-2026-126125/126126</code> (CVSS 8.8) and hunt local IIS/SQL logs for exploitation attempts.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Why is simply generating a new Entra ID client secret not enough during Storm-3429 response?</h3>
+                    <p><span class="label-tag label-analysis">TheHGTech Analysis</span> Adding a new secret without <strong>deleting the compromised secret</strong> leaves the attacker’s credential valid. Furthermore, OAuth access tokens already minted prior to secret deletion remain valid until their token lifetime expires (typically 60–90 minutes), and attackers who already ran <code>Storm-3429</code> Graph calls may have registered a <em>second</em> secret or certificate on your application or another app. You must delete the old credential, audit <code>AuditLogs</code> for rogue credentials/owners, and scope permissions via Exchange RBAC and Workload Identity Conditional Access.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What should enterprises using iCIMS do right now while waiting for full service restoration?</h3>
+                    <p><span class="label-tag label-analysis">Defensive Guidance</span> Audit your corporate IdP sign-in logs for your federated iCIMS SAML/OIDC enterprise app as a routine precaution, monitor official iCIMS status updates rather than unverified social posts, warn HR teams against phishing lures impersonating iCIMS support or authentication resets during the outage window, and enforce strict access controls over temporary offline Recruiting Continuity Toolkit spreadsheets containing applicant PII.</p>
+                </div>
+
+            
+                    </div>
+
+                    <div class="ap-author-card">
+                        <div class="ap-author-avatar" aria-hidden="true">HG</div>
+                        <div>
+                            <div class="ap-byline-label">About the Author</div>
+                            <div class="ap-byline-val" style="margin:0.15rem 0 0.35rem;"><a href="/about.html">Harish G</a> &mdash; Independent Security Researcher</div>
+                            <p style="margin:0;font-size:0.88rem;line-height:1.6;color:var(--ap-ink-secondary);">
+                                Independent vulnerability researcher and defensive architect focusing on perimeter edge security, identity control-plane risk, enterprise detection engineering, and primary-source incident investigations at TheHGTech.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Interaction Bar (Triggers Newsletter & GraphComment Discussion) -->
+                    <div class="interaction-bar" data-article-id="ivanti-itsm-storm-3429-icims-saas-killswitch-2026">
+                        <div class="like-section">
+                            <button class="like-btn" id="likeBtn" onclick="toggleLike()">
+                                <i class="far fa-heart"></i> <span id="likeText">Like this article</span>
+                            </button>
+                        </div>
+                        <div class="action-buttons">
+                            <div class="share-buttons">
+                                <a href="#" onclick="shareTwitter(event)" class="share-btn" title="Share on Twitter" aria-label="Share on Twitter">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" onclick="shareLinkedIn(event)" class="share-btn" title="Share on LinkedIn" aria-label="Share on LinkedIn">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <button onclick="copyLink()" class="share-btn" title="Copy Link" aria-label="Copy Link">
+                                    <i class="fas fa-link"></i>
+                                </button>
+                            </div>
+                            <div class="button-separator"></div>
+                            <button onclick="window.print()" class="print-btn" title="Print Article" aria-label="Print Article">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Sticky Technical Dossier Rail -->
+                <aside class="ap-dossier-rail" aria-label="Technical Dossier and Research Navigation">
+                    <div class="ap-rail-card">
+                        <h2 class="ap-rail-title">Investigation Dossier</h2>
+                        <dl class="ap-rail-kv">
+                            <div><dt>Category</dt><dd>Threat Intelligence</dd></div>
+                            <div><dt>Published</dt><dd>December 22, 2026</dd></div>
+                            <div><dt>Event Window</dt><dd>Dec 8 &ndash; Dec 22, 2026</dd></div>
+                            <div><dt>Threat Cluster</dt><dd>Storm-3429 (Microsoft)</dd></div>
+                            <div><dt>AI Tooling Named</dt><dd>ARTEX (Ivanti Advisory)</dd></div>
+                            <div><dt>Dec 8 Patch CVEs</dt><dd>CVE-2026-126124 / 125 / 126</dd></div>
+                            <div><dt>Linkage Status</dt><dd>Two Independent Incidents</dd></div>
+                            <div><dt>TLP Classification</dt><dd>TLP:CLEAR</dd></div>
+                        </dl>
+                    </div>
+
+                    <div class="ap-rail-card">
+                        <h2 class="ap-rail-title">Live Security Tools</h2>
+                        <div class="ap-rail-links">
+                            <a href="/cve-tracker.html" class="ap-rail-link">
+                                <span class="ap-rail-link-kicker">Advisory Feed</span>
+                                <span class="ap-rail-link-title">CISA KEV + EPSS Exploited Vulnerabilities</span>
+                            </a>
+                            <a href="/threat-intel.html" class="ap-rail-link">
+                                <span class="ap-rail-link-kicker">Live Feed</span>
+                                <span class="ap-rail-link-title">Threat Intelligence Platform (4h Updates)</span>
+                            </a>
+                            <a href="/ransomware-tracker.html" class="ap-rail-link">
+                                <span class="ap-rail-link-kicker">Threat Tracking</span>
+                                <span class="ap-rail-link-title">Active Ransomware Intelligence Tracker</span>
+                            </a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </article>
+    </main>
+
+    <!-- Contextual Related Research Section -->
+    <section class="ap-related-section" aria-label="Related Research &amp; Field Manuals">
+        <div class="ap-related-inner">
+            <div class="ap-related-header">
+                <div class="ap-related-kicker">Identity, Cloud &amp; Agentic Defense</div>
+                <h2 class="ap-related-heading">Related Security Research</h2>
+            </div>
+            <div class="ap-related-grid">
+            <a href="/articles/inside-microsoft-60-day-crisis-veo-entra-leak-azure-outage-2026.html" class="ap-related-card">
+                <div class="ap-related-thumb">
+                    <img src="/images/articles/microsoft-60-day-crisis-outages-entra-veo-2026.png" alt="Inside Microsoft's 60-Day Operational Crisis: VEO Restructuring, M365 & Azure Outages, and the Entra Connect Health Leak" width="640" height="360" loading="lazy">
+                </div>
+                <div class="ap-related-content">
+                    <div class="ap-related-meta">
+                        <span class="ap-pill ap-pill-category">Enterprise Security</span>
+                        <span>December 14, 2026</span>
+                    </div>
+                    <h3 class="ap-related-title">Inside Microsoft&rsquo;s 60-Day Operational Crisis: VEO, Azure Outages &amp; Entra Leak</h3>
+                    <p class="ap-related-excerpt">Evidence-based forensic analysis of M365 EX1550543, the 119-day Entra Connect Health API leak, and Azure YG6T-SK8 failure mechanics.</p>
+                    <div class="ap-related-footer">
+                        <span>By Harish G</span>
+                        <span>18 min read &rarr;</span>
+                    </div>
+                </div>
+            </a>
+            <a href="/articles/ivanti-epmm-zeroday-cve-2026-1281.html" class="ap-related-card">
+                <div class="ap-related-thumb">
+                    <img src="/images/articles/ivanti-epmm-zeroday-2026.png" alt="Ivanti EPMM Zero-Days CVE-2026-1281 & 1340: Critical RCE Exploited in Wild" width="640" height="360" loading="lazy">
+                </div>
+                <div class="ap-related-content">
+                    <div class="ap-related-meta">
+                        <span class="ap-pill ap-pill-category">Zero-Day Analysis</span>
+                        <span>February 2026</span>
+                    </div>
+                    <h3 class="ap-related-title">Ivanti EPMM Zero-Days (CVE-2026-1281 &amp; 1340): Critical RCE Exploited</h3>
+                    <p class="ap-related-excerpt">Technical breakdown of authentication bypass and remote code execution exploitation on Ivanti perimeter appliances.</p>
+                    <div class="ap-related-footer">
+                        <span>By TheHGTech Research</span>
+                        <span>Read Analysis &rarr;</span>
+                    </div>
+                </div>
+            </a>
+            <a href="/articles/agentic-soc-architecture-vs-siem-soar.html" class="ap-related-card">
+                <div class="ap-related-thumb">
+                    <img src="/images/articles/agentic-soc-hero.png" alt="Deconstructing the Agentic SOC: What Actually Changes When AI Agents Enter Security Operations" width="640" height="360" loading="lazy">
+                </div>
+                <div class="ap-related-content">
+                    <div class="ap-related-meta">
+                        <span class="ap-pill ap-pill-category">Architecture &amp; Strategy</span>
+                        <span>October 1, 2026</span>
+                    </div>
+                    <h3 class="ap-related-title">Deconstructing the Agentic SOC: AI Agents, SIEM &amp; Non-Human Identity</h3>
+                    <p class="ap-related-excerpt">Architectural analysis of autonomous reasoning loops, Non-Human Identity governance, and why deterministic guardrails remain mandatory.</p>
+                    <div class="ap-related-footer">
+                        <span>By Harish G</span>
+                        <span>Read Analysis &rarr;</span>
+                    </div>
+                </div>
+            </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Quick-Jump TOC Pill -->
+    <button type="button" id="apMobileJumpPill" class="ap-mobile-jump-pill" onclick="window.jumpToMobileToc()" aria-label="Jump to Table of Contents">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+        <span>Contents</span>
+    </button>
+
+    <!-- Native Light-Dismiss Technical Diagram Lightbox -->
+    <dialog id="apLightbox" class="ap-lightbox" closedby="any" aria-label="Technical diagram viewer">
+        <div class="ap-lightbox-inner">
+            <div class="ap-lightbox-bar">
+                <span id="apLightboxCaption">Technical Architecture Diagram</span>
+                <form method="dialog" style="margin:0;">
+                    <button type="submit" class="ap-lightbox-close" aria-label="Close diagram viewer">ESC · Close</button>
+                </form>
+            </div>
+            <div class="ap-lightbox-body">
+                <img id="apLightboxImg" alt="">
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Screen Reader Live Status Region -->
+    <div id="apLiveStatus" role="status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);"></div>
+
+    <!-- Canonical Multi-Column Footer -->
+    <!-- SITE-FOOTER-START -->
+<!-- ==========================================================================
+     THEHGTECH CANONICAL 5-COLUMN SITE FOOTER COMPONENT
+     Single Source of Truth synced across pages via scripts/sync_site_footer.py
+     ========================================================================== -->
+<footer class="footer hg-canonical-footer" role="contentinfo">
+    <div class="footer-container">
+        <div class="footer-grid">
+            <!-- Col 1: Brand & Social -->
+            <div class="footer-brand">
+                <a href="/" class="footer-brand-logo" aria-label="TheHGTech Home">
+                    <img src="/assets/brand/svg/hg-symbol.svg" alt="" width="28" height="34" class="logo-dark">
+                    <img src="/assets/brand/svg/hg-symbol-light.svg" alt="" width="28" height="34" class="logo-light">
+                    <span class="logo-text" style="margin-left: 10px; font-weight: 800; font-size: 1.25rem;">
+                        <span class="logo-text-base">The</span><span class="logo-text-red">HG</span><span class="logo-text-base">Tech</span>
+                    </span>
+                </a>
+                <p class="footer-tagline">
+                    Independent security research, practitioner field manuals, and live vulnerability intelligence.
+                </p>
+                <div class="footer-social-row">
+                    <a href="https://x.com/thehgtech" class="footer-social-icon" target="_blank" rel="noopener noreferrer" aria-label="Follow TheHGTech on X">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/harish-g-2216955b/" class="footer-social-icon" target="_blank" rel="noopener noreferrer" aria-label="Follow TheHGTech on LinkedIn">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a href="https://facebook.com/thehgtech" class="footer-social-icon" target="_blank" rel="noopener noreferrer" aria-label="Follow TheHGTech on Facebook">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 8H6v4h3v12h5V12h3.642L18 8h-4V6.333C14 5.374 14.5 5 15.5 5H18V0h-3.808C10.595 0 9 1.583 9 4.615V8z"/></svg>
+                    </a>
+                    <a href="https://youtube.com/@thehgtech" class="footer-social-icon" target="_blank" rel="noopener noreferrer" aria-label="Subscribe to TheHGTech on YouTube">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Col 2: Navigation -->
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="/index.html#news">Daily News Shorts</a></li>
+                    <li><a href="/articles.html">Articles Portal</a></li>
+                    <li><a href="/article-list.html">Research Library</a></li>
+                    <li><a href="/guides/">Security Guides</a></li>
+                    <li><a href="/comparisons/">Tool Comparisons</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/newsletter.html">Newsletter</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Security Tools -->
+            <div class="footer-col">
+                <h4>Security Tools</h4>
+                <ul class="footer-links">
+                    <li><a href="/threat-intel.html">Threat Intelligence</a></li>
+                    <li><a href="/cve-tracker.html">CVE Triage Workbench</a></li>
+                    <li><a href="/ransomware-tracker.html">Ransomware Tracker</a></li>
+                    <li><a href="/hacker-chatter.html">Hacker Chatter</a></li>
+                    <li><a href="/tools/grc-assessment/">ISO 27001 GRC Tool</a></li>
+                    <li><a href="/cve-tracker.html?filter=zeroday">Zero-Day Checker</a></li>
+                    <li><a href="/workflows/">n8n Workflows</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 4: Publication -->
+            <div class="footer-col">
+                <h4>Publication</h4>
+                <ul class="footer-links">
+                    <li><a href="/editorial-standards.html">Editorial Standards</a></li>
+                    <li><a href="/rss.xml">RSS Feed</a></li>
+                    <li><a href="/privacy.html">Privacy Policy</a></li>
+                    <li><a href="/about.html#connect">Contact Editorial</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 5: Developers -->
+            <div class="footer-col">
+                <h4>Developers</h4>
+                <ul class="footer-links">
+                    <li><a href="/embed/cve-widget.html">Embed CVE Widget</a></li>
+                    <li><a href="/.well-known/security.txt">Security.txt</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Threat Intel Live Bar -->
+        <div class="footer-live-intel">
+            <div class="footer-live-intel-info">
+                <span class="footer-live-badge"><span class="glass-pulse-dot"></span> Live</span>
+                <strong>CYBER THREAT INTELLIGENCE PLATFORM</strong>
+                <span class="footer-live-text">Automated IoC aggregation updated every 4 hours across ThreatFox, URLhaus, and Feodo Tracker.</span>
+            </div>
+            <a href="/threat-intel.html" class="footer-live-link">
+                <span>View Live Dashboard</span> &rarr;
+            </a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 TheHGTech. All rights reserved. Independent Cybersecurity Research &amp; Field Manuals.</p>
+        </div>
+    </div>
+</footer>
+<!-- SITE-FOOTER-END -->
+
+    <!-- Core Site & Article Reader Scripts -->
+    <script src="/command-palette.js" defer></script>
+    <script src="/mobile-nav.js" defer></script>
+    <script src="/theme-toggle.js" defer></script>
+    <script src="/interaction-bar.min.js?v=20260623" defer></script>
+    <script src="/js/article-editorial.js?v=1.0" defer></script>
+</body>
+
+</html>

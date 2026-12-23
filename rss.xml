@@ -5,8 +5,16 @@
     <link>https://thehgtech.com</link>
     <description>Expert cybersecurity analysis, threat intelligence briefings, ransomware forensics, and zero-day research.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:55:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:25:40 GMT</lastBuildDate>
     <atom:link href="https://thehgtech.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ivanti ITSM Breach (Storm-3429) &amp; iCIMS Outage Analysis</title>
+      <link>https://thehgtech.com/articles/ivanti-itsm-storm-3429-icims-saas-killswitch-2026.html</link>
+      <guid isPermaLink="true">https://thehgtech.com/articles/ivanti-itsm-storm-3429-icims-saas-killswitch-2026.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Evidence-based analysis of Ivanti’s December 2026 global ITSM Cloud suspension, ARTEX agentic tooling, Storm-3429 Entra ID/Graph abuse, and the parallel December 17 iCIMS auth outage. Includes KQL hunts and Exchange RBAC hardening.</description>
+      <content:encoded><![CDATA[<p>Evidence-based analysis of Ivanti’s December 2026 global ITSM Cloud suspension, ARTEX agentic tooling, Storm-3429 Entra ID/Graph abuse, and the parallel December 17 iCIMS auth outage. Includes KQL hunts and Exchange RBAC hardening.</p><p><a href="https://thehgtech.com/articles/ivanti-itsm-storm-3429-icims-saas-killswitch-2026.html">Read the full analysis at TheHGTech</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>Is Palo Alto Becoming the Next Fortinet? PAN-OS CVE Analysis</title>
       <link>https://thehgtech.com/articles/is-palo-alto-becoming-fortinet-pan-os-cve-poc-analysis-2026.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 30 May 2026 00:00:00 +0000</pubDate>
       <description>Verifiable benchmark analysis of Anthropic&#x27;s next-generation agentic AI models: what performance gains in autonomous coding mean for dual-use cybersecurity risk and enterprise defenders.</description>
       <content:encoded><![CDATA[<p>Verifiable benchmark analysis of Anthropic's next-generation agentic AI models: what performance gains in autonomous coding mean for dual-use cybersecurity risk and enterprise defenders.</p><p><a href="https://thehgtech.com/articles/claude-opus-4-8-security-implications-2026.html">Read the full analysis at TheHGTech</a></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>The False Positive Paradox: Why EDRs Flag Genuine Processes</title>
-      <link>https://thehgtech.com/articles/edr-false-positives-soc-panic-2026.html</link>
-      <guid isPermaLink="true">https://thehgtech.com/articles/edr-false-positives-soc-panic-2026.html</guid>
-      <pubDate>Mon, 25 May 2026 00:00:00 +0000</pubDate>
-      <description>Technical analysis of why EDRs flag genuine developer tools and scanners. Discover vendor-specific tuning strategies for CrowdStrike, SentinelOne, and Defender to combat SOC alert fatigue.</description>
-      <content:encoded><![CDATA[<p>Technical analysis of why EDRs flag genuine developer tools and scanners. Discover vendor-specific tuning strategies for CrowdStrike, SentinelOne, and Defender to combat SOC alert fatigue.</p><p><a href="https://thehgtech.com/articles/edr-false-positives-soc-panic-2026.html">Read the full analysis at TheHGTech</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

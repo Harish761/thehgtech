@@ -1,6 +1,31 @@
 {
     "articles": [
         {
+            "id": "ivanti-itsm-storm-3429-icims-saas-killswitch-2026",
+            "date": "December 22, 2026",
+            "category": "Threat Intelligence",
+            "badge": "CRITICAL",
+            "title": "The December 2026 SaaS Kill-Switch: Inside Ivanti’s AI-Driven ITSM Breach (Storm-3429), the iCIMS Auth Outage, and Enterprise Identity Blast Radius",
+            "excerpt": "Evidence-based technical investigation into Ivanti’s global ITSM Cloud suspension, ARTEX multi-agent offensive tooling, Microsoft Storm-3429 Entra ID and Graph exploitation, and the parallel December 17 iCIMS authentication shutdown—complete with 4 KQL hunting queries and Exchange RBAC hardening.",
+            "tags": [
+                "Ivanti",
+                "Storm-3429",
+                "ARTEX",
+                "iCIMS",
+                "Microsoft Entra ID",
+                "Microsoft Graph",
+                "Non-Human Identity",
+                "Supply Chain Security",
+                "CVE-2026-126124",
+                "SOC Playbook"
+            ],
+            "author": "Harish G",
+            "featured": true,
+            "readTime": "24 min read",
+            "image": "/images/articles/ivanti-icims-saas-killswitch-storm-3429-2026.jpg",
+            "externalUrl": "/articles/ivanti-itsm-storm-3429-icims-saas-killswitch-2026.html"
+        },
+        {
             "id": "is-palo-alto-becoming-fortinet-pan-os-cve-poc-analysis-2026",
             "date": "December 16, 2026",
             "category": "Enterprise Security",
