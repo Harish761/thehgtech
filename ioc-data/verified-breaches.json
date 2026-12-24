@@ -3333,6 +3333,29 @@
       "Description": "In June 2025, <a href=\"https://techcrunch.com/2025/07/02/data-breach-reveals-catwatchful-stalkerware-spying-on-thousands-android-phones/\" target=\"_blank\" rel=\"noopener\">spyware maker Catwatchful suffered a data breach that exposed over 60k customer records</a>. The breach was due to a SQL injection vulnerability that enabled email addresses and plain text passwords to be extracted from the system."
     }
   ],
+  "ccijp.fr": [
+    {
+      "Name": "CCIJP",
+      "Title": "CCIJP",
+      "BreachDate": "2026-12-21",
+      "AddedDate": "2026-12-24T16:26:38Z",
+      "PwnCount": 84944,
+      "DataClasses": [
+        "Dates of birth",
+        "Email addresses",
+        "Genders",
+        "Names",
+        "Nationalities",
+        "Phone numbers",
+        "Photos",
+        "Physical addresses",
+        "Places of birth"
+      ],
+      "IsVerified": true,
+      "IsFabricated": false,
+      "Description": "In December 2026, <a href=\"https://frenchbreaches.com/en/alertes/ccijp-hack-press-card-data-leak-journalists-mxx3vbw8s4n1ardpstg\" target=\"_blank\" rel=\"noopener\">data from the Commission de la carte d'identité des journalistes professionnels (CCIJP) was published to a hacking forum</a>. Responsible for issuing press cards to professional journalists in France, the CCIJP <a href=\"https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/\" target=\"_blank\" rel=\"noopener\">confirmed that a compromised account had been used to access other users' data</a>. The breach exposed over 156k records of current, former and retired journalists, including 85k unique email addresses along with names, genders, dates and places of birth, nationalities, physical addresses, phone numbers, press card numbers and photos."
+    }
+  ],
   "cdprojektred.com": [
     {
       "Name": "CDProjektRed",
