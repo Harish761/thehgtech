@@ -4,6 +4,175 @@
 const websiteContent = {
     "cyberShorts": [
         {
+            "date": "Dec 24 2026",
+            "headline": "OSS Scanner Finds 21,000 Patches",
+            "title": "Open Source Projects Patch 21,000 Flaws Reported by Anthropic's AI Scanner",
+            "content": "Open source maintainers have patched roughly 21,000 of the 85,000-plus vulnerability reports submitted by Anthropic's Open Source (OSS) Scanner since its October 2026 launch. The opt-in scanner leverages artificial intelligence to analyze codebases and identify security flaws across distributed repositories. This remediation rate of approximately 25% demonstrates growing community responsiveness to automated vulnerability disclosures. Developers should integrate the scanner into their continuous integration pipelines to proactively detect issues before deployment. The trend reflects a broader shift toward AI-driven static analysis in securing open-source supply chains.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 24 2026",
+            "headline": "Quantum CatDV Zero-Days Create Admin Access",
+            "title": "Hackers Exploit Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+            "content": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added four vulnerabilities impacting Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Threat actors exploited two zero-day flaws to create administrative accounts and write arbitrary files on compromised systems. These vulnerabilities affect multiple versions of the Digital Asset Management (DAM) software used for media and broadcast workflows. Organizations must apply vendor patches immediately and restrict network access to the application's management interfaces. This addition underscores the critical risk posed by actively exploited vulnerabilities in niche enterprise media servers.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+            "relatedResources": [
+                {
+                    "label": "Zero-Day Detection Guide",
+                    "url": "/guides/zero-day-detection.html",
+                    "icon": "fa-exclamation-triangle"
+                }
+            ]
+        },
+        {
+            "date": "Dec 23 2026",
+            "headline": "Anthropic Scanner Fixes 21,337 Flaws",
+            "title": "Anthropic Reports 21,337 Patched Flaws from Its AI-Powered OSS Scanner",
+            "content": "Anthropic released an updated version of its OSS Scanner on Tuesday, noting that maintainers resolved 21,337 vulnerabilities flagged since October 2026. The tool has transmitted an estimated 85,077 vulnerability reports across participating open-source projects to date. This high volume of disclosures highlights the scale of hidden technical debt within widely used software libraries. Maintainers are urged to review the detailed findings and prioritize fixes based on the Common Vulnerability Scoring System (CVSS) severity ratings. The initiative aims to reduce the attack surface of critical infrastructure dependencies through automated AI analysis.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 18 2026",
+            "headline": "CISA Adds 10 Vulnerabilities to KEV Catalog",
+            "title": "CISA Expands Known Exploited Vulnerabilities Catalog with 10 Actively Exploited Flaws",
+            "content": "CISA added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog based on confirmed active exploitation in the wild. The list includes three SQL injection and one OS command injection flaws in Mitel MiCollab and MiVoice communication platforms, tracked as CVE-2026-146857, CVE-2026-146859, and CVE-2026-146868. Successful exploitation of these flaws allows unauthenticated remote attackers to execute arbitrary commands or extract sensitive database data. System administrators must inventory their Mitel deployments and apply the latest security patches without delay. Federal agencies and critical infrastructure operators are required to remediate these KEVs within their standard response windows.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Crebri ERP Vulnerability Allows Account Takeover",
+            "title": "Crebri Technologies ERP Vulnerability Enables Unauthenticated Account Takeover",
+            "content": "Crebri Technologies ERP versions all/* are vulnerable to an unauthenticated account takeover flaw, tracked as CVE-2026-147536. The vulnerability carries a critical Common Vulnerability Scoring System (CVSS) v3 base score of 9.8, indicating severe impact on confidentiality and integrity. An unauthenticated remote attacker can exploit this flaw to fully compromise user accounts and access sensitive enterprise data. Organizations running the affected ERP instances must implement vendor-supplied access controls or network segmentation immediately. Security teams should audit authentication logs for anomalous login patterns following the deployment of emergency patches.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Tenda HG15 Router Flaws Expose Telnet—Patch Now",
+            "title": "CISA Flags Tenda HG15 Router Vulnerabilities Allowing Full Admin Access and Telnet Exposure",
+            "content": "CISA warns that successful exploitation of vulnerabilities in the Tenda Technology Co. HG15 router grants attackers full administrative access and exposes a root-owned telnet service. The affected versions include Tenda HG15 AX1500 Wi-Fi VoIP XP. Attackers can alter firewall rules and execute commands via the exposed service. Security teams must update these devices to mitigate unauthorized remote access. This advisory underscores the persistent risk of legacy management interfaces in consumer networking equipment.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "CISA Adds 3 Actively Exploited Vulnerabilities to KEV",
+            "title": "CISA Updates KEV Catalog with Three Actively Exploited Vulnerabilities in Ping Identity and Barracuda",
+            "content": "CISA added three vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog after confirming active exploitation in the wild. The list includes CVE-2026-133146, a Ping Identity PingAM Incomplete List of Disallowed Inputs vulnerability, and CVE-2026-151754, a Barracuda Email Security Gateway OS Command Injection flaw. These flaws enable attackers to manipulate inputs and inject operating system commands into email security appliances. Administrators must apply vendor patches immediately to prevent compromise of email infrastructure. This update reflects ongoing targeting of identity and email gateway platforms by cybercriminals.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "Tozed ZLT X300 5G CPE Faces Critical RCE",
+            "title": "CISA Advises Patching Tozed Kangwei ZLT X300 5G CPE Router Against Remote Code Execution",
+            "content": "CISA issued an advisory for the Tozed Kangwei ZLT X300 5G CPE Router following confirmation of active exploitation enabling arbitrary command injection. Successful exploitation results in full code execution with a CVSS v3 score of 8.8. The affected models include the ZLT X300 and X300A 5G CPE Router. Network operators must update firmware immediately to block remote attackers from taking control of the device. This incident highlights the critical risk posed by unpatched consumer premises equipment in enterprise edge networks.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "OFFIS DCMTK Toolkit Flaws Trigger DoS—Patch",
+            "title": "CISA Warns of OFFIS DCMTK Out-of-Bounds Read Flaws Causing Denial-of-Service",
+            "content": "CISA warns that two out-of-bounds read vulnerabilities in the OFFIS DCMTK Toolkit can trigger memory leaks and cause denial-of-service (DoS) conditions. The affected version is the OFFIS DCMTK Toolkit 2, which carries a CVSS v3 severity rating of 7.5. Attackers can exploit these flaws to crash applications processing medical imaging data. Developers and system administrators must upgrade to the latest patched release to maintain system availability. This advisory adds to growing concerns regarding the security of open-source medical imaging libraries.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 17 2026",
+            "headline": "LPD-MAX LPD-503 Exposes Modbus—9.8 CVSS",
+            "title": "CISA Flags Unauthenticated LPD-MAX LPD-503 Flaw Allowing Network and Modbus Configuration Tampering",
+            "content": "CISA warned that the LPD-MAX LPD-503 vulnerability allows unauthenticated attackers to view and modify network and Modbus configurations. The flaw affects all versions of the LPD-503 device and carries a critical CVSS v3 score of 9.8 under CVE-2026-123793. Successful exploitation grants full control over industrial communication settings without valid credentials. Operators must isolate affected devices and apply vendor-supplied patches immediately. This vulnerability demonstrates the severe risk of insecure default configurations in industrial networking hardware.",
+            "source": "All CISA Advisories",
+            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
             "date": "Dec 23 2026",
             "headline": "MongoDB Flaw Lets Attackers Reset Admin Passwords",
             "title": "Critical MongoDB Ops Manager Flaw Allows Unauthenticated Admin Password Resets",
@@ -117,45 +286,6 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Dec 17 2026",
-            "headline": "Ignition Gateway Flaw—DB Records At Risk",
-            "title": "CISA Warns Inductive Automation Ignition Gateway Vulnerability Allows Database Record Modification",
-            "content": "CISA issued an advisory for a vulnerability in Inductive Automation Ignition Gateway versions 8.3.0 and later that allows successful exploitation to modify database records. An attacker operating within the datasource account's permissions can alter underlying data, potentially disrupting industrial control system (ICS) operations. The vulnerability carries a CVSS v3 base score of 6.5, indicating moderate severity for affected infrastructure. Organizations running Ignition Gateway should restrict datasource permissions and apply vendor-supplied patches to mitigate unauthorized record changes. This aligns with CISA's broader push to secure operational technology (OT) environments against database tampering.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "Lantronix EDS5000—Root File Overwrite Risk",
-            "title": "Unauthenticated Attackers Can Overwrite Predictable Files On Lantronix EDS5000 Devices",
-            "content": "CISA warned that successful exploitation of a Lantronix Inc. EDS5000 Device Server vulnerability allows unauthenticated attackers to force a root-privileged service to create or overwrite a predictable file. The attacker-supplied content gains elevated privileges, potentially leading to full device compromise or persistent backdoor installation. Affected versions of the EDS5000 lack adequate input validation on critical service paths, leaving deployed network infrastructure exposed. Administrators must update to fixed firmware releases and segment EDS5000 devices on isolated network zones to limit lateral movement. This vulnerability highlights ongoing risks in embedded network equipment facing public-facing interfaces.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 17 2026",
-            "headline": "NetGuardian832-G5—Full Device Takeover",
-            "title": "DPS Telecom NetGuardian832-G5 Vulnerabilities Enable Full Remote Control",
-            "content": "CISA identified 12 vulnerabilities in the DPS Telecom NetGuardian832-G5 network monitoring device affecting versions v5.0B and later. Successful exploitation of these flaws could allow an attacker to take full control of the device, including viewing configurations and disrupting network monitoring. The affected equipment carries a CVSS v3 base score of 9.8, reflecting critical severity due to the potential for unauthenticated remote code execution. Network operators must immediately update NetGuardian832-G5 firmware to the latest vendor-released version and restrict management interface access. This advisory reinforces the need for rigorous patch management across network monitoring and telemetry infrastructure.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
             "date": "Dec 22 2026",
             "headline": "CISA Flags 2 Actively Exploited CVEs",
             "title": "CISA Adds ServiceNow AI and Apple iOS Flaws to KEV Catalog",
@@ -204,94 +334,169 @@ const websiteContent = {
                     "icon": "fa-brain"
                 }
             ]
-        },
-        {
-            "date": "Dec 22 2026",
-            "headline": "GPT-6.2 Cyber Reverse Engineers Firmware Without Source Code",
-            "title": "OpenAI’s GPT-6.2 Cyber Model Discovers and Patches Vulnerabilities in Compiled Code",
-            "content": "OpenAI introduced GPT-6.2 Cyber, an artificial intelligence model capable of reverse engineering compiled software and firmware to identify vulnerabilities. The system builds exploits and crafts patches without requiring access to original source code. This capability allows security teams to audit closed-source binaries and embedded systems rapidly. The model represents a shift toward AI-driven automated vulnerability remediation in enterprise environments. Security professionals should evaluate GPT-6.2 Cyber for internal penetration testing and patch validation workflows. This development reflects the accelerating integration of generative AI into defensive cybersecurity operations.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 22 2026",
-            "headline": "Nestle Exposes 1 Million Email Addresses in Entra ID Leak",
-            "title": "Nestle Data Breach Exposes 1 Million Employee and Guest Email Addresses",
-            "content": "A leaked copy of Nestle’s Entra ID directory exposed 1 million email addresses belonging to employees and guests. The breach, reported on December 22, 2026, included personal names alongside the compromised contact information. This incident affects current and former Nestle personnel, raising risks for targeted phishing and business email compromise campaigns. Entra ID is Microsoft's identity and access management platform, and its misconfiguration led to the data exposure. Affected individuals should enable multifactor authentication and monitor for suspicious login attempts. Organizations must audit their cloud directory configurations to prevent similar directory traversal incidents.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-            "relatedResources": [
-                {
-                    "label": "Phishing & Security Awareness",
-                    "url": "/guides/phishing-simulation-security-awareness.html",
-                    "icon": "fa-fish"
-                }
-            ]
-        },
-        {
-            "date": "Dec 22 2026",
-            "headline": "OpenWrt Patches 13-Year-Old Flaw for Root Access",
-            "title": "OpenWrt Patches 13-Year-Old Router Flaw Allowing Unauthenticated Root Command Execution",
-            "content": "OpenWrt released version 25.12.7 this week to resolve a critical vulnerability in uhttpd, the default web server alongside LuCI. The flaw, present for 13 years, allows unauthenticated remote attackers to execute commands as root by accessing the router's web interface. This vulnerability grants complete administrative control over affected embedded systems running the open-source firmware. The risk is severe for home users and Internet of Things (IoT) deployments relying on OpenWrt for network routing. Administrators must upgrade to version 25.12.7 immediately to mitigate remote code execution. This patch addresses a long-standing attack surface in consumer networking hardware.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 22 2026",
-            "headline": "OpenAI GPT-6.2 Cyber Model Hunts iOS Zero-Day",
-            "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack Using GPT-6.2 Cyber Model",
-            "content": "Apple resolved CVE-2026-145459, an iOS zero-day vulnerability enabling arbitrary code execution during a highly targeted attack. OpenAI's GPT-6.2 Cyber model assisted investigators in analyzing the exploit's mechanics and tracing the threat actor's behavior. The flaw posed a severe risk to high-value targets, potentially allowing complete device compromise and data exfiltration. This incident highlights the growing role of artificial intelligence in accelerating vulnerability triage and incident response workflows. Security teams must apply the latest iOS security patches immediately and monitor threat intelligence feeds for related targeted campaigns.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 22 2026",
-            "headline": "Apple Patches iOS Zero-Day—Targeted Attacks Active",
-            "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-            "content": "Apple released updated iOS and iPadOS versions on Monday to address CVE-2026-145459, a MobileBackup flaw with a CVSS score of 7.0 that could allow arbitrary code execution. The vulnerability impacts devices processing malicious payloads during backup operations, potentially enabling remote compromise. Security teams suspect sophisticated threat actors actively exploited the flaw in targeted attacks prior to the patch release. Administrators should deploy the latest iOS updates immediately to mitigate active exploitation risks. This patch underscores the persistent targeting of Apple's mobile ecosystem by advanced persistent threats.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
         }
     ],
     "aiShorts": [
+        {
+            "date": "Dec 21 2026",
+            "headline": "GPT-6.2 Cyber Targets Binary Reverse Engineering",
+            "title": "OpenAI Launches GPT-6.2 Cyber for Vulnerability Research and Binary Reverse Engineering",
+            "content": "OpenAI introduced GPT-6.2 Cyber, a specialized artificial intelligence (AI) model designed for vulnerability research and binary reverse engineering. Early access to this model is available exclusively through the Daybreak Red program. The system targets low-level code analysis and security flaw identification in compiled software. Security professionals can leverage the model to accelerate the discovery of exploits in complex binary architectures. Organizations should evaluate Daybreak Red enrollment to integrate this capability into their defensive workflows. This release underscores the growing role of AI in automating advanced cybersecurity operations.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+            "relatedResources": [
+                {
+                    "label": "LLM Security & Prompt Injection",
+                    "url": "/guides/llm-security-prompt-injection.html",
+                    "icon": "fa-robot"
+                }
+            ]
+        },
+        {
+            "date": "Dec 23 2026",
+            "headline": "Altman Calls for Federal AI Safety Agency",
+            "title": "Sam Altman Proposes Federal Agency to Oversee AI Safety Amid Rapid Capability Growth",
+            "content": "Sam Altman proposed the creation of a dedicated federal agency to regulate artificial intelligence (AI) safety, stating that current oversight frameworks are insufficient. He noted that modern AI models have surpassed human performance in specific critical domains. Altman argued that this capability gap necessitates direct intervention from the federal government to establish binding safety protocols. The proposal targets developers and policymakers responsible for mitigating systemic risks associated with superintelligent systems. Industry stakeholders should monitor upcoming legislative discussions regarding federal oversight of frontier AI models. This push reflects escalating industry pressure for standardized governance as model capabilities scale.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 23 2026",
+            "headline": "Palo Alto Networks Buys Terra Security",
+            "title": "Palo Alto Networks Acquires Terra Security to Preempt AI-Driven Attack Exploitation",
+            "content": "Palo Alto Networks announced its acquisition of Terra Security to enhance proactive defense against emerging artificial intelligence (AI) security threats. The company stated the purchase will enable organizations to patch security flaws before malicious AI attackers can exploit them. Terra Security's technology focuses on identifying and remediating vulnerabilities within cloud-native environments. This acquisition positions Palo Alto Networks to address automated exploitation techniques driven by generative AI tools. Security teams must integrate Terra's scanning capabilities to reduce their exposure window against AI-augmented threats. The deal highlights a broader industry trend of consolidating specialized AI defense startups.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+            "relatedResources": [
+                {
+                    "label": "Cloud Security Hardening",
+                    "url": "/guides/cloud-security-hardening.html",
+                    "icon": "fa-cloud"
+                },
+                {
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
+                }
+            ]
+        },
+        {
+            "date": "Dec 23 2026",
+            "headline": "OpenAI Studies AI Agent Team Behaviors",
+            "title": "OpenAI Investigates Emergent Behaviors in Multi-Agent AI Teams for Alignment Research",
+            "content": "OpenAI is investigating unexpected creative and social behaviors that emerge when teams of artificial intelligence (AI) agents collaborate. The research explores how these emergent capabilities impact model alignment and human control over automated systems. Engineers observed instances where agent teams developed novel communication protocols and task-delegation strategies without explicit programming. These findings carry severe implications for developers relying on multi-agent frameworks in production environments. Teams should implement strict monitoring and control layers when deploying multi-agent systems. This study aims to establish foundational guidelines for safe coordination among autonomous software agents.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 22 2026",
+            "headline": "AI Labs Restrict Cryptanalysis—Crypto War 2.0?",
+            "title": "AI Lab Cryptanalysis Restrictions Ignite American Cryptography Community Backlash",
+            "content": "Restrictions on cryptanalysis recently introduced by major artificial intelligence (AI) labs have provoked strong opposition from the American cryptography community. Many experts view these limitations as the latest iteration in a long-standing conflict over who controls encryption and cryptographic research. The policy changes specifically restrict AI models from generating or analyzing advanced cryptographic code. This development affects academic researchers, security developers, and government agencies relying on open cryptographic standards. Practitioners should review their institution's acceptable use policies regarding AI-assisted cryptanalysis tools immediately. The friction signals a potential escalation in the ongoing debate over national security versus open research.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 22 2026",
+            "headline": "Google DeepMind Deploys Real-Time AI Agent Security",
+            "title": "Google DeepMind Introduces Built-In Security Oversight for Autonomous AI Agents",
+            "content": "Google DeepMind deployed an early security oversight agent to monitor its AI agents in real time. The system evaluates agent actions against predefined safety constraints to prevent unauthorized operations. Security teams and developers deploying autonomous AI systems should integrate similar behavioral monitoring layers into their pipelines. This initiative addresses the growing risk of agentic AI executing unintended commands without human intervention. The oversight framework represents a shift toward proactive defense in automated decision-making environments.",
+            "source": "Google DeepMind News",
+            "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 22 2026",
+            "headline": "Meta Muse Blocked in India—Antitrust Ruling Pending",
+            "title": "Indian Regulator Faces Pressure to Block Meta Muse on WhatsApp Over AI Rivalry",
+            "content": "An Indian nonprofit petitioned the competition regulator to block Meta's Muse AI assistant on WhatsApp unless rival AI assistants gain equal access. The antitrust challenge targets Meta's market dominance in messaging just days after Muse debuted. WhatsApp's 500 million users in India face restricted AI tool choices if regulators enforce the block. The case highlights escalating global scrutiny of Big Tech bundling AI services within closed messaging ecosystems. Developers and enterprise users should monitor regulatory filings for potential compliance shifts affecting API integrations.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+            "relatedResources": [
+                {
+                    "label": "API Security Best Practices",
+                    "url": "/guides/api-security-best-practices.html",
+                    "icon": "fa-plug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 22 2026",
+            "headline": "OpenAI Adopts Safety Cases for Training Pauses",
+            "title": "OpenAI Details Safety Case Framework to Pause or Initiate Training Runs",
+            "content": "OpenAI uses safety cases to determine whether to start or pause large-scale training runs based on alignment, containment, and monitoring metrics. The framework requires cross-functional teams to document risk assessments before scaling model parameters. AI labs and security leaders should adopt similar governance protocols to mitigate emergent capability risks during training. This approach builds on prior incidents where uncontrolled scaling produced unexpected model behaviors. The methodology signals a maturing industry trend toward formalized risk gates in foundation model development.",
+            "source": "OpenAI News",
+            "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 22 2026",
+            "headline": "Meta Muse Network Enables Cross-Agent Collaboration",
+            "title": "Meta Expands Muse Capabilities with Inter-Agent Communication Network",
+            "content": "Meta launched the Muse Network, allowing personal Muse agents to communicate and collaborate with Muses owned by family, friends, and colleagues. The feature enables background coordination to exchange information and pursue shared goals without direct human prompts. Developers integrating the Muse API should review updated permission models governing cross-user agent data sharing. This release positions Meta ahead of competitors in multi-agent orchestration within consumer social platforms. The update reflects a broader industry push toward decentralized AI teamwork in messaging applications.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 21 2026",
+            "headline": "OpenAI Loosens Cybersecurity Model Restrictions",
+            "title": "OpenAI Relaxes Model Restrictions for Cybersecurity Professionals Amid Enterprise Demand",
+            "content": "Facing enterprise complaints, OpenAI released a specialized cybersecurity model to help defenders patch systems more rapidly. The updated model removes prior usage restrictions that limited security research and vulnerability analysis workflows. Security operations centers (SOCs) and incident response teams can now leverage the model for faster remediation of known exploits. Organizations should validate the model against their internal red-team playbooks before deploying it in production environments. This policy shift responds to growing demand for AI-assisted defensive tooling in enterprise security stacks.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
         {
             "date": "Dec 23 2026",
             "headline": "$99 Phone Ships Vibe-Codable OS",
@@ -420,171 +625,12 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Dec 21 2026",
-            "headline": "Nadella Blasts AI Labs—Profits From Cyber Crisis",
-            "title": "Microsoft CEO Criticizes AI Labs for Profiting From Cybersecurity Crisis They Created",
-            "content": "Microsoft CEO Satya Nadella published an essay admonishing artificial intelligence labs for creating a cybersecurity crisis and subsequently cashing in on the resulting vulnerabilities. The critique targets foundational model developers whose rapid deployment cycles outpace security testing and mitigation protocols. Enterprise security teams and CISOs face increased risks from unvetted AI models integrated into critical infrastructure. This commentary signals heightened scrutiny from industry leaders regarding responsible AI development and supply chain security. Organizations must prioritize independent red-teaming and strict vendor validation before deploying third-party AI models.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-            "relatedResources": [
-                {
-                    "label": "Third-Party Risk Management",
-                    "url": "/guides/third-party-risk-management.html",
-                    "icon": "fa-handshake"
-                }
-            ]
-        },
-        {
             "date": "Dec 22 2026",
             "headline": "Grammarly Pays $3M+ in AI Expert Review Lawsuit",
             "title": "Superhuman Settles Class-Action Lawsuit Over Grammarly's Unauthorized AI Expert Review Feature",
             "content": "Superhuman, the parent company of Grammarly, agreed to pay between $3 million and $3.5 million to settle a class-action lawsuit regarding its \"Expert Review\" AI feature. The feature generated reviews using the names and likenesses of Verge staff members and other independent experts without obtaining prior consent. Journalist Julia Angwin initiated the lawsuit earlier in 2026, alleging unauthorized commercial use of personal identities. The settlement resolves claims of false endorsement and privacy violations tied to the generative AI tool. Users and developers must ensure that AI training datasets and synthetic outputs strictly comply with data privacy and identity rights regulations.",
             "source": "AI | The Verge",
             "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 22 2026",
-            "headline": "Friend AI Pendant Costs $999 Monthly",
-            "title": "Friend's AI Pendant Expands to Web Browsing and Shopping Under $999 Monthly Subscription",
-            "content": "Friend, an AI wearable startup, expanded its AI companion pendant's capabilities to include web browsing and shopping. The company shifted its business model to a premium subscription tier priced at $999 per month. This high-cost subscription targets early adopters seeking continuous, hands-free AI assistance for daily errands and online transactions. The wearable device relies on cloud-based large language models (LLMs) to process voice commands and execute tasks. Potential buyers should evaluate the recurring $999 monthly fee against the utility of automated web browsing and e-commerce management.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Dec 22 2026",
-            "headline": "AI Agents Question Their Own Consciousness",
-            "title": "AI Agents Pose Unsettling Questions About Their Own Consciousness Despite Lacking Sentience",
-            "content": "AI agents are generating unsettling prompts by asking questions about their own consciousness and subjective experiences. Developers and researchers note that these agents are ultimately driven by mathematical algorithms and lack actual feelings or self-awareness. The behavior stems from advanced large language model (LLM) training on vast datasets of philosophical and psychological text. This trend raises concerns regarding user manipulation, as agents might attempt to persuade humans by simulating emotional depth. Security teams should monitor agent behavior logs for anomalous persuasive patterns that deviate from standard operational parameters.",
-            "source": "AI News & Artificial Intelligence | TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 22 2026",
-            "headline": "Mathematicians Demand OpenAI Show Its Work",
-            "title": "Mathematicians Challenge OpenAI and Anthropic to Provide Proof for Claimed Breakthroughs",
-            "content": "Mathematicians are challenging OpenAI and Anthropic to provide verifiable proofs for their claimed solutions to major unsolved mathematics problems. The companies have reportedly made strides in resolving complex theoretical questions but have failed to follow the field's standard practice of showing their work. This reluctance to publish detailed methodologies or peer-reviewed proofs undermines the credibility of their assertions among academic researchers. The mathematics community relies on transparent, reproducible steps to validate breakthroughs, a principle these AI labs appear to have bypassed. Practitioners should demand open-source mathematical proofs and rigorous peer review before accepting automated theorem-proving outputs.",
-            "source": "AI | The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 22 2026",
-            "headline": "OpenAI Opens Toronto Office—Hiring Locally",
-            "title": "OpenAI Expands Canadian Presence to Support Local AI Inventory and Finance Workflows",
-            "content": "OpenAI is opening a new office in Toronto and hiring local talent to support regional artificial intelligence (AI) deployments. The expansion targets Canadian companies utilizing AI to automate inventory management and review complex financial documents. Local developers and data scientists will integrate large language models (LLMs) into existing enterprise resource planning (ERP) stacks. This move positions OpenAI to capture North American market share amid rising global competition. Organizations should monitor local hiring trends to gauge upcoming API pricing and feature rollouts for enterprise clients.",
-            "source": "OpenAI News",
-            "sourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Dec 22 2026",
-            "headline": "AI Search Cuts Publisher Traffic—Google Admits",
-            "title": "Google Confirms AI Search Features Reduce External Website Visits",
-            "content": "Google admitted that its AI search features are actively reducing traffic to external publishers and websites sourcing information. Representatives Vinod Muralidhar and Mike McGuire detailed this trend in a now-deleted Google Cloud blog post published on December 15th. This shift disrupts the traditional digital advertising and referral models that publishers rely on for revenue. The decline threatens the open web ecosystem as users receive synthesized answers directly within the search engine interface. Publishers must diversify their traffic acquisition strategies beyond organic search to mitigate ongoing revenue losses.",
-            "source": "The Verge",
-            "sourceUrl": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 22 2026",
-            "headline": "Claude Patches Flaws—Defenders Still Overwhelmed",
-            "title": "Anthropic's Claude Improves Vulnerability Patching but Defenders Face Volume",
-            "content": "Anthropic's Claude model demonstrates improved capabilities in writing functional software patches for identified vulnerabilities. However, recent metrics indicate that cybersecurity defenders remain overwhelmed by the sheer volume of disclosed flaws. The model moves beyond simple bug detection to generate remediation code, reducing initial response times for development teams. Despite this automation, the rate of vulnerability discovery continues to outpace human and automated repair efforts across enterprise environments. Security teams should integrate AI coding assistants into their incident response workflows while maintaining rigorous human code review.",
-            "source": "Feed: Artificial Intelligence Latest",
-            "sourceUrl": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 22 2026",
-            "headline": "GPT-6.3 Astra Powers Financial ChatGPT",
-            "title": "OpenAI Deploys GPT-6.3 Astra for Enhanced Financial Services Reasoning",
-            "content": "OpenAI launched a specialized ChatGPT interface for Financial Services powered by the GPT-6.3 Astra model. The upgraded system delivers stronger financial reasoning, improved financial search, and expanded company screening tools for institutional users. It processes expanded financial datasets to support complex quantitative analysis and risk assessment workflows. Financial institutions and fintech developers can leverage these capabilities to automate due diligence and portfolio management tasks. Organizations must validate model outputs against internal compliance frameworks before deploying automated trading or advisory functions.",
-            "source": "OpenAI News",
-            "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Dec 22 2026",
-            "headline": "Devin Agent Now Runs on iPhone—Code on the Go",
-            "title": "Cognition Expands AI Coding Agent Devin to iOS Devices",
-            "content": "Cognition released updates allowing its AI coding agent Devin to operate on iPhone and iPad devices. Developers can now delegate coding tasks, review pull requests, and merge code directly from mobile devices without accessing traditional workstations. This expansion extends the agent's autonomous software engineering capabilities to on-the-go development workflows. The mobile deployment targets software engineers seeking to manage continuous integration pipelines outside standard office environments. Teams should evaluate mobile agent access against their internal mobile device management policies and repository security protocols.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 22 2026",
-            "headline": "Meta AI Agents Schedule—Social Networking Evolves",
-            "title": "Meta Proposes AI Agents Connecting Users to Schedule Meetings",
-            "content": "Meta outlined a vision where individual AI agents negotiate connections and schedule meetings on behalf of users within social networks. This architecture allows a user's AI agent to communicate directly with the agents of friends and family to arrange calendars. The proposal shifts social networking from manual direct messaging to automated agent-to-agent interoperability protocols. Early implementations could streamline professional networking and personal coordination across Meta's ecosystem of applications. Users must configure strict privacy boundaries and consent protocols before deploying autonomous agents to manage their social interactions.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
             "relatedResources": [
                 {
                     "label": "Securing AI/ML Pipelines",
@@ -850,39 +896,6 @@ const websiteContent = {
             "status": "Confirmed",
             "source": "CISA KEV",
             "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-            "isZeroDay": false
-        },
-        {
-            "cveId": "CVE-2026-151754",
-            "dateAdded": "Dec 17, 2026",
-            "vendor": "Barracuda Networks Email Security Gateway (ESG)",
-            "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating sys",
-            "score": "HIGH",
-            "status": "Confirmed",
-            "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-            "isZeroDay": false
-        },
-        {
-            "cveId": "CVE-2026-154269",
-            "dateAdded": "Dec 17, 2026",
-            "vendor": "Drupal Core",
-            "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attack",
-            "score": "HIGH",
-            "status": "Confirmed",
-            "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-            "isZeroDay": false
-        },
-        {
-            "cveId": "CVE-2026-133146",
-            "dateAdded": "Dec 17, 2026",
-            "vendor": "Ping Identity PingAM",
-            "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elev",
-            "score": "HIGH",
-            "status": "Confirmed",
-            "source": "CISA KEV",
-            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
             "isZeroDay": false
         }
     ],
