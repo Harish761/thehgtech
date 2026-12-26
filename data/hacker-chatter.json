@@ -1,7 +1,55 @@
 {
-  "last_updated": "2026-12-25T19:59:51.768711",
-  "total_incidents": 34930,
+  "last_updated": "2026-12-26T08:54:46.761225",
+  "total_incidents": 34934,
   "incidents": [
+    {
+      "id": "everest_hamilton_insurance_group",
+      "victim_name": "Hamilton Insurance Group",
+      "threat_actor": "everest",
+      "date_discovered": "2026-12-26T01:34:28.642047+00:00",
+      "industry": "Financial Services",
+      "website": "",
+      "claim": "[AI generated] Hamilton Insurance Group is a Bermuda-based insurance and reinsurance company operating in the global property, casualty, and specialty insurance industry. Founded in 2013, it underwrites risks through its Bermuda, International, and US platforms, offering products across specialty lines, reinsurance, and insurance-linked securities. The company is publicly traded and serves clients worldwide, with headquarters in Hamilton, Bermuda.",
+      "screenshot": "https://images.ransomware.live/victims/b5b29d6884a68b99e305ab8e495f1814.png",
+      "url": "http://everestndkvzcibcje2cqxhre2hmmybl3rn2gwzwsblz7gx6uryn5rad.onion/news/hamilton-insurance-group",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "qilin_esmt_(https://www.esmt.com.tw/en)",
+      "victim_name": "ESMT (https://www.esmt.com.tw/en)",
+      "threat_actor": "qilin",
+      "date_discovered": "2026-12-25T21:08:02.943816+00:00",
+      "industry": "Education",
+      "website": "",
+      "claim": "N/A",
+      "screenshot": "https://images.ransomware.live/victims/b69d91b9d59a3a6b50ef6b99a1331ff3.png",
+      "url": "http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/site/blog?uuid=2e202879-635d-43c7-9d92-dcb1cadb49ed",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "rhysida_krypton_chemists",
+      "victim_name": "Krypton Chemists",
+      "threat_actor": "rhysida",
+      "date_discovered": "2026-12-25T18:32:39.330407+00:00",
+      "industry": "Manufacturing",
+      "website": "",
+      "claim": "Krypton Chemists Sales database ZZESBI - 653 customers, 6,696 delivery notes, 33,522 lines, 402 unique e-mails, 40 countries. The whole customer base with contact persons.ERP EQGEST - 10.7 million text rows extracted: customers, orders, e-mail addresses, technical data. Shows who buys what and how much.Price list - 26,106 SKU, 12,908 with a price (distributor and recommended retail, e.g. RAYSTON VR 60 at EUR 52,656).Order book 2026 - 2,110 orders worth EUR 26.37 million; average order EUR 16.3 thousand; peak August 2026 at EUR 6.46 million.Accounting CORUS - legacy format, partially recovered: ledger entries and counterparties.Safety data sheets (FDS/SDS) - 192 PDFs in 20 languages, with product composition and concentration ranges, CAS numbers, UN numbers: reveals the formulation.Technical documentation - ETA certificates, application method statements, HEVEAX training (10 project videos, presentations).Labels and private-label artwork for AXTER and ALLBASE - confirms who manufactures their branded products.    More",
+      "screenshot": "https://images.ransomware.live/victims/6ed20a8c0b1eb190c907a8010c5804d9.png",
+      "url": "http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=359",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "incransom_v&a_inc.",
+      "victim_name": "V&A Inc.",
+      "threat_actor": "incransom",
+      "date_discovered": "2026-12-25T18:28:32.437706+00:00",
+      "industry": "Professional Services",
+      "website": "",
+      "claim": "Provider of civil engineering services intended to support infrastructure project delivery. The company offers roadway design, site design, grading design, drainage design, traffic signal design, and construction management, thereby enabling public and private agencies to utilize subsurface intelligence and artificial intelligence for smarter planning and stronger designs.",
+      "screenshot": "",
+      "url": "",
+      "source": "Ransomware.live OSINT API"
+    },
     {
       "id": "rhysida_ventec_life_systems",
       "victim_name": "Ventec Life Systems",
