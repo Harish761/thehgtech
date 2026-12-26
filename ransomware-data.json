@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-25T18:41:28.726571+00:00",
-  "last_updated_formatted": "Dec 25, 2026 18:41 UTC",
+  "last_updated": "2026-12-26T05:45:22.969471+00:00",
+  "last_updated_formatted": "Dec 26, 2026 05:45 UTC",
   "period": "Last 7 days",
   "provenance": "Aggregated dark web extortion notices via Ransomware.live telemetry",
   "verification_note": "Disclosures reflect claimed victim notices published by ransomware groups on dark web leak sites and aggregated via Ransomware.live. These notices are not independently verified breaches.",
-  "total_groups": 37,
+  "total_groups": 38,
   "total_victims": 200,
-  "disclosures_24h": 86,
-  "disclosures_today": 82,
+  "disclosures_24h": 85,
+  "disclosures_today": 2,
   "top_threat_actor": "Thegentlemen",
   "top_target_sector": "Professional Services",
   "top_target_sector_sub": "18 disclosures (40% unclassified)",
@@ -706,7 +706,7 @@
           "post_url": "https://www.ransomware.live/id/Q29zdGFuem8gUGVwcGVyQHRoZWdlbnRsZW1lbg",
           "country": "Italy",
           "country_code": "IT",
-          "sector": "Professional Services",
+          "sector": null,
           "domain": "costanzopepper.com",
           "status": null,
           "description_snippet": "costanzopepper.com Costanzo & Pepper, CPAs has practiced in Pasadena, California since 1983, when Gary F. Pepper joined Costanzo, Mueller & Company as partner; the firm took its current name in 1991. ",
@@ -721,7 +721,7 @@
           "post_url": "https://www.ransomware.live/id/SGFyZGluIENvdW50eSBTY2hvb2xzQHRoZWdlbnRsZW1lbg",
           "country": "United States",
           "country_code": "US",
-          "sector": "Education",
+          "sector": null,
           "domain": "hardincoschools.com",
           "status": null,
           "description_snippet": "hardincoschools.com Hardin County Schools runs seven public schools around Savannah, Tennessee, serving 3,294 students from pre-K to grade 12, including a single 951-student high school. Stephen Johns",
@@ -736,7 +736,7 @@
           "post_url": "https://www.ransomware.live/id/U0cgU3RvcmVzQHRoZWdlbnRsZW1lbg",
           "country": "United States",
           "country_code": "US",
-          "sector": "Retail & E-Commerce",
+          "sector": null,
           "domain": "stopandgostores.com",
           "status": null,
           "description_snippet": "stopandgostores.com S&G Stores LLC of Sylvania, Ohio runs the Stop & Go chain that Dan Dergham Ridi started with one Toledo store in 1999; 82 company-operated stores now span western Ohio and southeas",
@@ -751,7 +751,7 @@
           "post_url": "https://www.ransomware.live/id/TUFHIE1hbm5oZWltZXJAdGhlZ2VudGxlbWVu",
           "country": "Germany",
           "country_code": "DE",
-          "sector": "Hospitality",
+          "sector": null,
           "domain": "maimarkt.de",
           "status": null,
           "description_snippet": "maimarkt.de MAG Mannheimer Ausstellungs-GmbH, registered in 1966 as Mannheimer Ausstellungsgesellschaft mbH in Mannheim (HRB 892, share capital €62,000), has run the Mannheimer Maimarkt since 1962 as ",
@@ -766,7 +766,7 @@
           "post_url": "https://www.ransomware.live/id/U3VuYXkgWWlsZGlyaW1AdGhlZ2VudGxlbWVu",
           "country": "Turkey",
           "country_code": "TR",
-          "sector": "Financial Services",
+          "sector": null,
           "domain": "sunayyildirim.com.tr",
           "status": null,
           "description_snippet": "sunayyildirim.com.tr Sunay Yildirim Sigorta Aracilik Hizmetleri Ltd. Şti. operates from Erzurum, where founder and general manager Sunay Yıldırım started the agency in 2001, and runs a second, company",
@@ -781,7 +781,7 @@
           "post_url": "https://www.ransomware.live/id/TWlyaWFtIE1pbmFzIE1lcmNlZGVzIEJlbnpAdGhlZ2VudGxlbWVu",
           "country": "Brazil",
           "country_code": "BR",
-          "sector": "Transportation",
+          "sector": null,
           "domain": "miriam.com.br",
           "status": null,
           "description_snippet": "miriam.com.br Miriam Minas Rio Automóveis e Máquinas S/A, an acronym for Minas Rio Automóveis e Máquinas, has sold and serviced Mercedes-Benz trucks and buses in Rio de Janeiro since 1959 and operates",
@@ -939,15 +939,12 @@
         }
       ],
       "industries": [
-        "Education",
         "Energy & Utilities",
         "Financial Services",
         "Healthcare",
-        "Hospitality",
         "Other",
         "Professional Services",
-        "Retail & E-Commerce",
-        "Transportation"
+        "Retail & E-Commerce"
       ],
       "countries": [
         "Argentina",
@@ -1015,17 +1012,17 @@
         0,
         0,
         0,
-        0,
-        61
+        61,
+        0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-25T14:00:31+00:00",
       "last_seen": "2026-12-25T14:18:40+00:00"
@@ -1427,312 +1424,42 @@
         0,
         0,
         0,
-        0,
         22,
         0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T18:25:43+00:00",
       "last_seen": "2026-12-25T17:55:33+00:00"
     },
     {
-      "name": "Redwire",
-      "count": 16,
-      "victims": [
-        {
-          "id": "27a9e4a077f1",
-          "group_name": "Redwire",
-          "victim_name": "Premier Inc",
-          "discovered": "2026-12-24T16:32:57+00:00",
-          "discovered_date": "2026-12-24",
-          "post_url": "https://www.ransomware.live/id/UHJlbWllciBJbmNAUmVkd2lyZQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Healthcare",
-          "domain": "premierinc.com",
-          "status": null,
-          "description_snippet": "Status: Pending | Leak date: 2026-12-26 15:49 UTC\nPremier Inc is one of the largest healthcare group purchasing organizations in the United States (premierinc.com, $1.3B revenue)\nWe hold a substantial",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "41199c61258f",
-          "group_name": "Redwire",
-          "victim_name": "Regence",
-          "discovered": "2026-12-24T16:32:13+00:00",
-          "discovered_date": "2026-12-24",
-          "post_url": "https://www.ransomware.live/id/UmVnZW5jZUBSZWR3aXJl",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Healthcare",
-          "domain": "regence.com",
-          "status": null,
-          "description_snippet": "Status: Pending | Leak date: 2026-12-26 15:49 UTC\nRegence is a family of Blue Cross Blue Shield health plans serving the Pacific Northwest (regence.com)\nWe hold their complete provider directory: appr",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "e106a4834f44",
-          "group_name": "Redwire",
-          "victim_name": "Intermountain Health",
-          "discovered": "2026-12-24T16:31:28+00:00",
-          "discovered_date": "2026-12-24",
-          "post_url": "https://www.ransomware.live/id/SW50ZXJtb3VudGFpbiBIZWFsdGhAUmVkd2lyZQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Healthcare",
-          "domain": "intermountainhealthcare.org",
-          "status": null,
-          "description_snippet": "Status: Pending | Leak date: 2026-12-26 15:49 UTC\nIntermountain Health is the largest nonprofit health system in the Intermountain West (intermountainhealthcare.org, $18.5B revenue)\nWe hold a substant",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "9698da6a638a",
-          "group_name": "Redwire",
-          "victim_name": "Navient",
-          "discovered": "2026-12-24T16:30:43+00:00",
-          "discovered_date": "2026-12-24",
-          "post_url": "https://www.ransomware.live/id/TmF2aWVudEBSZWR3aXJl",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "navient.com",
-          "status": null,
-          "description_snippet": "Status: Pending | Leak date: 2026-12-26 15:49 UTC\nNavient is a leading US student loan servicer and education finance company (navient.com)\nWe hold approximately 1,100,000 borrower-loan financial reco",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "c756ee430c60",
-          "group_name": "Redwire",
-          "victim_name": "Little Otter Health",
-          "discovered": "2026-12-22T21:37:56+00:00",
-          "discovered_date": "2026-12-22",
-          "post_url": "https://www.ransomware.live/id/TGl0dGxlIE90dGVyIEhlYWx0aEBSZWR3aXJl",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "littleotterhealth.com",
-          "status": null,
-          "description_snippet": "Status: Published | Leak date: 2026-12-24\nLittle Otter Health is a US pediatric mental-health practice providing virtual care for children and families (littleotterhealth.com)\nToday, we are leaking th",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "c42421242e88",
-          "group_name": "Redwire",
-          "victim_name": "Wellthy",
-          "discovered": "2026-12-22T21:37:13+00:00",
-          "discovered_date": "2026-12-22",
-          "post_url": "https://www.ransomware.live/id/V2VsbHRoeUBSZWR3aXJl",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "wellthy.com",
-          "status": null,
-          "description_snippet": "Status: Published | Leak date: 2026-12-24\nWellthy is a US care-coordination platform providing caregiving support services to employees of major companies (wellthy.com)\nToday, we are leaking the follo",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "3a1bcfe3edcc",
-          "group_name": "Redwire",
-          "victim_name": "Aster DM Healthcare",
-          "discovered": "2026-12-22T21:36:29+00:00",
-          "discovered_date": "2026-12-22",
-          "post_url": "https://www.ransomware.live/id/QXN0ZXIgRE0gSGVhbHRoY2FyZUBSZWR3aXJl",
-          "country": "India",
-          "country_code": "IN",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Status: Published | Leak date: 2026-12-24\nAster DM Healthcare is one of the largest and most trusted private hospital groups in Asia and the Gulf (asterdmhealthcare.com, $496M revenue)\nToday, we are l",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "ed22031c3e8d",
-          "group_name": "Redwire",
-          "victim_name": "Freedom Mortgage",
-          "discovered": "2026-12-22T21:35:44+00:00",
-          "discovered_date": "2026-12-22",
-          "post_url": "https://www.ransomware.live/id/RnJlZWRvbSBNb3J0Z2FnZUBSZWR3aXJl",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "freedommortgage.com",
-          "status": null,
-          "description_snippet": "Status: Published | Leak date: 2026-12-24\nFreedom Mortgage is one of the largest mortgage lenders in the United States (freedommortgage.com)\nToday, we are leaking the following data:\n54,312 borrowers ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "8fc2871cc073",
-          "group_name": "Redwire",
-          "victim_name": "Coyote Logistics",
-          "discovered": "2026-12-22T21:34:59+00:00",
-          "discovered_date": "2026-12-22",
-          "post_url": "https://www.ransomware.live/id/Q295b3RlIExvZ2lzdGljc0BSZWR3aXJl",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nCoyote Logistics is a major US freight brokerage and third-party logistics provider, now part of RXO (coyote.com, $1.6B revenue)\nWe hold over 6.3 mill",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "e3b08cec95f0",
-          "group_name": "Redwire",
-          "victim_name": "Thomson Linear",
-          "discovered": "2026-12-22T21:34:16+00:00",
-          "discovered_date": "2026-12-22",
-          "post_url": "https://www.ransomware.live/id/VGhvbXNvbiBMaW5lYXJAUmVkd2lyZQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "thomsonlinear.com",
-          "status": null,
-          "description_snippet": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nThomson Linear is a leading US manufacturer of linear motion systems, part of Regal Rexnord (thomsonlinear.com)\nWe hold over 179,000 records from the ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "bb25a18cb185",
-          "group_name": "Redwire",
-          "victim_name": "Keep",
-          "discovered": "2026-12-22T21:33:33+00:00",
-          "discovered_date": "2026-12-22",
-          "post_url": "https://www.ransomware.live/id/S2VlcEBSZWR3aXJl",
-          "country": "China",
-          "country_code": "CN",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nKeep is China's leading fitness platform with millions of users (gotokeep.com, $228M revenue)\nWe hold over 836,000 user profile records from the fitne",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "da9246f1d0a9",
-          "group_name": "Redwire",
-          "victim_name": "Saia",
-          "discovered": "2026-12-22T21:32:29+00:00",
-          "discovered_date": "2026-12-22",
-          "post_url": "https://www.ransomware.live/id/U2FpYUBSZWR3aXJl",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Status: Published | Leak date: 2026-12-24\nSaia is a major US less-than-truckload freight carrier (saia.com, $3.23B revenue)\nToday, we are leaking the following data (447 MB compressed):\n201,000 cargo ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "17df73560410",
-          "group_name": "Redwire",
-          "victim_name": "CommonSpirit Health",
-          "discovered": "2026-12-22T21:31:45+00:00",
-          "discovered_date": "2026-12-22",
-          "post_url": "https://www.ransomware.live/id/Q29tbW9uU3Bpcml0IEhlYWx0aEBSZWR3aXJl",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nCommonSpirit Health is one of the largest nonprofit health systems in the United States, operating more than 140 hospitals nationwide (commonspirit.or",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "2a8a9ffc5d26",
-          "group_name": "Redwire",
-          "victim_name": "Pitt Ohio",
-          "discovered": "2026-12-22T21:31:02+00:00",
-          "discovered_date": "2026-12-22",
-          "post_url": "https://www.ransomware.live/id/UGl0dCBPaGlvQFJlZHdpcmU",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nPitt Ohio is a major US less-than-truckload freight carrier serving the Mid-Atlantic and Midwest (pittohio.com, $971.4M revenue)\nWe hold over 2 millio",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "92efe97a1630",
-          "group_name": "Redwire",
-          "victim_name": "MeUndies",
-          "discovered": "2026-12-22T21:30:18+00:00",
-          "discovered_date": "2026-12-22",
-          "post_url": "https://www.ransomware.live/id/TWVVbmRpZXNAUmVkd2lyZQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "meundies.com",
-          "status": null,
-          "description_snippet": "Status: Published | Leak date: 2026-12-24\nMeUndies is a US direct-to-consumer underwear and loungewear brand based in Los Angeles (meundies.com)\nToday, we are leaking the following data:\n181,237 custo",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "923e1a33e5c9",
-          "group_name": "Redwire",
-          "victim_name": "Protective Life",
-          "discovered": "2026-12-22T21:29:30+00:00",
-          "discovered_date": "2026-12-22",
-          "post_url": "https://www.ransomware.live/id/UHJvdGVjdGl2ZSBMaWZlQFJlZHdpcmU",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Status: Published | Leak date: 2026-12-24\nProtective Life is a century-old US life-insurance company (protective.com, $8B revenue)\nToday, we are leaking the following data:\n30,309 agent records with n",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Healthcare"
-      ],
-      "countries": [
-        "China",
-        "India",
-        "United States"
-      ],
-      "country_codes": [
-        "CN",
-        "IN",
-        "US"
-      ],
-      "trend": "up",
-      "trend_label": "Accelerating",
-      "recent_velocity": {
-        "last_3_days": 16,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        12,
-        0,
-        4,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25"
-      ],
-      "first_seen": "2026-12-22T21:29:30+00:00",
-      "last_seen": "2026-12-24T16:32:57+00:00"
-    },
-    {
       "name": "Everest",
-      "count": 16,
+      "count": 17,
       "victims": [
+        {
+          "id": "a7846b76ec0b",
+          "group_name": "Everest",
+          "victim_name": "Hamilton Insurance Group",
+          "discovered": "2026-12-26T01:34:28+00:00",
+          "discovered_date": "2026-12-26",
+          "post_url": "https://www.ransomware.live/id/SGFtaWx0b24gSW5zdXJhbmNlIEdyb3VwQGV2ZXJlc3Q",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Financial Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "[AI generated] Hamilton Insurance Group is a Bermuda-based insurance and reinsurance company operating in the global property, casualty, and specialty insurance industry. Founded in 2013, it underwrit",
+          "source": "ransomware.live/rss"
+        },
         {
           "id": "988eea7cf362",
           "group_name": "Everest",
@@ -1993,7 +1720,7 @@
       "trend": "up",
       "trend_label": "Accelerating",
       "recent_velocity": {
-        "last_3_days": 16,
+        "last_3_days": 17,
         "prior_3_days": 0
       },
       "daily_counts": [
@@ -2001,26 +1728,41 @@
         0,
         0,
         0,
-        0,
         16,
-        0
+        0,
+        1
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-24T01:39:43+00:00",
-      "last_seen": "2026-12-24T03:35:28+00:00"
+      "last_seen": "2026-12-26T01:34:28+00:00"
     },
     {
       "name": "Qilin",
-      "count": 12,
+      "count": 13,
       "victims": [
+        {
+          "id": "00498917a097",
+          "group_name": "Qilin",
+          "victim_name": "ESMT (https://www.esmt.com.tw/en)",
+          "discovered": "2026-12-25T21:08:02+00:00",
+          "discovered_date": "2026-12-25",
+          "post_url": "https://www.ransomware.live/id/RVNNVCAoaHR0cHM6Ly93d3cuZXNtdC5jb20udHcvZW4pQHFpbGlu",
+          "country": "Taiwan",
+          "country_code": "TW",
+          "sector": "Education",
+          "domain": "esmt.com.tw",
+          "status": null,
+          "description_snippet": "N/A",
+          "source": "ransomware.live/rss"
+        },
         {
           "id": "3c977e0799b9",
           "group_name": "Qilin",
@@ -2030,8 +1772,8 @@
           "post_url": "https://www.ransomware.live/id/UFNBTE0gQ29ycG9yYXRpb25AcWlsaW4",
           "country": "Philippines",
           "country_code": "PH",
-          "sector": null,
-          "domain": null,
+          "sector": "Government & Defense",
+          "domain": "www.psalm.gov.ph",
           "status": null,
           "description_snippet": "N/A",
           "source": "ransomware.live/rss"
@@ -2204,6 +1946,8 @@
       ],
       "industries": [
         "Agriculture And Food Production",
+        "Education",
+        "Government & Defense",
         "Healthcare",
         "Manufacturing",
         "Not Found",
@@ -2233,29 +1977,269 @@
       "trend": "up",
       "trend_label": "Accelerating",
       "recent_velocity": {
-        "last_3_days": 12,
+        "last_3_days": 13,
         "prior_3_days": 0
       },
       "daily_counts": [
         0,
         0,
         0,
-        0,
         4,
         2,
-        6
+        7,
+        0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T08:51:39+00:00",
-      "last_seen": "2026-12-25T15:49:51+00:00"
+      "last_seen": "2026-12-25T21:08:02+00:00"
+    },
+    {
+      "name": "Redwire",
+      "count": 13,
+      "victims": [
+        {
+          "id": "27a9e4a077f1",
+          "group_name": "Redwire",
+          "victim_name": "Premier Inc",
+          "discovered": "2026-12-24T16:32:57+00:00",
+          "discovered_date": "2026-12-24",
+          "post_url": "https://www.ransomware.live/id/UHJlbWllciBJbmNAUmVkd2lyZQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Healthcare",
+          "domain": "premierinc.com",
+          "status": null,
+          "description_snippet": "Status: Pending | Leak date: 2026-12-26 15:49 UTC\nPremier Inc is one of the largest healthcare group purchasing organizations in the United States (premierinc.com, $1.3B revenue)\nWe hold a substantial",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "41199c61258f",
+          "group_name": "Redwire",
+          "victim_name": "Regence",
+          "discovered": "2026-12-24T16:32:13+00:00",
+          "discovered_date": "2026-12-24",
+          "post_url": "https://www.ransomware.live/id/UmVnZW5jZUBSZWR3aXJl",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Healthcare",
+          "domain": "regence.com",
+          "status": null,
+          "description_snippet": "Status: Pending | Leak date: 2026-12-26 15:49 UTC\nRegence is a family of Blue Cross Blue Shield health plans serving the Pacific Northwest (regence.com)\nWe hold their complete provider directory: appr",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "e106a4834f44",
+          "group_name": "Redwire",
+          "victim_name": "Intermountain Health",
+          "discovered": "2026-12-24T16:31:28+00:00",
+          "discovered_date": "2026-12-24",
+          "post_url": "https://www.ransomware.live/id/SW50ZXJtb3VudGFpbiBIZWFsdGhAUmVkd2lyZQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Healthcare",
+          "domain": "intermountainhealthcare.org",
+          "status": null,
+          "description_snippet": "Status: Pending | Leak date: 2026-12-26 15:49 UTC\nIntermountain Health is the largest nonprofit health system in the Intermountain West (intermountainhealthcare.org, $18.5B revenue)\nWe hold a substant",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "9698da6a638a",
+          "group_name": "Redwire",
+          "victim_name": "Navient",
+          "discovered": "2026-12-24T16:30:43+00:00",
+          "discovered_date": "2026-12-24",
+          "post_url": "https://www.ransomware.live/id/TmF2aWVudEBSZWR3aXJl",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "navient.com",
+          "status": null,
+          "description_snippet": "Status: Pending | Leak date: 2026-12-26 15:49 UTC\nNavient is a leading US student loan servicer and education finance company (navient.com)\nWe hold approximately 1,100,000 borrower-loan financial reco",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "c756ee430c60",
+          "group_name": "Redwire",
+          "victim_name": "Little Otter Health",
+          "discovered": "2026-12-22T21:37:56+00:00",
+          "discovered_date": "2026-12-22",
+          "post_url": "https://www.ransomware.live/id/TGl0dGxlIE90dGVyIEhlYWx0aEBSZWR3aXJl",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "littleotterhealth.com",
+          "status": null,
+          "description_snippet": "Status: Published | Leak date: 2026-12-24\nLittle Otter Health is a US pediatric mental-health practice providing virtual care for children and families (littleotterhealth.com)\nToday, we are leaking th",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "c42421242e88",
+          "group_name": "Redwire",
+          "victim_name": "Wellthy",
+          "discovered": "2026-12-22T21:37:13+00:00",
+          "discovered_date": "2026-12-22",
+          "post_url": "https://www.ransomware.live/id/V2VsbHRoeUBSZWR3aXJl",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "wellthy.com",
+          "status": null,
+          "description_snippet": "Status: Published | Leak date: 2026-12-24\nWellthy is a US care-coordination platform providing caregiving support services to employees of major companies (wellthy.com)\nToday, we are leaking the follo",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "3a1bcfe3edcc",
+          "group_name": "Redwire",
+          "victim_name": "Aster DM Healthcare",
+          "discovered": "2026-12-22T21:36:29+00:00",
+          "discovered_date": "2026-12-22",
+          "post_url": "https://www.ransomware.live/id/QXN0ZXIgRE0gSGVhbHRoY2FyZUBSZWR3aXJl",
+          "country": "India",
+          "country_code": "IN",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Status: Published | Leak date: 2026-12-24\nAster DM Healthcare is one of the largest and most trusted private hospital groups in Asia and the Gulf (asterdmhealthcare.com, $496M revenue)\nToday, we are l",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "ed22031c3e8d",
+          "group_name": "Redwire",
+          "victim_name": "Freedom Mortgage",
+          "discovered": "2026-12-22T21:35:44+00:00",
+          "discovered_date": "2026-12-22",
+          "post_url": "https://www.ransomware.live/id/RnJlZWRvbSBNb3J0Z2FnZUBSZWR3aXJl",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "freedommortgage.com",
+          "status": null,
+          "description_snippet": "Status: Published | Leak date: 2026-12-24\nFreedom Mortgage is one of the largest mortgage lenders in the United States (freedommortgage.com)\nToday, we are leaking the following data:\n54,312 borrowers ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "8fc2871cc073",
+          "group_name": "Redwire",
+          "victim_name": "Coyote Logistics",
+          "discovered": "2026-12-22T21:34:59+00:00",
+          "discovered_date": "2026-12-22",
+          "post_url": "https://www.ransomware.live/id/Q295b3RlIExvZ2lzdGljc0BSZWR3aXJl",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nCoyote Logistics is a major US freight brokerage and third-party logistics provider, now part of RXO (coyote.com, $1.6B revenue)\nWe hold over 6.3 mill",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "e3b08cec95f0",
+          "group_name": "Redwire",
+          "victim_name": "Thomson Linear",
+          "discovered": "2026-12-22T21:34:16+00:00",
+          "discovered_date": "2026-12-22",
+          "post_url": "https://www.ransomware.live/id/VGhvbXNvbiBMaW5lYXJAUmVkd2lyZQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "thomsonlinear.com",
+          "status": null,
+          "description_snippet": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nThomson Linear is a leading US manufacturer of linear motion systems, part of Regal Rexnord (thomsonlinear.com)\nWe hold over 179,000 records from the ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "bb25a18cb185",
+          "group_name": "Redwire",
+          "victim_name": "Keep",
+          "discovered": "2026-12-22T21:33:33+00:00",
+          "discovered_date": "2026-12-22",
+          "post_url": "https://www.ransomware.live/id/S2VlcEBSZWR3aXJl",
+          "country": "China",
+          "country_code": "CN",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nKeep is China's leading fitness platform with millions of users (gotokeep.com, $228M revenue)\nWe hold over 836,000 user profile records from the fitne",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "da9246f1d0a9",
+          "group_name": "Redwire",
+          "victim_name": "Saia",
+          "discovered": "2026-12-22T21:32:29+00:00",
+          "discovered_date": "2026-12-22",
+          "post_url": "https://www.ransomware.live/id/U2FpYUBSZWR3aXJl",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Status: Published | Leak date: 2026-12-24\nSaia is a major US less-than-truckload freight carrier (saia.com, $3.23B revenue)\nToday, we are leaking the following data (447 MB compressed):\n201,000 cargo ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "17df73560410",
+          "group_name": "Redwire",
+          "victim_name": "CommonSpirit Health",
+          "discovered": "2026-12-22T21:31:45+00:00",
+          "discovered_date": "2026-12-22",
+          "post_url": "https://www.ransomware.live/id/Q29tbW9uU3Bpcml0IEhlYWx0aEBSZWR3aXJl",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nCommonSpirit Health is one of the largest nonprofit health systems in the United States, operating more than 140 hospitals nationwide (commonspirit.or",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Healthcare"
+      ],
+      "countries": [
+        "China",
+        "India",
+        "United States"
+      ],
+      "country_codes": [
+        "CN",
+        "IN",
+        "US"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 13,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        9,
+        0,
+        4,
+        0,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "first_seen": "2026-12-22T21:31:45+00:00",
+      "last_seen": "2026-12-24T16:32:57+00:00"
     },
     {
       "name": "Vexy Ransomware",
@@ -2360,7 +2344,7 @@
           "post_url": "https://www.ransomware.live/id/VW5rbm93biAtIE5ldGhlcmxhbmRzQFZleHkgUmFuc29td2FyZQ",
           "country": "Netherlands",
           "country_code": "NL",
-          "sector": "Not Found",
+          "sector": null,
           "domain": null,
           "status": null,
           "description_snippet": "Data that is not linked or affiliated with any company, organization, or entity.",
@@ -2369,7 +2353,6 @@
       ],
       "industries": [
         "Education",
-        "Not Found",
         "Other",
         "Technology"
       ],
@@ -2395,19 +2378,19 @@
         0,
         0,
         0,
-        0,
         4,
         3,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T19:21:21+00:00",
       "last_seen": "2026-12-24T23:29:25+00:00"
@@ -2425,8 +2408,8 @@
           "post_url": "https://www.ransomware.live/id/S3J5cHRvbiBDaGVtaXN0c0ByaHlzaWRh",
           "country": null,
           "country_code": null,
-          "sector": null,
-          "domain": null,
+          "sector": "Manufacturing",
+          "domain": "kryptonchemists.com",
           "status": null,
           "description_snippet": "Krypton Chemists Sales database ZZESBI - 653 customers, 6,696 delivery notes, 33,522 lines, 402 unique e-mails, 40 countries. The whole customer base with contact persons.ERP EQGEST - 10.7 million tex",
           "source": "ransomware.live/rss"
@@ -2440,7 +2423,7 @@
           "post_url": "https://www.ransomware.live/id/VmVudGVjIExpZmUgU3lzdGVtc0ByaHlzaWRh",
           "country": "United States",
           "country_code": "US",
-          "sector": null,
+          "sector": "Healthcare",
           "domain": null,
           "status": null,
           "description_snippet": "Ventec Life Systems 1,267 files. 161 GB.Ventec Life Systems makes portable ventilators, including the VOCSN and Trilogy, and now trades as React Health.In November 2026 a complete copy of the company'",
@@ -2511,6 +2494,7 @@
         "Government & Defense",
         "Healthcare",
         "Hospitality",
+        "Manufacturing",
         "Technology"
       ],
       "countries": [
@@ -2531,19 +2515,19 @@
         0,
         0,
         0,
-        0,
         2,
         1,
-        3
+        3,
+        0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T11:04:03+00:00",
       "last_seen": "2026-12-25T18:32:39+00:00"
@@ -2655,18 +2639,18 @@
         0,
         0,
         0,
-        0,
         5,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-24T18:21:36+00:00",
       "last_seen": "2026-12-24T18:23:51+00:00"
@@ -2776,18 +2760,18 @@
         0,
         0,
         0,
-        0,
         5,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-24T14:50:46+00:00",
       "last_seen": "2026-12-24T14:52:09+00:00"
@@ -2805,7 +2789,7 @@
           "post_url": "https://www.ransomware.live/id/ViZBIEluYy5AaW5jcmFuc29t",
           "country": "United States",
           "country_code": "US",
-          "sector": null,
+          "sector": "Professional Services",
           "domain": null,
           "status": null,
           "description_snippet": "Provider of civil engineering services intended to support infrastructure project delivery. The company offers roadway design, site design, grading design, drainage design, traffic signal design, and ",
@@ -2820,7 +2804,7 @@
           "post_url": "https://www.ransomware.live/id/R3JlZW5maWVsZCBJbmR1c3RyaWVzLCBJbmMuQGluY3JhbnNvbQ",
           "country": "United States",
           "country_code": "US",
-          "sector": null,
+          "sector": "Manufacturing",
           "domain": null,
           "status": null,
           "description_snippet": "Founded in 1874 and headquartered in Seneca, South Carolina, Greenfield Industries Inc manufactures and sells drills, taps, end mills, and other cutting tools for a variety of industrial, maintenance,",
@@ -2859,7 +2843,8 @@
       ],
       "industries": [
         "Hospitality",
-        "Manufacturing"
+        "Manufacturing",
+        "Professional Services"
       ],
       "countries": [
         "Australia",
@@ -2880,18 +2865,18 @@
         0,
         0,
         0,
-        0,
         1,
-        3
+        3,
+        0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-24T15:09:50+00:00",
       "last_seen": "2026-12-25T18:28:32+00:00"
@@ -2984,17 +2969,17 @@
         0,
         0,
         0,
-        0,
-        4
+        4,
+        0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-25T14:05:12+00:00",
       "last_seen": "2026-12-25T14:06:48+00:00"
@@ -3087,19 +3072,19 @@
         0,
         0,
         0,
+        2,
+        2,
         0,
-        2,
-        2,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T09:21:56+00:00",
       "last_seen": "2026-12-24T23:22:42+00:00"
@@ -3194,19 +3179,19 @@
         0,
         0,
         0,
+        2,
+        2,
         0,
-        2,
-        2,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T17:41:14+00:00",
       "last_seen": "2026-12-24T18:10:58+00:00"
@@ -3301,19 +3286,19 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T20:29:48+00:00",
       "last_seen": "2026-12-23T20:31:33+00:00"
@@ -3388,19 +3373,19 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T11:03:15+00:00",
       "last_seen": "2026-12-23T13:35:48+00:00"
@@ -3463,18 +3448,18 @@
         0,
         0,
         0,
-        0,
         1,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-24T21:04:01+00:00",
       "last_seen": "2026-12-25T04:29:26+00:00"
@@ -3529,19 +3514,19 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T20:02:50+00:00",
       "last_seen": "2026-12-23T20:03:24+00:00"
@@ -3600,19 +3585,19 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T17:06:07+00:00",
       "last_seen": "2026-12-23T17:06:41+00:00"
@@ -3672,22 +3657,126 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T09:44:22+00:00",
       "last_seen": "2026-12-23T10:52:53+00:00"
+    },
+    {
+      "name": "Climax Inc",
+      "count": 1,
+      "victims": [
+        {
+          "id": "73246d3ce097",
+          "group_name": "Climax inc",
+          "victim_name": "Walconsultant",
+          "discovered": "2026-12-26T00:21:19+00:00",
+          "discovered_date": "2026-12-26",
+          "post_url": "https://www.ransomware.live/id/V2FsY29uc3VsdGFudEBDbGltYXggSW5j",
+          "country": null,
+          "country_code": null,
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Sector: Construction",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [],
+      "countries": [],
+      "country_codes": [],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 1,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "daily_labels": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "first_seen": "2026-12-26T00:21:19+00:00",
+      "last_seen": "2026-12-26T00:21:19+00:00"
+    },
+    {
+      "name": "Pear",
+      "count": 1,
+      "victims": [
+        {
+          "id": "6c3e016a469f",
+          "group_name": "Pear",
+          "victim_name": "Big Star Transportation",
+          "discovered": "2026-12-25T20:11:25+00:00",
+          "discovered_date": "2026-12-25",
+          "post_url": "https://www.ransomware.live/id/QmlnIFN0YXIgVHJhbnNwb3J0YXRpb25AcGVhcg",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Providing hauling, logistics and oil field transportation",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [],
+      "countries": [
+        "United States"
+      ],
+      "country_codes": [
+        "US"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 1,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "first_seen": "2026-12-25T20:11:25+00:00",
+      "last_seen": "2026-12-25T20:11:25+00:00"
     },
     {
       "name": "Thecabal",
@@ -3730,17 +3819,17 @@
         0,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-25T08:29:21+00:00",
       "last_seen": "2026-12-25T08:29:21+00:00"
@@ -3782,17 +3871,17 @@
         0,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-25T08:21:55+00:00",
       "last_seen": "2026-12-25T08:21:55+00:00"
@@ -3838,17 +3927,17 @@
         0,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-25T07:22:10+00:00",
       "last_seen": "2026-12-25T07:22:10+00:00"
@@ -3889,18 +3978,18 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-24T16:48:21+00:00",
       "last_seen": "2026-12-24T16:48:21+00:00"
@@ -3941,18 +4030,18 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-24T14:08:08+00:00",
       "last_seen": "2026-12-24T14:08:08+00:00"
@@ -3993,18 +4082,18 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-24T10:27:59+00:00",
       "last_seen": "2026-12-24T10:27:59+00:00"
@@ -4049,18 +4138,18 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-24T08:53:07+00:00",
       "last_seen": "2026-12-24T08:53:07+00:00"
@@ -4100,19 +4189,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T22:56:03+00:00",
       "last_seen": "2026-12-23T22:56:03+00:00"
@@ -4154,19 +4243,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T21:42:13+00:00",
       "last_seen": "2026-12-23T21:42:13+00:00"
@@ -4210,19 +4299,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T21:36:03+00:00",
       "last_seen": "2026-12-23T21:36:03+00:00"
@@ -4266,19 +4355,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T20:18:26+00:00",
       "last_seen": "2026-12-23T20:18:26+00:00"
@@ -4322,19 +4411,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T18:24:29+00:00",
       "last_seen": "2026-12-23T18:24:29+00:00"
@@ -4378,19 +4467,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T16:51:43+00:00",
       "last_seen": "2026-12-23T16:51:43+00:00"
@@ -4434,19 +4523,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T16:51:28+00:00",
       "last_seen": "2026-12-23T16:51:28+00:00"
@@ -4486,19 +4575,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T15:07:56+00:00",
       "last_seen": "2026-12-23T15:07:56+00:00"
@@ -4538,19 +4627,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T04:54:01+00:00",
       "last_seen": "2026-12-23T04:54:01+00:00"
@@ -4594,79 +4683,85 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "first_seen": "2026-12-23T04:22:54+00:00",
       "last_seen": "2026-12-23T04:22:54+00:00"
-    },
-    {
-      "name": "Netrunner",
-      "count": 1,
-      "victims": [
-        {
-          "id": "c8e2a6b43a90",
-          "group_name": "Netrunner",
-          "victim_name": "Usha Fire",
-          "discovered": "2026-12-22T21:27:03+00:00",
-          "discovered_date": "2026-12-22",
-          "post_url": "https://www.ransomware.live/id/VXNoYSBGaXJlQG5ldHJ1bm5lcg",
-          "country": "India",
-          "country_code": "IN",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Usha Fire Safety Equipment provides fire and safety products, including portable extinguishers, fixed fire-protection systems, accessories and safety solutions.",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [],
-      "countries": [
-        "India"
-      ],
-      "country_codes": [
-        "IN"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 1,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25"
-      ],
-      "first_seen": "2026-12-22T21:27:03+00:00",
-      "last_seen": "2026-12-22T21:27:03+00:00"
     }
   ],
   "victims": [
+    {
+      "id": "a7846b76ec0b",
+      "group_name": "Everest",
+      "victim_name": "Hamilton Insurance Group",
+      "discovered": "2026-12-26T01:34:28+00:00",
+      "discovered_date": "2026-12-26",
+      "post_url": "https://www.ransomware.live/id/SGFtaWx0b24gSW5zdXJhbmNlIEdyb3VwQGV2ZXJlc3Q",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Financial Services",
+      "domain": null,
+      "status": null,
+      "description_snippet": "[AI generated] Hamilton Insurance Group is a Bermuda-based insurance and reinsurance company operating in the global property, casualty, and specialty insurance industry. Founded in 2013, it underwrit",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "73246d3ce097",
+      "group_name": "Climax inc",
+      "victim_name": "Walconsultant",
+      "discovered": "2026-12-26T00:21:19+00:00",
+      "discovered_date": "2026-12-26",
+      "post_url": "https://www.ransomware.live/id/V2FsY29uc3VsdGFudEBDbGltYXggSW5j",
+      "country": null,
+      "country_code": null,
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Sector: Construction",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "00498917a097",
+      "group_name": "Qilin",
+      "victim_name": "ESMT (https://www.esmt.com.tw/en)",
+      "discovered": "2026-12-25T21:08:02+00:00",
+      "discovered_date": "2026-12-25",
+      "post_url": "https://www.ransomware.live/id/RVNNVCAoaHR0cHM6Ly93d3cuZXNtdC5jb20udHcvZW4pQHFpbGlu",
+      "country": "Taiwan",
+      "country_code": "TW",
+      "sector": "Education",
+      "domain": "esmt.com.tw",
+      "status": null,
+      "description_snippet": "N/A",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "6c3e016a469f",
+      "group_name": "Pear",
+      "victim_name": "Big Star Transportation",
+      "discovered": "2026-12-25T20:11:25+00:00",
+      "discovered_date": "2026-12-25",
+      "post_url": "https://www.ransomware.live/id/QmlnIFN0YXIgVHJhbnNwb3J0YXRpb25AcGVhcg",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Providing hauling, logistics and oil field transportation",
+      "source": "ransomware.live/rss"
+    },
     {
       "id": "19cbe2f4b0ab",
       "group_name": "Rhysida",
@@ -4676,8 +4771,8 @@
       "post_url": "https://www.ransomware.live/id/S3J5cHRvbiBDaGVtaXN0c0ByaHlzaWRh",
       "country": null,
       "country_code": null,
-      "sector": null,
-      "domain": null,
+      "sector": "Manufacturing",
+      "domain": "kryptonchemists.com",
       "status": null,
       "description_snippet": "Krypton Chemists Sales database ZZESBI - 653 customers, 6,696 delivery notes, 33,522 lines, 402 unique e-mails, 40 countries. The whole customer base with contact persons.ERP EQGEST - 10.7 million tex",
       "source": "ransomware.live/rss"
@@ -4691,7 +4786,7 @@
       "post_url": "https://www.ransomware.live/id/ViZBIEluYy5AaW5jcmFuc29t",
       "country": "United States",
       "country_code": "US",
-      "sector": null,
+      "sector": "Professional Services",
       "domain": null,
       "status": null,
       "description_snippet": "Provider of civil engineering services intended to support infrastructure project delivery. The company offers roadway design, site design, grading design, drainage design, traffic signal design, and ",
@@ -4721,7 +4816,7 @@
       "post_url": "https://www.ransomware.live/id/VmVudGVjIExpZmUgU3lzdGVtc0ByaHlzaWRh",
       "country": "United States",
       "country_code": "US",
-      "sector": null,
+      "sector": "Healthcare",
       "domain": null,
       "status": null,
       "description_snippet": "Ventec Life Systems 1,267 files. 161 GB.Ventec Life Systems makes portable ventilators, including the VOCSN and Trilogy, and now trades as React Health.In November 2026 a complete copy of the company'",
@@ -4736,8 +4831,8 @@
       "post_url": "https://www.ransomware.live/id/UFNBTE0gQ29ycG9yYXRpb25AcWlsaW4",
       "country": "Philippines",
       "country_code": "PH",
-      "sector": null,
-      "domain": null,
+      "sector": "Government & Defense",
+      "domain": "www.psalm.gov.ph",
       "status": null,
       "description_snippet": "N/A",
       "source": "ransomware.live/rss"
@@ -4751,7 +4846,7 @@
       "post_url": "https://www.ransomware.live/id/R3JlZW5maWVsZCBJbmR1c3RyaWVzLCBJbmMuQGluY3JhbnNvbQ",
       "country": "United States",
       "country_code": "US",
-      "sector": null,
+      "sector": "Manufacturing",
       "domain": null,
       "status": null,
       "description_snippet": "Founded in 1874 and headquartered in Seneca, South Carolina, Greenfield Industries Inc manufactures and sells drills, taps, end mills, and other cutting tools for a variety of industrial, maintenance,",
@@ -5561,7 +5656,7 @@
       "post_url": "https://www.ransomware.live/id/Q29zdGFuem8gUGVwcGVyQHRoZWdlbnRsZW1lbg",
       "country": "Italy",
       "country_code": "IT",
-      "sector": "Professional Services",
+      "sector": null,
       "domain": "costanzopepper.com",
       "status": null,
       "description_snippet": "costanzopepper.com Costanzo & Pepper, CPAs has practiced in Pasadena, California since 1983, when Gary F. Pepper joined Costanzo, Mueller & Company as partner; the firm took its current name in 1991. ",
@@ -5576,7 +5671,7 @@
       "post_url": "https://www.ransomware.live/id/SGFyZGluIENvdW50eSBTY2hvb2xzQHRoZWdlbnRsZW1lbg",
       "country": "United States",
       "country_code": "US",
-      "sector": "Education",
+      "sector": null,
       "domain": "hardincoschools.com",
       "status": null,
       "description_snippet": "hardincoschools.com Hardin County Schools runs seven public schools around Savannah, Tennessee, serving 3,294 students from pre-K to grade 12, including a single 951-student high school. Stephen Johns",
@@ -5606,7 +5701,7 @@
       "post_url": "https://www.ransomware.live/id/U0cgU3RvcmVzQHRoZWdlbnRsZW1lbg",
       "country": "United States",
       "country_code": "US",
-      "sector": "Retail & E-Commerce",
+      "sector": null,
       "domain": "stopandgostores.com",
       "status": null,
       "description_snippet": "stopandgostores.com S&G Stores LLC of Sylvania, Ohio runs the Stop & Go chain that Dan Dergham Ridi started with one Toledo store in 1999; 82 company-operated stores now span western Ohio and southeas",
@@ -5621,7 +5716,7 @@
       "post_url": "https://www.ransomware.live/id/TUFHIE1hbm5oZWltZXJAdGhlZ2VudGxlbWVu",
       "country": "Germany",
       "country_code": "DE",
-      "sector": "Hospitality",
+      "sector": null,
       "domain": "maimarkt.de",
       "status": null,
       "description_snippet": "maimarkt.de MAG Mannheimer Ausstellungs-GmbH, registered in 1966 as Mannheimer Ausstellungsgesellschaft mbH in Mannheim (HRB 892, share capital €62,000), has run the Mannheimer Maimarkt since 1962 as ",
@@ -5636,7 +5731,7 @@
       "post_url": "https://www.ransomware.live/id/U3VuYXkgWWlsZGlyaW1AdGhlZ2VudGxlbWVu",
       "country": "Turkey",
       "country_code": "TR",
-      "sector": "Financial Services",
+      "sector": null,
       "domain": "sunayyildirim.com.tr",
       "status": null,
       "description_snippet": "sunayyildirim.com.tr Sunay Yildirim Sigorta Aracilik Hizmetleri Ltd. Şti. operates from Erzurum, where founder and general manager Sunay Yıldırım started the agency in 2001, and runs a second, company",
@@ -5651,7 +5746,7 @@
       "post_url": "https://www.ransomware.live/id/TWlyaWFtIE1pbmFzIE1lcmNlZGVzIEJlbnpAdGhlZ2VudGxlbWVu",
       "country": "Brazil",
       "country_code": "BR",
-      "sector": "Transportation",
+      "sector": null,
       "domain": "miriam.com.br",
       "status": null,
       "description_snippet": "miriam.com.br Miriam Minas Rio Automóveis e Máquinas S/A, an acronym for Minas Rio Automóveis e Máquinas, has sold and serviced Mercedes-Benz trucks and buses in Rio de Janeiro since 1959 and operates",
@@ -6806,7 +6901,7 @@
       "post_url": "https://www.ransomware.live/id/VW5rbm93biAtIE5ldGhlcmxhbmRzQFZleHkgUmFuc29td2FyZQ",
       "country": "Netherlands",
       "country_code": "NL",
-      "sector": "Not Found",
+      "sector": null,
       "domain": null,
       "status": null,
       "description_snippet": "Data that is not linked or affiliated with any company, organization, or entity.",
@@ -7605,66 +7700,6 @@
       "domain": null,
       "status": null,
       "description_snippet": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nCommonSpirit Health is one of the largest nonprofit health systems in the United States, operating more than 140 hospitals nationwide (commonspirit.or",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "2a8a9ffc5d26",
-      "group_name": "Redwire",
-      "victim_name": "Pitt Ohio",
-      "discovered": "2026-12-22T21:31:02+00:00",
-      "discovered_date": "2026-12-22",
-      "post_url": "https://www.ransomware.live/id/UGl0dCBPaGlvQFJlZHdpcmU",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nPitt Ohio is a major US less-than-truckload freight carrier serving the Mid-Atlantic and Midwest (pittohio.com, $971.4M revenue)\nWe hold over 2 millio",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "92efe97a1630",
-      "group_name": "Redwire",
-      "victim_name": "MeUndies",
-      "discovered": "2026-12-22T21:30:18+00:00",
-      "discovered_date": "2026-12-22",
-      "post_url": "https://www.ransomware.live/id/TWVVbmRpZXNAUmVkd2lyZQ",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": "meundies.com",
-      "status": null,
-      "description_snippet": "Status: Published | Leak date: 2026-12-24\nMeUndies is a US direct-to-consumer underwear and loungewear brand based in Los Angeles (meundies.com)\nToday, we are leaking the following data:\n181,237 custo",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "923e1a33e5c9",
-      "group_name": "Redwire",
-      "victim_name": "Protective Life",
-      "discovered": "2026-12-22T21:29:30+00:00",
-      "discovered_date": "2026-12-22",
-      "post_url": "https://www.ransomware.live/id/UHJvdGVjdGl2ZSBMaWZlQFJlZHdpcmU",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Status: Published | Leak date: 2026-12-24\nProtective Life is a century-old US life-insurance company (protective.com, $8B revenue)\nToday, we are leaking the following data:\n30,309 agent records with n",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "c8e2a6b43a90",
-      "group_name": "Netrunner",
-      "victim_name": "Usha Fire",
-      "discovered": "2026-12-22T21:27:03+00:00",
-      "discovered_date": "2026-12-22",
-      "post_url": "https://www.ransomware.live/id/VXNoYSBGaXJlQG5ldHJ1bm5lcg",
-      "country": "India",
-      "country_code": "IN",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Usha Fire Safety Equipment provides fire and safety products, including portable extinguishers, fixed fire-protection systems, accessories and safety solutions.",
       "source": "ransomware.live/rss"
     }
   ]
