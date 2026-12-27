@@ -841,8 +841,8 @@ def load_existing():
     try:
         with open(OUTPUT_FILE, 'r') as f:
             content = f.read()
-            # Extract JSON from JS file
-            match = re.search(r'window\.threatIntelData = ({.*?});', content, re.DOTALL)
+            # Extract JSON from JS file (end-anchored greedy match avoids truncating on '};' inside URLs)
+            match = re.search(r'window\.threatIntelData\s*=\s*(\{.*\});\s*$', content, re.DOTALL)
             if match:
                 return json.loads(match.group(1))
     except Exception as e:

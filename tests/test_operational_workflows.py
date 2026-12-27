@@ -247,6 +247,25 @@ class TestOperationalWorkflowsBatch2A(unittest.TestCase):
         w_fails, _, _ = dep_mon.evaluate_workflow_health(wf_runs, now)
         self.assertTrue(any("build-articles.yml" in f and "555" in f for f in w_fails))
 
+        # Two-tier cron-jitter handling: warn_age_hours < age <= max_age_hours warns without failing
+        ti_warn_runs = {
+            ".github/workflows/threat-intel.yml": [
+                {"id": 601, "status": "completed", "conclusion": "success", "updated_at": "2026-11-26T23:00:00Z"}  # 14h ago
+            ]
+        }
+        w_fails, w_warns, _ = dep_mon.evaluate_workflow_health(ti_warn_runs, now)
+        self.assertEqual(w_fails, [], "14h lag on threat-intel.yml (warn=10h, max=18h) must warn, not fail")
+        self.assertTrue(any("delayed by cron jitter" in w for w in w_warns))
+
+        # Exceeding hard SLA (max_age_hours) fails
+        ti_stale_runs = {
+            ".github/workflows/threat-intel.yml": [
+                {"id": 602, "status": "completed", "conclusion": "success", "updated_at": "2026-11-26T17:00:00Z"}  # 20h ago
+            ]
+        }
+        w_fails, _, _ = dep_mon.evaluate_workflow_health(ti_stale_runs, now)
+        self.assertTrue(any("threat-intel.yml" in f and "no successful run" in f for f in w_fails))
+
 
 if __name__ == "__main__":
     unittest.main()

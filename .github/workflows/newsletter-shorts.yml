@@ -85,6 +85,9 @@ jobs:
                 echo "✅ Successfully pushed newsletter state to main"
                 break
               fi
+              if [ -d "$(git rev-parse --git-path rebase-merge)" ] || [ -d "$(git rev-parse --git-path rebase-apply)" ]; then
+                git rebase --abort || true
+              fi
               echo "⚠️ Push failed (attempt $i/5), retrying in 3s..."
               sleep 3
             done

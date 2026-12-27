@@ -72,6 +72,52 @@ OWASP_LLM_FILES = [
 def get_ist_now():
     return datetime.now(IST)
 
+
+TRANSIENT_HTTP_STATUSES = (403, 408, 429, 500, 502, 503, 504)
+
+
+def _get_with_retry(url, headers=None, timeout=20, max_attempts=3, retry_delays=(1.0, 2.0)):
+    """HTTP GET with bounded retries on transient errors and strict raise_for_status()."""
+    last_exc = None
+    for attempt in range(max_attempts):
+        try:
+            response = requests.get(url, timeout=timeout, headers=headers)
+            if response.status_code in TRANSIENT_HTTP_STATUSES and attempt < max_attempts - 1:
+                delay = retry_delays[min(attempt, len(retry_delays) - 1)]
+                print(f"    ⚠️ Transient HTTP {response.status_code} for {url}; retrying in {delay}s ({attempt + 1}/{max_attempts})")
+                time.sleep(delay)
+                continue
+            response.raise_for_status()
+            return response
+        except requests.exceptions.RequestException as e:
+            last_exc = e
+            if attempt < max_attempts - 1:
+                delay = retry_delays[min(attempt, len(retry_delays) - 1)]
+                print(f"    ⚠️ Transient request error for {url}: {e}; retrying in {delay}s ({attempt + 1}/{max_attempts})")
+                time.sleep(delay)
+                continue
+            raise
+    if last_exc:
+        raise last_exc
+
+
+def _atomic_write_json(filepath, payload):
+    """Atomically write JSON payload via temp file + os.replace."""
+    parent = os.path.dirname(filepath)
+    if parent:
+        os.makedirs(parent, exist_ok=True)
+    tmp_path = f"{filepath}.tmp.{os.getpid()}"
+    try:
+        with open(tmp_path, 'w', encoding='utf-8') as f:
+            json.dump(payload, f, indent=2)
+        os.replace(tmp_path, filepath)
+    finally:
+        if os.path.exists(tmp_path):
+            try:
+                os.remove(tmp_path)
+            except OSError:
+                pass
+
 # ──────────────────────────────────────────────────────────────
 # MITRE ATLAS Fetcher
 # ──────────────────────────────────────────────────────────────
@@ -80,12 +126,11 @@ def fetch_mitre_atlas():
     print("  - Fetching MITRE ATLAS...")
     
     try:
-        response = requests.get(
+        response = _get_with_retry(
             AI_DATA_SOURCES["MITRE ATLAS"]["url"],
             timeout=30,
             headers={'User-Agent': 'TheHGTech-AISecurityTracker/1.0'}
         )
-        response.raise_for_status()
         
         if YAML_AVAILABLE:
             atlas_data = yaml.safe_load(response.text)
@@ -130,6 +175,10 @@ def fetch_mitre_atlas():
             })
         
         print(f"    ✓ Got {len(tactics)} tactics, {len(techniques)} techniques, {len(case_studies)} case studies")
+        
+        if len(techniques) == 0:
+            print("    ⚠️ MITRE ATLAS returned 0 techniques; rejecting empty payload to preserve LKG")
+            return None
         
         return {
             'version': atlas_data.get('version', 'unknown'),
@@ -349,55 +398,78 @@ def is_within_days(date_str, days):
 # ──────────────────────────────────────────────────────────────
 # OWASP LLM Top 10 Fetcher
 # ──────────────────────────────────────────────────────────────
-def fetch_owasp_llm():
-    """Fetch OWASP LLM Top 10 2025 vulnerabilities"""
+def fetch_owasp_llm(existing_owasp=None, output_dir='ioc-data'):
+    """Fetch OWASP LLM Top 10 2025 vulnerabilities with retry and LKG fallback."""
     print("  - Fetching OWASP LLM Top 10...")
+    
+    if existing_owasp is None:
+        existing_path = os.path.join(output_dir, 'owasp-llm-top10.json')
+        if os.path.exists(existing_path):
+            try:
+                with open(existing_path, 'r', encoding='utf-8') as f:
+                    existing_owasp = json.load(f)
+            except Exception:
+                existing_owasp = {}
+    existing_by_id = {
+        v.get('id'): v
+        for v in (existing_owasp or {}).get('vulnerabilities', [])
+        if isinstance(v, dict) and v.get('id')
+    }
     
     base_url = AI_DATA_SOURCES["OWASP LLM"]["base_url"]
     vulnerabilities = []
     
     for rank, (vuln_id, filename, name) in enumerate(OWASP_LLM_FILES, 1):
+        cached = existing_by_id.get(vuln_id)
+        default_source_url = f"https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/{filename}"
         try:
             url = f"{base_url}{filename}"
-            response = requests.get(
+            response = _get_with_retry(
                 url,
                 timeout=15,
                 headers={'User-Agent': 'TheHGTech-AISecurityTracker/1.0'}
             )
+            response.raise_for_status()
+            content = response.text
             
-            if response.status_code == 200:
-                content = response.text
-                
-                # Extract description (first paragraph after ## Description)
-                desc_match = re.search(r'### Description\n\n(.+?)(?=\n\n###|\n\n##|$)', content, re.DOTALL)
-                description = desc_match.group(1).strip() if desc_match else ''
-                
-                # Extract prevention strategies count
-                prevention_count = content.count('####')
-                
+            # Extract description (first paragraph after ## Description)
+            desc_match = re.search(r'### Description\n\n(.+?)(?=\n\n###|\n\n##|$)', content, re.DOTALL)
+            description = desc_match.group(1).strip() if desc_match else ''
+            
+            # Extract prevention strategies count
+            prevention_count = content.count('####')
+            
+            if not description and cached and cached.get('description') not in (None, '', 'Description not available'):
+                print(f"    ℹ️ Empty description parsed for {filename}; retaining cached LKG entry for {vuln_id}")
+                vulnerabilities.append(cached)
+            else:
                 vulnerabilities.append({
                     'rank': rank,
                     'id': vuln_id,
                     'name': name,
-                    'description': description,
+                    'description': description or (cached.get('description') if cached else ''),
                     'severity': 'critical' if rank <= 3 else 'high' if rank <= 6 else 'medium',
                     'preventionStrategies': prevention_count,
-                    'sourceUrl': f"https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/{filename}"
+                    'sourceUrl': default_source_url
                 })
                 
             time.sleep(0.5)  # Rate limiting
             
         except Exception as e:
             print(f"    ⚠ Failed to fetch {filename}: {e}")
-            vulnerabilities.append({
-                'rank': rank,
-                'id': vuln_id,
-                'name': name,
-                'description': 'Description not available',
-                'severity': 'high',
-                'preventionStrategies': 0,
-                'sourceUrl': ''
-            })
+            if cached and cached.get('description') not in (None, '', 'Description not available'):
+                print(f"    ↳ Retaining cached LKG entry for {vuln_id}")
+                vulnerabilities.append(cached)
+            else:
+                vulnerabilities.append({
+                    'rank': rank,
+                    'id': vuln_id,
+                    'name': name,
+                    'description': 'Description not available',
+                    'severity': 'critical' if rank <= 3 else 'high' if rank <= 6 else 'medium',
+                    'preventionStrategies': 0,
+                    'sourceUrl': default_source_url
+                })
     
     print(f"    ✓ Got {len(vulnerabilities)} vulnerabilities")
     
@@ -484,12 +556,13 @@ def generate_top_threats(ioc_campaigns, ai_data):
 # ──────────────────────────────────────────────────────────────
 # Main Functions
 # ──────────────────────────────────────────────────────────────
-def fetch_all_ai_data():
+def fetch_all_ai_data(output_dir='ioc-data'):
     """Fetch data from all AI security sources"""
     print("\n[AI Security Data Fetch]")
     print("=" * 60)
     
     ai_data = {}
+    existing_data = load_ai_data(output_dir)
     
     # Fetch MITRE ATLAS
     atlas = fetch_mitre_atlas()
@@ -506,7 +579,7 @@ def fetch_all_ai_data():
     time.sleep(1)
     
     # Fetch OWASP LLM
-    owasp = fetch_owasp_llm()
+    owasp = fetch_owasp_llm(existing_owasp=existing_data.get('owasp'), output_dir=output_dir)
     if owasp:
         ai_data['owasp'] = owasp
     
@@ -529,10 +602,21 @@ def save_ai_data(ai_data, output_dir='ioc-data'):
     """Save AI data to JSON files while preserving populated Last-Known-Good datasets."""
     os.makedirs(output_dir, exist_ok=True)
     
-    if ai_data.get('atlas'):
-        with open(f'{output_dir}/mitre-atlas.json', 'w', encoding='utf-8') as f:
-            json.dump(ai_data['atlas'], f, indent=2)
-        print(f"  ✓ Saved {output_dir}/mitre-atlas.json")
+    atlas_path = f'{output_dir}/mitre-atlas.json'
+    atlas_payload = ai_data.get('atlas')
+    if not atlas_payload or not atlas_payload.get('techniques'):
+        if os.path.exists(atlas_path):
+            try:
+                with open(atlas_path, 'r', encoding='utf-8') as f:
+                    existing_atlas = json.load(f)
+                if len(existing_atlas.get('techniques', [])) > 0:
+                    print(f"  ℹ️ Preserving populated {atlas_path} ({len(existing_atlas['techniques'])} techniques)")
+                    atlas_payload = None
+            except Exception:
+                pass
+    if atlas_payload and atlas_payload.get('techniques'):
+        _atomic_write_json(atlas_path, atlas_payload)
+        print(f"  ✓ Saved {atlas_path}")
     
     if ai_data.get('aiid'):
         aiid_path = f'{output_dir}/aiid-incidents.json'
@@ -540,21 +624,53 @@ def save_ai_data(ai_data, output_dir='ioc-data'):
         # Never overwrite a populated cached aiid-incidents.json with an empty auth_required stub
         if not aiid_payload.get('incidents') and os.path.exists(aiid_path):
             try:
-                existing = json.load(open(aiid_path, 'r', encoding='utf-8'))
+                with open(aiid_path, 'r', encoding='utf-8') as f:
+                    existing = json.load(f)
                 if existing.get('incidents'):
                     print(f"  ℹ️ Preserving populated {aiid_path} ({len(existing['incidents'])} incidents)")
                     aiid_payload = None
             except Exception:
                 pass
         if aiid_payload is not None:
-            with open(aiid_path, 'w', encoding='utf-8') as f:
-                json.dump(aiid_payload, f, indent=2)
+            _atomic_write_json(aiid_path, aiid_payload)
             print(f"  ✓ Saved {aiid_path} (status={aiid_payload.get('status', 'active')})")
     
-    if ai_data.get('owasp'):
-        with open(f'{output_dir}/owasp-llm-top10.json', 'w', encoding='utf-8') as f:
-            json.dump(ai_data['owasp'], f, indent=2)
-        print(f"  ✓ Saved {output_dir}/owasp-llm-top10.json")
+    owasp_path = f'{output_dir}/owasp-llm-top10.json'
+    owasp_payload = ai_data.get('owasp')
+    existing_owasp = None
+    if os.path.exists(owasp_path):
+        try:
+            with open(owasp_path, 'r', encoding='utf-8') as f:
+                existing_owasp = json.load(f)
+        except Exception:
+            existing_owasp = None
+
+    if not owasp_payload or len(owasp_payload.get('vulnerabilities', [])) != 10:
+        if existing_owasp and len(existing_owasp.get('vulnerabilities', [])) == 10:
+            print(f"  ℹ️ Preserving populated {owasp_path} (10 vulnerabilities)")
+        elif owasp_payload:
+            _atomic_write_json(owasp_path, owasp_payload)
+            print(f"  ✓ Saved {owasp_path} ({len(owasp_payload.get('vulnerabilities', []))} vulnerabilities)")
+    else:
+        existing_by_id = {
+            v.get('id'): v
+            for v in (existing_owasp or {}).get('vulnerabilities', [])
+            if isinstance(v, dict) and v.get('id')
+        }
+        repaired_vulns = []
+        for vuln in owasp_payload['vulnerabilities']:
+            vid = vuln.get('id')
+            desc = (vuln.get('description') or '').strip()
+            cached = existing_by_id.get(vid)
+            if desc in ('', 'Description not available') and cached and (cached.get('description') or '').strip() not in ('', 'Description not available'):
+                print(f"  ℹ️ Backfilling OWASP {vid} from cached LKG entry")
+                repaired_vulns.append(cached)
+            else:
+                repaired_vulns.append(vuln)
+        owasp_to_save = dict(owasp_payload)
+        owasp_to_save['vulnerabilities'] = repaired_vulns
+        _atomic_write_json(owasp_path, owasp_to_save)
+        print(f"  ✓ Saved {owasp_path}")
 
 def load_ai_data(input_dir='ioc-data'):
     """Load existing AI data from JSON files"""
@@ -590,7 +706,7 @@ if __name__ == '__main__':
     parser.add_argument('--output', default='ioc-data', help='Output directory')
     args = parser.parse_args()
     
-    ai_data = fetch_all_ai_data()
+    ai_data = fetch_all_ai_data(output_dir=args.output)
     save_ai_data(ai_data, args.output)
     
     print("\n✓ All AI security data saved!")

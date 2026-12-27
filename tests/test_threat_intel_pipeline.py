@@ -470,10 +470,14 @@ class TestThreatIntelPipeline(unittest.TestCase):
             'type': 'text',
             'website': 'https://openphish.com/'
         }
-        # Must not raise exception
-        result_iocs = fetch_vendor_iocs('OpenPhish', test_config)
+        with patch('fetch_threat_intel.load_previous_ioc_data', return_value=[
+            {'type': 'url', 'indicator': 'hxxps://lkg-phish[.]example/login', 'addedAt': '2026-10-18T12:00:00Z', 'campaign': 'LKG'}
+        ]):
+            # Must not raise exception
+            result_iocs = fetch_vendor_iocs('OpenPhish', test_config)
         self.assertIsInstance(result_iocs, list)
         self.assertGreater(len(result_iocs), 0, "Network failure must retain Last-Known-Good IOCs from storage")
+        self.assertEqual(result_iocs[0]['indicator'], 'hxxps://lkg-phish[.]example/login')
 
     @patch('requests.get')
     def test_fetch_vendor_iocs_empty_feed_resilience(self, mock_get):
@@ -486,9 +490,13 @@ class TestThreatIntelPipeline(unittest.TestCase):
             'type': 'text',
             'website': 'https://openphish.com/'
         }
-        result_iocs = fetch_vendor_iocs('OpenPhish', test_config)
+        with patch('fetch_threat_intel.load_previous_ioc_data', return_value=[
+            {'type': 'url', 'indicator': 'hxxps://lkg-empty[.]example/login', 'addedAt': '2026-10-18T12:00:00Z', 'campaign': 'LKG'}
+        ]):
+            result_iocs = fetch_vendor_iocs('OpenPhish', test_config)
         self.assertIsInstance(result_iocs, list)
         self.assertGreater(len(result_iocs), 0, "Empty response must retain Last-Known-Good IOCs")
+        self.assertEqual(result_iocs[0]['indicator'], 'hxxps://lkg-empty[.]example/login')
 
     def test_deduplicate_iocs_preserves_newest(self):
         """Verify deduplicate_iocs keeps the newer timestamp on duplicate indicators"""
@@ -516,7 +524,7 @@ class TestThreatIntelPipeline(unittest.TestCase):
         self.assertIn('vendors', content)
         import re
         import json
-        match = re.search(r'window\.threatIntelData = ({.*?});', content, re.DOTALL)
+        match = re.search(r'window\.threatIntelData\s*=\s*(\{.*\});\s*$', content, re.DOTALL)
         self.assertIsNotNone(match, "threat-intel.js must define window.threatIntelData")
         payload = json.loads(match.group(1))
         overview = payload.get('overview', [])
@@ -547,7 +555,7 @@ class TestThreatIntelPipeline(unittest.TestCase):
         }
         # Calling generate_js with bare metadata should not clobber existing overview and stats
         res = generate_js(dummy_state)
-        match = re.search(r'window\.threatIntelData = ({.*?});', res, re.DOTALL)
+        match = re.search(r'window\.threatIntelData\s*=\s*(\{.*\});\s*$', res, re.DOTALL)
         self.assertIsNotNone(match)
         data = json.loads(match.group(1))
         self.assertEqual(len(data.get('overview', [])), 1)
@@ -603,6 +611,118 @@ class TestThreatIntelPipeline(unittest.TestCase):
         finally:
             if os.path.exists(temp_path):
                 os.remove(temp_path)
+
+    def test_load_existing_roundtrip_with_brace_semicolon_url(self):
+        """Regression test: URL containing '};' must not truncate threat-intel.js JSON extraction."""
+        import tempfile
+        import fetch_threat_intel as fti
+        tricky_url = 'hxxps://phish[.]example/login?tok={a};b=1'
+        mock_data = {
+            'lastUpdated': '2026-12-27T05:00:00+05:30',
+            'lastUpdatedFormatted': 'Dec 27, 2026 at 05:00 AM IST',
+            'comparisonPeriod': 'Dec 26 – Dec 27, 2026',
+            'vendors': {
+                'OpenPhish': {
+                    'description': 'Phishing URLs',
+                    'website': 'https://openphish.com',
+                    'updateFrequency': '15m',
+                    'iocDataUrl': 'https://example.com/openphish.json',
+                    'stats': {'total': 1, 'newInLastHour': 1},
+                    'types': ['url'],
+                    'sampleIndicators': [tricky_url],
+                    'iocs': [
+                        {'type': 'url', 'indicator': tricky_url, 'addedAt': '2026-12-27T04:50:00Z', 'campaign': 'Generic Phishing'}
+                    ]
+                }
+            }
+        }
+        js_out = fti.generate_js(mock_data)
+        with tempfile.TemporaryDirectory() as tmpdir:
+            js_path = os.path.join(tmpdir, 'threat-intel.js')
+            with open(js_path, 'w', encoding='utf-8') as f:
+                f.write(js_out)
+            orig_output = fti.OUTPUT_FILE
+            try:
+                fti.OUTPUT_FILE = js_path
+                loaded = fti.load_existing()
+            finally:
+                fti.OUTPUT_FILE = orig_output
+        self.assertIsNotNone(loaded, "load_existing() must parse JSON containing '};' inside URL")
+        self.assertEqual(loaded['stats']['totalIOCs'], 1)
+        self.assertEqual(loaded['overview'][0]['indicator'], tricky_url)
+
+    @patch('time.sleep', return_value=None)
+    @patch('requests.get')
+    def test_fetch_owasp_llm_and_save_preserves_all_10_on_http_429_503(self, mock_get, _mock_sleep):
+        """Verify HTTP 429/503 on OWASP Raw files retries and preserves all 10 entries via LKG."""
+        import tempfile
+        import json
+        import requests
+        import fetch_ai_security as fas
+
+        cached_vulns = [
+            {
+                'rank': idx,
+                'id': vid,
+                'name': name,
+                'description': f'Cached real description for {vid}',
+                'severity': 'critical' if idx <= 3 else 'high' if idx <= 6 else 'medium',
+                'preventionStrategies': 5,
+                'sourceUrl': f'https://github.com/OWASP/example/{fname}',
+            }
+            for idx, (vid, fname, name) in enumerate(fas.OWASP_LLM_FILES, 1)
+        ]
+        cached_payload = {
+            'version': '2.0',
+            'year': 2025,
+            'vulnerabilities': cached_vulns,
+            'stats': {'total': 10, 'critical': 3, 'high': 3},
+            'lastUpdated': '2026-12-26T00:00:00+05:30',
+        }
+
+        def fake_get(url, timeout=15, headers=None):
+            resp = MagicMock()
+            if 'LLM03_' in url:
+                resp.status_code = 429
+                resp.raise_for_status.side_effect = requests.exceptions.HTTPError("429 Too Many Requests")
+            elif 'LLM07_' in url:
+                resp.status_code = 503
+                resp.raise_for_status.side_effect = requests.exceptions.HTTPError("503 Service Unavailable")
+            else:
+                resp.status_code = 200
+                resp.raise_for_status.return_value = None
+                resp.text = "### Description\n\nFresh upstream vulnerability description.\n\n#### Mitigation 1\n"
+            return resp
+
+        mock_get.side_effect = fake_get
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            owasp_path = os.path.join(tmpdir, 'owasp-llm-top10.json')
+            with open(owasp_path, 'w', encoding='utf-8') as f:
+                json.dump(cached_payload, f)
+
+            result = fas.fetch_owasp_llm(output_dir=tmpdir)
+            self.assertEqual(len(result['vulnerabilities']), 10)
+            by_id = {v['id']: v for v in result['vulnerabilities']}
+            self.assertEqual(by_id['LLM03']['description'], 'Cached real description for LLM03')
+            self.assertEqual(by_id['LLM07']['description'], 'Cached real description for LLM07')
+            self.assertEqual(by_id['LLM01']['description'], 'Fresh upstream vulnerability description.')
+
+            # Also verify save_ai_data refuses to overwrite valid 10-entry file with truncated payload
+            fas.save_ai_data({'owasp': {'version': '2.0', 'vulnerabilities': cached_vulns[:7]}}, output_dir=tmpdir)
+            with open(owasp_path, 'r', encoding='utf-8') as f:
+                saved = json.load(f)
+            self.assertEqual(len(saved['vulnerabilities']), 10)
+
+            # Verify valid 10-entry update backfills empty descriptions and writes atomically
+            fas.save_ai_data({'owasp': result}, output_dir=tmpdir)
+            with open(owasp_path, 'r', encoding='utf-8') as f:
+                saved_after = json.load(f)
+            self.assertEqual(len(saved_after['vulnerabilities']), 10)
+            self.assertEqual(
+                {v['id']: v for v in saved_after['vulnerabilities']}['LLM03']['description'],
+                'Cached real description for LLM03'
+            )
 
 if __name__ == '__main__':
     unittest.main()

@@ -16,17 +16,40 @@ import argparse
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
 CRITICAL_WORKFLOWS = {
-    ".github/workflows/threat-intel.yml": {"label": "RSS Threat Intel Update", "max_age_hours": 10},
-    ".github/workflows/hacker-chatter.yml": {"label": "Update Hacker Chatter Data", "max_age_hours": 20},
-    ".github/workflows/ransomware.yml": {"label": "Update Ransomware Data", "max_age_hours": 20},
-    ".github/workflows/update-shorts.yml": {"label": "Update TheHGTech Shorts", "max_age_hours": 20},
-    ".github/workflows/build-articles.yml": {"label": "Build Articles & CVE Map", "max_age_hours": 32},
+    ".github/workflows/threat-intel.yml": {
+        "label": "RSS Threat Intel Update",
+        "warn_age_hours": 10,
+        "max_age_hours": 18,
+    },
+    ".github/workflows/hacker-chatter.yml": {
+        "label": "Update Hacker Chatter Data",
+        "warn_age_hours": 20,
+        "max_age_hours": 32,
+    },
+    ".github/workflows/ransomware.yml": {
+        "label": "Update Ransomware Data",
+        "warn_age_hours": 20,
+        "max_age_hours": 32,
+    },
+    ".github/workflows/update-shorts.yml": {
+        "label": "Update TheHGTech Shorts",
+        "warn_age_hours": 20,
+        "max_age_hours": 32,
+    },
+    ".github/workflows/build-articles.yml": {
+        "label": "Build Articles & CVE Map",
+        "warn_age_hours": 32,
+        "max_age_hours": 54,
+    },
 }
+
+TRANSIENT_HTTP_CODES = (429, 500, 502, 503, 504)
 
 
 def parse_iso_utc(ts: str):
@@ -35,7 +58,7 @@ def parse_iso_utc(ts: str):
     return datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(timezone.utc)
 
 
-def github_api_get(url: str, token: str = ""):
+def github_api_get(url: str, token: str = "", max_attempts: int = 3, retry_delays=(1.0, 2.0)):
     headers = {
         "User-Agent": "TheHGTech-Deployment-Monitor/1.0",
         "Accept": "application/vnd.github+json",
@@ -43,11 +66,23 @@ def github_api_get(url: str, token: str = ""):
     if token:
         headers["Authorization"] = f"Bearer {token}"
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    for attempt in range(max_attempts):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code in TRANSIENT_HTTP_CODES and attempt < max_attempts - 1:
+                time.sleep(retry_delays[min(attempt, len(retry_delays) - 1)])
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if attempt < max_attempts - 1:
+                time.sleep(retry_delays[min(attempt, len(retry_delays) - 1)])
+                continue
+            raise
 
 
-def http_smoke_check(url: str):
+def http_smoke_check(url: str, max_attempts: int = 3, retry_delays=(1.0, 2.0)):
     req = urllib.request.Request(
         url,
         headers={
@@ -55,14 +90,28 @@ def http_smoke_check(url: str):
             "Cache-Control": "no-cache",
         },
     )
-    try:
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            body = resp.read(65536).decode("utf-8", errors="replace")
-            return resp.status, body
-    except urllib.error.HTTPError as e:
-        return e.code, ""
-    except Exception as e:
-        return None, str(e)
+    last_status, last_body = None, ""
+    for attempt in range(max_attempts):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                body = resp.read(65536).decode("utf-8", errors="replace")
+                if resp.status in TRANSIENT_HTTP_CODES and attempt < max_attempts - 1:
+                    time.sleep(retry_delays[min(attempt, len(retry_delays) - 1)])
+                    continue
+                return resp.status, body
+        except urllib.error.HTTPError as e:
+            last_status, last_body = e.code, ""
+            if e.code in TRANSIENT_HTTP_CODES and attempt < max_attempts - 1:
+                time.sleep(retry_delays[min(attempt, len(retry_delays) - 1)])
+                continue
+            return last_status, last_body
+        except Exception as e:
+            last_status, last_body = None, str(e)
+            if attempt < max_attempts - 1:
+                time.sleep(retry_delays[min(attempt, len(retry_delays) - 1)])
+                continue
+            return last_status, last_body
+    return last_status, last_body
 
 
 def evaluate_pages_freshness(main_commit: dict, pages_runs: list, deployments: list, now_utc: datetime, max_lag_minutes: int):
@@ -155,6 +204,7 @@ def evaluate_workflow_health(runs_by_path: dict, now_utc: datetime):
         success_dt = parse_iso_utc((latest_success or {}).get("updated_at") or (latest_success or {}).get("created_at"))
         success_age_hours = (now_utc - success_dt).total_seconds() / 3600.0 if success_dt else None
 
+        warn_age = cfg.get("warn_age_hours", cfg["max_age_hours"])
         if conclusion == "failure":
             failures.append(
                 f"Workflow `{cfg['label']}` (`{wf_path}`) failed on run `{latest.get('id')}` "
@@ -167,6 +217,12 @@ def evaluate_workflow_health(runs_by_path: dict, now_utc: datetime):
                 f"(SLA: {cfg['max_age_hours']}h)."
             )
             status_str = f"❌ Stale ({success_age_hours:.1f}h > {cfg['max_age_hours']}h)"
+        elif success_age_hours is not None and success_age_hours > warn_age:
+            warnings.append(
+                f"Workflow `{cfg['label']}` (`{wf_path}`) delayed by cron jitter: last success "
+                f"{success_age_hours:.1f}h ago (warn: {warn_age}h, hard SLA: {cfg['max_age_hours']}h)."
+            )
+            status_str = f"⚠️ Delayed ({success_age_hours:.1f}h > {warn_age}h warn)"
         else:
             status_str = f"✅ {conclusion} ({age_hours:.1f}h ago)"
 
@@ -267,6 +323,19 @@ def main():
     for r in all_runs:
         p = r.get("path") or ""
         runs_by_path.setdefault(p, []).append(r)
+
+    # Backfill any critical workflow crowded out of the global per_page=100 window
+    for wf_path in CRITICAL_WORKFLOWS:
+        has_completed = any(r.get("status") == "completed" for r in runs_by_path.get(wf_path, []))
+        if not has_completed:
+            wf_file = os.path.basename(wf_path)
+            try:
+                wf_resp = github_api_get(f"{api_base}/actions/workflows/{wf_file}/runs?per_page=10", token=token)
+                wf_runs = wf_resp.get("workflow_runs", [])
+                if wf_runs:
+                    runs_by_path[wf_path] = wf_runs
+            except Exception:
+                pass
 
     p_fail, p_warn, pages_summary = evaluate_pages_freshness(
         main_commit, pages_runs, deployments, now_utc, args.max_lag_minutes

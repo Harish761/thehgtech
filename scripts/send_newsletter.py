@@ -2,11 +2,13 @@ import os
 import json
 import re
 import sys
+import time
 import datetime
 import html as html_lib
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
+import urllib.error
 import urllib.request
 import argparse
 import hashlib
@@ -35,20 +37,44 @@ HEADERS = {
     "content-type": "application/json"
 }
 
-def call_brevo_api(endpoint, method="GET", data=None, exit_on_error=True):
+TRANSIENT_BREVO_HTTP_CODES = (429, 500, 502, 503, 504)
+
+
+def call_brevo_api(endpoint, method="GET", data=None, exit_on_error=True, timeout=30, retry_delays=(1.0, 2.0)):
     url = f"https://api.brevo.com/v3/{endpoint}"
     req = urllib.request.Request(url, method=method, headers=get_brevo_headers())
     if data:
         req.data = json.dumps(data).encode("utf-8")
-    try:
-        with urllib.request.urlopen(req) as response:
-            response_text = response.read().decode()
-            return json.loads(response_text) if response_text else {}
-    except urllib.error.HTTPError as e:
-        print(f"Brevo API Error: {e.read().decode()}")
-        if exit_on_error:
-            sys.exit(1)
-        raise
+
+    # Only retry idempotent read-only GET requests; never retry POST (campaign creation/sendNow)
+    is_idempotent_get = method.upper() == "GET"
+    max_attempts = (1 + len(retry_delays)) if is_idempotent_get else 1
+
+    for attempt in range(max_attempts):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as response:
+                response_text = response.read().decode()
+                return json.loads(response_text) if response_text else {}
+        except urllib.error.HTTPError as e:
+            if is_idempotent_get and e.code in TRANSIENT_BREVO_HTTP_CODES and attempt < max_attempts - 1:
+                delay = retry_delays[min(attempt, len(retry_delays) - 1)]
+                print(f"Transient Brevo API HTTP {e.code} on GET {endpoint}; retrying in {delay}s ({attempt + 1}/{max_attempts})...")
+                time.sleep(delay)
+                continue
+            print(f"Brevo API Error: {e.read().decode()}")
+            if exit_on_error:
+                sys.exit(1)
+            raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            if is_idempotent_get and attempt < max_attempts - 1:
+                delay = retry_delays[min(attempt, len(retry_delays) - 1)]
+                print(f"Transient Brevo API network error on GET {endpoint}: {e}; retrying in {delay}s ({attempt + 1}/{max_attempts})...")
+                time.sleep(delay)
+                continue
+            print(f"Brevo API Network Error: {e}")
+            if exit_on_error:
+                sys.exit(1)
+            raise
 
 def get_newsletter_list_id():
     response = call_brevo_api("contacts/lists")

@@ -473,11 +473,39 @@ def fetch_nvd_critical_cves(days=7, max_results=50) -> List[Dict]:
         return []
 
 
+def _atomic_write_json(filepath: str, payload: Dict):
+    """Atomically write JSON payload via temp file + os.replace."""
+    parent = os.path.dirname(filepath)
+    if parent:
+        os.makedirs(parent, exist_ok=True)
+    tmp_path = f"{filepath}.tmp.{os.getpid()}"
+    try:
+        with open(tmp_path, 'w', encoding='utf-8') as f:
+            json.dump(payload, f, indent=2)
+        os.replace(tmp_path, filepath)
+    finally:
+        if os.path.exists(tmp_path):
+            try:
+                os.remove(tmp_path)
+            except OSError:
+                pass
+
+
 def main_dual_source():
     """Main function - fetch from both CISA KEV and NVD Critical"""
     print("=" * 70)
     print("Enhanced CVE Enrichment - Dual Source (CISA KEV + NVD Critical)")
     print("=" * 70)
+    
+    # Load existing cve-data.json for Last-Known-Good fallback on upstream outages
+    existing_cves = []
+    if os.path.exists(OUTPUT_FILE):
+        try:
+            with open(OUTPUT_FILE, 'r', encoding='utf-8') as f:
+                existing_payload = json.load(f)
+            existing_cves = existing_payload.get('cves', []) if isinstance(existing_payload, dict) else []
+        except Exception as e:
+            print(f"⚠️  Could not load existing {OUTPUT_FILE} for LKG fallback: {e}")
     
     # Check API keys
     if not NVD_API_KEY:
@@ -524,6 +552,19 @@ def main_dual_source():
     
     nvd_cves = fetch_nvd_critical_cves(days=7, max_results=50)
     
+    # Last-Known-Good fallback if either upstream source returned empty due to outage/rate-limit
+    if not cisa_cves and existing_cves:
+        cached_kev = [c for c in existing_cves if c.get('source') == 'CISA_KEV']
+        if cached_kev:
+            print(f"  ⚠️ CISA KEV fetch returned 0 entries; preserving {len(cached_kev)} cached CISA_KEV CVEs (LKG)")
+            cisa_cves = cached_kev
+    
+    if not nvd_cves and existing_cves:
+        cached_nvd = [c for c in existing_cves if c.get('source') == 'NVD']
+        if cached_nvd:
+            print(f"  ⚠️ NVD Critical fetch returned 0 entries; preserving {len(cached_nvd)} cached NVD CVEs (LKG)")
+            nvd_cves = cached_nvd
+    
     # Combine and deduplicate
     all_cves = cisa_cves + nvd_cves
     
@@ -535,6 +576,10 @@ def main_dual_source():
         if cve['cveId'] not in seen_ids:
             unique_cves.append(cve)
             seen_ids.add(cve['cveId'])
+    
+    if not unique_cves and existing_cves:
+        print(f"  ⚠️ Refusing to overwrite {OUTPUT_FILE} ({len(existing_cves)} CVEs) with empty dataset")
+        return
     
     # Sort by date (most recent first)
     unique_cves.sort(key=lambda x: x['dateAdded'], reverse=True)
@@ -579,9 +624,8 @@ def main_dual_source():
         'nvdCriticalOnly': [c for c in unique_cves if c.get('source') == 'NVD']
     }
     
-    # Save to file
-    with open(OUTPUT_FILE, 'w') as f:
-        json.dump(output, f, indent=2)
+    # Save atomically to file
+    _atomic_write_json(OUTPUT_FILE, output)
     
     print("\n" + "=" * 70)
     print("✓ Processing Complete!")

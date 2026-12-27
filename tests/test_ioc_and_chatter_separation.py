@@ -185,7 +185,7 @@ class TestIOCAndChatterSeparation(unittest.TestCase):
                 fti.run_daily()
 
                 daily_js = Path("threat-intel.js").read_text(encoding="utf-8")
-                m = re.search(r"window\.threatIntelData = (\{.*?\});", daily_js, re.DOTALL)
+                m = re.search(r"window\.threatIntelData\s*=\s*(\{.*\});\s*$", daily_js, re.DOTALL)
                 self.assertIsNotNone(m)
                 daily_payload = json.loads(m.group(1))
                 self.assertEqual(daily_payload["stats"]["totalIOCs"], 1700)

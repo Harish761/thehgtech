@@ -345,6 +345,70 @@ class TestNewsletterSafetyControls(unittest.TestCase):
             self.assertIsInstance(parsed, dict, f"Workflow failed YAML parse: {wf.name}")
             self.assertIn("jobs", parsed, f"Workflow missing jobs block: {wf.name}")
 
+    # -------------------------------------------------------------------------
+    # Acceptance Test 9: Brevo GET retries transiently; POST never retries
+    # -------------------------------------------------------------------------
+    @patch("time.sleep", return_value=None)
+    @patch("send_newsletter.create_and_send_campaign")
+    @patch("urllib.request.urlopen")
+    def test_08_brevo_get_retries_transient_errors_and_post_never_retries(self, mock_urlopen, mock_create_send, _mock_sleep):
+        os.environ["BREVO_API_KEY"] = "mock-test-key"
+
+        # 9A. Transient 503 on GET followed by 200 succeeds on retry
+        err_503 = urllib.error.HTTPError(
+            url="https://api.brevo.com/v3/emailCampaigns",
+            code=503,
+            msg="Service Unavailable",
+            hdrs={},
+            fp=io.BytesIO(b'{"message":"unavailable"}'),
+        )
+        ok_resp = MagicMock()
+        ok_resp.read.return_value = json.dumps({"campaigns": [], "count": 0}).encode("utf-8")
+        ok_ctx = MagicMock()
+        ok_ctx.__enter__.return_value = ok_resp
+        mock_urlopen.side_effect = [err_503, ok_ctx]
+
+        status, result = send_newsletter.check_brevo_campaign_duplicate("abc123def4567890")
+        self.assertEqual(status, "clear")
+        self.assertIsNone(result)
+        self.assertEqual(mock_urlopen.call_count, 2)
+
+        # 9B. Persistent 503 across all 3 GET attempts fails closed (exit 1, zero sends)
+        mock_urlopen.reset_mock()
+        persistent_503 = urllib.error.HTTPError(
+            url="https://api.brevo.com/v3/emailCampaigns",
+            code=503,
+            msg="Service Unavailable",
+            hdrs={},
+            fp=io.BytesIO(b'{"message":"unavailable"}'),
+        )
+        mock_urlopen.side_effect = persistent_503
+        ok, info, code = send_newsletter.process_article_newsletter(
+            file_path="articles/apple-dyld-zero-day-cve-2026-20700.html",
+            confirm_send="SEND",
+            dry_run=False,
+            repo_root=self.repo_root,
+        )
+        self.assertFalse(ok)
+        self.assertIn("brevo_check_failed", info)
+        self.assertEqual(code, 1)
+        self.assertEqual(mock_urlopen.call_count, 3)
+        self.assertEqual(mock_create_send.call_count, 0)
+
+        # 9C. POST request is NEVER retried on HTTP 503
+        mock_urlopen.reset_mock()
+        post_503 = urllib.error.HTTPError(
+            url="https://api.brevo.com/v3/emailCampaigns",
+            code=503,
+            msg="Service Unavailable",
+            hdrs={},
+            fp=io.BytesIO(b'{"message":"unavailable"}'),
+        )
+        mock_urlopen.side_effect = post_503
+        with self.assertRaises(urllib.error.HTTPError):
+            send_newsletter.call_brevo_api("emailCampaigns", method="POST", data={"name": "test"}, exit_on_error=False)
+        self.assertEqual(mock_urlopen.call_count, 1)
+
 
 if __name__ == "__main__":
     unittest.main()
