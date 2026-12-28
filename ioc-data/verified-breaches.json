@@ -9711,6 +9711,25 @@
       "Description": "In January 2022, <a href=\"https://twitter.com/LeakedReality/status/1531953947216338945\" target=\"_blank\" rel=\"noopener\">the now defunct uncensored video website Leaked Reality</a> suffered a data breach that exposed 115k unique email addresses. The data also included usernames, IP addresses and passwords stored as either MD5 or phpass hashes."
     }
   ],
+  "leaked.cx": [
+    {
+      "Name": "LeakedCx",
+      "Title": "Leaked.cx",
+      "BreachDate": "2026-12-27",
+      "AddedDate": "2026-12-28T14:36:58Z",
+      "PwnCount": 327296,
+      "DataClasses": [
+        "Email addresses",
+        "Geographic locations",
+        "Passwords",
+        "Private messages",
+        "Usernames"
+      ],
+      "IsVerified": true,
+      "IsFabricated": false,
+      "Description": "In December 2026, the unreleased music forum <a href=\"https://x.com/DailyDarkWeb/status/2137531019930595331\" target=\"_blank\" rel=\"noopener\">Leaked.cx suffered a data breach</a> when an attacker copied its entire database. The data was subsequently published online and included 327k unique email addresses along with usernames, geographic locations, bcrypt password hashes and private messages between members. In a <a href=\"https://leaked.cx/\" target=\"_blank\" rel=\"noopener\">statement announcing the permanent closure of the forum</a>, the site's owner acknowledged that \"updates were left undone for too long, weaknesses stayed open that should have been closed\"."
+    }
+  ],
   "ledger.com": [
     {
       "Name": "Ledger",
@@ -11367,6 +11386,27 @@
       "IsVerified": true,
       "IsFabricated": false,
       "Description": "In June 2018, the massively multiplayer online role-playing game (MMORPG) <a href=\"https://account.mortalonline.com/breach.html\" target=\"_blank\" rel=\"noopener\">Mortal Online suffered a data breach</a>. A file containing 570k email addresses and cracked passwords was subsequently distributed online. A larger more complete file containing 607k email addresses with original unsalted MD5 password hashes along with names, usernames and physical addresses was later provided and the original breach in HIBP was updated accordingly. The data was provided to HIBP by whitehat security researcher and data analyst Adam Davies."
+    }
+  ],
+  "mr.be": [
+    {
+      "Name": "MR",
+      "Title": "Mouvement Réformateur",
+      "BreachDate": "2026-12-25",
+      "AddedDate": "2026-12-28T12:28:49Z",
+      "PwnCount": 57678,
+      "DataClasses": [
+        "Bank account numbers",
+        "Dates of birth",
+        "Email addresses",
+        "Names",
+        "Phone numbers",
+        "Physical addresses",
+        "Political views"
+      ],
+      "IsVerified": true,
+      "IsFabricated": false,
+      "Description": "On Christmas Day 2026, <a href=\"https://www.rtbf.be/article/le-mr-victime-d-un-piratage-des-hackers-affirment-avoir-publie-les-donnees-d-adherents-d-elus-et-de-clients-11834722\" target=\"_blank\" rel=\"noopener\">Belgian political party Mouvement Réformateur (MR) suffered a data breach</a>. A group calling itself GoonSec subsequently set up a dedicated website to widely disseminate the data. The breach impacted over 100k current and former party members, elected officials, supporters, event attendees and online shop customers and exposed 58k unique email addresses along with names, phone numbers, physical addresses and dates of birth. Bank account numbers were also exposed for some members and elected officials. <a href=\"https://www.rtl.be/actu/belgique/politique/cyberattaque-au-mr-georges-louis-bouchez-dit-avoir-suffisamment-delements-pour/2026-12-25/article/811035\" target=\"_blank\" rel=\"noopener\">MR president Georges-Louis Bouchez confirmed the attack, stating that \"the protection of our members' data is obviously a priority for the Mouvement Réformateur\"</a>."
     }
   ],
   "movieforums.com": [
