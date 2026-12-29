@@ -2,15 +2,15 @@
   "previous_day": {
     "date": "2026-12-29",
     "categories": {
-      "Phishing": 2893,
+      "Phishing": 2710,
       "Malware": 35350,
       "C2": 11658,
       "Botnet": 4297
     }
   },
   "previous_hour_campaigns": {
-    "Generic Phishing": 2870,
-    "Financial Phishing": 18,
+    "Generic Phishing": 2689,
+    "Financial Phishing": 16,
     "Booking.com Phishing": 2,
     "Unassigned Malware": 208,
     "CoinMiner": 76,
@@ -48,8 +48,8 @@
     "SalatStealer": 7,
     "GodPotato": 1,
     "Spamhaus DROP List": 1766,
-    "CINS Threat List": 38112,
-    "SSH Attacks": 12239,
+    "CINS Threat List": 37558,
+    "SSH Attacks": 12351,
     "malware_download": 34528,
     "Potassium": 25,
     "StrelaStealer": 3,
