@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-30T06:10:10.806258+00:00",
-  "last_updated_formatted": "Dec 30, 2026 06:10 UTC",
+  "last_updated": "2026-12-30T19:27:29.628254+00:00",
+  "last_updated_formatted": "Dec 30, 2026 19:27 UTC",
   "period": "Last 7 days",
   "provenance": "Aggregated dark web extortion notices via Ransomware.live telemetry",
   "verification_note": "Disclosures reflect claimed victim notices published by ransomware groups on dark web leak sites and aggregated via Ransomware.live. These notices are not independently verified breaches.",
-  "total_groups": 46,
+  "total_groups": 43,
   "total_victims": 200,
-  "disclosures_24h": 57,
-  "disclosures_today": 8,
+  "disclosures_24h": 41,
+  "disclosures_today": 31,
   "top_threat_actor": "N0N",
   "top_target_sector": "Manufacturing",
-  "top_target_sector_sub": "15 disclosures (42% unclassified)",
+  "top_target_sector_sub": "11 disclosures (42% unclassified)",
   "sector_coverage": {
     "total_records": 200,
-    "classified_count": 116,
-    "unclassified_count": 84,
-    "unclassified_percent": 42.0
+    "classified_count": 115,
+    "unclassified_count": 85,
+    "unclassified_percent": 42.5
   },
   "groups": [
     {
@@ -32,7 +32,7 @@
           "country": "United States",
           "country_code": "US",
           "sector": "Health Insurance",
-          "domain": null,
+          "domain": "bcbsil.com",
           "status": "NOT PAID — EXPOSED",
           "description_snippet": "health insurance · United States | Member records of a health insurer including full names, dates of birth, addresses, phone numbers and email addresses; Claim records with patient names, service date",
           "source": "ransomware.live/rss"
@@ -47,7 +47,7 @@
           "country": "United States",
           "country_code": "US",
           "sector": "Health Insurance",
-          "domain": null,
+          "domain": "azblue.com",
           "status": "NOT PAID — EXPOSED",
           "description_snippet": "health insurance · United States | Member records of a health insurer including full names, dates of birth, home addresses, phone numbers, subscriber IDs and member numbers; Claim records with claim n",
           "source": "ransomware.live/rss"
@@ -62,7 +62,7 @@
           "country": "United States",
           "country_code": "US",
           "sector": "Health Insurance",
-          "domain": null,
+          "domain": "bcbstx.com",
           "status": "NOT PAID — EXPOSED",
           "description_snippet": "health insurance · United States | A member record of a health insurer including full name, date of birth, member ID, subscriber ID, group and plan; A preferred contact record with email address, mobi",
           "source": "ransomware.live/rss"
@@ -92,7 +92,7 @@
           "country": "United States",
           "country_code": "US",
           "sector": "Health Insurance",
-          "domain": null,
+          "domain": "bcbsmt.com",
           "status": "NOT PAID — EXPOSED",
           "description_snippet": "health insurance · United States | Member records of a health insurer including full names, dates of birth, member ID numbers, group numbers and postal addresses; Medical claim records with provider n",
           "source": "ransomware.live/rss"
@@ -1026,8 +1026,83 @@
     },
     {
       "name": "Qilin",
-      "count": 18,
+      "count": 22,
       "victims": [
+        {
+          "id": "adf8cc9fa51e",
+          "group_name": "Qilin",
+          "victim_name": "Inner Net",
+          "discovered": "2026-12-30T18:24:21+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/SW5uZXIgTmV0QHFpbGlu",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "N/A",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "4dc064784409",
+          "group_name": "Qilin",
+          "victim_name": "Berger Logistik",
+          "discovered": "2026-12-30T18:23:43+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/QmVyZ2VyIExvZ2lzdGlrQHFpbGlu",
+          "country": "Germany",
+          "country_code": "DE",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "N/A",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "1676c81a7a71",
+          "group_name": "Qilin",
+          "victim_name": "Amerilodge Group",
+          "discovered": "2026-12-30T18:23:06+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/QW1lcmlsb2RnZSBHcm91cEBxaWxpbg",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "N/A",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "eb2a1a841d8d",
+          "group_name": "Qilin",
+          "victim_name": "National Beverage",
+          "discovered": "2026-12-30T18:22:27+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/TmF0aW9uYWwgQmV2ZXJhZ2VAcWlsaW4",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "N/A",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "f3f017d57b3e",
+          "group_name": "Qilin",
+          "victim_name": "Carmel Catholic High School",
+          "discovered": "2026-12-30T13:33:50+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/Q2FybWVsIENhdGhvbGljIEhpZ2ggU2Nob29sQHFpbGlu",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "N/A",
+          "source": "ransomware.live/rss"
+        },
         {
           "id": "46219da59230",
           "group_name": "Qilin",
@@ -1282,21 +1357,6 @@
           "status": null,
           "description_snippet": "N/A",
           "source": "ransomware.live/rss"
-        },
-        {
-          "id": "d4b26c449f76",
-          "group_name": "Qilin",
-          "victim_name": "JPaulJones™",
-          "discovered": "2026-12-27T10:31:06+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/SlBhdWxKb25lc-KEokBxaWxpbg",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "N/A",
-          "source": "ransomware.live/rss"
         }
       ],
       "industries": [
@@ -1333,17 +1393,17 @@
       "trend": "up",
       "trend_label": "Accelerating",
       "recent_velocity": {
-        "last_3_days": 18,
+        "last_3_days": 22,
         "prior_3_days": 0
       },
       "daily_counts": [
         0,
         0,
         0,
-        11,
+        10,
         1,
         6,
-        0
+        5
       ],
       "daily_labels": [
         "2026-12-24",
@@ -1354,8 +1414,8 @@
         "2026-12-29",
         "2026-12-30"
       ],
-      "first_seen": "2026-12-27T10:31:06+00:00",
-      "last_seen": "2026-12-29T19:55:34+00:00"
+      "first_seen": "2026-12-27T10:32:09+00:00",
+      "last_seen": "2026-12-30T18:24:21+00:00"
     },
     {
       "name": "Thegentlemen",
@@ -1604,6 +1664,206 @@
       "last_seen": "2026-12-29T15:08:12+00:00"
     },
     {
+      "name": "Red John",
+      "count": 10,
+      "victims": [
+        {
+          "id": "c18516651383",
+          "group_name": "Red john",
+          "victim_name": "Exodus",
+          "discovered": "2026-12-30T18:07:35+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/RXhvZHVzQFJlZCBKb2hu",
+          "country": null,
+          "country_code": null,
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "[RJ-016] We did not reach out to Exodus because we do not think this data is worth much to people other than researchers and blockchain analysts.\n855,855 orders, 2017-09-27 to 2026-12-26\n751,223 compl",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "bf359e0ee8b2",
+          "group_name": "Red john",
+          "victim_name": "RJ-007 Redacted",
+          "discovered": "2026-12-30T10:03:17+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/UkotMDA3IFJlZGFjdGVkQFJlZCBKb2hu",
+          "country": null,
+          "country_code": null,
+          "sector": "Other",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Sector: Safety / Compliance",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "2d2a2a776442",
+          "group_name": "Red john",
+          "victim_name": "RJ-013 Redacted",
+          "discovered": "2026-12-30T10:02:44+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/UkotMDEzIFJlZGFjdGVkQFJlZCBKb2hu",
+          "country": null,
+          "country_code": null,
+          "sector": "Professional Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Sector: Accounting Software",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "549a5dac9928",
+          "group_name": "Red john",
+          "victim_name": "RJ-014 Redacted",
+          "discovered": "2026-12-30T10:02:12+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/UkotMDE0IFJlZGFjdGVkQFJlZCBKb2hu",
+          "country": null,
+          "country_code": null,
+          "sector": "Financial Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Sector: Title Insurance / Escrow",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "e5c3791ad699",
+          "group_name": "Red john",
+          "victim_name": "RJ-015 Redacted",
+          "discovered": "2026-12-30T10:01:39+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/UkotMDE1IFJlZGFjdGVkQFJlZCBKb2hu",
+          "country": null,
+          "country_code": null,
+          "sector": "Financial Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Sector: Wealth Management",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "1fdef0b13799",
+          "group_name": "Red john",
+          "victim_name": "Profex",
+          "discovered": "2026-12-30T10:01:07+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/UHJvZmV4QFJlZCBKb2hu",
+          "country": null,
+          "country_code": null,
+          "sector": "Healthcare",
+          "domain": "profex.com",
+          "status": null,
+          "description_snippet": "[RJ-008] We've reached out to Profex in the past, they did not respond. They now have 30 days left to reply before their data is posted.\n347 employee records, 113,114 account rows, 25,589 doctor recor",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "6fe865e25da1",
+          "group_name": "Red john",
+          "victim_name": "Chiesi",
+          "discovered": "2026-12-30T10:00:32+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/Q2hpZXNpQFJlZCBKb2hu",
+          "country": "Italy",
+          "country_code": "IT",
+          "sector": "Healthcare",
+          "domain": "chiesi.com",
+          "status": null,
+          "description_snippet": "[RJ-009] We've reached out to Chiesi in the past, they did not respond. They now have 30 days left to reply before their data is posted.\n1,787 employee records, 43,818 HCP account rows, 741 doctor mob",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "c9086734acb7",
+          "group_name": "Red john",
+          "victim_name": "AstraZeneca",
+          "discovered": "2026-12-30T09:59:57+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/QXN0cmFaZW5lY2FAUmVkIEpvaG4",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "sector": "Healthcare",
+          "domain": "astrazeneca.com",
+          "status": null,
+          "description_snippet": "[RJ-010] We've reached out to AstraZeneca in the past, they did not respond. They now have 30 days left to reply before their data is posted.\n19,052 field-force staff records, 75,228 meeting attendee ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "2e866f909fa0",
+          "group_name": "Red john",
+          "victim_name": "Takeda",
+          "discovered": "2026-12-30T09:59:23+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/VGFrZWRhQFJlZCBKb2hu",
+          "country": "Japan",
+          "country_code": "JP",
+          "sector": "Healthcare",
+          "domain": "takeda.com",
+          "status": null,
+          "description_snippet": "[RJ-011] We've reached out to Takeda in the past, they did not respond. They now have 30 days left to reply before their data is posted.\n106,704 doctor records, 9,015 personnel records, 20 CRM admin a",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "0197eeaeb894",
+          "group_name": "Red john",
+          "victim_name": "Sanofi",
+          "discovered": "2026-12-30T09:58:48+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/U2Fub2ZpQFJlZCBKb2hu",
+          "country": "France",
+          "country_code": "FR",
+          "sector": "Healthcare",
+          "domain": "sanofi.com",
+          "status": null,
+          "description_snippet": "[RJ-012] We've reached out to Sanofi in the past, they did not respond. They now have 30 days left to reply before their data is posted.\n42,625 core employee rows, 11,674 HR snapshot rows, 9 CRM admin",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Financial Services",
+        "Healthcare",
+        "Other",
+        "Professional Services"
+      ],
+      "countries": [
+        "France",
+        "Italy",
+        "Japan",
+        "United Kingdom"
+      ],
+      "country_codes": [
+        "FR",
+        "GB",
+        "IT",
+        "JP"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 10,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10
+      ],
+      "daily_labels": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30T09:58:48+00:00",
+      "last_seen": "2026-12-30T18:07:35+00:00"
+    },
+    {
       "name": "Gunra",
       "count": 8,
       "victims": [
@@ -1616,8 +1876,8 @@
           "post_url": "https://www.ransomware.live/id/THVjaW5vdmFAZ3VucmE",
           "country": "South Korea",
           "country_code": "KR",
-          "sector": "Manufacturing",
-          "domain": "lucinova.com",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "Sector: Automotive Parts Manufacturing | Revenue: US$ 100,000,000",
           "source": "ransomware.live/rss"
@@ -1631,8 +1891,8 @@
           "post_url": "https://www.ransomware.live/id/Q2FyZWVybmV0QGd1bnJh",
           "country": "South Korea",
           "country_code": "KR",
-          "sector": "Professional Services",
-          "domain": "careernet.co.kr",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "Sector: HR | Revenue: US$ 9,000,000",
           "source": "ransomware.live/rss"
@@ -1646,8 +1906,8 @@
           "post_url": "https://www.ransomware.live/id/V2lubml0ZXhAZ3VucmE",
           "country": "Hong Kong",
           "country_code": "HK",
-          "sector": "Manufacturing",
-          "domain": "winnitex.com",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "Sector: Manufacturing | Revenue: US$ 600,000,000",
           "source": "ransomware.live/rss"
@@ -1661,7 +1921,7 @@
           "post_url": "https://www.ransomware.live/id/VWtub3dib29rc0BndW5yYQ",
           "country": "South Korea",
           "country_code": "KR",
-          "sector": "Education",
+          "sector": null,
           "domain": null,
           "status": null,
           "description_snippet": "Sector: Book Publishing | Revenue: US$ 5,000,000",
@@ -1676,8 +1936,8 @@
           "post_url": "https://www.ransomware.live/id/VGV1dG8gQmF1ZWxlbWVudGUgR21iSEBndW5yYQ",
           "country": "Germany",
           "country_code": "DE",
-          "sector": "Manufacturing",
-          "domain": "teuto-tueren.de",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "Sector: Building materials | Revenue: US$ 5,000,000",
           "source": "ransomware.live/rss"
@@ -1691,8 +1951,8 @@
           "post_url": "https://www.ransomware.live/id/QU1CQVNTQURPUiBUT1VSUyAmIFRSQVZFTFNAZ3VucmE",
           "country": "India",
           "country_code": "IN",
-          "sector": "Transportation",
-          "domain": "ambassadortours.in",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "Sector: vehicle rental service provider | Revenue: US$ 50,000,000",
           "source": "ransomware.live/rss"
@@ -1706,8 +1966,8 @@
           "post_url": "https://www.ransomware.live/id/VyZCIFRlY2hub2xvZ3kgTHRkLkBndW5yYQ",
           "country": "Taiwan",
           "country_code": "TW",
-          "sector": "Manufacturing",
-          "domain": "wnbtech.com",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "Sector: Manufacturing / EMS supply chain | Revenue: US$ 80,000,000",
           "source": "ransomware.live/rss"
@@ -1721,19 +1981,14 @@
           "post_url": "https://www.ransomware.live/id/Qmxva2xhbmQgQ29sZHN0b3Jlc0BndW5yYQ",
           "country": "Netherlands",
           "country_code": "NL",
-          "sector": "Transportation",
-          "domain": "bloklandcoldstores.com",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "Sector: Cold Chain Logistics and Warehousing | Revenue: US$ 6,000,000",
           "source": "ransomware.live/rss"
         }
       ],
-      "industries": [
-        "Education",
-        "Manufacturing",
-        "Professional Services",
-        "Transportation"
-      ],
+      "industries": [],
       "countries": [
         "Germany",
         "Hong Kong",
@@ -1942,6 +2197,308 @@
       "last_seen": "2026-12-27T10:50:12+00:00"
     },
     {
+      "name": "Rhysida",
+      "count": 7,
+      "victims": [
+        {
+          "id": "f09ae038d530",
+          "group_name": "Rhysida",
+          "victim_name": "Waller County Sheriff Office",
+          "discovered": "2026-12-30T15:03:25+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/V2FsbGVyIENvdW50eSBTaGVyaWZmIE9mZmljZUByaHlzaWRh",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Government & Defense",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Waller County Sheriff Office 7,897 inmates,  11,131 arrests 5,735 SSNs, 6,630 DLs, 24,522 mugshots 161 employees: personal cells, home addresses, TCOLE 133,471 911 records: name, phone, address, geolo",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "8cc2851aa3ba",
+          "group_name": "Rhysida",
+          "victim_name": "Greater Miami Convention & Visitors Bureau",
+          "discovered": "2026-12-29T19:56:31+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/R3JlYXRlciBNaWFtaSBDb252ZW50aW9uICYgVmlzaXRvcnMgQnVyZWF1QHJoeXNpZGE",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Hospitality",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Greater Miami Convention & Visitors Bureau 8 Exchange OST files, more than 17,000 messagesextracted from five mailboxes (Dec 2025 - Dec 2026)2 live SQL databases, 5 Sage system databasesSage 300 ERP, ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "8c0e43012fed",
+          "group_name": "Rhysida",
+          "victim_name": "Quinault Indian Nation",
+          "discovered": "2026-12-29T17:27:49+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/UXVpbmF1bHQgSW5kaWFuIE5hdGlvbkByaHlzaWRh",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Government & Defense",
+          "domain": "quinaultindiannation.com",
+          "status": null,
+          "description_snippet": "Quinault Indian Nation 712.897 files, 1.25 TBTGA (Tribal Gaming Agency): 130,688 files - 2025-2026 WSGC audits, the casino incident register with about 3,000 cases, surveillance reports, employee and ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "9912a75c5c75",
+          "group_name": "Rhysida",
+          "victim_name": "Marcali",
+          "discovered": "2026-12-29T11:35:20+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/TWFyY2FsaUByaHlzaWRh",
+          "country": "Colombia",
+          "country_code": "CO",
+          "sector": "Retail & E-Commerce",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Marcali Files: 692,276, 393.48 GB1. The full customer base: a Quiter database dump with orders and invoices holding name, cedula, phone, mobile, e-mail, date of birth, city, model, price, financed amo",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "7496030cd014",
+          "group_name": "Rhysida",
+          "victim_name": "Bedford Swan Hotel and Thermal Spa",
+          "discovered": "2026-12-27T16:13:24+00:00",
+          "discovered_date": "2026-12-27",
+          "post_url": "https://www.ransomware.live/id/QmVkZm9yZCBTd2FuIEhvdGVsIGFuZCBUaGVybWFsIFNwYUByaHlzaWRh",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "sector": "Hospitality",
+          "domain": "bedfordswanhotel.co.uk",
+          "status": null,
+          "description_snippet": "Bedford Swan Hotel and Thermal Spa Bedford Swan Hotel and Thermal Spa is a 4-star, Grade II* listed riverside hotel on The Embankment overlooking the Great Ouse River in Bedford, England, pairing 1794",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "0acda7978c61",
+          "group_name": "Rhysida",
+          "victim_name": "Carlisle High School",
+          "discovered": "2026-12-27T13:19:47+00:00",
+          "discovered_date": "2026-12-27",
+          "post_url": "https://www.ransomware.live/id/Q2FybGlzbGUgSGlnaCBTY2hvb2xAcmh5c2lkYQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Carlisle High School Carlisle Indians is an educational institution that provides a range of services including food services, nursing, and fine arts programs.    More",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "3890be8eca88",
+          "group_name": "Rhysida",
+          "victim_name": "St Cecelia Interparochial Catholic School",
+          "discovered": "2026-12-27T10:41:37+00:00",
+          "discovered_date": "2026-12-27",
+          "post_url": "https://www.ransomware.live/id/U3QgQ2VjZWxpYSBJbnRlcnBhcm9jaGlhbCBDYXRob2xpYyBTY2hvb2xAcmh5c2lkYQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "St Cecelia Interparochial Catholic School St. Cecelia Interparochial Catholic School, located in Clearwater, Florida, provides an academically rigorous and globally focused education for children from",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Government & Defense",
+        "Hospitality",
+        "Retail & E-Commerce"
+      ],
+      "countries": [
+        "Colombia",
+        "United Kingdom",
+        "United States"
+      ],
+      "country_codes": [
+        "CO",
+        "GB",
+        "US"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 7,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        1
+      ],
+      "daily_labels": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-27T10:41:37+00:00",
+      "last_seen": "2026-12-30T15:03:25+00:00"
+    },
+    {
+      "name": "Exodus",
+      "count": 7,
+      "victims": [
+        {
+          "id": "ff39cc98547c",
+          "group_name": "Exodus",
+          "victim_name": "Softok2",
+          "discovered": "2026-12-30T07:53:04+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/U29mdG9rMkBFeG9kdXM",
+          "country": "Mexico",
+          "country_code": "MX",
+          "sector": "Technology",
+          "domain": null,
+          "status": null,
+          "description_snippet": "se ah logrado acceder a los servidores de la empresa desarolladora \"softok\",no tienen datos de valor asi que decidimos modificar la mayoria de subdominios que manejan: bookstand.softok2.com bvm2-stage",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "7507f1228ae4",
+          "group_name": "Exodus",
+          "victim_name": "DTN CHIAPAS",
+          "discovered": "2026-12-27T10:53:43+00:00",
+          "discovered_date": "2026-12-27",
+          "post_url": "https://www.ransomware.live/id/RFROIENISUFQQVNARXhvZHVz",
+          "country": "Mexico",
+          "country_code": "MX",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "se logro subir una webshell pudiendo ejecutar comandos en dtn chiapas.",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "7e3d7dab4acc",
+          "group_name": "Exodus",
+          "victim_name": "SIA CCG UNAM",
+          "discovered": "2026-12-27T10:53:24+00:00",
+          "discovered_date": "2026-12-27",
+          "post_url": "https://www.ransomware.live/id/U0lBIENDRyBVTkFNQEV4b2R1cw",
+          "country": "Mexico",
+          "country_code": "MX",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "se logro obtener una webshell en sia unam.",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "3b8a6fa3eddd",
+          "group_name": "Exodus",
+          "victim_name": "SIIA UABC",
+          "discovered": "2026-12-27T10:53:05+00:00",
+          "discovered_date": "2026-12-27",
+          "post_url": "https://www.ransomware.live/id/U0lJQSBVQUJDQEV4b2R1cw",
+          "country": "Mexico",
+          "country_code": "MX",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "se logro un acceso via webshell al Sistema Integral de Información Institucional.",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "c12ee49f9a60",
+          "group_name": "Exodus",
+          "victim_name": "CONSULTADEUDA LANUS GOB ARG",
+          "discovered": "2026-12-27T10:52:46+00:00",
+          "discovered_date": "2026-12-27",
+          "post_url": "https://www.ransomware.live/id/Q09OU1VMVEFERVVEQSBMQU5VUyBHT0IgQVJHQEV4b2R1cw",
+          "country": "Argentina",
+          "country_code": "AR",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "se logro acceder al sistema de consultadeudas de lanus del gobierno argentino via webshell.",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "ff2d56facaf1",
+          "group_name": "Exodus",
+          "victim_name": "CONCURSOS UFMT BR",
+          "discovered": "2026-12-27T10:52:25+00:00",
+          "discovered_date": "2026-12-27",
+          "post_url": "https://www.ransomware.live/id/Q09OQ1VSU09TIFVGTVQgQlJARXhvZHVz",
+          "country": "Brazil",
+          "country_code": "BR",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "se logro entrar al sistema de concursos ufmt brasil via webshell.",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "2c2e3fcfbed5",
+          "group_name": "Exodus",
+          "victim_name": "CFDI PUEBLA",
+          "discovered": "2026-12-27T10:52:06+00:00",
+          "discovered_date": "2026-12-27",
+          "post_url": "https://www.ransomware.live/id/Q0ZESSBQVUVCTEFARXhvZHVz",
+          "country": "Mexico",
+          "country_code": "MX",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "hemos accedido a su servidor,su informacion es nula,un poco mala para nuestro gusto asi que decidimos no complicarnos y mejor solo modificar un poco sus archivos,ya saben por las risas, felices fiesta",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Technology"
+      ],
+      "countries": [
+        "Argentina",
+        "Brazil",
+        "Mexico"
+      ],
+      "country_codes": [
+        "AR",
+        "BR",
+        "MX"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 7,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        1
+      ],
+      "daily_labels": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-27T10:52:06+00:00",
+      "last_seen": "2026-12-30T07:53:04+00:00"
+    },
+    {
       "name": "X Corp",
       "count": 7,
       "victims": [
@@ -2086,289 +2643,6 @@
       "last_seen": "2026-12-27T11:07:35+00:00"
     },
     {
-      "name": "Vantacore",
-      "count": 7,
-      "victims": [
-        {
-          "id": "e4097289d8ca",
-          "group_name": "Vantacore",
-          "victim_name": "Jodasexpoim",
-          "discovered": "2026-12-27T01:07:31+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/Sm9kYXNleHBvaW1AVmFudGFjb3Jl",
-          "country": "India",
-          "country_code": "IN",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Company documents.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "2d9112b651e5",
-          "group_name": "Vantacore",
-          "victim_name": "Dnkom",
-          "discovered": "2026-12-27T01:06:10+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/RG5rb21AVmFudGFjb3Jl",
-          "country": null,
-          "country_code": "RU",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Customer database (full names, addresses, phone numbers) and employee database.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "7a07457a420c",
-          "group_name": "Vantacore",
-          "victim_name": "Comandor",
-          "discovered": "2026-12-27T01:04:49+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/Q29tYW5kb3JAVmFudGFjb3Jl",
-          "country": null,
-          "country_code": "RU",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Financial Documents",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "055a37a12f83",
-          "group_name": "Vantacore",
-          "victim_name": "Sngp.com",
-          "discovered": "2026-12-27T01:04:13+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/U25ncC5jb21AVmFudGFjb3Jl",
-          "country": null,
-          "country_code": "RU",
-          "sector": null,
-          "domain": "sngp.com",
-          "status": null,
-          "description_snippet": "Financial and confidential company documents.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "ff729d7dd73e",
-          "group_name": "Vantacore",
-          "victim_name": "Sintek-NN",
-          "discovered": "2026-12-27T01:03:37+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/U2ludGVrLU5OQFZhbnRhY29yZQ",
-          "country": null,
-          "country_code": "RU",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Internal documents, etc.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "e9a0f1e948ae",
-          "group_name": "Vantacore",
-          "victim_name": "Akom",
-          "discovered": "2026-12-27T01:03:01+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/QWtvbUBWYW50YWNvcmU",
-          "country": null,
-          "country_code": "RU",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Internal documents, etc.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "043d39904cc5",
-          "group_name": "Vantacore",
-          "victim_name": "ASCO",
-          "discovered": "2026-12-27T01:02:25+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/QVNDT0BWYW50YWNvcmU",
-          "country": null,
-          "country_code": "RU",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Internal financial documents, employee work documents, and so on.",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [],
-      "countries": [
-        "India"
-      ],
-      "country_codes": [
-        "IN",
-        "RU"
-      ],
-      "trend": "up",
-      "trend_label": "Accelerating",
-      "recent_velocity": {
-        "last_3_days": 7,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        7,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-27T01:02:25+00:00",
-      "last_seen": "2026-12-27T01:07:31+00:00"
-    },
-    {
-      "name": "Rhysida",
-      "count": 6,
-      "victims": [
-        {
-          "id": "8cc2851aa3ba",
-          "group_name": "Rhysida",
-          "victim_name": "Greater Miami Convention & Visitors Bureau",
-          "discovered": "2026-12-29T19:56:31+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/R3JlYXRlciBNaWFtaSBDb252ZW50aW9uICYgVmlzaXRvcnMgQnVyZWF1QHJoeXNpZGE",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Hospitality",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Greater Miami Convention & Visitors Bureau 8 Exchange OST files, more than 17,000 messagesextracted from five mailboxes (Dec 2025 - Dec 2026)2 live SQL databases, 5 Sage system databasesSage 300 ERP, ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "8c0e43012fed",
-          "group_name": "Rhysida",
-          "victim_name": "Quinault Indian Nation",
-          "discovered": "2026-12-29T17:27:49+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/UXVpbmF1bHQgSW5kaWFuIE5hdGlvbkByaHlzaWRh",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Government & Defense",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Quinault Indian Nation 712.897 files, 1.25 TBTGA (Tribal Gaming Agency): 130,688 files - 2025-2026 WSGC audits, the casino incident register with about 3,000 cases, surveillance reports, employee and ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "9912a75c5c75",
-          "group_name": "Rhysida",
-          "victim_name": "Marcali",
-          "discovered": "2026-12-29T11:35:20+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/TWFyY2FsaUByaHlzaWRh",
-          "country": "Colombia",
-          "country_code": "CO",
-          "sector": "Retail & E-Commerce",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Marcali Files: 692,276, 393.48 GB1. The full customer base: a Quiter database dump with orders and invoices holding name, cedula, phone, mobile, e-mail, date of birth, city, model, price, financed amo",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "7496030cd014",
-          "group_name": "Rhysida",
-          "victim_name": "Bedford Swan Hotel and Thermal Spa",
-          "discovered": "2026-12-27T16:13:24+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/QmVkZm9yZCBTd2FuIEhvdGVsIGFuZCBUaGVybWFsIFNwYUByaHlzaWRh",
-          "country": "United Kingdom",
-          "country_code": "GB",
-          "sector": "Hospitality",
-          "domain": "bedfordswanhotel.co.uk",
-          "status": null,
-          "description_snippet": "Bedford Swan Hotel and Thermal Spa Bedford Swan Hotel and Thermal Spa is a 4-star, Grade II* listed riverside hotel on The Embankment overlooking the Great Ouse River in Bedford, England, pairing 1794",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "0acda7978c61",
-          "group_name": "Rhysida",
-          "victim_name": "Carlisle High School",
-          "discovered": "2026-12-27T13:19:47+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/Q2FybGlzbGUgSGlnaCBTY2hvb2xAcmh5c2lkYQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Education",
-          "domain": "carlisleindians.org",
-          "status": null,
-          "description_snippet": "Carlisle High School Carlisle Indians is an educational institution that provides a range of services including food services, nursing, and fine arts programs.    More",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "3890be8eca88",
-          "group_name": "Rhysida",
-          "victim_name": "St Cecelia Interparochial Catholic School",
-          "discovered": "2026-12-27T10:41:37+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/U3QgQ2VjZWxpYSBJbnRlcnBhcm9jaGlhbCBDYXRob2xpYyBTY2hvb2xAcmh5c2lkYQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Education",
-          "domain": "st-cecelia.org",
-          "status": null,
-          "description_snippet": "St Cecelia Interparochial Catholic School St. Cecelia Interparochial Catholic School, located in Clearwater, Florida, provides an academically rigorous and globally focused education for children from",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Education",
-        "Government & Defense",
-        "Hospitality",
-        "Retail & E-Commerce"
-      ],
-      "countries": [
-        "Colombia",
-        "United Kingdom",
-        "United States"
-      ],
-      "country_codes": [
-        "CO",
-        "GB",
-        "US"
-      ],
-      "trend": "up",
-      "trend_label": "Accelerating",
-      "recent_velocity": {
-        "last_3_days": 6,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        3,
-        0,
-        3,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-27T10:41:37+00:00",
-      "last_seen": "2026-12-29T19:56:31+00:00"
-    },
-    {
       "name": "Booba Project",
       "count": 6,
       "victims": [
@@ -2501,139 +2775,6 @@
       ],
       "first_seen": "2026-12-29T15:20:57+00:00",
       "last_seen": "2026-12-29T15:51:13+00:00"
-    },
-    {
-      "name": "Exodus",
-      "count": 6,
-      "victims": [
-        {
-          "id": "7507f1228ae4",
-          "group_name": "Exodus",
-          "victim_name": "DTN CHIAPAS",
-          "discovered": "2026-12-27T10:53:43+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/RFROIENISUFQQVNARXhvZHVz",
-          "country": "Mexico",
-          "country_code": "MX",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "se logro subir una webshell pudiendo ejecutar comandos en dtn chiapas.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "7e3d7dab4acc",
-          "group_name": "Exodus",
-          "victim_name": "SIA CCG UNAM",
-          "discovered": "2026-12-27T10:53:24+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/U0lBIENDRyBVTkFNQEV4b2R1cw",
-          "country": "Mexico",
-          "country_code": "MX",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "se logro obtener una webshell en sia unam.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "3b8a6fa3eddd",
-          "group_name": "Exodus",
-          "victim_name": "SIIA UABC",
-          "discovered": "2026-12-27T10:53:05+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/U0lJQSBVQUJDQEV4b2R1cw",
-          "country": "Mexico",
-          "country_code": "MX",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "se logro un acceso via webshell al Sistema Integral de Información Institucional.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "c12ee49f9a60",
-          "group_name": "Exodus",
-          "victim_name": "CONSULTADEUDA LANUS GOB ARG",
-          "discovered": "2026-12-27T10:52:46+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/Q09OU1VMVEFERVVEQSBMQU5VUyBHT0IgQVJHQEV4b2R1cw",
-          "country": "Argentina",
-          "country_code": "AR",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "se logro acceder al sistema de consultadeudas de lanus del gobierno argentino via webshell.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "ff2d56facaf1",
-          "group_name": "Exodus",
-          "victim_name": "CONCURSOS UFMT BR",
-          "discovered": "2026-12-27T10:52:25+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/Q09OQ1VSU09TIFVGTVQgQlJARXhvZHVz",
-          "country": "Brazil",
-          "country_code": "BR",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "se logro entrar al sistema de concursos ufmt brasil via webshell.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "2c2e3fcfbed5",
-          "group_name": "Exodus",
-          "victim_name": "CFDI PUEBLA",
-          "discovered": "2026-12-27T10:52:06+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/Q0ZESSBQVUVCTEFARXhvZHVz",
-          "country": "Mexico",
-          "country_code": "MX",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "hemos accedido a su servidor,su informacion es nula,un poco mala para nuestro gusto asi que decidimos no complicarnos y mejor solo modificar un poco sus archivos,ya saben por las risas, felices fiesta",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [],
-      "countries": [
-        "Argentina",
-        "Brazil",
-        "Mexico"
-      ],
-      "country_codes": [
-        "AR",
-        "BR",
-        "MX"
-      ],
-      "trend": "up",
-      "trend_label": "Accelerating",
-      "recent_velocity": {
-        "last_3_days": 6,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        6,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-27T10:52:06+00:00",
-      "last_seen": "2026-12-27T10:53:43+00:00"
     },
     {
       "name": "Play",
@@ -2986,93 +3127,80 @@
       "last_seen": "2026-12-27T10:58:05+00:00"
     },
     {
-      "name": "Team13",
-      "count": 4,
+      "name": "Kodot",
+      "count": 3,
       "victims": [
         {
-          "id": "0b526fb3fcd4",
-          "group_name": "Team13",
-          "victim_name": "ORIX Asia Capital Limited",
-          "discovered": "2026-12-27T01:14:53+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/T1JJWCBBc2lhIENhcGl0YWwgTGltaXRlZEBUZWFtMTM",
-          "country": "Hong Kong",
-          "country_code": "HK",
-          "sector": null,
-          "domain": null,
+          "id": "8634075343d1",
+          "group_name": "Kodot",
+          "victim_name": "moveciti.com",
+          "discovered": "2026-12-30T10:55:53+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/bW92ZWNpdGkuY29tQEtvZG90",
+          "country": "Brazil",
+          "country_code": "BR",
+          "sector": "Transportation",
+          "domain": "moveciti.com",
           "status": null,
-          "description_snippet": "ORIX Asia Capital is a leading global strategic investment institution and the principal investment platform of Japan’s ORIX Group in the Asian region. Backed by a global conglomerate managing over US",
+          "description_snippet": "Moveciti.com is a digital urban mobility and transportation technology platform designed to make everyday travel more convenient, accessible, and efficient. It provides transportation-related services",
           "source": "ransomware.live/rss"
         },
         {
-          "id": "13440fdb9897",
-          "group_name": "Team13",
-          "victim_name": "Shanghai EZI Information System",
-          "discovered": "2026-12-27T01:14:16+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/U2hhbmdoYWkgRVpJIEluZm9ybWF0aW9uIFN5c3RlbUBUZWFtMTM",
-          "country": "China",
-          "country_code": "CN",
-          "sector": null,
-          "domain": null,
+          "id": "62ff13b2ee9e",
+          "group_name": "Kodot",
+          "victim_name": "interior.gov.kh",
+          "discovered": "2026-12-30T10:55:33+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/aW50ZXJpb3IuZ292LmtoQEtvZG90",
+          "country": null,
+          "country_code": "KH",
+          "sector": "Government & Defense",
+          "domain": "interior.gov.kh",
           "status": null,
-          "description_snippet": "Shanghai EZI Information Systems Co. Ltd operates as a professional IT infrastructure and enterprise application integration services provider based in Shanghai, China. The company specializes in deli",
+          "description_snippet": "Cambodia’s Ministry of Interior, providing public access to government information, official announcements, administrative services, and updates on national security, local governance, and public admi",
           "source": "ransomware.live/rss"
         },
         {
-          "id": "906d70d4b94f",
-          "group_name": "Team13",
-          "victim_name": "HBN",
-          "discovered": "2026-12-27T01:13:38+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/SEJOQFRlYW0xMw",
-          "country": "China",
-          "country_code": "CN",
-          "sector": null,
-          "domain": null,
+          "id": "55841ae051c5",
+          "group_name": "Kodot",
+          "victim_name": "mpwt.gov.kh",
+          "discovered": "2026-12-30T10:55:13+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q",
+          "country": null,
+          "country_code": "KH",
+          "sector": "Government & Defense",
+          "domain": "mpwt.gov.kh",
           "status": null,
-          "description_snippet": "Shenzhen Hujia Technology is a major Chinese beauty technology group based in Shenzhen, China, best known as the creator and owner of the popular functional skincare brand HBN (Honeymate Beauty Natura",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "1ef0ed858087",
-          "group_name": "Team13",
-          "victim_name": "ChemPartner",
-          "discovered": "2026-12-27T01:13:03+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/Q2hlbVBhcnRuZXJAVGVhbTEz",
-          "country": "China",
-          "country_code": "CN",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "ChemPartner PharmaTech Co., Ltd. is a China-based biotechnology company specializing in end-to-end pharmaceutical research, development, and manufacturing outsourcing (CRO/CDMO) alongside microbiome-b",
+          "description_snippet": "Cambodia’s Ministry of Public Works and Transport. It provides information, news, and online services related to vehicle registration, driving licenses, transportation, road infrastructure, and public",
           "source": "ransomware.live/rss"
         }
       ],
-      "industries": [],
+      "industries": [
+        "Government & Defense",
+        "Transportation"
+      ],
       "countries": [
-        "China",
-        "Hong Kong"
+        "Brazil"
       ],
       "country_codes": [
-        "CN",
-        "HK"
+        "BR",
+        "KH"
       ],
       "trend": "up",
       "trend_label": "Accelerating",
       "recent_velocity": {
-        "last_3_days": 4,
+        "last_3_days": 3,
         "prior_3_days": 0
       },
       "daily_counts": [
         0,
         0,
         0,
-        4,
         0,
         0,
-        0
+        0,
+        3
       ],
       "daily_labels": [
         "2026-12-24",
@@ -3083,8 +3211,8 @@
         "2026-12-29",
         "2026-12-30"
       ],
-      "first_seen": "2026-12-27T01:13:03+00:00",
-      "last_seen": "2026-12-27T01:14:53+00:00"
+      "first_seen": "2026-12-30T10:55:13+00:00",
+      "last_seen": "2026-12-30T10:55:53+00:00"
     },
     {
       "name": "Nitrogen",
@@ -3171,76 +3299,63 @@
       "last_seen": "2026-12-27T11:08:22+00:00"
     },
     {
-      "name": "Exfs",
-      "count": 3,
+      "name": "Nullset",
+      "count": 2,
       "victims": [
         {
-          "id": "c7c691d72ec2",
-          "group_name": "Exfs",
-          "victim_name": "굿닥",
-          "discovered": "2026-12-27T01:40:46+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/6rW_64ulQEVYRlM",
-          "country": "South Korea",
-          "country_code": "KR",
+          "id": "8810f0902091",
+          "group_name": "Nullset",
+          "victim_name": "Origin Cranes Group Pty Ltd",
+          "discovered": "2026-12-30T11:59:34+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/T3JpZ2luIENyYW5lcyBHcm91cCBQdHkgTHRkQE51bGxTZXQ",
+          "country": "Australia",
+          "country_code": "AU",
           "sector": null,
           "domain": null,
           "status": null,
-          "description_snippet": "The group claims to have stolen 3.3GB of data from www.goodoc.co.kr.",
+          "description_snippet": "Origin Cranes Group Pty Ltd — crane hire / lifting — Australia\n\nPublished.\n\nA 145 GB archive spanning multiple years: client returns and BAS lodgements,\nTFN and ABN records, PAYG summaries and payroll",
           "source": "ransomware.live/rss"
         },
         {
-          "id": "954b4fce45ad",
-          "group_name": "Exfs",
-          "victim_name": "법무법인(유한) 현",
-          "discovered": "2026-12-27T01:40:15+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/67KV66y067KV7J24KOycoO2VnCkg7ZiEQEVYRlM",
-          "country": "South Korea",
-          "country_code": "KR",
+          "id": "65cf51013422",
+          "group_name": "Nullset",
+          "victim_name": "N.A.B Accounting and Tax Services",
+          "discovered": "2026-12-30T11:59:15+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/Ti5BLkIgQWNjb3VudGluZyBhbmQgVGF4IFNlcnZpY2VzQE51bGxTZXQ",
+          "country": "United States",
+          "country_code": "US",
           "sector": null,
           "domain": null,
           "status": null,
-          "description_snippet": "The group claims to have stolen 247GB of data from www.hyunlaw.co.kr.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "876067f09fef",
-          "group_name": "Exfs",
-          "victim_name": "신영",
-          "discovered": "2026-12-27T01:39:44+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/7Iug7JiBQEVYRlM",
-          "country": "South Korea",
-          "country_code": "KR",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "The group claims to have stolen 5.3TB of data from www.shym.co.kr.",
+          "description_snippet": "N.A.B Accounting and Tax Services LLC — cpa / tax prep — Texas, USA\n\nPublished.\n\nApproximately 412,000 Social Security numbers. Client tax returns across\nmultiple years, W-2 and 1099 batches, payroll ",
           "source": "ransomware.live/rss"
         }
       ],
       "industries": [],
       "countries": [
-        "South Korea"
+        "Australia",
+        "United States"
       ],
       "country_codes": [
-        "KR"
+        "AU",
+        "US"
       ],
-      "trend": "up",
-      "trend_label": "Accelerating",
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
       "recent_velocity": {
-        "last_3_days": 3,
+        "last_3_days": 2,
         "prior_3_days": 0
       },
       "daily_counts": [
         0,
         0,
         0,
-        3,
         0,
         0,
-        0
+        0,
+        2
       ],
       "daily_labels": [
         "2026-12-24",
@@ -3251,8 +3366,8 @@
         "2026-12-29",
         "2026-12-30"
       ],
-      "first_seen": "2026-12-27T01:39:44+00:00",
-      "last_seen": "2026-12-27T01:40:46+00:00"
+      "first_seen": "2026-12-30T11:59:15+00:00",
+      "last_seen": "2026-12-30T11:59:34+00:00"
     },
     {
       "name": "Obsoft",
@@ -3425,7 +3540,7 @@
           "post_url": "https://www.ransomware.live/id/YWVvbnNlbWkuY29tQG0zcng",
           "country": "United States",
           "country_code": "US",
-          "sector": "Technology",
+          "sector": null,
           "domain": "aeonsemi.com",
           "status": null,
           "description_snippet": "+1(650) 308-9669  , Aeonsemi specializes in high-performance mixed-signal and DSP-centric communication integrated circuits, focusing on innovations in Ethernet networking and timing solutions. Their ",
@@ -3433,8 +3548,7 @@
         }
       ],
       "industries": [
-        "Hospitality",
-        "Technology"
+        "Hospitality"
       ],
       "countries": [
         "Egypt",
@@ -3689,78 +3803,6 @@
       "last_seen": "2026-12-29T08:21:37+00:00"
     },
     {
-      "name": "Paradox",
-      "count": 2,
-      "victims": [
-        {
-          "id": "0971fd73df83",
-          "group_name": "Paradox",
-          "victim_name": "KKR",
-          "discovered": "2026-12-29T00:25:33+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/S0tSQFBhcmFkb3g",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Financial Services",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Final strike to meet our demands.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "84c93637574e",
-          "group_name": "Paradox",
-          "victim_name": "T** G****",
-          "discovered": "2026-12-27T04:56:32+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/VCoqIEcqKioqQFBhcmFkb3g",
-          "country": null,
-          "country_code": null,
-          "sector": "Not Found",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Final strike.",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Financial Services",
-        "Not Found"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "country_codes": [
-        "US"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 2,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-27T04:56:32+00:00",
-      "last_seen": "2026-12-29T00:25:33+00:00"
-    },
-    {
       "name": "Atlas",
       "count": 2,
       "victims": [
@@ -3830,63 +3872,46 @@
       "last_seen": "2026-12-28T19:43:06+00:00"
     },
     {
-      "name": "Osiris",
-      "count": 2,
+      "name": "Nothing",
+      "count": 1,
       "victims": [
         {
-          "id": "d0732336b90c",
-          "group_name": "Osiris",
-          "victim_name": "Burns & Bynum",
-          "discovered": "2026-12-28T11:43:37+00:00",
-          "discovered_date": "2026-12-28",
-          "post_url": "https://www.ransomware.live/id/QnVybnMgJiBCeW51bUBvc2lyaXM",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Professional Services",
-          "domain": "burnsbynum.com",
+          "id": "30b72ccc9c01",
+          "group_name": "Nothing",
+          "victim_name": "MIBA College",
+          "discovered": "2026-12-30T09:38:03+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/TUlCQSBDb2xsZWdlQE5vdGhpbmc",
+          "country": null,
+          "country_code": "MM",
+          "sector": "Education",
+          "domain": "mibacollege.com",
           "status": null,
-          "description_snippet": "Status: Countdown (publication 2027-01-01T11:06:04+00:00) | Country: United States | Revenue: $5,000,000 | Employees: 11-50",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "a0013890b496",
-          "group_name": "Osiris",
-          "victim_name": "Dosher Memorial Hospital",
-          "discovered": "2026-12-26T21:17:12+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/RG9zaGVyIE1lbW9yaWFsIEhvc3BpdGFsQG9zaXJpcw",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Status: Countdown (publication 2027-01-02T19:55:24+00:00) | Country: United States | Revenue: $33,800,000 | Employees: 201-500",
+          "description_snippet": "NOTHING operation compromising MIBA College (MIBA) student accounts, exposing personal information, academic records, and financial data.\n- 693 user records — full PII: name, email, phone, NRC, DOB, f",
           "source": "ransomware.live/rss"
         }
       ],
       "industries": [
-        "Professional Services"
+        "Education"
       ],
-      "countries": [
-        "United States"
-      ],
+      "countries": [],
       "country_codes": [
-        "US"
+        "MM"
       ],
       "trend": "insufficient_data",
       "trend_label": "Limited Data",
       "recent_velocity": {
-        "last_3_days": 2,
+        "last_3_days": 1,
         "prior_3_days": 0
       },
       "daily_counts": [
         0,
         0,
-        1,
         0,
-        1,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "daily_labels": [
         "2026-12-24",
@@ -3897,150 +3922,8 @@
         "2026-12-29",
         "2026-12-30"
       ],
-      "first_seen": "2026-12-26T21:17:12+00:00",
-      "last_seen": "2026-12-28T11:43:37+00:00"
-    },
-    {
-      "name": "Anubis",
-      "count": 2,
-      "victims": [
-        {
-          "id": "b9075b1cad4b",
-          "group_name": "Anubis",
-          "victim_name": "Conrad, Burnett, Norris, & Gordon, LLC",
-          "discovered": "2026-12-27T09:40:06+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/Q29ucmFkLCBCdXJuZXR0LCBOb3JyaXMsICYgR29yZG9uLCBMTENAYW51Ymlz",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Professional Services",
-          "domain": "cbngllc.com",
-          "status": null,
-          "description_snippet": "Years of financial history exposed.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "589da4327fdd",
-          "group_name": "Anubis",
-          "victim_name": "Darrois Villey Maillot Brochier",
-          "discovered": "2026-12-27T09:39:18+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/RGFycm9pcyBWaWxsZXkgTWFpbGxvdCBCcm9jaGllckBhbnViaXM",
-          "country": "France",
-          "country_code": "FR",
-          "sector": "Professional Services",
-          "domain": "darrois.com",
-          "status": null,
-          "description_snippet": "France's legal elite has a data breach.",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Professional Services"
-      ],
-      "countries": [
-        "France",
-        "United States"
-      ],
-      "country_codes": [
-        "FR",
-        "US"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 2,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-27T09:39:18+00:00",
-      "last_seen": "2026-12-27T09:40:06+00:00"
-    },
-    {
-      "name": "Redwire",
-      "count": 2,
-      "victims": [
-        {
-          "id": "ab71b821b78f",
-          "group_name": "Redwire",
-          "victim_name": "Blue Cross Blue Shield of North Dakota",
-          "discovered": "2026-12-26T20:29:19+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Status: Pending | Leak date: 2026-12-28 20:03 UTC\nBlue Cross Blue Shield of North Dakota is the state's largest health insurer and its Blue Cross Blue Shield licensee (bcbsnd.com, $1.7B revenue)\nWe ho",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "87029344ca39",
-          "group_name": "Redwire",
-          "victim_name": "Eating Recovery Center",
-          "discovered": "2026-12-26T20:28:43+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/RWF0aW5nIFJlY292ZXJ5IENlbnRlckBSZWR3aXJl",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "eatingrecoverycenter.com",
-          "status": null,
-          "description_snippet": "Status: Published | Leak date: 2026-12-28\nEating Recovery Center (ERC Pathlight) is the largest eating disorder treatment provider in the United States (eatingrecoverycenter.com)\nToday, we are leaking",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [],
-      "countries": [
-        "United States"
-      ],
-      "country_codes": [
-        "US"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 2,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-26T20:28:43+00:00",
-      "last_seen": "2026-12-26T20:29:19+00:00"
+      "first_seen": "2026-12-30T09:38:03+00:00",
+      "last_seen": "2026-12-30T09:38:03+00:00"
     },
     {
       "name": "Sub-Rosa",
@@ -4055,14 +3938,16 @@
           "post_url": "https://www.ransomware.live/id/U19fXyBMX19AU3ViLVJvc2E",
           "country": null,
           "country_code": null,
-          "sector": null,
+          "sector": "Not Found",
           "domain": null,
           "status": null,
           "description_snippet": "[AI generated] N/A\n\nI don't have reliable, verifiable information about a specific company referred to only as \"S___ L__\" since this appears to be a redacted or placeholder name. To provide an accurat",
           "source": "ransomware.live/rss"
         }
       ],
-      "industries": [],
+      "industries": [
+        "Not Found"
+      ],
       "countries": [],
       "country_codes": [],
       "trend": "insufficient_data",
@@ -4535,6 +4420,62 @@
       "last_seen": "2026-12-29T08:03:24+00:00"
     },
     {
+      "name": "Paradox",
+      "count": 1,
+      "victims": [
+        {
+          "id": "0971fd73df83",
+          "group_name": "Paradox",
+          "victim_name": "KKR",
+          "discovered": "2026-12-29T00:25:33+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/S0tSQFBhcmFkb3g",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Financial Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Final strike to meet our demands.",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Financial Services"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "country_codes": [
+        "US"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 1,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-29T00:25:33+00:00",
+      "last_seen": "2026-12-29T00:25:33+00:00"
+    },
+    {
       "name": "Ivy Glimmer",
       "count": 1,
       "victims": [
@@ -4641,6 +4582,62 @@
       ],
       "first_seen": "2026-12-28T21:21:12+00:00",
       "last_seen": "2026-12-28T21:21:12+00:00"
+    },
+    {
+      "name": "Osiris",
+      "count": 1,
+      "victims": [
+        {
+          "id": "d0732336b90c",
+          "group_name": "Osiris",
+          "victim_name": "Burns & Bynum",
+          "discovered": "2026-12-28T11:43:37+00:00",
+          "discovered_date": "2026-12-28",
+          "post_url": "https://www.ransomware.live/id/QnVybnMgJiBCeW51bUBvc2lyaXM",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Professional Services",
+          "domain": "burnsbynum.com",
+          "status": null,
+          "description_snippet": "Status: Countdown (publication 2027-01-01T11:06:04+00:00) | Country: United States | Revenue: $5,000,000 | Employees: 11-50",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Professional Services"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "country_codes": [
+        "US"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 1,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-28T11:43:37+00:00",
+      "last_seen": "2026-12-28T11:43:37+00:00"
     },
     {
       "name": "Incransom",
@@ -4767,16 +4764,14 @@
           "post_url": "https://www.ransomware.live/id/YWxpcmliaW8uY29tQGV2ZXJzdGFrZQ",
           "country": null,
           "country_code": null,
-          "sector": "Healthcare",
+          "sector": null,
           "domain": "aliribio.com",
           "status": null,
           "description_snippet": "Biotechnology",
           "source": "ransomware.live/rss"
         }
       ],
-      "industries": [
-        "Healthcare"
-      ],
+      "industries": [],
       "countries": [],
       "country_codes": [],
       "trend": "insufficient_data",
@@ -4819,16 +4814,14 @@
           "post_url": "https://www.ransomware.live/id/VmVudHVyYSBTZWN1cml0aWVzIExpbWl0ZWRAQW1taXQ",
           "country": "India",
           "country_code": "IN",
-          "sector": "Financial Services",
-          "domain": "www.venturasecurities.com",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "We own their network. Trading platform, databases, file servers, everything. Client KYC documents, signed contract notes, PAN cards, Aadhaar IDs, trading history. Employee salaries, bank details. SEBI",
           "source": "ransomware.live/rss"
         }
       ],
-      "industries": [
-        "Financial Services"
-      ],
+      "industries": [],
       "countries": [
         "India"
       ],
@@ -4915,119 +4908,354 @@
       ],
       "first_seen": "2026-12-27T10:38:37+00:00",
       "last_seen": "2026-12-27T10:38:37+00:00"
-    },
-    {
-      "name": "Rx00Rx",
-      "count": 1,
-      "victims": [
-        {
-          "id": "42b7361c6905",
-          "group_name": "Rx00rx",
-          "victim_name": "Dentons Sirote",
-          "discovered": "2026-12-27T01:50:13+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/RGVudG9ucyBTaXJvdGVAUlgwMFJY",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Professional Services",
-          "domain": "www.sirote.com",
-          "status": null,
-          "description_snippet": "Dentons Sirote is a US law firm based in Birmingham, Alabama. The group claims to hold 95 GB of its data and to have released 13.26 GB (3,881 files) as a first part.",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Professional Services"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "country_codes": [
-        "US"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 1,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-27T01:50:13+00:00",
-      "last_seen": "2026-12-27T01:50:13+00:00"
-    },
-    {
-      "name": "Samurai",
-      "count": 1,
-      "victims": [
-        {
-          "id": "62a696e59217",
-          "group_name": "Samurai",
-          "victim_name": "Loxone",
-          "discovered": "2026-12-27T01:18:39+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/TG94b25lQFNhbXVyYWk",
-          "country": "Austria",
-          "country_code": "AT",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "The group claims to have copied and encrypted 201.6 GB from the internal network. Data listed: Customer records (CRM contacts), Sales leads, Companies / accounts, Deals / pipeline, Support tickets, Su",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [],
-      "countries": [
-        "Austria"
-      ],
-      "country_codes": [
-        "AT"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 1,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-27T01:18:39+00:00",
-      "last_seen": "2026-12-27T01:18:39+00:00"
     }
   ],
   "victims": [
+    {
+      "id": "adf8cc9fa51e",
+      "group_name": "Qilin",
+      "victim_name": "Inner Net",
+      "discovered": "2026-12-30T18:24:21+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/SW5uZXIgTmV0QHFpbGlu",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "N/A",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "4dc064784409",
+      "group_name": "Qilin",
+      "victim_name": "Berger Logistik",
+      "discovered": "2026-12-30T18:23:43+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/QmVyZ2VyIExvZ2lzdGlrQHFpbGlu",
+      "country": "Germany",
+      "country_code": "DE",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "N/A",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "1676c81a7a71",
+      "group_name": "Qilin",
+      "victim_name": "Amerilodge Group",
+      "discovered": "2026-12-30T18:23:06+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/QW1lcmlsb2RnZSBHcm91cEBxaWxpbg",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "N/A",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "eb2a1a841d8d",
+      "group_name": "Qilin",
+      "victim_name": "National Beverage",
+      "discovered": "2026-12-30T18:22:27+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/TmF0aW9uYWwgQmV2ZXJhZ2VAcWlsaW4",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "N/A",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "c18516651383",
+      "group_name": "Red john",
+      "victim_name": "Exodus",
+      "discovered": "2026-12-30T18:07:35+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/RXhvZHVzQFJlZCBKb2hu",
+      "country": null,
+      "country_code": null,
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "[RJ-016] We did not reach out to Exodus because we do not think this data is worth much to people other than researchers and blockchain analysts.\n855,855 orders, 2017-09-27 to 2026-12-26\n751,223 compl",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "f09ae038d530",
+      "group_name": "Rhysida",
+      "victim_name": "Waller County Sheriff Office",
+      "discovered": "2026-12-30T15:03:25+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/V2FsbGVyIENvdW50eSBTaGVyaWZmIE9mZmljZUByaHlzaWRh",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Government & Defense",
+      "domain": null,
+      "status": null,
+      "description_snippet": "Waller County Sheriff Office 7,897 inmates,  11,131 arrests 5,735 SSNs, 6,630 DLs, 24,522 mugshots 161 employees: personal cells, home addresses, TCOLE 133,471 911 records: name, phone, address, geolo",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "f3f017d57b3e",
+      "group_name": "Qilin",
+      "victim_name": "Carmel Catholic High School",
+      "discovered": "2026-12-30T13:33:50+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/Q2FybWVsIENhdGhvbGljIEhpZ2ggU2Nob29sQHFpbGlu",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "N/A",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "8810f0902091",
+      "group_name": "Nullset",
+      "victim_name": "Origin Cranes Group Pty Ltd",
+      "discovered": "2026-12-30T11:59:34+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/T3JpZ2luIENyYW5lcyBHcm91cCBQdHkgTHRkQE51bGxTZXQ",
+      "country": "Australia",
+      "country_code": "AU",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Origin Cranes Group Pty Ltd — crane hire / lifting — Australia\n\nPublished.\n\nA 145 GB archive spanning multiple years: client returns and BAS lodgements,\nTFN and ABN records, PAYG summaries and payroll",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "65cf51013422",
+      "group_name": "Nullset",
+      "victim_name": "N.A.B Accounting and Tax Services",
+      "discovered": "2026-12-30T11:59:15+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/Ti5BLkIgQWNjb3VudGluZyBhbmQgVGF4IFNlcnZpY2VzQE51bGxTZXQ",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "N.A.B Accounting and Tax Services LLC — cpa / tax prep — Texas, USA\n\nPublished.\n\nApproximately 412,000 Social Security numbers. Client tax returns across\nmultiple years, W-2 and 1099 batches, payroll ",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "8634075343d1",
+      "group_name": "Kodot",
+      "victim_name": "moveciti.com",
+      "discovered": "2026-12-30T10:55:53+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/bW92ZWNpdGkuY29tQEtvZG90",
+      "country": "Brazil",
+      "country_code": "BR",
+      "sector": "Transportation",
+      "domain": "moveciti.com",
+      "status": null,
+      "description_snippet": "Moveciti.com is a digital urban mobility and transportation technology platform designed to make everyday travel more convenient, accessible, and efficient. It provides transportation-related services",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "62ff13b2ee9e",
+      "group_name": "Kodot",
+      "victim_name": "interior.gov.kh",
+      "discovered": "2026-12-30T10:55:33+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/aW50ZXJpb3IuZ292LmtoQEtvZG90",
+      "country": null,
+      "country_code": "KH",
+      "sector": "Government & Defense",
+      "domain": "interior.gov.kh",
+      "status": null,
+      "description_snippet": "Cambodia’s Ministry of Interior, providing public access to government information, official announcements, administrative services, and updates on national security, local governance, and public admi",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "55841ae051c5",
+      "group_name": "Kodot",
+      "victim_name": "mpwt.gov.kh",
+      "discovered": "2026-12-30T10:55:13+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q",
+      "country": null,
+      "country_code": "KH",
+      "sector": "Government & Defense",
+      "domain": "mpwt.gov.kh",
+      "status": null,
+      "description_snippet": "Cambodia’s Ministry of Public Works and Transport. It provides information, news, and online services related to vehicle registration, driving licenses, transportation, road infrastructure, and public",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "bf359e0ee8b2",
+      "group_name": "Red john",
+      "victim_name": "RJ-007 Redacted",
+      "discovered": "2026-12-30T10:03:17+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/UkotMDA3IFJlZGFjdGVkQFJlZCBKb2hu",
+      "country": null,
+      "country_code": null,
+      "sector": "Other",
+      "domain": null,
+      "status": null,
+      "description_snippet": "Sector: Safety / Compliance",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "2d2a2a776442",
+      "group_name": "Red john",
+      "victim_name": "RJ-013 Redacted",
+      "discovered": "2026-12-30T10:02:44+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/UkotMDEzIFJlZGFjdGVkQFJlZCBKb2hu",
+      "country": null,
+      "country_code": null,
+      "sector": "Professional Services",
+      "domain": null,
+      "status": null,
+      "description_snippet": "Sector: Accounting Software",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "549a5dac9928",
+      "group_name": "Red john",
+      "victim_name": "RJ-014 Redacted",
+      "discovered": "2026-12-30T10:02:12+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/UkotMDE0IFJlZGFjdGVkQFJlZCBKb2hu",
+      "country": null,
+      "country_code": null,
+      "sector": "Financial Services",
+      "domain": null,
+      "status": null,
+      "description_snippet": "Sector: Title Insurance / Escrow",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "e5c3791ad699",
+      "group_name": "Red john",
+      "victim_name": "RJ-015 Redacted",
+      "discovered": "2026-12-30T10:01:39+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/UkotMDE1IFJlZGFjdGVkQFJlZCBKb2hu",
+      "country": null,
+      "country_code": null,
+      "sector": "Financial Services",
+      "domain": null,
+      "status": null,
+      "description_snippet": "Sector: Wealth Management",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "1fdef0b13799",
+      "group_name": "Red john",
+      "victim_name": "Profex",
+      "discovered": "2026-12-30T10:01:07+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/UHJvZmV4QFJlZCBKb2hu",
+      "country": null,
+      "country_code": null,
+      "sector": "Healthcare",
+      "domain": "profex.com",
+      "status": null,
+      "description_snippet": "[RJ-008] We've reached out to Profex in the past, they did not respond. They now have 30 days left to reply before their data is posted.\n347 employee records, 113,114 account rows, 25,589 doctor recor",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "6fe865e25da1",
+      "group_name": "Red john",
+      "victim_name": "Chiesi",
+      "discovered": "2026-12-30T10:00:32+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/Q2hpZXNpQFJlZCBKb2hu",
+      "country": "Italy",
+      "country_code": "IT",
+      "sector": "Healthcare",
+      "domain": "chiesi.com",
+      "status": null,
+      "description_snippet": "[RJ-009] We've reached out to Chiesi in the past, they did not respond. They now have 30 days left to reply before their data is posted.\n1,787 employee records, 43,818 HCP account rows, 741 doctor mob",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "c9086734acb7",
+      "group_name": "Red john",
+      "victim_name": "AstraZeneca",
+      "discovered": "2026-12-30T09:59:57+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/QXN0cmFaZW5lY2FAUmVkIEpvaG4",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "sector": "Healthcare",
+      "domain": "astrazeneca.com",
+      "status": null,
+      "description_snippet": "[RJ-010] We've reached out to AstraZeneca in the past, they did not respond. They now have 30 days left to reply before their data is posted.\n19,052 field-force staff records, 75,228 meeting attendee ",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "2e866f909fa0",
+      "group_name": "Red john",
+      "victim_name": "Takeda",
+      "discovered": "2026-12-30T09:59:23+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/VGFrZWRhQFJlZCBKb2hu",
+      "country": "Japan",
+      "country_code": "JP",
+      "sector": "Healthcare",
+      "domain": "takeda.com",
+      "status": null,
+      "description_snippet": "[RJ-011] We've reached out to Takeda in the past, they did not respond. They now have 30 days left to reply before their data is posted.\n106,704 doctor records, 9,015 personnel records, 20 CRM admin a",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "0197eeaeb894",
+      "group_name": "Red john",
+      "victim_name": "Sanofi",
+      "discovered": "2026-12-30T09:58:48+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/U2Fub2ZpQFJlZCBKb2hu",
+      "country": "France",
+      "country_code": "FR",
+      "sector": "Healthcare",
+      "domain": "sanofi.com",
+      "status": null,
+      "description_snippet": "[RJ-012] We've reached out to Sanofi in the past, they did not respond. They now have 30 days left to reply before their data is posted.\n42,625 core employee rows, 11,674 HR snapshot rows, 9 CRM admin",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "30b72ccc9c01",
+      "group_name": "Nothing",
+      "victim_name": "MIBA College",
+      "discovered": "2026-12-30T09:38:03+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/TUlCQSBDb2xsZWdlQE5vdGhpbmc",
+      "country": null,
+      "country_code": "MM",
+      "sector": "Education",
+      "domain": "mibacollege.com",
+      "status": null,
+      "description_snippet": "NOTHING operation compromising MIBA College (MIBA) student accounts, exposing personal information, academic records, and financial data.\n- 693 user records — full PII: name, email, phone, NRC, DOB, f",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "ff39cc98547c",
+      "group_name": "Exodus",
+      "victim_name": "Softok2",
+      "discovered": "2026-12-30T07:53:04+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/U29mdG9rMkBFeG9kdXM",
+      "country": "Mexico",
+      "country_code": "MX",
+      "sector": "Technology",
+      "domain": null,
+      "status": null,
+      "description_snippet": "se ah logrado acceder a los servidores de la empresa desarolladora \"softok\",no tienen datos de valor asi que decidimos modificar la mayoria de subdominios que manejan: bookstand.softok2.com bvm2-stage",
+      "source": "ransomware.live/rss"
+    },
     {
       "id": "8c74896ceb6b",
       "group_name": "Obsoft",
@@ -5053,7 +5281,7 @@
       "country": "United States",
       "country_code": "US",
       "sector": "Health Insurance",
-      "domain": null,
+      "domain": "bcbsil.com",
       "status": "NOT PAID — EXPOSED",
       "description_snippet": "health insurance · United States | Member records of a health insurer including full names, dates of birth, addresses, phone numbers and email addresses; Claim records with patient names, service date",
       "source": "ransomware.live/rss"
@@ -5067,7 +5295,7 @@
       "post_url": "https://www.ransomware.live/id/U19fXyBMX19AU3ViLVJvc2E",
       "country": null,
       "country_code": null,
-      "sector": null,
+      "sector": "Not Found",
       "domain": null,
       "status": null,
       "description_snippet": "[AI generated] N/A\n\nI don't have reliable, verifiable information about a specific company referred to only as \"S___ L__\" since this appears to be a redacted or placeholder name. To provide an accurat",
@@ -5083,7 +5311,7 @@
       "country": "United States",
       "country_code": "US",
       "sector": "Health Insurance",
-      "domain": null,
+      "domain": "azblue.com",
       "status": "NOT PAID — EXPOSED",
       "description_snippet": "health insurance · United States | Member records of a health insurer including full names, dates of birth, home addresses, phone numbers, subscriber IDs and member numbers; Claim records with claim n",
       "source": "ransomware.live/rss"
@@ -5098,7 +5326,7 @@
       "country": "United States",
       "country_code": "US",
       "sector": "Health Insurance",
-      "domain": null,
+      "domain": "bcbstx.com",
       "status": "NOT PAID — EXPOSED",
       "description_snippet": "health insurance · United States | A member record of a health insurer including full name, date of birth, member ID, subscriber ID, group and plan; A preferred contact record with email address, mobi",
       "source": "ransomware.live/rss"
@@ -5128,7 +5356,7 @@
       "country": "United States",
       "country_code": "US",
       "sector": "Health Insurance",
-      "domain": null,
+      "domain": "bcbsmt.com",
       "status": "NOT PAID — EXPOSED",
       "description_snippet": "health insurance · United States | Member records of a health insurer including full names, dates of birth, member ID numbers, group numbers and postal addresses; Medical claim records with provider n",
       "source": "ransomware.live/rss"
@@ -5338,7 +5566,7 @@
       "country": "United States",
       "country_code": "US",
       "sector": "Government & Defense",
-      "domain": null,
+      "domain": "quinaultindiannation.com",
       "status": null,
       "description_snippet": "Quinault Indian Nation 712.897 files, 1.25 TBTGA (Tribal Gaming Agency): 130,688 files - 2025-2026 WSGC audits, the casino incident register with about 3,000 cases, surveillance reports, employee and ",
       "source": "ransomware.live/rss"
@@ -6912,7 +7140,7 @@
       "post_url": "https://www.ransomware.live/id/YWVvbnNlbWkuY29tQG0zcng",
       "country": "United States",
       "country_code": "US",
-      "sector": "Technology",
+      "sector": null,
       "domain": "aeonsemi.com",
       "status": null,
       "description_snippet": "+1(650) 308-9669  , Aeonsemi specializes in high-performance mixed-signal and DSP-centric communication integrated circuits, focusing on innovations in Ethernet networking and timing solutions. Their ",
@@ -6927,8 +7155,8 @@
       "post_url": "https://www.ransomware.live/id/Q2FybGlzbGUgSGlnaCBTY2hvb2xAcmh5c2lkYQ",
       "country": "United States",
       "country_code": "US",
-      "sector": "Education",
-      "domain": "carlisleindians.org",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "Carlisle High School Carlisle Indians is an educational institution that provides a range of services including food services, nursing, and fine arts programs.    More",
       "source": "ransomware.live/rss"
@@ -6972,7 +7200,7 @@
       "post_url": "https://www.ransomware.live/id/YWxpcmliaW8uY29tQGV2ZXJzdGFrZQ",
       "country": null,
       "country_code": null,
-      "sector": "Healthcare",
+      "sector": null,
       "domain": "aliribio.com",
       "status": null,
       "description_snippet": "Biotechnology",
@@ -6987,8 +7215,8 @@
       "post_url": "https://www.ransomware.live/id/VmVudHVyYSBTZWN1cml0aWVzIExpbWl0ZWRAQW1taXQ",
       "country": "India",
       "country_code": "IN",
-      "sector": "Financial Services",
-      "domain": "www.venturasecurities.com",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "We own their network. Trading platform, databases, file servers, everything. Client KYC documents, signed contract notes, PAN cards, Aadhaar IDs, trading history. Employee salaries, bank details. SEBI",
       "source": "ransomware.live/rss"
@@ -7212,8 +7440,8 @@
       "post_url": "https://www.ransomware.live/id/THVjaW5vdmFAZ3VucmE",
       "country": "South Korea",
       "country_code": "KR",
-      "sector": "Manufacturing",
-      "domain": "lucinova.com",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "Sector: Automotive Parts Manufacturing | Revenue: US$ 100,000,000",
       "source": "ransomware.live/rss"
@@ -7227,8 +7455,8 @@
       "post_url": "https://www.ransomware.live/id/Q2FyZWVybmV0QGd1bnJh",
       "country": "South Korea",
       "country_code": "KR",
-      "sector": "Professional Services",
-      "domain": "careernet.co.kr",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "Sector: HR | Revenue: US$ 9,000,000",
       "source": "ransomware.live/rss"
@@ -7242,8 +7470,8 @@
       "post_url": "https://www.ransomware.live/id/V2lubml0ZXhAZ3VucmE",
       "country": "Hong Kong",
       "country_code": "HK",
-      "sector": "Manufacturing",
-      "domain": "winnitex.com",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "Sector: Manufacturing | Revenue: US$ 600,000,000",
       "source": "ransomware.live/rss"
@@ -7257,7 +7485,7 @@
       "post_url": "https://www.ransomware.live/id/VWtub3dib29rc0BndW5yYQ",
       "country": "South Korea",
       "country_code": "KR",
-      "sector": "Education",
+      "sector": null,
       "domain": null,
       "status": null,
       "description_snippet": "Sector: Book Publishing | Revenue: US$ 5,000,000",
@@ -7272,8 +7500,8 @@
       "post_url": "https://www.ransomware.live/id/VGV1dG8gQmF1ZWxlbWVudGUgR21iSEBndW5yYQ",
       "country": "Germany",
       "country_code": "DE",
-      "sector": "Manufacturing",
-      "domain": "teuto-tueren.de",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "Sector: Building materials | Revenue: US$ 5,000,000",
       "source": "ransomware.live/rss"
@@ -7287,8 +7515,8 @@
       "post_url": "https://www.ransomware.live/id/QU1CQVNTQURPUiBUT1VSUyAmIFRSQVZFTFNAZ3VucmE",
       "country": "India",
       "country_code": "IN",
-      "sector": "Transportation",
-      "domain": "ambassadortours.in",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "Sector: vehicle rental service provider | Revenue: US$ 50,000,000",
       "source": "ransomware.live/rss"
@@ -7302,8 +7530,8 @@
       "post_url": "https://www.ransomware.live/id/VyZCIFRlY2hub2xvZ3kgTHRkLkBndW5yYQ",
       "country": "Taiwan",
       "country_code": "TW",
-      "sector": "Manufacturing",
-      "domain": "wnbtech.com",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "Sector: Manufacturing / EMS supply chain | Revenue: US$ 80,000,000",
       "source": "ransomware.live/rss"
@@ -7317,8 +7545,8 @@
       "post_url": "https://www.ransomware.live/id/Qmxva2xhbmQgQ29sZHN0b3Jlc0BndW5yYQ",
       "country": "Netherlands",
       "country_code": "NL",
-      "sector": "Transportation",
-      "domain": "bloklandcoldstores.com",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "Sector: Cold Chain Logistics and Warehousing | Revenue: US$ 6,000,000",
       "source": "ransomware.live/rss"
@@ -7542,8 +7770,8 @@
       "post_url": "https://www.ransomware.live/id/U3QgQ2VjZWxpYSBJbnRlcnBhcm9jaGlhbCBDYXRob2xpYyBTY2hvb2xAcmh5c2lkYQ",
       "country": "United States",
       "country_code": "US",
-      "sector": "Education",
-      "domain": "st-cecelia.org",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "St Cecelia Interparochial Catholic School St. Cecelia Interparochial Catholic School, located in Clearwater, Florida, provides an academically rigorous and globally focused education for children from",
       "source": "ransomware.live/rss"
@@ -7681,351 +7909,6 @@
       "domain": null,
       "status": null,
       "description_snippet": "N/A",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "d4b26c449f76",
-      "group_name": "Qilin",
-      "victim_name": "JPaulJones™",
-      "discovered": "2026-12-27T10:31:06+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/SlBhdWxKb25lc-KEokBxaWxpbg",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "N/A",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "b9075b1cad4b",
-      "group_name": "Anubis",
-      "victim_name": "Conrad, Burnett, Norris, & Gordon, LLC",
-      "discovered": "2026-12-27T09:40:06+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/Q29ucmFkLCBCdXJuZXR0LCBOb3JyaXMsICYgR29yZG9uLCBMTENAYW51Ymlz",
-      "country": "United States",
-      "country_code": "US",
-      "sector": "Professional Services",
-      "domain": "cbngllc.com",
-      "status": null,
-      "description_snippet": "Years of financial history exposed.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "589da4327fdd",
-      "group_name": "Anubis",
-      "victim_name": "Darrois Villey Maillot Brochier",
-      "discovered": "2026-12-27T09:39:18+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/RGFycm9pcyBWaWxsZXkgTWFpbGxvdCBCcm9jaGllckBhbnViaXM",
-      "country": "France",
-      "country_code": "FR",
-      "sector": "Professional Services",
-      "domain": "darrois.com",
-      "status": null,
-      "description_snippet": "France's legal elite has a data breach.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "84c93637574e",
-      "group_name": "Paradox",
-      "victim_name": "T** G****",
-      "discovered": "2026-12-27T04:56:32+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/VCoqIEcqKioqQFBhcmFkb3g",
-      "country": null,
-      "country_code": null,
-      "sector": "Not Found",
-      "domain": null,
-      "status": null,
-      "description_snippet": "Final strike.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "42b7361c6905",
-      "group_name": "Rx00rx",
-      "victim_name": "Dentons Sirote",
-      "discovered": "2026-12-27T01:50:13+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/RGVudG9ucyBTaXJvdGVAUlgwMFJY",
-      "country": "United States",
-      "country_code": "US",
-      "sector": "Professional Services",
-      "domain": "www.sirote.com",
-      "status": null,
-      "description_snippet": "Dentons Sirote is a US law firm based in Birmingham, Alabama. The group claims to hold 95 GB of its data and to have released 13.26 GB (3,881 files) as a first part.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "c7c691d72ec2",
-      "group_name": "Exfs",
-      "victim_name": "굿닥",
-      "discovered": "2026-12-27T01:40:46+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/6rW_64ulQEVYRlM",
-      "country": "South Korea",
-      "country_code": "KR",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "The group claims to have stolen 3.3GB of data from www.goodoc.co.kr.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "954b4fce45ad",
-      "group_name": "Exfs",
-      "victim_name": "법무법인(유한) 현",
-      "discovered": "2026-12-27T01:40:15+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/67KV66y067KV7J24KOycoO2VnCkg7ZiEQEVYRlM",
-      "country": "South Korea",
-      "country_code": "KR",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "The group claims to have stolen 247GB of data from www.hyunlaw.co.kr.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "876067f09fef",
-      "group_name": "Exfs",
-      "victim_name": "신영",
-      "discovered": "2026-12-27T01:39:44+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/7Iug7JiBQEVYRlM",
-      "country": "South Korea",
-      "country_code": "KR",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "The group claims to have stolen 5.3TB of data from www.shym.co.kr.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "62a696e59217",
-      "group_name": "Samurai",
-      "victim_name": "Loxone",
-      "discovered": "2026-12-27T01:18:39+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/TG94b25lQFNhbXVyYWk",
-      "country": "Austria",
-      "country_code": "AT",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "The group claims to have copied and encrypted 201.6 GB from the internal network. Data listed: Customer records (CRM contacts), Sales leads, Companies / accounts, Deals / pipeline, Support tickets, Su",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "0b526fb3fcd4",
-      "group_name": "Team13",
-      "victim_name": "ORIX Asia Capital Limited",
-      "discovered": "2026-12-27T01:14:53+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/T1JJWCBBc2lhIENhcGl0YWwgTGltaXRlZEBUZWFtMTM",
-      "country": "Hong Kong",
-      "country_code": "HK",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "ORIX Asia Capital is a leading global strategic investment institution and the principal investment platform of Japan’s ORIX Group in the Asian region. Backed by a global conglomerate managing over US",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "13440fdb9897",
-      "group_name": "Team13",
-      "victim_name": "Shanghai EZI Information System",
-      "discovered": "2026-12-27T01:14:16+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/U2hhbmdoYWkgRVpJIEluZm9ybWF0aW9uIFN5c3RlbUBUZWFtMTM",
-      "country": "China",
-      "country_code": "CN",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Shanghai EZI Information Systems Co. Ltd operates as a professional IT infrastructure and enterprise application integration services provider based in Shanghai, China. The company specializes in deli",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "906d70d4b94f",
-      "group_name": "Team13",
-      "victim_name": "HBN",
-      "discovered": "2026-12-27T01:13:38+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/SEJOQFRlYW0xMw",
-      "country": "China",
-      "country_code": "CN",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Shenzhen Hujia Technology is a major Chinese beauty technology group based in Shenzhen, China, best known as the creator and owner of the popular functional skincare brand HBN (Honeymate Beauty Natura",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "1ef0ed858087",
-      "group_name": "Team13",
-      "victim_name": "ChemPartner",
-      "discovered": "2026-12-27T01:13:03+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/Q2hlbVBhcnRuZXJAVGVhbTEz",
-      "country": "China",
-      "country_code": "CN",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "ChemPartner PharmaTech Co., Ltd. is a China-based biotechnology company specializing in end-to-end pharmaceutical research, development, and manufacturing outsourcing (CRO/CDMO) alongside microbiome-b",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "e4097289d8ca",
-      "group_name": "Vantacore",
-      "victim_name": "Jodasexpoim",
-      "discovered": "2026-12-27T01:07:31+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/Sm9kYXNleHBvaW1AVmFudGFjb3Jl",
-      "country": "India",
-      "country_code": "IN",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Company documents.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "2d9112b651e5",
-      "group_name": "Vantacore",
-      "victim_name": "Dnkom",
-      "discovered": "2026-12-27T01:06:10+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/RG5rb21AVmFudGFjb3Jl",
-      "country": null,
-      "country_code": "RU",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Customer database (full names, addresses, phone numbers) and employee database.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "7a07457a420c",
-      "group_name": "Vantacore",
-      "victim_name": "Comandor",
-      "discovered": "2026-12-27T01:04:49+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/Q29tYW5kb3JAVmFudGFjb3Jl",
-      "country": null,
-      "country_code": "RU",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Financial Documents",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "055a37a12f83",
-      "group_name": "Vantacore",
-      "victim_name": "Sngp.com",
-      "discovered": "2026-12-27T01:04:13+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/U25ncC5jb21AVmFudGFjb3Jl",
-      "country": null,
-      "country_code": "RU",
-      "sector": null,
-      "domain": "sngp.com",
-      "status": null,
-      "description_snippet": "Financial and confidential company documents.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "ff729d7dd73e",
-      "group_name": "Vantacore",
-      "victim_name": "Sintek-NN",
-      "discovered": "2026-12-27T01:03:37+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/U2ludGVrLU5OQFZhbnRhY29yZQ",
-      "country": null,
-      "country_code": "RU",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Internal documents, etc.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "e9a0f1e948ae",
-      "group_name": "Vantacore",
-      "victim_name": "Akom",
-      "discovered": "2026-12-27T01:03:01+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/QWtvbUBWYW50YWNvcmU",
-      "country": null,
-      "country_code": "RU",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Internal documents, etc.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "043d39904cc5",
-      "group_name": "Vantacore",
-      "victim_name": "ASCO",
-      "discovered": "2026-12-27T01:02:25+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/QVNDT0BWYW50YWNvcmU",
-      "country": null,
-      "country_code": "RU",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Internal financial documents, employee work documents, and so on.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "a0013890b496",
-      "group_name": "Osiris",
-      "victim_name": "Dosher Memorial Hospital",
-      "discovered": "2026-12-26T21:17:12+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/RG9zaGVyIE1lbW9yaWFsIEhvc3BpdGFsQG9zaXJpcw",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Status: Countdown (publication 2027-01-02T19:55:24+00:00) | Country: United States | Revenue: $33,800,000 | Employees: 201-500",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "ab71b821b78f",
-      "group_name": "Redwire",
-      "victim_name": "Blue Cross Blue Shield of North Dakota",
-      "discovered": "2026-12-26T20:29:19+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Status: Pending | Leak date: 2026-12-28 20:03 UTC\nBlue Cross Blue Shield of North Dakota is the state's largest health insurer and its Blue Cross Blue Shield licensee (bcbsnd.com, $1.7B revenue)\nWe ho",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "87029344ca39",
-      "group_name": "Redwire",
-      "victim_name": "Eating Recovery Center",
-      "discovered": "2026-12-26T20:28:43+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/RWF0aW5nIFJlY292ZXJ5IENlbnRlckBSZWR3aXJl",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": "eatingrecoverycenter.com",
-      "status": null,
-      "description_snippet": "Status: Published | Leak date: 2026-12-28\nEating Recovery Center (ERC Pathlight) is the largest eating disorder treatment provider in the United States (eatingrecoverycenter.com)\nToday, we are leaking",
       "source": "ransomware.live/rss"
     }
   ]
