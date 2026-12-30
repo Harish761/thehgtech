@@ -1,27 +1,102 @@
 {
-  "last_updated": "2026-12-29T19:54:16.548051+00:00",
-  "last_updated_formatted": "Dec 29, 2026 19:54 UTC",
+  "last_updated": "2026-12-30T06:10:10.806258+00:00",
+  "last_updated_formatted": "Dec 30, 2026 06:10 UTC",
   "period": "Last 7 days",
   "provenance": "Aggregated dark web extortion notices via Ransomware.live telemetry",
   "verification_note": "Disclosures reflect claimed victim notices published by ransomware groups on dark web leak sites and aggregated via Ransomware.live. These notices are not independently verified breaches.",
-  "total_groups": 40,
+  "total_groups": 46,
   "total_victims": 200,
-  "disclosures_24h": 61,
-  "disclosures_today": 51,
+  "disclosures_24h": 57,
+  "disclosures_today": 8,
   "top_threat_actor": "N0N",
   "top_target_sector": "Manufacturing",
   "top_target_sector_sub": "15 disclosures (42% unclassified)",
   "sector_coverage": {
     "total_records": 200,
-    "classified_count": 115,
-    "unclassified_count": 85,
-    "unclassified_percent": 42.5
+    "classified_count": 116,
+    "unclassified_count": 84,
+    "unclassified_percent": 42.0
   },
   "groups": [
     {
       "name": "N0N",
-      "count": 28,
+      "count": 33,
       "victims": [
+        {
+          "id": "b06dd04428c9",
+          "group_name": "N0n",
+          "victim_name": "Blue Cross and Blue Shield of Illinois",
+          "discovered": "2026-12-30T03:25:55+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgSWxsaW5vaXNATjBu",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Health Insurance",
+          "domain": null,
+          "status": "NOT PAID — EXPOSED",
+          "description_snippet": "health insurance · United States | Member records of a health insurer including full names, dates of birth, addresses, phone numbers and email addresses; Claim records with patient names, service date",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "2c4a1840a089",
+          "group_name": "N0n",
+          "victim_name": "Blue Cross Blue Shield of Arizona",
+          "discovered": "2026-12-30T00:25:51+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBBcml6b25hQE4wbg",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Health Insurance",
+          "domain": null,
+          "status": "NOT PAID — EXPOSED",
+          "description_snippet": "health insurance · United States | Member records of a health insurer including full names, dates of birth, home addresses, phone numbers, subscriber IDs and member numbers; Claim records with claim n",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "f6e429bb5070",
+          "group_name": "N0n",
+          "victim_name": "Blue Cross and Blue Shield of Texas",
+          "discovered": "2026-12-30T00:25:11+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgVGV4YXNATjBu",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Health Insurance",
+          "domain": null,
+          "status": "NOT PAID — EXPOSED",
+          "description_snippet": "health insurance · United States | A member record of a health insurer including full name, date of birth, member ID, subscriber ID, group and plan; A preferred contact record with email address, mobi",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "b9b6d396f9bd",
+          "group_name": "N0n",
+          "victim_name": "Blue Cross Blue Shield of Oklahoma",
+          "discovered": "2026-12-30T00:24:36+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBPa2xhaG9tYUBOMG4",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Health Insurance",
+          "domain": null,
+          "status": "NOT PAID — EXPOSED",
+          "description_snippet": "health insurance · United States | A member record of a health insurer including full name, date of birth, member ID, subscriber ID and plan details; 40 claim records with claim type, providers, NPIs,",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "d5a77c592935",
+          "group_name": "N0n",
+          "victim_name": "Blue Cross and Blue Shield of Montana",
+          "discovered": "2026-12-30T00:24:00+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgTW9udGFuYUBOMG4",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Health Insurance",
+          "domain": null,
+          "status": "NOT PAID — EXPOSED",
+          "description_snippet": "health insurance · United States | Member records of a health insurer including full names, dates of birth, member ID numbers, group numbers and postal addresses; Medical claim records with provider n",
+          "source": "ransomware.live/rss"
+        },
         {
           "id": "75388052c44a",
           "group_name": "N0n",
@@ -499,458 +574,49 @@
       "trend": "up",
       "trend_label": "Accelerating",
       "recent_velocity": {
-        "last_3_days": 28,
+        "last_3_days": 33,
         "prior_3_days": 0
       },
       "daily_counts": [
-        0,
         0,
         0,
         0,
         0,
         15,
-        13
+        13,
+        5
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-28T01:25:47+00:00",
-      "last_seen": "2026-12-29T10:55:03+00:00"
-    },
-    {
-      "name": "Thegentlemen",
-      "count": 24,
-      "victims": [
-        {
-          "id": "d1098c8ad8fe",
-          "group_name": "Thegentlemen",
-          "victim_name": "Apunto Reformas",
-          "discovered": "2026-12-29T15:08:12+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/QXB1bnRvIFJlZm9ybWFzQHRoZWdlbnRsZW1lbg",
-          "country": "Spain",
-          "country_code": "ES",
-          "sector": "Other",
-          "domain": "apuntoreformas.com",
-          "status": null,
-          "description_snippet": "apuntoreformas.com Apunto Reformas, the trade name of Apunto Proyectos y Reformas S.L. (NIF B87680864), was founded in Madrid on 7 November 2016 by architects Alicia Martín García and Carlos Rodríguez",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "2c762281431c",
-          "group_name": "Thegentlemen",
-          "victim_name": "AGB Ingeniería",
-          "discovered": "2026-12-29T15:07:52+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/QUdCIEluZ2VuaWVyw61hQHRoZWdlbnRsZW1lbg",
-          "country": "Spain",
-          "country_code": "ES",
-          "sector": "Professional Services",
-          "domain": "agbingenieria.com",
-          "status": null,
-          "description_snippet": "agbingenieria.com AGB Ingeniería, legally Asistencia Global de Ingeniería S.L. (CIF B45880549, founded 14 September 2017 in Toledo), works from Madrid as a structural and MEP engineering consultancy w",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "e3040d0896b5",
-          "group_name": "Thegentlemen",
-          "victim_name": "Teadit North America",
-          "discovered": "2026-12-29T15:07:31+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/VGVhZGl0IE5vcnRoIEFtZXJpY2FAdGhlZ2VudGxlbWVu",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Manufacturing",
-          "domain": "teadit.com",
-          "status": null,
-          "description_snippet": "Teadit.com Teadit North America, the Pasadena, Texas arm of the Brazilian-owned Teadit Group, makes gaskets, compression packing and sealing products at a 190,000 sq ft plant plus a Geismar, Louisiana",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "56817f20afe3",
-          "group_name": "Thegentlemen",
-          "victim_name": "Sagrada Família",
-          "discovered": "2026-12-29T15:07:10+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/U2FncmFkYSBGYW3DrWxpYUB0aGVnZW50bGVtZW4",
-          "country": "Spain",
-          "country_code": "ES",
-          "sector": "Hospitality",
-          "domain": "sagradafamilia.org",
-          "status": null,
-          "description_snippet": "sagradafamilia.org Sagrada Família Catholic minor basilica in Barcelona's Eixample, begun in 1882 and designed by Antoni Gaudí from 1883, built without government funding by the Junta Constructora fou",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "4d4cac8d401d",
-          "group_name": "Thegentlemen",
-          "victim_name": "Abaco Systems",
-          "discovered": "2026-12-29T15:06:49+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/QWJhY28gU3lzdGVtc0B0aGVnZW50bGVtZW4",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Government & Defense",
-          "domain": "abaco.com",
-          "status": null,
-          "description_snippet": "abaco.com Abaco Systems of Huntsville, Alabama, traces back to VMIC in 1985 and the Radstone, SBS and Condor units GE folded into GE Intelligent Platforms, bought by Veritas Capital in 2015 and rename",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "4395ccf5776f",
-          "group_name": "Thegentlemen",
-          "victim_name": "ams OSRAM",
-          "discovered": "2026-12-29T15:06:28+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/YW1zIE9TUkFNQHRoZWdlbnRsZW1lbg",
-          "country": "Austria",
-          "country_code": "AT",
-          "sector": "Manufacturing",
-          "domain": "ams-osram.com",
-          "status": null,
-          "description_snippet": "ams-osram.com ams OSRAM (SIX: AMS), based in Premstätten, Austria with co-headquarters in Munich, fuses the 1981-founded ams with OSRAM, whose brand turns 120 in 2026; Aldo Kamper is CEO and Rainer Ir",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "b5856e2700f5",
-          "group_name": "Thegentlemen",
-          "victim_name": "Vishay",
-          "discovered": "2026-12-29T15:06:08+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/VmlzaGF5QHRoZWdlbnRsZW1lbg",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Manufacturing",
-          "domain": "vishay.com",
-          "status": null,
-          "description_snippet": "vishay.com Vishay Intertechnology (NYSE: VSH), founded in 1962 by Felix Zandman, makes discrete semiconductors and passive components and employs 22,600 people; Joel Smejkal has led since 2023 and the",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "360b004bbdde",
-          "group_name": "Thegentlemen",
-          "victim_name": "Siliconware Precision Industries",
-          "discovered": "2026-12-29T15:05:47+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/U2lsaWNvbndhcmUgUHJlY2lzaW9uIEluZHVzdHJpZXNAdGhlZ2VudGxlbWVu",
-          "country": "Taiwan",
-          "country_code": "TW",
-          "sector": "Manufacturing",
-          "domain": "spil.com.tw",
-          "status": null,
-          "description_snippet": "spil.com.tw Siliconware Precision Industries (SPIL) of Taichung, founded in May 1984, has been a wholly owned unit of ASE Technology Holding since the 2018 share exchange that delisted it from Taipei ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "b11ac7e15438",
-          "group_name": "Thegentlemen",
-          "victim_name": "ASE Technology Holding",
-          "discovered": "2026-12-29T15:05:26+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/QVNFIFRlY2hub2xvZ3kgSG9sZGluZ0B0aGVnZW50bGVtZW4",
-          "country": "Taiwan",
-          "country_code": "TW",
-          "sector": "Manufacturing",
-          "domain": "aseglobal.com",
-          "status": null,
-          "description_snippet": "aseglobal.com  ASE Technology Holding (TWSE: 3711, NYSE: ASX) of Kaohsiung, Taiwan, formed in 2018 from the merger of ASE and SPIL, is the world's largest chip packaging and test company, with about 1",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "b1e8dbe9583f",
-          "group_name": "Thegentlemen",
-          "victim_name": "Amkor Technology",
-          "discovered": "2026-12-29T15:05:05+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/QW1rb3IgVGVjaG5vbG9neUB0aGVnZW50bGVtZW4",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Manufacturing",
-          "domain": "amkor.com",
-          "status": null,
-          "description_snippet": "amkor.com Amkor Technology (NASDAQ: AMKR) of Tempe, Arizona, founded in 1968, is the largest US-based chip packaging and test contractor and the world's No. 2 OSAT, with about 30,800 staff and plants ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "c972c163fa1c",
-          "group_name": "Thegentlemen",
-          "victim_name": "Advanced Micro Devices",
-          "discovered": "2026-12-29T15:04:44+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/QWR2YW5jZWQgTWljcm8gRGV2aWNlc0B0aGVnZW50bGVtZW4",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Technology",
-          "domain": "amd.com",
-          "status": null,
-          "description_snippet": "amd.com Advanced Micro Devices (NASDAQ: AMD), founded in 1969 and based in Santa Clara, is led by chair and CEO Lisa Su with CFO Jean Hu; it employs about 31,000 people and closed 2025 with revenue of",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "96f05ec9b2e2",
-          "group_name": "Thegentlemen",
-          "victim_name": "IBM",
-          "discovered": "2026-12-29T15:04:24+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/SUJNQHRoZWdlbnRsZW1lbg",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Technology",
-          "domain": "ibm.com",
-          "status": null,
-          "description_snippet": "ibm.com IBM (NYSE: IBM), founded in 1911 and based in Armonk, New York, is led by chairman and CEO Arvind Krishna with CFO James Kavanaugh and employs 264,300 people in over 175 countries. 2025 revenu",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "de53008f7542",
-          "group_name": "Thegentlemen",
-          "victim_name": "TSMC",
-          "discovered": "2026-12-29T15:03:50+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/VFNNQ0B0aGVnZW50bGVtZW4",
-          "country": "Taiwan",
-          "country_code": "TW",
-          "sector": "Manufacturing",
-          "domain": "tsmc.com",
-          "status": null,
-          "description_snippet": "tsmc.com TSMC (TWSE: 2330, NYSE: TSM), founded in 1987 in Hsinchu by Morris Chang and led by chairman and CEO C.C. Wei, is the world's largest contract chipmaker with 90,557 employees. 2025 revenue wa",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "213dddd23b68",
-          "group_name": "Thegentlemen",
-          "victim_name": "Melimu",
-          "discovered": "2026-12-26T17:15:22+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "melimu.com",
-          "status": null,
-          "description_snippet": "melimu.com Melimu LLC, founded in 2012 by Rajeev Gupta, Damnish Kumar and Tushar Vohra, has traded since 2025 as MapleLMS, run from Bethesda, Maryland with delivery from Noida, India. The product bega",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "73906346f453",
-          "group_name": "Thegentlemen",
-          "victim_name": "Licking Heights Local School District",
-          "discovered": "2026-12-26T17:15:02+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/TGlja2luZyBIZWlnaHRzIExvY2FsIFNjaG9vbCBEaXN0cmljdEB0aGVnZW50bGVtZW4",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "lhschools.org",
-          "status": null,
-          "description_snippet": "lhschools.org 80GB. 122 852 of your most sensitive files. Identity documents: SSN cards, birthdates, DOB verifications. Licking Heights Local School District, based in Pataskala, Ohio, runs seven scho",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "e04881ebb5d7",
-          "group_name": "Thegentlemen",
-          "victim_name": "Secure America",
-          "discovered": "2026-12-26T17:14:40+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/U2VjdXJlIEFtZXJpY2FAdGhlZ2VudGxlbWVu",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "fuzionliving.com",
-          "status": null,
-          "description_snippet": "fuzionliving.com Secure America, Inc., incorporated in Ohio in 1997 and owned by president Kerry Mickler, operates from Milford near Cincinnati as Fuzion Living, formerly Fuzion Home Technologies. It ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "32494f3d1a42",
-          "group_name": "Thegentlemen",
-          "victim_name": "Lumos Nigeria",
-          "discovered": "2026-12-26T17:14:19+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/THVtb3MgTmlnZXJpYUB0aGVnZW50bGVtZW4",
-          "country": "Nigeria",
-          "country_code": "NG",
-          "sector": null,
-          "domain": "lumos.com.ng",
-          "status": null,
-          "description_snippet": "lumos.com.ng Lumos Nigeria and Txtlight Power Solutions Limited are one business: registered in Lagos in August 2013 as RC-1136227, trading as Lumos and selling pay-as-you-go solar home systems. It be",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "7378f356eadb",
-          "group_name": "Thegentlemen",
-          "victim_name": "Lueder Larkin Hunter",
-          "discovered": "2026-12-26T17:13:59+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/THVlZGVyIExhcmtpbiBIdW50ZXJAdGhlZ2VudGxlbWVu",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "luederlaw.com",
-          "status": null,
-          "description_snippet": "luederlaw.com Lueder, Larkin & Hunter, founded in Alpharetta in 2004 by John Lueder and renamed in 2010, runs at least 35 offices across six states with some 85 lawyers and 170-220 staff. Lueder, lice",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "6f4898f68196",
-          "group_name": "Thegentlemen",
-          "victim_name": "Citrus Grande Hotel Pattaya",
-          "discovered": "2026-12-26T17:13:38+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/Q2l0cnVzIEdyYW5kZSBIb3RlbCBQYXR0YXlhQHRoZWdlbnRsZW1lbg",
-          "country": "Thailand",
-          "country_code": "TH",
-          "sector": null,
-          "domain": "citrusgrandepattaya.com",
-          "status": null,
-          "description_snippet": "citrusgrandepattaya.com Citrus Grande Hotel Pattaya, a 510-room, ten-building hotel on Khao Phra Tam Nak in South Pattaya that opened in November 2017 and claims five stars. Bangkok-based Compass Hosp",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "78d01e5a0984",
-          "group_name": "Thegentlemen",
-          "victim_name": "Blue Stone",
-          "discovered": "2026-12-26T17:13:18+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/Qmx1ZSBTdG9uZUB0aGVnZW50bGVtZW4",
-          "country": "Australia",
-          "country_code": "AU",
-          "sector": null,
-          "domain": "bluestonemedical.com.au",
-          "status": null,
-          "description_snippet": "bluestonemedical.com.au 100 GB. 85 629 of your most sensitive files. Blue Stone Medical Pty Ltd, registered in Queensland in 2009 and trading as Blue Stone Medical & Professional, runs vocational trai",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "0aa17ed528d8",
-          "group_name": "Thegentlemen",
-          "victim_name": "Calbee America",
-          "discovered": "2026-12-26T17:12:57+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/Q2FsYmVlIEFtZXJpY2FAdGhlZ2VudGxlbWVu",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "calbeeamerica.com",
-          "status": null,
-          "description_snippet": "calbeeamerica.com Calbee America, Inc., set up in 1970 as the first overseas arm of Tokyo-listed Calbee, runs the US snack business from Fairfield, California with plants in Fairfield, Madera, Boardma",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "709c5b442e07",
-          "group_name": "Thegentlemen",
-          "victim_name": "RD Logic",
-          "discovered": "2026-12-26T17:12:36+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/UkQgTG9naWNAdGhlZ2VudGxlbWVu",
-          "country": "Romania",
-          "country_code": "RO",
-          "sector": null,
-          "domain": "rdlogic.com",
-          "status": null,
-          "description_snippet": "rdlogic.com R&D Logic, Inc., founded in 2000 by Wanda Ionescu in San Mateo, California, sells cloud FP&A software built for life sciences: pharma, biotech and medical device companies, from preclinica",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "429c763ae1ae",
-          "group_name": "Thegentlemen",
-          "victim_name": "Medizinisches Versorgungszentrum Laim",
-          "discovered": "2026-12-26T17:12:16+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/TWVkaXppbmlzY2hlcyBWZXJzb3JndW5nc3plbnRydW0gTGFpbUB0aGVnZW50bGVtZW4",
-          "country": "Germany",
-          "country_code": "DE",
-          "sector": null,
-          "domain": "mvz-laim.de",
-          "status": null,
-          "description_snippet": "mvz-laim.de Medizinisches Versorgungszentrum Laim GmbH, registered in Munich as HRB 236436 in 2017 and renamed in 2018, runs a GP and gynaecology centre at Fürstenrieder Straße 62. Dr. Niklas Manthey,",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "c710e6ccdd10",
-          "group_name": "Thegentlemen",
-          "victim_name": "Groupe Isautier",
-          "discovered": "2026-12-26T17:12:05+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/R3JvdXBlIElzYXV0aWVyQHRoZWdlbnRsZW1lbg",
-          "country": "Réunion",
-          "country_code": "RE",
-          "sector": null,
-          "domain": "groupe-isautier.com",
-          "status": null,
-          "description_snippet": "groupe-isautier.com Groupe Isautier, founded in Saint-Pierre in 1845 and still the oldest company operating on La Réunion, has been led since 1 July 2026 by managing director Cyril Isautier, with Jérô",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Government & Defense",
-        "Hospitality",
-        "Manufacturing",
-        "Other",
-        "Professional Services",
-        "Technology"
-      ],
-      "countries": [
-        "Australia",
-        "Austria",
-        "Germany",
-        "Nigeria",
-        "Romania",
-        "Réunion",
-        "Spain",
-        "Taiwan",
-        "Thailand",
-        "United States"
-      ],
-      "country_codes": [
-        "AT",
-        "AU",
-        "DE",
-        "ES",
-        "NG",
-        "RE",
-        "RO",
-        "TH",
-        "TW",
-        "US"
-      ],
-      "trend": "up",
-      "trend_label": "Accelerating",
-      "recent_velocity": {
-        "last_3_days": 24,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        11,
-        0,
-        0,
-        13
-      ],
-      "daily_labels": [
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-26T17:12:05+00:00",
-      "last_seen": "2026-12-29T15:08:12+00:00"
+      "last_seen": "2026-12-30T03:25:55+00:00"
     },
     {
       "name": "Wasp",
-      "count": 23,
+      "count": 24,
       "victims": [
+        {
+          "id": "5f321e300d0f",
+          "group_name": "Wasp",
+          "victim_name": "Co-op Kyushu",
+          "discovered": "2026-12-29T23:29:36+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/Q28tb3AgS3l1c2h1QFdhc3A",
+          "country": "Japan",
+          "country_code": "JP",
+          "sector": "Retail & E-Commerce",
+          "domain": "kyushu.coop",
+          "status": null,
+          "description_snippet": "[AI generated] N/A\n\nI don't have verified, reliable information about a specific company called \"Co-op Kyushu.\" While \"Co-op\" entities are common in Japan's consumer cooperative sector (retail, grocer",
+          "source": "ransomware.live/rss"
+        },
         {
           "id": "a8e2c6a4ca19",
           "group_name": "Wasp",
@@ -1230,8 +896,8 @@
           "post_url": "https://www.ransomware.live/id/SWwgU29sZSAyNCBPcmVAV2FzcA",
           "country": "Italy",
           "country_code": "IT",
-          "sector": "Professional Services",
-          "domain": "www.ilsole24ore.com",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "[AI generated] Il Sole 24 Ore is an Italian media company headquartered in Milan, Italy. It is best known for publishing Italy's leading financial and business newspaper of the same name, focused on e",
           "source": "ransomware.live/rss"
@@ -1245,8 +911,8 @@
           "post_url": "https://www.ransomware.live/id/VGVubmVzc2VlIEFxdWFyaXVtQFdhc3A",
           "country": "United States",
           "country_code": "US",
-          "sector": "Education",
-          "domain": "www.tnaqua.org",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "[AI generated] The Tennessee Aquarium is a nonprofit public aquarium located in Chattanooga, Tennessee, United States. It operates within the tourism, entertainment, and conservation education industr",
           "source": "ransomware.live/rss"
@@ -1260,8 +926,8 @@
           "post_url": "https://www.ransomware.live/id/V29ya2VycyBDb21wZW5zYXRpb24gQm9hcmQgb2YgTWFuaXRvYmFAV2FzcA",
           "country": "Canada",
           "country_code": "CA",
-          "sector": "Government & Defense",
-          "domain": "www.wcb.mb.ca",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "[AI generated] The Workers Compensation Board of Manitoba (WCB Manitoba) is a statutory provincial agency providing no-fault workplace injury insurance for employers and workers. It administers compen",
           "source": "ransomware.live/rss"
@@ -1275,8 +941,8 @@
           "post_url": "https://www.ransomware.live/id/UGxhbm5lZCBQYXJlbnRob29kIG9mIEluZGlhbmEgYW5kIEtlbnR1Y2t5QFdhc3A",
           "country": "United States",
           "country_code": "US",
-          "sector": "Healthcare",
-          "domain": "www.ppink.org",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "[AI generated] Planned Parenthood of Indiana and Kentucky (PPINK) is a nonprofit healthcare organization operating in the United States, specifically serving the states of Indiana and Kentucky. It pro",
           "source": "ransomware.live/rss"
@@ -1290,20 +956,19 @@
           "post_url": "https://www.ransomware.live/id/VmlsbGUgZGUgTGF1c2FubmVAV2FzcA",
           "country": "Switzerland",
           "country_code": "CH",
-          "sector": "Government & Defense",
-          "domain": "www.lausanne.ch",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "[AI generated] Ville de Lausanne is the municipal government administration of Lausanne, the fifth-largest city in Switzerland, located in the canton of Vaud. It operates within the public sector, pro",
           "source": "ransomware.live/rss"
         }
       ],
       "industries": [
-        "Education",
         "Energy & Utilities",
         "Financial Services",
         "Government & Defense",
         "Healthcare",
-        "Professional Services",
+        "Retail & E-Commerce",
         "Technology"
       ],
       "countries": [
@@ -1313,6 +978,7 @@
         "France",
         "India",
         "Italy",
+        "Japan",
         "Portugal",
         "Switzerland",
         "United Kingdom",
@@ -1327,40 +993,56 @@
         "GB",
         "IN",
         "IT",
+        "JP",
         "PT",
         "US"
       ],
       "trend": "up",
       "trend_label": "Accelerating",
       "recent_velocity": {
-        "last_3_days": 23,
+        "last_3_days": 24,
         "prior_3_days": 0
       },
       "daily_counts": [
         0,
         0,
         0,
-        0,
         16,
         4,
-        3
+        4,
+        0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T21:05:25+00:00",
-      "last_seen": "2026-12-29T06:05:06+00:00"
+      "last_seen": "2026-12-29T23:29:36+00:00"
     },
     {
       "name": "Qilin",
-      "count": 19,
+      "count": 18,
       "victims": [
+        {
+          "id": "46219da59230",
+          "group_name": "Qilin",
+          "victim_name": "Vertex",
+          "discovered": "2026-12-29T19:55:34+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/VmVydGV4QHFpbGlu",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Technology",
+          "domain": "www.vertexinc.com",
+          "status": null,
+          "description_snippet": "N/A",
+          "source": "ransomware.live/rss"
+        },
         {
           "id": "36146ddae8e7",
           "group_name": "Qilin",
@@ -1460,8 +1142,8 @@
           "post_url": "https://www.ransomware.live/id/T25lZmllbGRAcWlsaW4",
           "country": null,
           "country_code": null,
-          "sector": "Technology",
-          "domain": "www.onefield.io",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "N/A",
           "source": "ransomware.live/rss"
@@ -1475,8 +1157,8 @@
           "post_url": "https://www.ransomware.live/id/UHJlbWllciBTdG9uZXdvcmtzQHFpbGlu",
           "country": "United States",
           "country_code": "US",
-          "sector": "Manufacturing",
-          "domain": "www.premier-stoneworks.com",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "N/A",
           "source": "ransomware.live/rss"
@@ -1615,41 +1297,10 @@
           "status": null,
           "description_snippet": "N/A",
           "source": "ransomware.live/rss"
-        },
-        {
-          "id": "c90d00ce8098",
-          "group_name": "Qilin",
-          "victim_name": "mantiscan",
-          "discovered": "2026-12-26T18:44:19+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/bWFudGlzY2FuQHFpbGlu",
-          "country": "Canada",
-          "country_code": "CA",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "N/A",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "6cc8bb76979e",
-          "group_name": "Qilin",
-          "victim_name": "The Standard Club",
-          "discovered": "2026-12-26T17:49:25+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/VGhlIFN0YW5kYXJkIENsdWJAcWlsaW4",
-          "country": "United Kingdom",
-          "country_code": "GB",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "N/A",
-          "source": "ransomware.live/rss"
         }
       ],
       "industries": [
         "Education",
-        "Manufacturing",
         "Not Found",
         "Other",
         "Professional Services",
@@ -1665,7 +1316,6 @@
         "Spain",
         "Taiwan",
         "Turkey",
-        "United Kingdom",
         "United States"
       ],
       "country_codes": [
@@ -1673,7 +1323,6 @@
         "CA",
         "DE",
         "ES",
-        "GB",
         "HR",
         "IN",
         "MX",
@@ -1684,197 +1333,275 @@
       "trend": "up",
       "trend_label": "Accelerating",
       "recent_velocity": {
-        "last_3_days": 19,
+        "last_3_days": 18,
         "prior_3_days": 0
       },
       "daily_counts": [
         0,
         0,
         0,
-        2,
         11,
         1,
-        5
+        6,
+        0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
-      "first_seen": "2026-12-26T17:49:25+00:00",
-      "last_seen": "2026-12-29T18:27:48+00:00"
+      "first_seen": "2026-12-27T10:31:06+00:00",
+      "last_seen": "2026-12-29T19:55:34+00:00"
     },
     {
-      "name": "Payload",
-      "count": 8,
+      "name": "Thegentlemen",
+      "count": 13,
       "victims": [
         {
-          "id": "e51230a8f1d1",
-          "group_name": "Payload",
-          "victim_name": "REMASA",
-          "discovered": "2026-12-28T12:59:27+00:00",
-          "discovered_date": "2026-12-28",
-          "post_url": "https://www.ransomware.live/id/UkVNQVNBQHBheWxvYWQ",
+          "id": "d1098c8ad8fe",
+          "group_name": "Thegentlemen",
+          "victim_name": "Apunto Reformas",
+          "discovered": "2026-12-29T15:08:12+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/QXB1bnRvIFJlZm9ybWFzQHRoZWdlbnRsZW1lbg",
           "country": "Spain",
           "country_code": "ES",
-          "sector": "Manufacturing",
-          "domain": null,
-          "status": null,
-          "description_snippet": "REMASA is a Spanish family-owned construction and property development company based in Almería, established in 1969. The company specializes in residential construction, building renovation and refur",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "5d7695839428",
-          "group_name": "Payload",
-          "victim_name": "QS Informatica",
-          "discovered": "2026-12-28T11:49:24+00:00",
-          "discovered_date": "2026-12-28",
-          "post_url": "https://www.ransomware.live/id/UVMgSW5mb3JtYXRpY2FAcGF5bG9hZA",
-          "country": "Italy",
-          "country_code": "IT",
-          "sector": "Technology",
-          "domain": "qsinformatica.it",
-          "status": null,
-          "description_snippet": "QS Informatica is an independent Italian IT company founded in 1994, specializing in software development for mechanical engineering and industrial design. It develops CAD plugins and software solutio",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "cf91c275af07",
-          "group_name": "Payload",
-          "victim_name": "BMB Gesellschaft für Materialprüfung mbH",
-          "discovered": "2026-12-28T11:48:03+00:00",
-          "discovered_date": "2026-12-28",
-          "post_url": "https://www.ransomware.live/id/Qk1CIEdlc2VsbHNjaGFmdCBmw7xyIE1hdGVyaWFscHLDvGZ1bmcgbWJIQHBheWxvYWQ",
-          "country": "Germany",
-          "country_code": "DE",
-          "sector": "Manufacturing",
-          "domain": null,
-          "status": null,
-          "description_snippet": "BMB Gesellschaft für Materialprüfung mbH is a German company specializing in non-destructive testing (NDT) of materials and industrial components, established in 1985. It offers a range of inspection ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "7ea3c0d180e5",
-          "group_name": "Payload",
-          "victim_name": "NIPAL",
-          "discovered": "2026-12-28T11:46:40+00:00",
-          "discovered_date": "2026-12-28",
-          "post_url": "https://www.ransomware.live/id/TklQQUxAcGF5bG9hZA",
-          "country": "Italy",
-          "country_code": "IT",
-          "sector": "Retail & E-Commerce",
-          "domain": null,
-          "status": null,
-          "description_snippet": "NIPAL is an Italian company founded in 1972 in Florence, specializing in premium leather garments, jackets, down jackets, and textile products. The company combines traditional Italian craftsmanship, ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "64c2e2410f4f",
-          "group_name": "Payload",
-          "victim_name": "Silbersiepe Immobilien",
-          "discovered": "2026-12-28T11:45:18+00:00",
-          "discovered_date": "2026-12-28",
-          "post_url": "https://www.ransomware.live/id/U2lsYmVyc2llcGUgSW1tb2JpbGllbkBwYXlsb2Fk",
-          "country": "Germany",
-          "country_code": "DE",
           "sector": "Other",
-          "domain": null,
+          "domain": "apuntoreformas.com",
           "status": null,
-          "description_snippet": "Silbersiepe Immobilien is a German real estate company based in Hagen, specializing in property services. Its activities include property sales, rentals, property management, and real estate valuation",
+          "description_snippet": "apuntoreformas.com Apunto Reformas, the trade name of Apunto Proyectos y Reformas S.L. (NIF B87680864), was founded in Madrid on 7 November 2016 by architects Alicia Martín García and Carlos Rodríguez",
           "source": "ransomware.live/rss"
         },
         {
-          "id": "da47bf685da6",
-          "group_name": "Payload",
-          "victim_name": "FIBONA GmbH",
-          "discovered": "2026-12-26T17:47:55+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/RklCT05BIEdtYkhAcGF5bG9hZA",
-          "country": "Germany",
-          "country_code": "DE",
-          "sector": null,
-          "domain": null,
+          "id": "2c762281431c",
+          "group_name": "Thegentlemen",
+          "victim_name": "AGB Ingeniería",
+          "discovered": "2026-12-29T15:07:52+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/QUdCIEluZ2VuaWVyw61hQHRoZWdlbnRsZW1lbg",
+          "country": "Spain",
+          "country_code": "ES",
+          "sector": "Professional Services",
+          "domain": "agbingenieria.com",
           "status": null,
-          "description_snippet": "FIBONA GmbH is a German family-owned company based in Wiesbaden, founded in 1982, specializing in real estate, hospitality, and investments. The company develops and manages real estate projects, oper",
+          "description_snippet": "agbingenieria.com AGB Ingeniería, legally Asistencia Global de Ingeniería S.L. (CIF B45880549, founded 14 September 2017 in Toledo), works from Madrid as a structural and MEP engineering consultancy w",
           "source": "ransomware.live/rss"
         },
         {
-          "id": "a3c249600318",
-          "group_name": "Payload",
-          "victim_name": "RKM-Arens Anlagenbau GmbH + Uhlig Wel-Cor GmbH",
-          "discovered": "2026-12-26T17:47:04+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/UktNLUFyZW5zIEFubGFnZW5iYXUgR21iSCArIFVobGlnIFdlbC1Db3IgR21iSEBwYXlsb2Fk",
-          "country": "Germany",
-          "country_code": "DE",
-          "sector": null,
-          "domain": null,
+          "id": "e3040d0896b5",
+          "group_name": "Thegentlemen",
+          "victim_name": "Teadit North America",
+          "discovered": "2026-12-29T15:07:31+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/VGVhZGl0IE5vcnRoIEFtZXJpY2FAdGhlZ2VudGxlbWVu",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Manufacturing",
+          "domain": "teadit.com",
           "status": null,
-          "description_snippet": "RKM-Arens Anlagenbau GmbH is a German engineering and plant construction company specializing in the design, manufacturing and installation of industrial plants, piping systems, boiler equipment and s",
+          "description_snippet": "Teadit.com Teadit North America, the Pasadena, Texas arm of the Brazilian-owned Teadit Group, makes gaskets, compression packing and sealing products at a 190,000 sq ft plant plus a Geismar, Louisiana",
           "source": "ransomware.live/rss"
         },
         {
-          "id": "3699e730400d",
-          "group_name": "Payload",
-          "victim_name": "Lahntechnik GmbH",
-          "discovered": "2026-12-26T17:46:13+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/TGFobnRlY2huaWsgR21iSEBwYXlsb2Fk",
-          "country": "Germany",
-          "country_code": "DE",
+          "id": "56817f20afe3",
+          "group_name": "Thegentlemen",
+          "victim_name": "Sagrada Família",
+          "discovered": "2026-12-29T15:07:10+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/U2FncmFkYSBGYW3DrWxpYUB0aGVnZW50bGVtZW4",
+          "country": "Spain",
+          "country_code": "ES",
           "sector": null,
-          "domain": null,
+          "domain": "sagradafamilia.org",
           "status": null,
-          "description_snippet": "Lahntechnik GmbH is a German industrial company founded in 1958 and headquartered in Nassau, Germany. It specializes in the design and manufacture of customized industrial cooling systems, chillers, a",
+          "description_snippet": "sagradafamilia.org Sagrada Família Catholic minor basilica in Barcelona's Eixample, begun in 1882 and designed by Antoni Gaudí from 1883, built without government funding by the Junta Constructora fou",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "4d4cac8d401d",
+          "group_name": "Thegentlemen",
+          "victim_name": "Abaco Systems",
+          "discovered": "2026-12-29T15:06:49+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/QWJhY28gU3lzdGVtc0B0aGVnZW50bGVtZW4",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Government & Defense",
+          "domain": "abaco.com",
+          "status": null,
+          "description_snippet": "abaco.com Abaco Systems of Huntsville, Alabama, traces back to VMIC in 1985 and the Radstone, SBS and Condor units GE folded into GE Intelligent Platforms, bought by Veritas Capital in 2015 and rename",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "4395ccf5776f",
+          "group_name": "Thegentlemen",
+          "victim_name": "ams OSRAM",
+          "discovered": "2026-12-29T15:06:28+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/YW1zIE9TUkFNQHRoZWdlbnRsZW1lbg",
+          "country": "Austria",
+          "country_code": "AT",
+          "sector": "Manufacturing",
+          "domain": "ams-osram.com",
+          "status": null,
+          "description_snippet": "ams-osram.com ams OSRAM (SIX: AMS), based in Premstätten, Austria with co-headquarters in Munich, fuses the 1981-founded ams with OSRAM, whose brand turns 120 in 2026; Aldo Kamper is CEO and Rainer Ir",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "b5856e2700f5",
+          "group_name": "Thegentlemen",
+          "victim_name": "Vishay",
+          "discovered": "2026-12-29T15:06:08+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/VmlzaGF5QHRoZWdlbnRsZW1lbg",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Manufacturing",
+          "domain": "vishay.com",
+          "status": null,
+          "description_snippet": "vishay.com Vishay Intertechnology (NYSE: VSH), founded in 1962 by Felix Zandman, makes discrete semiconductors and passive components and employs 22,600 people; Joel Smejkal has led since 2023 and the",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "360b004bbdde",
+          "group_name": "Thegentlemen",
+          "victim_name": "Siliconware Precision Industries",
+          "discovered": "2026-12-29T15:05:47+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/U2lsaWNvbndhcmUgUHJlY2lzaW9uIEluZHVzdHJpZXNAdGhlZ2VudGxlbWVu",
+          "country": "Taiwan",
+          "country_code": "TW",
+          "sector": "Manufacturing",
+          "domain": "spil.com.tw",
+          "status": null,
+          "description_snippet": "spil.com.tw Siliconware Precision Industries (SPIL) of Taichung, founded in May 1984, has been a wholly owned unit of ASE Technology Holding since the 2018 share exchange that delisted it from Taipei ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "b11ac7e15438",
+          "group_name": "Thegentlemen",
+          "victim_name": "ASE Technology Holding",
+          "discovered": "2026-12-29T15:05:26+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/QVNFIFRlY2hub2xvZ3kgSG9sZGluZ0B0aGVnZW50bGVtZW4",
+          "country": "Taiwan",
+          "country_code": "TW",
+          "sector": "Manufacturing",
+          "domain": "aseglobal.com",
+          "status": null,
+          "description_snippet": "aseglobal.com  ASE Technology Holding (TWSE: 3711, NYSE: ASX) of Kaohsiung, Taiwan, formed in 2018 from the merger of ASE and SPIL, is the world's largest chip packaging and test company, with about 1",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "b1e8dbe9583f",
+          "group_name": "Thegentlemen",
+          "victim_name": "Amkor Technology",
+          "discovered": "2026-12-29T15:05:05+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/QW1rb3IgVGVjaG5vbG9neUB0aGVnZW50bGVtZW4",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Manufacturing",
+          "domain": "amkor.com",
+          "status": null,
+          "description_snippet": "amkor.com Amkor Technology (NASDAQ: AMKR) of Tempe, Arizona, founded in 1968, is the largest US-based chip packaging and test contractor and the world's No. 2 OSAT, with about 30,800 staff and plants ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "c972c163fa1c",
+          "group_name": "Thegentlemen",
+          "victim_name": "Advanced Micro Devices",
+          "discovered": "2026-12-29T15:04:44+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/QWR2YW5jZWQgTWljcm8gRGV2aWNlc0B0aGVnZW50bGVtZW4",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Technology",
+          "domain": "amd.com",
+          "status": null,
+          "description_snippet": "amd.com Advanced Micro Devices (NASDAQ: AMD), founded in 1969 and based in Santa Clara, is led by chair and CEO Lisa Su with CFO Jean Hu; it employs about 31,000 people and closed 2025 with revenue of",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "96f05ec9b2e2",
+          "group_name": "Thegentlemen",
+          "victim_name": "IBM",
+          "discovered": "2026-12-29T15:04:24+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/SUJNQHRoZWdlbnRsZW1lbg",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Technology",
+          "domain": "ibm.com",
+          "status": null,
+          "description_snippet": "ibm.com IBM (NYSE: IBM), founded in 1911 and based in Armonk, New York, is led by chairman and CEO Arvind Krishna with CFO James Kavanaugh and employs 264,300 people in over 175 countries. 2025 revenu",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "de53008f7542",
+          "group_name": "Thegentlemen",
+          "victim_name": "TSMC",
+          "discovered": "2026-12-29T15:03:50+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/VFNNQ0B0aGVnZW50bGVtZW4",
+          "country": "Taiwan",
+          "country_code": "TW",
+          "sector": "Manufacturing",
+          "domain": "tsmc.com",
+          "status": null,
+          "description_snippet": "tsmc.com TSMC (TWSE: 2330, NYSE: TSM), founded in 1987 in Hsinchu by Morris Chang and led by chairman and CEO C.C. Wei, is the world's largest contract chipmaker with 90,557 employees. 2025 revenue wa",
           "source": "ransomware.live/rss"
         }
       ],
       "industries": [
+        "Government & Defense",
         "Manufacturing",
         "Other",
-        "Retail & E-Commerce",
+        "Professional Services",
         "Technology"
       ],
       "countries": [
-        "Germany",
-        "Italy",
-        "Spain"
+        "Austria",
+        "Spain",
+        "Taiwan",
+        "United States"
       ],
       "country_codes": [
-        "DE",
+        "AT",
         "ES",
-        "IT"
+        "TW",
+        "US"
       ],
       "trend": "up",
       "trend_label": "Accelerating",
       "recent_velocity": {
-        "last_3_days": 8,
+        "last_3_days": 13,
         "prior_3_days": 0
       },
       "daily_counts": [
         0,
         0,
         0,
-        3,
         0,
-        5,
+        0,
+        13,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
-      "first_seen": "2026-12-26T17:46:13+00:00",
-      "last_seen": "2026-12-28T12:59:27+00:00"
+      "first_seen": "2026-12-29T15:03:50+00:00",
+      "last_seen": "2026-12-29T15:08:12+00:00"
     },
     {
       "name": "Gunra",
@@ -2033,19 +1760,19 @@
         0,
         0,
         0,
-        0,
         8,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T10:56:58+00:00",
       "last_seen": "2026-12-27T10:57:28+00:00"
@@ -2197,19 +1924,19 @@
         0,
         0,
         0,
-        0,
         8,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T10:45:57+00:00",
       "last_seen": "2026-12-27T10:50:12+00:00"
@@ -2341,19 +2068,19 @@
         0,
         0,
         0,
-        0,
         7,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T11:07:21+00:00",
       "last_seen": "2026-12-27T11:07:35+00:00"
@@ -2486,22 +2213,160 @@
         0,
         0,
         0,
-        0,
         7,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T01:02:25+00:00",
       "last_seen": "2026-12-27T01:07:31+00:00"
+    },
+    {
+      "name": "Rhysida",
+      "count": 6,
+      "victims": [
+        {
+          "id": "8cc2851aa3ba",
+          "group_name": "Rhysida",
+          "victim_name": "Greater Miami Convention & Visitors Bureau",
+          "discovered": "2026-12-29T19:56:31+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/R3JlYXRlciBNaWFtaSBDb252ZW50aW9uICYgVmlzaXRvcnMgQnVyZWF1QHJoeXNpZGE",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Hospitality",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Greater Miami Convention & Visitors Bureau 8 Exchange OST files, more than 17,000 messagesextracted from five mailboxes (Dec 2025 - Dec 2026)2 live SQL databases, 5 Sage system databasesSage 300 ERP, ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "8c0e43012fed",
+          "group_name": "Rhysida",
+          "victim_name": "Quinault Indian Nation",
+          "discovered": "2026-12-29T17:27:49+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/UXVpbmF1bHQgSW5kaWFuIE5hdGlvbkByaHlzaWRh",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Government & Defense",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Quinault Indian Nation 712.897 files, 1.25 TBTGA (Tribal Gaming Agency): 130,688 files - 2025-2026 WSGC audits, the casino incident register with about 3,000 cases, surveillance reports, employee and ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "9912a75c5c75",
+          "group_name": "Rhysida",
+          "victim_name": "Marcali",
+          "discovered": "2026-12-29T11:35:20+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/TWFyY2FsaUByaHlzaWRh",
+          "country": "Colombia",
+          "country_code": "CO",
+          "sector": "Retail & E-Commerce",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Marcali Files: 692,276, 393.48 GB1. The full customer base: a Quiter database dump with orders and invoices holding name, cedula, phone, mobile, e-mail, date of birth, city, model, price, financed amo",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "7496030cd014",
+          "group_name": "Rhysida",
+          "victim_name": "Bedford Swan Hotel and Thermal Spa",
+          "discovered": "2026-12-27T16:13:24+00:00",
+          "discovered_date": "2026-12-27",
+          "post_url": "https://www.ransomware.live/id/QmVkZm9yZCBTd2FuIEhvdGVsIGFuZCBUaGVybWFsIFNwYUByaHlzaWRh",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "sector": "Hospitality",
+          "domain": "bedfordswanhotel.co.uk",
+          "status": null,
+          "description_snippet": "Bedford Swan Hotel and Thermal Spa Bedford Swan Hotel and Thermal Spa is a 4-star, Grade II* listed riverside hotel on The Embankment overlooking the Great Ouse River in Bedford, England, pairing 1794",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "0acda7978c61",
+          "group_name": "Rhysida",
+          "victim_name": "Carlisle High School",
+          "discovered": "2026-12-27T13:19:47+00:00",
+          "discovered_date": "2026-12-27",
+          "post_url": "https://www.ransomware.live/id/Q2FybGlzbGUgSGlnaCBTY2hvb2xAcmh5c2lkYQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Education",
+          "domain": "carlisleindians.org",
+          "status": null,
+          "description_snippet": "Carlisle High School Carlisle Indians is an educational institution that provides a range of services including food services, nursing, and fine arts programs.    More",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "3890be8eca88",
+          "group_name": "Rhysida",
+          "victim_name": "St Cecelia Interparochial Catholic School",
+          "discovered": "2026-12-27T10:41:37+00:00",
+          "discovered_date": "2026-12-27",
+          "post_url": "https://www.ransomware.live/id/U3QgQ2VjZWxpYSBJbnRlcnBhcm9jaGlhbCBDYXRob2xpYyBTY2hvb2xAcmh5c2lkYQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Education",
+          "domain": "st-cecelia.org",
+          "status": null,
+          "description_snippet": "St Cecelia Interparochial Catholic School St. Cecelia Interparochial Catholic School, located in Clearwater, Florida, provides an academically rigorous and globally focused education for children from",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Education",
+        "Government & Defense",
+        "Hospitality",
+        "Retail & E-Commerce"
+      ],
+      "countries": [
+        "Colombia",
+        "United Kingdom",
+        "United States"
+      ],
+      "country_codes": [
+        "CO",
+        "GB",
+        "US"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 6,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-27T10:41:37+00:00",
+      "last_seen": "2026-12-29T19:56:31+00:00"
     },
     {
       "name": "Booba Project",
@@ -2622,17 +2487,17 @@
         0,
         0,
         0,
-        0,
-        6
+        6,
+        0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-29T15:20:57+00:00",
       "last_seen": "2026-12-29T15:51:13+00:00"
@@ -2753,144 +2618,22 @@
         0,
         0,
         0,
-        0,
         6,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T10:52:06+00:00",
       "last_seen": "2026-12-27T10:53:43+00:00"
-    },
-    {
-      "name": "Rhysida",
-      "count": 5,
-      "victims": [
-        {
-          "id": "8c0e43012fed",
-          "group_name": "Rhysida",
-          "victim_name": "Quinault Indian Nation",
-          "discovered": "2026-12-29T17:27:49+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/UXVpbmF1bHQgSW5kaWFuIE5hdGlvbkByaHlzaWRh",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Quinault Indian Nation 712.897 files, 1.25 TBTGA (Tribal Gaming Agency): 130,688 files - 2025-2026 WSGC audits, the casino incident register with about 3,000 cases, surveillance reports, employee and ",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "9912a75c5c75",
-          "group_name": "Rhysida",
-          "victim_name": "Marcali",
-          "discovered": "2026-12-29T11:35:20+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/TWFyY2FsaUByaHlzaWRh",
-          "country": "Colombia",
-          "country_code": "CO",
-          "sector": "Retail & E-Commerce",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Marcali Files: 692,276, 393.48 GB1. The full customer base: a Quiter database dump with orders and invoices holding name, cedula, phone, mobile, e-mail, date of birth, city, model, price, financed amo",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "7496030cd014",
-          "group_name": "Rhysida",
-          "victim_name": "Bedford Swan Hotel and Thermal Spa",
-          "discovered": "2026-12-27T16:13:24+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/QmVkZm9yZCBTd2FuIEhvdGVsIGFuZCBUaGVybWFsIFNwYUByaHlzaWRh",
-          "country": "United Kingdom",
-          "country_code": "GB",
-          "sector": "Hospitality",
-          "domain": "bedfordswanhotel.co.uk",
-          "status": null,
-          "description_snippet": "Bedford Swan Hotel and Thermal Spa Bedford Swan Hotel and Thermal Spa is a 4-star, Grade II* listed riverside hotel on The Embankment overlooking the Great Ouse River in Bedford, England, pairing 1794",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "0acda7978c61",
-          "group_name": "Rhysida",
-          "victim_name": "Carlisle High School",
-          "discovered": "2026-12-27T13:19:47+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/Q2FybGlzbGUgSGlnaCBTY2hvb2xAcmh5c2lkYQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Education",
-          "domain": "carlisleindians.org",
-          "status": null,
-          "description_snippet": "Carlisle High School Carlisle Indians is an educational institution that provides a range of services including food services, nursing, and fine arts programs.    More",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "3890be8eca88",
-          "group_name": "Rhysida",
-          "victim_name": "St Cecelia Interparochial Catholic School",
-          "discovered": "2026-12-27T10:41:37+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/U3QgQ2VjZWxpYSBJbnRlcnBhcm9jaGlhbCBDYXRob2xpYyBTY2hvb2xAcmh5c2lkYQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Education",
-          "domain": "st-cecelia.org",
-          "status": null,
-          "description_snippet": "St Cecelia Interparochial Catholic School St. Cecelia Interparochial Catholic School, located in Clearwater, Florida, provides an academically rigorous and globally focused education for children from",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Education",
-        "Hospitality",
-        "Retail & E-Commerce"
-      ],
-      "countries": [
-        "Colombia",
-        "United Kingdom",
-        "United States"
-      ],
-      "country_codes": [
-        "CO",
-        "GB",
-        "US"
-      ],
-      "trend": "up",
-      "trend_label": "Accelerating",
-      "recent_velocity": {
-        "last_3_days": 5,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        0,
-        3,
-        0,
-        2
-      ],
-      "daily_labels": [
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-27T10:41:37+00:00",
-      "last_seen": "2026-12-29T17:27:49+00:00"
     },
     {
       "name": "Play",
@@ -2998,21 +2741,144 @@
         0,
         0,
         0,
-        0,
         5,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-28T22:09:04+00:00",
       "last_seen": "2026-12-28T22:11:19+00:00"
+    },
+    {
+      "name": "Payload",
+      "count": 5,
+      "victims": [
+        {
+          "id": "e51230a8f1d1",
+          "group_name": "Payload",
+          "victim_name": "REMASA",
+          "discovered": "2026-12-28T12:59:27+00:00",
+          "discovered_date": "2026-12-28",
+          "post_url": "https://www.ransomware.live/id/UkVNQVNBQHBheWxvYWQ",
+          "country": "Spain",
+          "country_code": "ES",
+          "sector": "Manufacturing",
+          "domain": null,
+          "status": null,
+          "description_snippet": "REMASA is a Spanish family-owned construction and property development company based in Almería, established in 1969. The company specializes in residential construction, building renovation and refur",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "5d7695839428",
+          "group_name": "Payload",
+          "victim_name": "QS Informatica",
+          "discovered": "2026-12-28T11:49:24+00:00",
+          "discovered_date": "2026-12-28",
+          "post_url": "https://www.ransomware.live/id/UVMgSW5mb3JtYXRpY2FAcGF5bG9hZA",
+          "country": "Italy",
+          "country_code": "IT",
+          "sector": "Technology",
+          "domain": "qsinformatica.it",
+          "status": null,
+          "description_snippet": "QS Informatica is an independent Italian IT company founded in 1994, specializing in software development for mechanical engineering and industrial design. It develops CAD plugins and software solutio",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "cf91c275af07",
+          "group_name": "Payload",
+          "victim_name": "BMB Gesellschaft für Materialprüfung mbH",
+          "discovered": "2026-12-28T11:48:03+00:00",
+          "discovered_date": "2026-12-28",
+          "post_url": "https://www.ransomware.live/id/Qk1CIEdlc2VsbHNjaGFmdCBmw7xyIE1hdGVyaWFscHLDvGZ1bmcgbWJIQHBheWxvYWQ",
+          "country": "Germany",
+          "country_code": "DE",
+          "sector": "Manufacturing",
+          "domain": null,
+          "status": null,
+          "description_snippet": "BMB Gesellschaft für Materialprüfung mbH is a German company specializing in non-destructive testing (NDT) of materials and industrial components, established in 1985. It offers a range of inspection ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "7ea3c0d180e5",
+          "group_name": "Payload",
+          "victim_name": "NIPAL",
+          "discovered": "2026-12-28T11:46:40+00:00",
+          "discovered_date": "2026-12-28",
+          "post_url": "https://www.ransomware.live/id/TklQQUxAcGF5bG9hZA",
+          "country": "Italy",
+          "country_code": "IT",
+          "sector": "Retail & E-Commerce",
+          "domain": null,
+          "status": null,
+          "description_snippet": "NIPAL is an Italian company founded in 1972 in Florence, specializing in premium leather garments, jackets, down jackets, and textile products. The company combines traditional Italian craftsmanship, ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "64c2e2410f4f",
+          "group_name": "Payload",
+          "victim_name": "Silbersiepe Immobilien",
+          "discovered": "2026-12-28T11:45:18+00:00",
+          "discovered_date": "2026-12-28",
+          "post_url": "https://www.ransomware.live/id/U2lsYmVyc2llcGUgSW1tb2JpbGllbkBwYXlsb2Fk",
+          "country": "Germany",
+          "country_code": "DE",
+          "sector": "Other",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Silbersiepe Immobilien is a German real estate company based in Hagen, specializing in property services. Its activities include property sales, rentals, property management, and real estate valuation",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Manufacturing",
+        "Other",
+        "Retail & E-Commerce",
+        "Technology"
+      ],
+      "countries": [
+        "Germany",
+        "Italy",
+        "Spain"
+      ],
+      "country_codes": [
+        "DE",
+        "ES",
+        "IT"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 5,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-28T11:45:18+00:00",
+      "last_seen": "2026-12-28T12:59:27+00:00"
     },
     {
       "name": "Memory Hole",
@@ -3102,19 +2968,19 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T10:57:57+00:00",
       "last_seen": "2026-12-27T10:58:05+00:00"
@@ -3132,8 +2998,8 @@
           "post_url": "https://www.ransomware.live/id/T1JJWCBBc2lhIENhcGl0YWwgTGltaXRlZEBUZWFtMTM",
           "country": "Hong Kong",
           "country_code": "HK",
-          "sector": "Financial Services",
-          "domain": "orixasiacapital.com.hk",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "ORIX Asia Capital is a leading global strategic investment institution and the principal investment platform of Japan’s ORIX Group in the Asian region. Backed by a global conglomerate managing over US",
           "source": "ransomware.live/rss"
@@ -3147,8 +3013,8 @@
           "post_url": "https://www.ransomware.live/id/U2hhbmdoYWkgRVpJIEluZm9ybWF0aW9uIFN5c3RlbUBUZWFtMTM",
           "country": "China",
           "country_code": "CN",
-          "sector": "Technology",
-          "domain": "ezisys.com",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "Shanghai EZI Information Systems Co. Ltd operates as a professional IT infrastructure and enterprise application integration services provider based in Shanghai, China. The company specializes in deli",
           "source": "ransomware.live/rss"
@@ -3162,8 +3028,8 @@
           "post_url": "https://www.ransomware.live/id/SEJOQFRlYW0xMw",
           "country": "China",
           "country_code": "CN",
-          "sector": "Retail & E-Commerce",
-          "domain": "hbn.cn",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "Shenzhen Hujia Technology is a major Chinese beauty technology group based in Shenzhen, China, best known as the creator and owner of the popular functional skincare brand HBN (Honeymate Beauty Natura",
           "source": "ransomware.live/rss"
@@ -3177,19 +3043,14 @@
           "post_url": "https://www.ransomware.live/id/Q2hlbVBhcnRuZXJAVGVhbTEz",
           "country": "China",
           "country_code": "CN",
-          "sector": "Healthcare",
-          "domain": "www.chempartner.com",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "ChemPartner PharmaTech Co., Ltd. is a China-based biotechnology company specializing in end-to-end pharmaceutical research, development, and manufacturing outsourcing (CRO/CDMO) alongside microbiome-b",
           "source": "ransomware.live/rss"
         }
       ],
-      "industries": [
-        "Financial Services",
-        "Healthcare",
-        "Retail & E-Commerce",
-        "Technology"
-      ],
+      "industries": [],
       "countries": [
         "China",
         "Hong Kong"
@@ -3208,19 +3069,19 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T01:13:03+00:00",
       "last_seen": "2026-12-27T01:14:53+00:00"
@@ -3292,19 +3153,19 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T11:08:22+00:00",
       "last_seen": "2026-12-27T11:08:22+00:00"
@@ -3322,8 +3183,8 @@
           "post_url": "https://www.ransomware.live/id/6rW_64ulQEVYRlM",
           "country": "South Korea",
           "country_code": "KR",
-          "sector": "Healthcare",
-          "domain": "www.goodoc.co.kr",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "The group claims to have stolen 3.3GB of data from www.goodoc.co.kr.",
           "source": "ransomware.live/rss"
@@ -3337,8 +3198,8 @@
           "post_url": "https://www.ransomware.live/id/67KV66y067KV7J24KOycoO2VnCkg7ZiEQEVYRlM",
           "country": "South Korea",
           "country_code": "KR",
-          "sector": "Professional Services",
-          "domain": "www.hyunlaw.co.kr",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "The group claims to have stolen 247GB of data from www.hyunlaw.co.kr.",
           "source": "ransomware.live/rss"
@@ -3352,18 +3213,14 @@
           "post_url": "https://www.ransomware.live/id/7Iug7JiBQEVYRlM",
           "country": "South Korea",
           "country_code": "KR",
-          "sector": "Manufacturing",
-          "domain": "www.shym.co.kr",
+          "sector": null,
+          "domain": null,
           "status": null,
           "description_snippet": "The group claims to have stolen 5.3TB of data from www.shym.co.kr.",
           "source": "ransomware.live/rss"
         }
       ],
-      "industries": [
-        "Healthcare",
-        "Manufacturing",
-        "Professional Services"
-      ],
+      "industries": [],
       "countries": [
         "South Korea"
       ],
@@ -3380,70 +3237,55 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T01:39:44+00:00",
       "last_seen": "2026-12-27T01:40:46+00:00"
     },
     {
-      "name": "Redwire",
-      "count": 3,
+      "name": "Obsoft",
+      "count": 2,
       "victims": [
         {
-          "id": "ab71b821b78f",
-          "group_name": "Redwire",
-          "victim_name": "Blue Cross Blue Shield of North Dakota",
-          "discovered": "2026-12-26T20:29:19+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Healthcare",
-          "domain": "bcbsnd.com",
-          "status": null,
-          "description_snippet": "Status: Pending | Leak date: 2026-12-28 20:03 UTC\nBlue Cross Blue Shield of North Dakota is the state's largest health insurer and its Blue Cross Blue Shield licensee (bcbsnd.com, $1.7B revenue)\nWe ho",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "87029344ca39",
-          "group_name": "Redwire",
-          "victim_name": "Eating Recovery Center",
-          "discovered": "2026-12-26T20:28:43+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/RWF0aW5nIFJlY292ZXJ5IENlbnRlckBSZWR3aXJl",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": "eatingrecoverycenter.com",
-          "status": null,
-          "description_snippet": "Status: Published | Leak date: 2026-12-28\nEating Recovery Center (ERC Pathlight) is the largest eating disorder treatment provider in the United States (eatingrecoverycenter.com)\nToday, we are leaking",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "ee199412a2f2",
-          "group_name": "Redwire",
-          "victim_name": "Blue KC",
-          "discovered": "2026-12-26T20:28:08+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/Qmx1ZSBLQ0BSZWR3aXJl",
+          "id": "8c74896ceb6b",
+          "group_name": "Obsoft",
+          "victim_name": "CommonSpirit",
+          "discovered": "2026-12-30T05:24:19+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/Q29tbW9uU3Bpcml0QE9CU09GVA",
           "country": "United States",
           "country_code": "US",
           "sector": null,
           "domain": null,
           "status": null,
-          "description_snippet": "Status: Pending | Leak date: 2026-12-28 20:03 UTC\nBlue KC is the largest not-for-profit health insurer in the Kansas City region (bluekc.com, $3.3B revenue)\nWe hold 880k+ of their records: 710k+ membe",
+          "description_snippet": "Status: Exposed\nCommonSpirit Health 1,242,847 Unique portal patients 41,716 Providers by NPI 931,534 Unique referrals 102,482 Unique appointments\nDeadline: 2027-01-07T18:00:00.000Z\n\nInitially listed a",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "a162c38b4b18",
+          "group_name": "Obsoft",
+          "victim_name": "Company #11",
+          "discovered": "2026-12-29T19:23:49+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/Q29tcGFueSAjMTFAT0JTT0ZU",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Healthcare",
+          "domain": "www.**b*.com",
+          "status": null,
+          "description_snippet": "Status: Pending\nU.S. Behavioral health insurance organization 1,856,831 Members with PII 478,374 Members with PHI 312 Mental health types 70,732 Mental health records 130,228 Substance addiction treat",
           "source": "ransomware.live/rss"
         }
       ],
@@ -3456,75 +3298,150 @@
       "country_codes": [
         "US"
       ],
-      "trend": "up",
-      "trend_label": "Accelerating",
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
       "recent_velocity": {
-        "last_3_days": 3,
+        "last_3_days": 2,
         "prior_3_days": 0
       },
       "daily_counts": [
         0,
         0,
         0,
-        3,
         0,
         0,
-        0
+        1,
+        1
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
-      "first_seen": "2026-12-26T20:28:08+00:00",
-      "last_seen": "2026-12-26T20:29:19+00:00"
+      "first_seen": "2026-12-29T19:23:49+00:00",
+      "last_seen": "2026-12-30T05:24:19+00:00"
     },
     {
-      "name": "Obsoft",
+      "name": "2027 Dataleaks",
       "count": 2,
       "victims": [
         {
-          "id": "a162c38b4b18",
-          "group_name": "Obsoft",
-          "victim_name": "Company #11",
-          "discovered": "2026-12-29T19:23:49+00:00",
+          "id": "4ec879088372",
+          "group_name": "2027 dataleaks",
+          "victim_name": "mccabes.com",
+          "discovered": "2026-12-29T23:20:58+00:00",
           "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/Q29tcGFueSAjMTFAT0JTT0ZU",
+          "post_url": "https://www.ransomware.live/id/bWNjYWJlcy5jb21AMjAyNyBEYXRhbGVha3M",
           "country": "United States",
           "country_code": "US",
-          "sector": null,
-          "domain": null,
+          "sector": "Retail & E-Commerce",
+          "domain": "mccabes.com",
           "status": null,
-          "description_snippet": "Status: Pending\nU.S. Behavioral health insurance organization 1,856,831 Members with PII 478,374 Members with PHI 312 Mental health types 70,732 Mental health records 130,228 Substance addiction treat",
+          "description_snippet": "More info soon\n\nIt seems like leadership decided not to continue discussions after holidays...\n\nStatus: Published",
           "source": "ransomware.live/rss"
         },
         {
-          "id": "a24ebef0ed1a",
-          "group_name": "Obsoft",
-          "victim_name": "Yonsei University",
-          "discovered": "2026-12-26T20:22:55+00:00",
-          "discovered_date": "2026-12-26",
-          "post_url": "https://www.ransomware.live/id/WW9uc2VpIFVuaXZlcnNpdHlAT0JTT0ZU",
-          "country": "South Korea",
-          "country_code": "KR",
-          "sector": null,
-          "domain": null,
+          "id": "3c263c346eca",
+          "group_name": "2027 dataleaks",
+          "victim_name": "gpdgroup.com",
+          "discovered": "2026-12-29T23:20:22+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/Z3BkZ3JvdXAuY29tQDIwMjcgRGF0YWxlYWtz",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Professional Services",
+          "domain": "gpdgroup.com",
           "status": null,
-          "description_snippet": "Status: Exposed\nUniversity\nYonsei University Yonsei University is one of South Korea’s most prestigious private research universities, located in Seoul and renowned for its academic excellence, innova",
+          "description_snippet": "1392 files. Disclosure would expose client project information, receivables, contractual arrangements, vendor relationships and employee access information. That could damage client confidence and att",
           "source": "ransomware.live/rss"
         }
       ],
-      "industries": [],
+      "industries": [
+        "Professional Services",
+        "Retail & E-Commerce"
+      ],
       "countries": [
-        "South Korea",
         "United States"
       ],
       "country_codes": [
-        "KR",
+        "US"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 2,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-29T23:20:22+00:00",
+      "last_seen": "2026-12-29T23:20:58+00:00"
+    },
+    {
+      "name": "M3Rx",
+      "count": 2,
+      "victims": [
+        {
+          "id": "bd850c7d6a5b",
+          "group_name": "M3rx",
+          "victim_name": "blendresorts.com",
+          "discovered": "2026-12-29T22:05:54+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/YmxlbmRyZXNvcnRzLmNvbUBtM3J4",
+          "country": "Egypt",
+          "country_code": "EG",
+          "sector": "Hospitality",
+          "domain": "blendresorts.com",
+          "status": null,
+          "description_snippet": "+20 221812828  , Blend Hotels and Resorts offers a diverse range of vacation experiences across multiple resorts, catering to families, couples, and wellness seekers. Their properties feature exceptio",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "6070c7b5e434",
+          "group_name": "M3rx",
+          "victim_name": "aeonsemi.com",
+          "discovered": "2026-12-27T14:08:10+00:00",
+          "discovered_date": "2026-12-27",
+          "post_url": "https://www.ransomware.live/id/YWVvbnNlbWkuY29tQG0zcng",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Technology",
+          "domain": "aeonsemi.com",
+          "status": null,
+          "description_snippet": "+1(650) 308-9669  , Aeonsemi specializes in high-performance mixed-signal and DSP-centric communication integrated circuits, focusing on innovations in Ethernet networking and timing solutions. Their ",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Hospitality",
+        "Technology"
+      ],
+      "countries": [
+        "Egypt",
+        "United States"
+      ],
+      "country_codes": [
+        "EG",
         "US"
       ],
       "trend": "insufficient_data",
@@ -3539,20 +3456,91 @@
         0,
         1,
         0,
-        0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
-      "first_seen": "2026-12-26T20:22:55+00:00",
-      "last_seen": "2026-12-29T19:23:49+00:00"
+      "first_seen": "2026-12-27T14:08:10+00:00",
+      "last_seen": "2026-12-29T22:05:54+00:00"
+    },
+    {
+      "name": "Dark Project",
+      "count": 2,
+      "victims": [
+        {
+          "id": "e74972cf8825",
+          "group_name": "Dark project",
+          "victim_name": "Dorsey Trailer",
+          "discovered": "2026-12-29T21:21:37+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/RG9yc2V5IFRyYWlsZXJARGFyayBQcm9qZWN0",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Manufacturing",
+          "domain": "dorseytrailer.net",
+          "status": null,
+          "description_snippet": "About Dorsey Trailer Dorsey Trailer has been dedicated to manufacturing durable trailers for over 100 years, making it the fastest growing platform trailer manufacturer in the United States. The compa",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "52851ce6a484",
+          "group_name": "Dark project",
+          "victim_name": "Howard McCray",
+          "discovered": "2026-12-29T20:22:31+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/SG93YXJkIE1jQ3JheUBEYXJrIFByb2plY3Q",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Manufacturing",
+          "domain": "www.howardmccray.com",
+          "status": null,
+          "description_snippet": "About Howard McCray Howard McCray is a manufacturer of commercial refrigeration products that specializes in product display solutions for various market segments including supermarkets, convenience s",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Manufacturing"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "country_codes": [
+        "US"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 2,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-29T20:22:31+00:00",
+      "last_seen": "2026-12-29T21:21:37+00:00"
     },
     {
       "name": "Falcon",
@@ -3610,18 +3598,18 @@
         0,
         0,
         0,
-        0,
         1,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-28T10:53:07+00:00",
       "last_seen": "2026-12-29T08:22:33+00:00"
@@ -3683,19 +3671,19 @@
         0,
         0,
         0,
-        0,
         1,
         0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T15:21:40+00:00",
       "last_seen": "2026-12-29T08:21:37+00:00"
@@ -3755,19 +3743,19 @@
         0,
         0,
         0,
-        0,
         1,
         0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T04:56:32+00:00",
       "last_seen": "2026-12-29T00:25:33+00:00"
@@ -3825,18 +3813,18 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-28T19:42:46+00:00",
       "last_seen": "2026-12-28T19:43:06+00:00"
@@ -3894,20 +3882,20 @@
       "daily_counts": [
         0,
         0,
-        0,
         1,
         0,
         1,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-26T21:17:12+00:00",
       "last_seen": "2026-12-28T11:43:37+00:00"
@@ -3968,22 +3956,305 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T09:39:18+00:00",
       "last_seen": "2026-12-27T09:40:06+00:00"
+    },
+    {
+      "name": "Redwire",
+      "count": 2,
+      "victims": [
+        {
+          "id": "ab71b821b78f",
+          "group_name": "Redwire",
+          "victim_name": "Blue Cross Blue Shield of North Dakota",
+          "discovered": "2026-12-26T20:29:19+00:00",
+          "discovered_date": "2026-12-26",
+          "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Status: Pending | Leak date: 2026-12-28 20:03 UTC\nBlue Cross Blue Shield of North Dakota is the state's largest health insurer and its Blue Cross Blue Shield licensee (bcbsnd.com, $1.7B revenue)\nWe ho",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "87029344ca39",
+          "group_name": "Redwire",
+          "victim_name": "Eating Recovery Center",
+          "discovered": "2026-12-26T20:28:43+00:00",
+          "discovered_date": "2026-12-26",
+          "post_url": "https://www.ransomware.live/id/RWF0aW5nIFJlY292ZXJ5IENlbnRlckBSZWR3aXJl",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": "eatingrecoverycenter.com",
+          "status": null,
+          "description_snippet": "Status: Published | Leak date: 2026-12-28\nEating Recovery Center (ERC Pathlight) is the largest eating disorder treatment provider in the United States (eatingrecoverycenter.com)\nToday, we are leaking",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [],
+      "countries": [
+        "United States"
+      ],
+      "country_codes": [
+        "US"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 2,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-26T20:28:43+00:00",
+      "last_seen": "2026-12-26T20:29:19+00:00"
+    },
+    {
+      "name": "Sub-Rosa",
+      "count": 1,
+      "victims": [
+        {
+          "id": "08e0cf3fa360",
+          "group_name": "Sub-rosa",
+          "victim_name": "S___ L__",
+          "discovered": "2026-12-30T02:45:58+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/U19fXyBMX19AU3ViLVJvc2E",
+          "country": null,
+          "country_code": null,
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "[AI generated] N/A\n\nI don't have reliable, verifiable information about a specific company referred to only as \"S___ L__\" since this appears to be a redacted or placeholder name. To provide an accurat",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [],
+      "countries": [],
+      "country_codes": [],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 1,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "daily_labels": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30T02:45:58+00:00",
+      "last_seen": "2026-12-30T02:45:58+00:00"
+    },
+    {
+      "name": "Climax Inc",
+      "count": 1,
+      "victims": [
+        {
+          "id": "99fc5a7bf723",
+          "group_name": "Climax inc",
+          "victim_name": "Fujifilm",
+          "discovered": "2026-12-30T00:21:50+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/RnVqaWZpbG1AQ2xpbWF4IEluYw",
+          "country": "Japan",
+          "country_code": "JP",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Sector: Manufacturer",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [],
+      "countries": [
+        "Japan"
+      ],
+      "country_codes": [
+        "JP"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 1,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "daily_labels": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30T00:21:50+00:00",
+      "last_seen": "2026-12-30T00:21:50+00:00"
+    },
+    {
+      "name": "Lockbit5",
+      "count": 1,
+      "victims": [
+        {
+          "id": "21e660ebfe56",
+          "group_name": "Lockbit5",
+          "victim_name": "studiodechiara.eu",
+          "discovered": "2026-12-29T23:52:02+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/c3R1ZGlvZGVjaGlhcmEuZXVAbG9ja2JpdDU",
+          "country": "Italy",
+          "country_code": "IT",
+          "sector": "Professional Services",
+          "domain": "studiodechiara.eu",
+          "status": null,
+          "description_snippet": "Studio di consulenza fiscale,del lavoro , finanza agevolata e startup. I servizi sono rivolti a soci...",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Professional Services"
+      ],
+      "countries": [
+        "Italy"
+      ],
+      "country_codes": [
+        "IT"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 1,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-29T23:52:02+00:00",
+      "last_seen": "2026-12-29T23:52:02+00:00"
+    },
+    {
+      "name": "Insomnia",
+      "count": 1,
+      "victims": [
+        {
+          "id": "2331bbcf8e68",
+          "group_name": "Insomnia",
+          "victim_name": "Oliva & Associates CPAs",
+          "discovered": "2026-12-29T22:04:10+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/T2xpdmEgJiBBc3NvY2lhdGVzIENQQXNAaW5zb21uaWE",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Oliva & Associates is a San Diego CPA firm offering personalized tax planning, financial consulting, and business services. They provide tax prep, IRS audit help, estate planning, and QuickBooks suppo",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [],
+      "countries": [
+        "United States"
+      ],
+      "country_codes": [
+        "US"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 1,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-29T22:04:10+00:00",
+      "last_seen": "2026-12-29T22:04:10+00:00"
     },
     {
       "name": "Alduin",
@@ -3998,14 +4269,16 @@
           "post_url": "https://www.ransomware.live/id/UExPTUJJRVIuSU5AQWxkdWlu",
           "country": "France",
           "country_code": "FR",
-          "sector": null,
+          "sector": "Professional Services",
           "domain": "plombier.in",
           "status": null,
           "description_snippet": "ORCHID NETWORK / equipe.art (operating the multi-tenant web-core platform from Lacanau, Gironde, with plombier.in as the master site), a provider of websites and lead-generation tools for local French",
           "source": "ransomware.live/rss"
         }
       ],
-      "industries": [],
+      "industries": [
+        "Professional Services"
+      ],
       "countries": [
         "France"
       ],
@@ -4024,17 +4297,17 @@
         0,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-29T16:50:17+00:00",
       "last_seen": "2026-12-29T16:50:17+00:00"
@@ -4080,17 +4353,17 @@
         0,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-29T15:30:49+00:00",
       "last_seen": "2026-12-29T15:30:49+00:00"
@@ -4136,17 +4409,17 @@
         0,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-29T11:56:47+00:00",
       "last_seen": "2026-12-29T11:56:47+00:00"
@@ -4192,17 +4465,17 @@
         0,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-29T10:59:18+00:00",
       "last_seen": "2026-12-29T10:59:18+00:00"
@@ -4246,17 +4519,17 @@
         0,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-29T08:03:24+00:00",
       "last_seen": "2026-12-29T08:03:24+00:00"
@@ -4297,18 +4570,18 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-28T21:24:34+00:00",
       "last_seen": "2026-12-28T21:24:34+00:00"
@@ -4353,18 +4626,18 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-28T21:21:12+00:00",
       "last_seen": "2026-12-28T21:21:12+00:00"
@@ -4409,18 +4682,18 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-28T02:06:37+00:00",
       "last_seen": "2026-12-28T02:06:37+00:00"
@@ -4464,78 +4737,22 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T18:45:00+00:00",
       "last_seen": "2026-12-27T18:45:00+00:00"
-    },
-    {
-      "name": "M3Rx",
-      "count": 1,
-      "victims": [
-        {
-          "id": "6070c7b5e434",
-          "group_name": "M3rx",
-          "victim_name": "aeonsemi.com",
-          "discovered": "2026-12-27T14:08:10+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/YWVvbnNlbWkuY29tQG0zcng",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Technology",
-          "domain": "aeonsemi.com",
-          "status": null,
-          "description_snippet": "+1(650) 308-9669  , Aeonsemi specializes in high-performance mixed-signal and DSP-centric communication integrated circuits, focusing on innovations in Ethernet networking and timing solutions. Their ",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Technology"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "country_codes": [
-        "US"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 1,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-27T14:08:10+00:00",
-      "last_seen": "2026-12-27T14:08:10+00:00"
     },
     {
       "name": "Everstake",
@@ -4572,19 +4789,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T11:36:59+00:00",
       "last_seen": "2026-12-27T11:36:59+00:00"
@@ -4628,19 +4845,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T11:17:26+00:00",
       "last_seen": "2026-12-27T11:17:26+00:00"
@@ -4682,19 +4899,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T10:38:37+00:00",
       "last_seen": "2026-12-27T10:38:37+00:00"
@@ -4738,19 +4955,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T01:50:13+00:00",
       "last_seen": "2026-12-27T01:50:13+00:00"
@@ -4792,25 +5009,295 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "first_seen": "2026-12-27T01:18:39+00:00",
       "last_seen": "2026-12-27T01:18:39+00:00"
     }
   ],
   "victims": [
+    {
+      "id": "8c74896ceb6b",
+      "group_name": "Obsoft",
+      "victim_name": "CommonSpirit",
+      "discovered": "2026-12-30T05:24:19+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/Q29tbW9uU3Bpcml0QE9CU09GVA",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Status: Exposed\nCommonSpirit Health 1,242,847 Unique portal patients 41,716 Providers by NPI 931,534 Unique referrals 102,482 Unique appointments\nDeadline: 2027-01-07T18:00:00.000Z\n\nInitially listed a",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "b06dd04428c9",
+      "group_name": "N0n",
+      "victim_name": "Blue Cross and Blue Shield of Illinois",
+      "discovered": "2026-12-30T03:25:55+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgSWxsaW5vaXNATjBu",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Health Insurance",
+      "domain": null,
+      "status": "NOT PAID — EXPOSED",
+      "description_snippet": "health insurance · United States | Member records of a health insurer including full names, dates of birth, addresses, phone numbers and email addresses; Claim records with patient names, service date",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "08e0cf3fa360",
+      "group_name": "Sub-rosa",
+      "victim_name": "S___ L__",
+      "discovered": "2026-12-30T02:45:58+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/U19fXyBMX19AU3ViLVJvc2E",
+      "country": null,
+      "country_code": null,
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "[AI generated] N/A\n\nI don't have reliable, verifiable information about a specific company referred to only as \"S___ L__\" since this appears to be a redacted or placeholder name. To provide an accurat",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "2c4a1840a089",
+      "group_name": "N0n",
+      "victim_name": "Blue Cross Blue Shield of Arizona",
+      "discovered": "2026-12-30T00:25:51+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBBcml6b25hQE4wbg",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Health Insurance",
+      "domain": null,
+      "status": "NOT PAID — EXPOSED",
+      "description_snippet": "health insurance · United States | Member records of a health insurer including full names, dates of birth, home addresses, phone numbers, subscriber IDs and member numbers; Claim records with claim n",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "f6e429bb5070",
+      "group_name": "N0n",
+      "victim_name": "Blue Cross and Blue Shield of Texas",
+      "discovered": "2026-12-30T00:25:11+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgVGV4YXNATjBu",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Health Insurance",
+      "domain": null,
+      "status": "NOT PAID — EXPOSED",
+      "description_snippet": "health insurance · United States | A member record of a health insurer including full name, date of birth, member ID, subscriber ID, group and plan; A preferred contact record with email address, mobi",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "b9b6d396f9bd",
+      "group_name": "N0n",
+      "victim_name": "Blue Cross Blue Shield of Oklahoma",
+      "discovered": "2026-12-30T00:24:36+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBPa2xhaG9tYUBOMG4",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Health Insurance",
+      "domain": null,
+      "status": "NOT PAID — EXPOSED",
+      "description_snippet": "health insurance · United States | A member record of a health insurer including full name, date of birth, member ID, subscriber ID and plan details; 40 claim records with claim type, providers, NPIs,",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "d5a77c592935",
+      "group_name": "N0n",
+      "victim_name": "Blue Cross and Blue Shield of Montana",
+      "discovered": "2026-12-30T00:24:00+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgTW9udGFuYUBOMG4",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Health Insurance",
+      "domain": null,
+      "status": "NOT PAID — EXPOSED",
+      "description_snippet": "health insurance · United States | Member records of a health insurer including full names, dates of birth, member ID numbers, group numbers and postal addresses; Medical claim records with provider n",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "99fc5a7bf723",
+      "group_name": "Climax inc",
+      "victim_name": "Fujifilm",
+      "discovered": "2026-12-30T00:21:50+00:00",
+      "discovered_date": "2026-12-30",
+      "post_url": "https://www.ransomware.live/id/RnVqaWZpbG1AQ2xpbWF4IEluYw",
+      "country": "Japan",
+      "country_code": "JP",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Sector: Manufacturer",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "21e660ebfe56",
+      "group_name": "Lockbit5",
+      "victim_name": "studiodechiara.eu",
+      "discovered": "2026-12-29T23:52:02+00:00",
+      "discovered_date": "2026-12-29",
+      "post_url": "https://www.ransomware.live/id/c3R1ZGlvZGVjaGlhcmEuZXVAbG9ja2JpdDU",
+      "country": "Italy",
+      "country_code": "IT",
+      "sector": "Professional Services",
+      "domain": "studiodechiara.eu",
+      "status": null,
+      "description_snippet": "Studio di consulenza fiscale,del lavoro , finanza agevolata e startup. I servizi sono rivolti a soci...",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "5f321e300d0f",
+      "group_name": "Wasp",
+      "victim_name": "Co-op Kyushu",
+      "discovered": "2026-12-29T23:29:36+00:00",
+      "discovered_date": "2026-12-29",
+      "post_url": "https://www.ransomware.live/id/Q28tb3AgS3l1c2h1QFdhc3A",
+      "country": "Japan",
+      "country_code": "JP",
+      "sector": "Retail & E-Commerce",
+      "domain": "kyushu.coop",
+      "status": null,
+      "description_snippet": "[AI generated] N/A\n\nI don't have verified, reliable information about a specific company called \"Co-op Kyushu.\" While \"Co-op\" entities are common in Japan's consumer cooperative sector (retail, grocer",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "4ec879088372",
+      "group_name": "2027 dataleaks",
+      "victim_name": "mccabes.com",
+      "discovered": "2026-12-29T23:20:58+00:00",
+      "discovered_date": "2026-12-29",
+      "post_url": "https://www.ransomware.live/id/bWNjYWJlcy5jb21AMjAyNyBEYXRhbGVha3M",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Retail & E-Commerce",
+      "domain": "mccabes.com",
+      "status": null,
+      "description_snippet": "More info soon\n\nIt seems like leadership decided not to continue discussions after holidays...\n\nStatus: Published",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "3c263c346eca",
+      "group_name": "2027 dataleaks",
+      "victim_name": "gpdgroup.com",
+      "discovered": "2026-12-29T23:20:22+00:00",
+      "discovered_date": "2026-12-29",
+      "post_url": "https://www.ransomware.live/id/Z3BkZ3JvdXAuY29tQDIwMjcgRGF0YWxlYWtz",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Professional Services",
+      "domain": "gpdgroup.com",
+      "status": null,
+      "description_snippet": "1392 files. Disclosure would expose client project information, receivables, contractual arrangements, vendor relationships and employee access information. That could damage client confidence and att",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "bd850c7d6a5b",
+      "group_name": "M3rx",
+      "victim_name": "blendresorts.com",
+      "discovered": "2026-12-29T22:05:54+00:00",
+      "discovered_date": "2026-12-29",
+      "post_url": "https://www.ransomware.live/id/YmxlbmRyZXNvcnRzLmNvbUBtM3J4",
+      "country": "Egypt",
+      "country_code": "EG",
+      "sector": "Hospitality",
+      "domain": "blendresorts.com",
+      "status": null,
+      "description_snippet": "+20 221812828  , Blend Hotels and Resorts offers a diverse range of vacation experiences across multiple resorts, catering to families, couples, and wellness seekers. Their properties feature exceptio",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "2331bbcf8e68",
+      "group_name": "Insomnia",
+      "victim_name": "Oliva & Associates CPAs",
+      "discovered": "2026-12-29T22:04:10+00:00",
+      "discovered_date": "2026-12-29",
+      "post_url": "https://www.ransomware.live/id/T2xpdmEgJiBBc3NvY2lhdGVzIENQQXNAaW5zb21uaWE",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Oliva & Associates is a San Diego CPA firm offering personalized tax planning, financial consulting, and business services. They provide tax prep, IRS audit help, estate planning, and QuickBooks suppo",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "e74972cf8825",
+      "group_name": "Dark project",
+      "victim_name": "Dorsey Trailer",
+      "discovered": "2026-12-29T21:21:37+00:00",
+      "discovered_date": "2026-12-29",
+      "post_url": "https://www.ransomware.live/id/RG9yc2V5IFRyYWlsZXJARGFyayBQcm9qZWN0",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Manufacturing",
+      "domain": "dorseytrailer.net",
+      "status": null,
+      "description_snippet": "About Dorsey Trailer Dorsey Trailer has been dedicated to manufacturing durable trailers for over 100 years, making it the fastest growing platform trailer manufacturer in the United States. The compa",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "52851ce6a484",
+      "group_name": "Dark project",
+      "victim_name": "Howard McCray",
+      "discovered": "2026-12-29T20:22:31+00:00",
+      "discovered_date": "2026-12-29",
+      "post_url": "https://www.ransomware.live/id/SG93YXJkIE1jQ3JheUBEYXJrIFByb2plY3Q",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Manufacturing",
+      "domain": "www.howardmccray.com",
+      "status": null,
+      "description_snippet": "About Howard McCray Howard McCray is a manufacturer of commercial refrigeration products that specializes in product display solutions for various market segments including supermarkets, convenience s",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "8cc2851aa3ba",
+      "group_name": "Rhysida",
+      "victim_name": "Greater Miami Convention & Visitors Bureau",
+      "discovered": "2026-12-29T19:56:31+00:00",
+      "discovered_date": "2026-12-29",
+      "post_url": "https://www.ransomware.live/id/R3JlYXRlciBNaWFtaSBDb252ZW50aW9uICYgVmlzaXRvcnMgQnVyZWF1QHJoeXNpZGE",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Hospitality",
+      "domain": null,
+      "status": null,
+      "description_snippet": "Greater Miami Convention & Visitors Bureau 8 Exchange OST files, more than 17,000 messagesextracted from five mailboxes (Dec 2025 - Dec 2026)2 live SQL databases, 5 Sage system databasesSage 300 ERP, ",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "46219da59230",
+      "group_name": "Qilin",
+      "victim_name": "Vertex",
+      "discovered": "2026-12-29T19:55:34+00:00",
+      "discovered_date": "2026-12-29",
+      "post_url": "https://www.ransomware.live/id/VmVydGV4QHFpbGlu",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Technology",
+      "domain": "www.vertexinc.com",
+      "status": null,
+      "description_snippet": "N/A",
+      "source": "ransomware.live/rss"
+    },
     {
       "id": "a162c38b4b18",
       "group_name": "Obsoft",
@@ -4820,8 +5307,8 @@
       "post_url": "https://www.ransomware.live/id/Q29tcGFueSAjMTFAT0JTT0ZU",
       "country": "United States",
       "country_code": "US",
-      "sector": null,
-      "domain": null,
+      "sector": "Healthcare",
+      "domain": "www.**b*.com",
       "status": null,
       "description_snippet": "Status: Pending\nU.S. Behavioral health insurance organization 1,856,831 Members with PII 478,374 Members with PHI 312 Mental health types 70,732 Mental health records 130,228 Substance addiction treat",
       "source": "ransomware.live/rss"
@@ -4850,7 +5337,7 @@
       "post_url": "https://www.ransomware.live/id/UXVpbmF1bHQgSW5kaWFuIE5hdGlvbkByaHlzaWRh",
       "country": "United States",
       "country_code": "US",
-      "sector": null,
+      "sector": "Government & Defense",
       "domain": null,
       "status": null,
       "description_snippet": "Quinault Indian Nation 712.897 files, 1.25 TBTGA (Tribal Gaming Agency): 130,688 files - 2025-2026 WSGC audits, the casino incident register with about 3,000 cases, surveillance reports, employee and ",
@@ -4865,7 +5352,7 @@
       "post_url": "https://www.ransomware.live/id/UExPTUJJRVIuSU5AQWxkdWlu",
       "country": "France",
       "country_code": "FR",
-      "sector": null,
+      "sector": "Professional Services",
       "domain": "plombier.in",
       "status": null,
       "description_snippet": "ORCHID NETWORK / equipe.art (operating the multi-tenant web-core platform from Lacanau, Gironde, with plombier.in as the master site), a provider of websites and lead-generation tools for local French",
@@ -5030,7 +5517,7 @@
       "post_url": "https://www.ransomware.live/id/U2FncmFkYSBGYW3DrWxpYUB0aGVnZW50bGVtZW4",
       "country": "Spain",
       "country_code": "ES",
-      "sector": "Hospitality",
+      "sector": null,
       "domain": "sagradafamilia.org",
       "status": null,
       "description_snippet": "sagradafamilia.org Sagrada Família Catholic minor basilica in Barcelona's Eixample, begun in 1882 and designed by Antoni Gaudí from 1883, built without government funding by the Junta Constructora fou",
@@ -6305,8 +6792,8 @@
       "post_url": "https://www.ransomware.live/id/SWwgU29sZSAyNCBPcmVAV2FzcA",
       "country": "Italy",
       "country_code": "IT",
-      "sector": "Professional Services",
-      "domain": "www.ilsole24ore.com",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "[AI generated] Il Sole 24 Ore is an Italian media company headquartered in Milan, Italy. It is best known for publishing Italy's leading financial and business newspaper of the same name, focused on e",
       "source": "ransomware.live/rss"
@@ -6320,8 +6807,8 @@
       "post_url": "https://www.ransomware.live/id/VGVubmVzc2VlIEFxdWFyaXVtQFdhc3A",
       "country": "United States",
       "country_code": "US",
-      "sector": "Education",
-      "domain": "www.tnaqua.org",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "[AI generated] The Tennessee Aquarium is a nonprofit public aquarium located in Chattanooga, Tennessee, United States. It operates within the tourism, entertainment, and conservation education industr",
       "source": "ransomware.live/rss"
@@ -6335,8 +6822,8 @@
       "post_url": "https://www.ransomware.live/id/V29ya2VycyBDb21wZW5zYXRpb24gQm9hcmQgb2YgTWFuaXRvYmFAV2FzcA",
       "country": "Canada",
       "country_code": "CA",
-      "sector": "Government & Defense",
-      "domain": "www.wcb.mb.ca",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "[AI generated] The Workers Compensation Board of Manitoba (WCB Manitoba) is a statutory provincial agency providing no-fault workplace injury insurance for employers and workers. It administers compen",
       "source": "ransomware.live/rss"
@@ -6350,8 +6837,8 @@
       "post_url": "https://www.ransomware.live/id/UGxhbm5lZCBQYXJlbnRob29kIG9mIEluZGlhbmEgYW5kIEtlbnR1Y2t5QFdhc3A",
       "country": "United States",
       "country_code": "US",
-      "sector": "Healthcare",
-      "domain": "www.ppink.org",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "[AI generated] Planned Parenthood of Indiana and Kentucky (PPINK) is a nonprofit healthcare organization operating in the United States, specifically serving the states of Indiana and Kentucky. It pro",
       "source": "ransomware.live/rss"
@@ -6365,8 +6852,8 @@
       "post_url": "https://www.ransomware.live/id/VmlsbGUgZGUgTGF1c2FubmVAV2FzcA",
       "country": "Switzerland",
       "country_code": "CH",
-      "sector": "Government & Defense",
-      "domain": "www.lausanne.ch",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "[AI generated] Ville de Lausanne is the municipal government administration of Lausanne, the fifth-largest city in Switzerland, located in the canton of Vaud. It operates within the public sector, pro",
       "source": "ransomware.live/rss"
@@ -6455,8 +6942,8 @@
       "post_url": "https://www.ransomware.live/id/T25lZmllbGRAcWlsaW4",
       "country": null,
       "country_code": null,
-      "sector": "Technology",
-      "domain": "www.onefield.io",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "N/A",
       "source": "ransomware.live/rss"
@@ -6470,8 +6957,8 @@
       "post_url": "https://www.ransomware.live/id/UHJlbWllciBTdG9uZXdvcmtzQHFpbGlu",
       "country": "United States",
       "country_code": "US",
-      "sector": "Manufacturing",
-      "domain": "www.premier-stoneworks.com",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "N/A",
       "source": "ransomware.live/rss"
@@ -7280,8 +7767,8 @@
       "post_url": "https://www.ransomware.live/id/6rW_64ulQEVYRlM",
       "country": "South Korea",
       "country_code": "KR",
-      "sector": "Healthcare",
-      "domain": "www.goodoc.co.kr",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "The group claims to have stolen 3.3GB of data from www.goodoc.co.kr.",
       "source": "ransomware.live/rss"
@@ -7295,8 +7782,8 @@
       "post_url": "https://www.ransomware.live/id/67KV66y067KV7J24KOycoO2VnCkg7ZiEQEVYRlM",
       "country": "South Korea",
       "country_code": "KR",
-      "sector": "Professional Services",
-      "domain": "www.hyunlaw.co.kr",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "The group claims to have stolen 247GB of data from www.hyunlaw.co.kr.",
       "source": "ransomware.live/rss"
@@ -7310,8 +7797,8 @@
       "post_url": "https://www.ransomware.live/id/7Iug7JiBQEVYRlM",
       "country": "South Korea",
       "country_code": "KR",
-      "sector": "Manufacturing",
-      "domain": "www.shym.co.kr",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "The group claims to have stolen 5.3TB of data from www.shym.co.kr.",
       "source": "ransomware.live/rss"
@@ -7340,8 +7827,8 @@
       "post_url": "https://www.ransomware.live/id/T1JJWCBBc2lhIENhcGl0YWwgTGltaXRlZEBUZWFtMTM",
       "country": "Hong Kong",
       "country_code": "HK",
-      "sector": "Financial Services",
-      "domain": "orixasiacapital.com.hk",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "ORIX Asia Capital is a leading global strategic investment institution and the principal investment platform of Japan’s ORIX Group in the Asian region. Backed by a global conglomerate managing over US",
       "source": "ransomware.live/rss"
@@ -7355,8 +7842,8 @@
       "post_url": "https://www.ransomware.live/id/U2hhbmdoYWkgRVpJIEluZm9ybWF0aW9uIFN5c3RlbUBUZWFtMTM",
       "country": "China",
       "country_code": "CN",
-      "sector": "Technology",
-      "domain": "ezisys.com",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "Shanghai EZI Information Systems Co. Ltd operates as a professional IT infrastructure and enterprise application integration services provider based in Shanghai, China. The company specializes in deli",
       "source": "ransomware.live/rss"
@@ -7370,8 +7857,8 @@
       "post_url": "https://www.ransomware.live/id/SEJOQFRlYW0xMw",
       "country": "China",
       "country_code": "CN",
-      "sector": "Retail & E-Commerce",
-      "domain": "hbn.cn",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "Shenzhen Hujia Technology is a major Chinese beauty technology group based in Shenzhen, China, best known as the creator and owner of the popular functional skincare brand HBN (Honeymate Beauty Natura",
       "source": "ransomware.live/rss"
@@ -7385,8 +7872,8 @@
       "post_url": "https://www.ransomware.live/id/Q2hlbVBhcnRuZXJAVGVhbTEz",
       "country": "China",
       "country_code": "CN",
-      "sector": "Healthcare",
-      "domain": "www.chempartner.com",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "ChemPartner PharmaTech Co., Ltd. is a China-based biotechnology company specializing in end-to-end pharmaceutical research, development, and manufacturing outsourcing (CRO/CDMO) alongside microbiome-b",
       "source": "ransomware.live/rss"
@@ -7520,8 +8007,8 @@
       "post_url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ",
       "country": "United States",
       "country_code": "US",
-      "sector": "Healthcare",
-      "domain": "bcbsnd.com",
+      "sector": null,
+      "domain": null,
       "status": null,
       "description_snippet": "Status: Pending | Leak date: 2026-12-28 20:03 UTC\nBlue Cross Blue Shield of North Dakota is the state's largest health insurer and its Blue Cross Blue Shield licensee (bcbsnd.com, $1.7B revenue)\nWe ho",
       "source": "ransomware.live/rss"
@@ -7539,276 +8026,6 @@
       "domain": "eatingrecoverycenter.com",
       "status": null,
       "description_snippet": "Status: Published | Leak date: 2026-12-28\nEating Recovery Center (ERC Pathlight) is the largest eating disorder treatment provider in the United States (eatingrecoverycenter.com)\nToday, we are leaking",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "ee199412a2f2",
-      "group_name": "Redwire",
-      "victim_name": "Blue KC",
-      "discovered": "2026-12-26T20:28:08+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/Qmx1ZSBLQ0BSZWR3aXJl",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Status: Pending | Leak date: 2026-12-28 20:03 UTC\nBlue KC is the largest not-for-profit health insurer in the Kansas City region (bluekc.com, $3.3B revenue)\nWe hold 880k+ of their records: 710k+ membe",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "a24ebef0ed1a",
-      "group_name": "Obsoft",
-      "victim_name": "Yonsei University",
-      "discovered": "2026-12-26T20:22:55+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/WW9uc2VpIFVuaXZlcnNpdHlAT0JTT0ZU",
-      "country": "South Korea",
-      "country_code": "KR",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Status: Exposed\nUniversity\nYonsei University Yonsei University is one of South Korea’s most prestigious private research universities, located in Seoul and renowned for its academic excellence, innova",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "c90d00ce8098",
-      "group_name": "Qilin",
-      "victim_name": "mantiscan",
-      "discovered": "2026-12-26T18:44:19+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/bWFudGlzY2FuQHFpbGlu",
-      "country": "Canada",
-      "country_code": "CA",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "N/A",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "6cc8bb76979e",
-      "group_name": "Qilin",
-      "victim_name": "The Standard Club",
-      "discovered": "2026-12-26T17:49:25+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/VGhlIFN0YW5kYXJkIENsdWJAcWlsaW4",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "N/A",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "da47bf685da6",
-      "group_name": "Payload",
-      "victim_name": "FIBONA GmbH",
-      "discovered": "2026-12-26T17:47:55+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/RklCT05BIEdtYkhAcGF5bG9hZA",
-      "country": "Germany",
-      "country_code": "DE",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "FIBONA GmbH is a German family-owned company based in Wiesbaden, founded in 1982, specializing in real estate, hospitality, and investments. The company develops and manages real estate projects, oper",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "a3c249600318",
-      "group_name": "Payload",
-      "victim_name": "RKM-Arens Anlagenbau GmbH + Uhlig Wel-Cor GmbH",
-      "discovered": "2026-12-26T17:47:04+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/UktNLUFyZW5zIEFubGFnZW5iYXUgR21iSCArIFVobGlnIFdlbC1Db3IgR21iSEBwYXlsb2Fk",
-      "country": "Germany",
-      "country_code": "DE",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "RKM-Arens Anlagenbau GmbH is a German engineering and plant construction company specializing in the design, manufacturing and installation of industrial plants, piping systems, boiler equipment and s",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "3699e730400d",
-      "group_name": "Payload",
-      "victim_name": "Lahntechnik GmbH",
-      "discovered": "2026-12-26T17:46:13+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/TGFobnRlY2huaWsgR21iSEBwYXlsb2Fk",
-      "country": "Germany",
-      "country_code": "DE",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Lahntechnik GmbH is a German industrial company founded in 1958 and headquartered in Nassau, Germany. It specializes in the design and manufacture of customized industrial cooling systems, chillers, a",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "213dddd23b68",
-      "group_name": "Thegentlemen",
-      "victim_name": "Melimu",
-      "discovered": "2026-12-26T17:15:22+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": "melimu.com",
-      "status": null,
-      "description_snippet": "melimu.com Melimu LLC, founded in 2012 by Rajeev Gupta, Damnish Kumar and Tushar Vohra, has traded since 2025 as MapleLMS, run from Bethesda, Maryland with delivery from Noida, India. The product bega",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "73906346f453",
-      "group_name": "Thegentlemen",
-      "victim_name": "Licking Heights Local School District",
-      "discovered": "2026-12-26T17:15:02+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/TGlja2luZyBIZWlnaHRzIExvY2FsIFNjaG9vbCBEaXN0cmljdEB0aGVnZW50bGVtZW4",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": "lhschools.org",
-      "status": null,
-      "description_snippet": "lhschools.org 80GB. 122 852 of your most sensitive files. Identity documents: SSN cards, birthdates, DOB verifications. Licking Heights Local School District, based in Pataskala, Ohio, runs seven scho",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "e04881ebb5d7",
-      "group_name": "Thegentlemen",
-      "victim_name": "Secure America",
-      "discovered": "2026-12-26T17:14:40+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/U2VjdXJlIEFtZXJpY2FAdGhlZ2VudGxlbWVu",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": "fuzionliving.com",
-      "status": null,
-      "description_snippet": "fuzionliving.com Secure America, Inc., incorporated in Ohio in 1997 and owned by president Kerry Mickler, operates from Milford near Cincinnati as Fuzion Living, formerly Fuzion Home Technologies. It ",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "32494f3d1a42",
-      "group_name": "Thegentlemen",
-      "victim_name": "Lumos Nigeria",
-      "discovered": "2026-12-26T17:14:19+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/THVtb3MgTmlnZXJpYUB0aGVnZW50bGVtZW4",
-      "country": "Nigeria",
-      "country_code": "NG",
-      "sector": null,
-      "domain": "lumos.com.ng",
-      "status": null,
-      "description_snippet": "lumos.com.ng Lumos Nigeria and Txtlight Power Solutions Limited are one business: registered in Lagos in August 2013 as RC-1136227, trading as Lumos and selling pay-as-you-go solar home systems. It be",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "7378f356eadb",
-      "group_name": "Thegentlemen",
-      "victim_name": "Lueder Larkin Hunter",
-      "discovered": "2026-12-26T17:13:59+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/THVlZGVyIExhcmtpbiBIdW50ZXJAdGhlZ2VudGxlbWVu",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": "luederlaw.com",
-      "status": null,
-      "description_snippet": "luederlaw.com Lueder, Larkin & Hunter, founded in Alpharetta in 2004 by John Lueder and renamed in 2010, runs at least 35 offices across six states with some 85 lawyers and 170-220 staff. Lueder, lice",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "6f4898f68196",
-      "group_name": "Thegentlemen",
-      "victim_name": "Citrus Grande Hotel Pattaya",
-      "discovered": "2026-12-26T17:13:38+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/Q2l0cnVzIEdyYW5kZSBIb3RlbCBQYXR0YXlhQHRoZWdlbnRsZW1lbg",
-      "country": "Thailand",
-      "country_code": "TH",
-      "sector": null,
-      "domain": "citrusgrandepattaya.com",
-      "status": null,
-      "description_snippet": "citrusgrandepattaya.com Citrus Grande Hotel Pattaya, a 510-room, ten-building hotel on Khao Phra Tam Nak in South Pattaya that opened in November 2017 and claims five stars. Bangkok-based Compass Hosp",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "78d01e5a0984",
-      "group_name": "Thegentlemen",
-      "victim_name": "Blue Stone",
-      "discovered": "2026-12-26T17:13:18+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/Qmx1ZSBTdG9uZUB0aGVnZW50bGVtZW4",
-      "country": "Australia",
-      "country_code": "AU",
-      "sector": null,
-      "domain": "bluestonemedical.com.au",
-      "status": null,
-      "description_snippet": "bluestonemedical.com.au 100 GB. 85 629 of your most sensitive files. Blue Stone Medical Pty Ltd, registered in Queensland in 2009 and trading as Blue Stone Medical & Professional, runs vocational trai",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "0aa17ed528d8",
-      "group_name": "Thegentlemen",
-      "victim_name": "Calbee America",
-      "discovered": "2026-12-26T17:12:57+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/Q2FsYmVlIEFtZXJpY2FAdGhlZ2VudGxlbWVu",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": "calbeeamerica.com",
-      "status": null,
-      "description_snippet": "calbeeamerica.com Calbee America, Inc., set up in 1970 as the first overseas arm of Tokyo-listed Calbee, runs the US snack business from Fairfield, California with plants in Fairfield, Madera, Boardma",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "709c5b442e07",
-      "group_name": "Thegentlemen",
-      "victim_name": "RD Logic",
-      "discovered": "2026-12-26T17:12:36+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/UkQgTG9naWNAdGhlZ2VudGxlbWVu",
-      "country": "Romania",
-      "country_code": "RO",
-      "sector": null,
-      "domain": "rdlogic.com",
-      "status": null,
-      "description_snippet": "rdlogic.com R&D Logic, Inc., founded in 2000 by Wanda Ionescu in San Mateo, California, sells cloud FP&A software built for life sciences: pharma, biotech and medical device companies, from preclinica",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "429c763ae1ae",
-      "group_name": "Thegentlemen",
-      "victim_name": "Medizinisches Versorgungszentrum Laim",
-      "discovered": "2026-12-26T17:12:16+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/TWVkaXppbmlzY2hlcyBWZXJzb3JndW5nc3plbnRydW0gTGFpbUB0aGVnZW50bGVtZW4",
-      "country": "Germany",
-      "country_code": "DE",
-      "sector": null,
-      "domain": "mvz-laim.de",
-      "status": null,
-      "description_snippet": "mvz-laim.de Medizinisches Versorgungszentrum Laim GmbH, registered in Munich as HRB 236436 in 2017 and renamed in 2018, runs a GP and gynaecology centre at Fürstenrieder Straße 62. Dr. Niklas Manthey,",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "c710e6ccdd10",
-      "group_name": "Thegentlemen",
-      "victim_name": "Groupe Isautier",
-      "discovered": "2026-12-26T17:12:05+00:00",
-      "discovered_date": "2026-12-26",
-      "post_url": "https://www.ransomware.live/id/R3JvdXBlIElzYXV0aWVyQHRoZWdlbnRsZW1lbg",
-      "country": "Réunion",
-      "country_code": "RE",
-      "sector": null,
-      "domain": "groupe-isautier.com",
-      "status": null,
-      "description_snippet": "groupe-isautier.com Groupe Isautier, founded in Saint-Pierre in 1845 and still the oldest company operating on La Réunion, has been led since 1 July 2026 by managing director Cyril Isautier, with Jérô",
       "source": "ransomware.live/rss"
     }
   ]
