@@ -17756,6 +17756,32 @@
       "Description": "In September 2016, data was allegedly obtained from the Chinese website known as <a href=\"http://www.uuu9.com\" target=\"_blank\" rel=\"noopener\">uuu9.com</a> and contained 7.5M accounts. Whilst there is evidence that the data is legitimate, due to the difficulty of emphatically verifying the Chinese breach it has been flagged as \"unverified\". The data in the breach contains email addresses and user names. <a href=\"https://www.troyhunt.com/handling-chinese-data-breaches-in-have-i-been-pwned/\" target=\"_blank\" rel=\"noopener\">Read more about Chinese data breaches in Have I Been Pwned.</a>"
     }
   ],
+  "vail.com": [
+    {
+      "Name": "Vail",
+      "Title": "Vail Resorts",
+      "BreachDate": "2026-12-01",
+      "AddedDate": "2026-12-30T14:30:42Z",
+      "PwnCount": 8945406,
+      "DataClasses": [
+        "Dates of birth",
+        "Email addresses",
+        "Family members' names",
+        "Genders",
+        "Income levels",
+        "Job titles",
+        "Names",
+        "Partial credit card data",
+        "Phone numbers",
+        "Physical addresses",
+        "Purchases",
+        "Survey results"
+      ],
+      "IsVerified": true,
+      "IsFabricated": false,
+      "Description": "In December 2026, <a href=\"https://www.vaildaily.com/news/current-and-former-vail-resorts-employees-should-be-on-high-alert-following-data-breach/\" target=\"_blank\" rel=\"noopener\">ski resort operator Vail Resorts confirmed a data breach</a>. The company had been named by the Inception extortion group, which subsequently published the data on its leak site. The breach exposed 8.9M unique email addresses. Other data varied by individual and included names, contact details, dates of birth, survey responses, Epic Pass purchases and partial credit card data. Some guest records included estimated income bands, whilst employee records included job titles and pay rates. Vail Resorts told staff that \"an unauthorized party accessed a limited portion of our computer systems\"."
+    }
+  ],
   "vakinha.com.br": [
     {
       "Name": "Vakinha",
