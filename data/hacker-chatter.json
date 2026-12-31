@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-31T09:43:10.186328",
-  "total_incidents": 35135,
+  "last_updated": "2026-12-31T20:59:10.185217",
+  "total_incidents": 35138,
   "incidents": [
+    {
+      "id": "spirals_workwell",
+      "victim_name": "WorkWell",
+      "threat_actor": "Spirals",
+      "date_discovered": "2026-12-31T13:03:16.513362+00:00",
+      "industry": "Healthcare",
+      "website": "",
+      "claim": "WorkWell provides comprehensive occupational medicine solutions.",
+      "screenshot": "",
+      "url": "",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "m3rx_profileproducts.com.au",
+      "victim_name": "profileproducts.com.au",
+      "threat_actor": "m3rx",
+      "date_discovered": "2026-12-31T12:39:01.645962+00:00",
+      "industry": "Retail & E-Commerce",
+      "website": "",
+      "claim": "+61 294764568  , Profile Australia is the leading online destination for photo frames, albums, and wall art in Australia, established in 1977. The company specializes in high-quality timber photo frames and offers a wide range of products including various styles of frames, photo albums, and decorative wall art. Their products are designed to help customers cherish and display their precious memories, catering to both individual consumers and retailers. Profile Australia prides itself on using the finest materials and providing a lifetime warranty on their frames. Stolen: 365 GB. 227,641 Files",
+      "screenshot": "https://images.ransomware.live/victims/a17ad6a5599e19932ddeb41310656a5d.png",
+      "url": "http://4k6plf4h2cm2nco6ae3inrsxnmqgl6lllmwefydhnlcq4tuhwbj4qpad.onion#profileproducts.com.au",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "braincipher_tdk.com",
+      "victim_name": "tdk.com",
+      "threat_actor": "BrainCipher",
+      "date_discovered": "2026-12-31T08:21:19.602610+00:00",
+      "industry": "Manufacturing",
+      "website": "",
+      "claim": "TDK CORP DATA BREACH. 315GB of European operations data leaked including employee emails, salary records, client pricing for Bosch and Continental, intercompany financial transacti...",
+      "screenshot": "https://images.ransomware.live/victims/e23a8faf6d0e1a7e02a64e25c4698b7b.png",
+      "url": "http://vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion/n/tdk-com",
+      "source": "Ransomware.live OSINT API"
+    },
     {
       "id": "everest_mr.hi_smart+",
       "victim_name": "Mr.Hi Smart+",
