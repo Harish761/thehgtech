@@ -1,7 +1,91 @@
 {
-  "last_updated": "2026-12-31T20:59:10.185217",
-  "total_incidents": 35138,
+  "last_updated": "2027-01-01T10:01:20.440659",
+  "total_incidents": 35145,
   "incidents": [
+    {
+      "id": "osiris_carrington_colleges_group",
+      "victim_name": "Carrington Colleges Group",
+      "threat_actor": "osiris",
+      "date_discovered": "2027-01-01T04:39:12.781774+00:00",
+      "industry": "Education",
+      "website": "",
+      "claim": "Status: Countdown (publication 2027-01-08T04:00:26+00:00) | Country: United States | Revenue: $95,800,000 | Employees: 10001+",
+      "screenshot": "",
+      "url": "",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "osiris_yingli_green_energy_spain,_s.l.u",
+      "victim_name": "Yingli Green Energy Spain, S.L.U",
+      "threat_actor": "osiris",
+      "date_discovered": "2027-01-01T03:10:10.460849+00:00",
+      "industry": "Energy & Utilities",
+      "website": "",
+      "claim": "Status: Countdown (publication 2027-01-08T02:15:03+00:00) | Country: Spain | Revenue: $30,000,000 | Employees: 11-50",
+      "screenshot": "",
+      "url": "",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "paradox_carter_ledyard_&_milburn",
+      "victim_name": "Carter Ledyard & Milburn",
+      "threat_actor": "Paradox",
+      "date_discovered": "2027-01-01T01:28:51.663354+00:00",
+      "industry": "Professional Services",
+      "website": "",
+      "claim": "Meet our demands or it gets published.",
+      "screenshot": "https://images.ransomware.live/victims/243286b4bd16398d59aa4326914c529a.png",
+      "url": "http://paradxwr67n5awovr3y2lzbpxuyvucl42l3qpg2qpl6wf2agfulor7ad.onion/#carter-ledyard-milburn",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "wasp_volvo_car_retail_solutions_(tacdis)",
+      "victim_name": "Volvo Car Retail Solutions (TACDIS)",
+      "threat_actor": "Wasp",
+      "date_discovered": "2027-01-01T00:31:36.837402+00:00",
+      "industry": "Transportation",
+      "website": "",
+      "claim": "[AI generated] N/A\n\nI don't have verified, reliable information specifically on an entity named \"Volvo Car Retail Solutions (TACDIS).\" While Volvo Car Group is a well-known Swedish automotive manufacturer, I cannot confirm details about this specific subsidiary, division, or system name, including its exact operations, industry positioning, or country of operation, so I cannot provide a factual description without risking inaccuracy.",
+      "screenshot": "https://images.ransomware.live/victims/7ad579bf63138734e6e7b400f8261fa7.png",
+      "url": "http://wasp7s3zs46vu5speix3okpm46u775nzzuf6li64w4jduvr4vy2gnlid.onion/listing/a290c4e0a5e8e818",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "wasp_cabrini_health",
+      "victim_name": "Cabrini Health",
+      "threat_actor": "Wasp",
+      "date_discovered": "2027-01-01T00:31:02.690576+00:00",
+      "industry": "Healthcare",
+      "website": "",
+      "claim": "[AI generated] Cabrini Health is an Australian not-for-profit private healthcare organization based in Melbourne, Victoria. Operating within the healthcare and hospital industry, it runs multiple hospital campuses providing acute care, surgical, oncology, rehabilitation, palliative care, and maternity services. Founded by the Missionary Sisters of the Sacred Heart, it is affiliated with Catholic healthcare values and partners with public health systems in Australia.",
+      "screenshot": "https://images.ransomware.live/victims/1d86fff7a1ea46e3bff91558b308ba24.png",
+      "url": "http://wasp7s3zs46vu5speix3okpm46u775nzzuf6li64w4jduvr4vy2gnlid.onion/listing/370831168910a265",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "iah6477_freshedgefood",
+      "victim_name": "freshedgefood",
+      "threat_actor": "iah6477",
+      "date_discovered": "2026-12-31T20:57:26.989197+00:00",
+      "industry": "Agriculture and Food Production",
+      "website": "",
+      "claim": "Size: 349.6 GiB",
+      "screenshot": "https://images.ransomware.live/victims/719988e3432186b2e6d08a6cf2d58709.png",
+      "url": "http://iah6477wcvisc45wl54u524fbrh4dnmtcctpg2fpe5epf3jbpkiwu4qd.onion/a/freshedgefood/",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "kodot_medsimple.com",
+      "victim_name": "medsimple.com",
+      "threat_actor": "Kodot",
+      "date_discovered": "2026-12-31T16:53:41.490085+00:00",
+      "industry": "Education",
+      "website": "",
+      "claim": "MedSimple.com is a Brazilian medical education platform that provides study resources for medical students, including question banks, flashcards, recorded lectures, and exam preparation materials. It focuses on helping students learn medical subjects and prepare for residency exams.\n\nThis database contains:\n- User personal information (PII): ~47.8k user profiles including full names, email addresses, ~33.4k phone numbers, profile photo URLs, social media handles, college/graduation details, and ~26.5k event lead registrations (names, emails, referrer emails, IP addresses), plus a separate list of ~70k person names.\n- Account credentials & secrets: User password hashes, two-factor authentication (2FA) secrets and backup codes, linked OAuth provider tokens (access, refresh, and ID tokens), ~55k session tokens/hashes, ~374k historical login JWTs, ~474k refresh tokens, device credential secret hashes, and mobile push tokens.\n- Devices, locations & activity tracking: IP addresses, approximate geolocation (city, country, latitude/longitude), browser/app user agents, device names and trusted-device records, login/access timestamps (~1.65M records), account-sharing detection logs with IPs, and internal staff/admin roles and permissions.\n- Financial & purchase records: ~77k payment transactions (amounts, payment methods, installments, status, external payment IDs), Hotmart sales records, active product/subscription entitlements, cancellation requests with customer emails and feedback, and upgrade rollback snapshots.\n- Private user communications & uploads: ~64k user chat conversations, ~354k chat messages, ~29.9k chat file attachment links, personal user notes, and ~9.4k customer support/feedback messages (with links to publicly accessible cloud-storage files that include occasional user-uploaded personal documents such as a driver's license, PIX bank receipts, CNPJ/tuition documents, and patient medical lab reports).\n\nRansom Price: $9,800",
+      "screenshot": "",
+      "url": "",
+      "source": "Ransomware.live OSINT API"
+    },
     {
       "id": "spirals_workwell",
       "victim_name": "WorkWell",
