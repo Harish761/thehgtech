@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-31T19:47:56.593172+00:00",
-  "last_updated_formatted": "Dec 31, 2026 19:47 UTC",
+  "last_updated": "2027-01-01T06:43:47.179573+00:00",
+  "last_updated_formatted": "Jan 01, 2027 06:43 UTC",
   "period": "Last 7 days",
   "provenance": "Aggregated dark web extortion notices via Ransomware.live telemetry",
   "verification_note": "Disclosures reflect claimed victim notices published by ransomware groups on dark web leak sites and aggregated via Ransomware.live. These notices are not independently verified breaches.",
-  "total_groups": 45,
+  "total_groups": 46,
   "total_victims": 200,
-  "disclosures_24h": 13,
-  "disclosures_today": 7,
+  "disclosures_24h": 15,
+  "disclosures_today": 10,
   "top_threat_actor": "N0N",
   "top_target_sector": "Manufacturing",
   "top_target_sector_sub": "13 disclosures (42% unclassified)",
@@ -580,28 +580,58 @@
       "daily_counts": [
         0,
         0,
-        0,
         15,
         13,
         5,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-28T01:25:47+00:00",
       "last_seen": "2026-12-30T03:25:55+00:00"
     },
     {
       "name": "Wasp",
-      "count": 25,
+      "count": 27,
       "victims": [
+        {
+          "id": "de98bf058e5c",
+          "group_name": "Wasp",
+          "victim_name": "Volvo Car Retail Solutions (TACDIS)",
+          "discovered": "2027-01-01T00:31:36+00:00",
+          "discovered_date": "2027-01-01",
+          "post_url": "https://www.ransomware.live/id/Vm9sdm8gQ2FyIFJldGFpbCBTb2x1dGlvbnMgKFRBQ0RJUylAV2FzcA",
+          "country": "Sweden",
+          "country_code": "SE",
+          "sector": "Transportation",
+          "domain": "www.volvocarretailsolutions.com",
+          "status": null,
+          "description_snippet": "[AI generated] N/A\n\nI don't have verified, reliable information specifically on an entity named \"Volvo Car Retail Solutions (TACDIS).\" While Volvo Car Group is a well-known Swedish automotive manufact",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "8ff93857c6e7",
+          "group_name": "Wasp",
+          "victim_name": "Cabrini Health",
+          "discovered": "2027-01-01T00:31:02+00:00",
+          "discovered_date": "2027-01-01",
+          "post_url": "https://www.ransomware.live/id/Q2FicmluaSBIZWFsdGhAV2FzcA",
+          "country": "Australia",
+          "country_code": "AU",
+          "sector": "Healthcare",
+          "domain": "www.cabrini.com.au",
+          "status": null,
+          "description_snippet": "[AI generated] Cabrini Health is an Australian not-for-profit private healthcare organization based in Melbourne, Victoria. Operating within the healthcare and hospital industry, it runs multiple hosp",
+          "source": "ransomware.live/rss"
+        },
         {
           "id": "a1ae5ce41bc2",
           "group_name": "Wasp",
@@ -982,9 +1012,11 @@
         "Financial Services",
         "Government & Defense",
         "Healthcare",
-        "Retail & E-Commerce"
+        "Retail & E-Commerce",
+        "Transportation"
       ],
       "countries": [
+        "Australia",
         "Austria",
         "Brazil",
         "Canada",
@@ -993,12 +1025,14 @@
         "Italy",
         "Japan",
         "Portugal",
+        "Sweden",
         "Switzerland",
         "United Kingdom",
         "United States"
       ],
       "country_codes": [
         "AT",
+        "AU",
         "BR",
         "CA",
         "CH",
@@ -1008,34 +1042,35 @@
         "IT",
         "JP",
         "PT",
+        "SE",
         "US"
       ],
       "trend": "down",
       "trend_label": "Decelerating",
       "recent_velocity": {
-        "last_3_days": 9,
-        "prior_3_days": 16
+        "last_3_days": 10,
+        "prior_3_days": 17
       },
       "daily_counts": [
-        0,
         0,
         16,
         4,
         4,
         0,
-        1
+        1,
+        2
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-27T21:05:25+00:00",
-      "last_seen": "2026-12-31T03:02:18+00:00"
+      "last_seen": "2027-01-01T00:31:36+00:00"
     },
     {
       "name": "Qilin",
@@ -1277,26 +1312,26 @@
       "trend": "up",
       "trend_label": "Accelerating",
       "recent_velocity": {
-        "last_3_days": 12,
-        "prior_3_days": 2
+        "last_3_days": 11,
+        "prior_3_days": 3
       },
       "daily_counts": [
-        0,
         0,
         2,
         1,
         6,
         5,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-27T13:17:34+00:00",
       "last_seen": "2026-12-30T18:24:21+00:00"
@@ -1526,19 +1561,19 @@
         0,
         0,
         0,
-        0,
         13,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-29T15:03:50+00:00",
       "last_seen": "2026-12-29T15:08:12+00:00"
@@ -1571,7 +1606,7 @@
           "post_url": "https://www.ransomware.live/id/UkotMDA3IFJlZGFjdGVkQFJlZCBKb2hu",
           "country": null,
           "country_code": null,
-          "sector": "Other",
+          "sector": null,
           "domain": null,
           "status": null,
           "description_snippet": "Sector: Safety / Compliance",
@@ -1701,7 +1736,6 @@
       "industries": [
         "Financial Services",
         "Healthcare",
-        "Other",
         "Professional Services",
         "Technology"
       ],
@@ -1728,18 +1762,18 @@
         0,
         0,
         0,
-        0,
         10,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-30T09:58:48+00:00",
       "last_seen": "2026-12-30T18:07:35+00:00"
@@ -1894,21 +1928,21 @@
       },
       "daily_counts": [
         0,
-        0,
         8,
+        0,
         0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-27T10:56:58+00:00",
       "last_seen": "2026-12-27T10:57:28+00:00"
@@ -2039,29 +2073,29 @@
         "ES",
         "IT"
       ],
-      "trend": "up",
-      "trend_label": "Accelerating",
+      "trend": "down",
+      "trend_label": "Decelerating",
       "recent_velocity": {
-        "last_3_days": 7,
-        "prior_3_days": 0
+        "last_3_days": 2,
+        "prior_3_days": 5
       },
       "daily_counts": [
-        0,
         0,
         0,
         5,
         0,
         2,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-28T11:45:18+00:00",
       "last_seen": "2026-12-30T22:52:19+00:00"
@@ -2200,174 +2234,24 @@
       },
       "daily_counts": [
         0,
-        0,
         2,
         0,
         3,
         2,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-27T13:19:47+00:00",
       "last_seen": "2026-12-30T20:39:46+00:00"
-    },
-    {
-      "name": "Exodus",
-      "count": 7,
-      "victims": [
-        {
-          "id": "ff39cc98547c",
-          "group_name": "Exodus",
-          "victim_name": "Softok2",
-          "discovered": "2026-12-30T07:53:04+00:00",
-          "discovered_date": "2026-12-30",
-          "post_url": "https://www.ransomware.live/id/U29mdG9rMkBFeG9kdXM",
-          "country": "Mexico",
-          "country_code": "MX",
-          "sector": "Technology",
-          "domain": null,
-          "status": null,
-          "description_snippet": "se ah logrado acceder a los servidores de la empresa desarolladora \"softok\",no tienen datos de valor asi que decidimos modificar la mayoria de subdominios que manejan: bookstand.softok2.com bvm2-stage",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "7507f1228ae4",
-          "group_name": "Exodus",
-          "victim_name": "DTN CHIAPAS",
-          "discovered": "2026-12-27T10:53:43+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/RFROIENISUFQQVNARXhvZHVz",
-          "country": "Mexico",
-          "country_code": "MX",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "se logro subir una webshell pudiendo ejecutar comandos en dtn chiapas.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "7e3d7dab4acc",
-          "group_name": "Exodus",
-          "victim_name": "SIA CCG UNAM",
-          "discovered": "2026-12-27T10:53:24+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/U0lBIENDRyBVTkFNQEV4b2R1cw",
-          "country": "Mexico",
-          "country_code": "MX",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "se logro obtener una webshell en sia unam.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "3b8a6fa3eddd",
-          "group_name": "Exodus",
-          "victim_name": "SIIA UABC",
-          "discovered": "2026-12-27T10:53:05+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/U0lJQSBVQUJDQEV4b2R1cw",
-          "country": "Mexico",
-          "country_code": "MX",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "se logro un acceso via webshell al Sistema Integral de Información Institucional.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "c12ee49f9a60",
-          "group_name": "Exodus",
-          "victim_name": "CONSULTADEUDA LANUS GOB ARG",
-          "discovered": "2026-12-27T10:52:46+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/Q09OU1VMVEFERVVEQSBMQU5VUyBHT0IgQVJHQEV4b2R1cw",
-          "country": "Argentina",
-          "country_code": "AR",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "se logro acceder al sistema de consultadeudas de lanus del gobierno argentino via webshell.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "ff2d56facaf1",
-          "group_name": "Exodus",
-          "victim_name": "CONCURSOS UFMT BR",
-          "discovered": "2026-12-27T10:52:25+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/Q09OQ1VSU09TIFVGTVQgQlJARXhvZHVz",
-          "country": "Brazil",
-          "country_code": "BR",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "se logro entrar al sistema de concursos ufmt brasil via webshell.",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "2c2e3fcfbed5",
-          "group_name": "Exodus",
-          "victim_name": "CFDI PUEBLA",
-          "discovered": "2026-12-27T10:52:06+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/Q0ZESSBQVUVCTEFARXhvZHVz",
-          "country": "Mexico",
-          "country_code": "MX",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "hemos accedido a su servidor,su informacion es nula,un poco mala para nuestro gusto asi que decidimos no complicarnos y mejor solo modificar un poco sus archivos,ya saben por las risas, felices fiesta",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Technology"
-      ],
-      "countries": [
-        "Argentina",
-        "Brazil",
-        "Mexico"
-      ],
-      "country_codes": [
-        "AR",
-        "BR",
-        "MX"
-      ],
-      "trend": "down",
-      "trend_label": "Decelerating",
-      "recent_velocity": {
-        "last_3_days": 1,
-        "prior_3_days": 6
-      },
-      "daily_counts": [
-        0,
-        0,
-        6,
-        0,
-        0,
-        1,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31"
-      ],
-      "first_seen": "2026-12-27T10:52:06+00:00",
-      "last_seen": "2026-12-30T07:53:04+00:00"
     },
     {
       "name": "X Corp",
@@ -2494,21 +2378,21 @@
       },
       "daily_counts": [
         0,
-        0,
         7,
+        0,
         0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-27T11:07:21+00:00",
       "last_seen": "2026-12-27T11:07:35+00:00"
@@ -2630,22 +2514,144 @@
         0,
         0,
         0,
-        0,
         6,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-29T15:20:57+00:00",
       "last_seen": "2026-12-29T15:51:13+00:00"
+    },
+    {
+      "name": "Blackledger",
+      "count": 5,
+      "victims": [
+        {
+          "id": "7c2ec1796775",
+          "group_name": "Blackledger",
+          "victim_name": "ShopWeDo",
+          "discovered": "2027-01-01T00:55:44+00:00",
+          "discovered_date": "2027-01-01",
+          "post_url": "https://www.ransomware.live/id/U2hvcFdlRG9AQmxhY2tsZWRnZXI",
+          "country": "Belgium",
+          "country_code": "BE",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Data obtained: Customer PII, Business information, Billing and delivery data, Order history, Payment metadata (no card number), Purchased items, Shipping and tracking, Product catalog\nDate breached: 2",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "edd8516eeb7d",
+          "group_name": "Blackledger",
+          "victim_name": "Rogers",
+          "discovered": "2027-01-01T00:55:12+00:00",
+          "discovered_date": "2027-01-01",
+          "post_url": "https://www.ransomware.live/id/Um9nZXJzQEJsYWNrbGVkZ2Vy",
+          "country": "Canada",
+          "country_code": "CA",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Data obtained: 4m records, Customer PII, Employee PII, Names, Email addresses, Phone numbers, Service addresses, Account and subscription data, Device identifiers, Service plans and activation dates, ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "fa7275d57761",
+          "group_name": "Blackledger",
+          "victim_name": "CEVA Logistics",
+          "discovered": "2027-01-01T00:54:23+00:00",
+          "discovered_date": "2027-01-01",
+          "post_url": "https://www.ransomware.live/id/Q0VWQSBMb2dpc3RpY3NAQmxhY2tsZWRnZXI",
+          "country": "France",
+          "country_code": "FR",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Data obtained: 7,563,482 CSV rows, 7,490,233 distinct IDs, 5,967,773 unique contact_entities records, 1,454,134 distinct emails, 1,713,057 distinct phone numbers, 339,186 distinct structured addresses",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "3867dd1351cc",
+          "group_name": "Blackledger",
+          "victim_name": "Dachser",
+          "discovered": "2027-01-01T00:53:51+00:00",
+          "discovered_date": "2027-01-01",
+          "post_url": "https://www.ransomware.live/id/RGFjaHNlckBCbGFja2xlZGdlcg",
+          "country": "Germany",
+          "country_code": "DE",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Data obtained: 303,261 unique orders, 302,865 with full order detail, 35,371 consumer orders, 267,494 business orders, 41,259 customer/account records, 73,345 customer-directory rows, 33,186 distinct ",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "e60c54420998",
+          "group_name": "Blackledger",
+          "victim_name": "EasyShip",
+          "discovered": "2027-01-01T00:53:18+00:00",
+          "discovered_date": "2027-01-01",
+          "post_url": "https://www.ransomware.live/id/RWFzeVNoaXBAQmxhY2tsZWRnZXI",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Data obtained: parsed.csv 127,798,157 bytes, 260,036 rows, items.csv 40,945,029 bytes, 369,881 line items, track_parsed.csv 67,957,707 bytes, policies_parsed.csv 4,614,148 bytes, full dump 24,068,953,",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [],
+      "countries": [
+        "Belgium",
+        "Canada",
+        "France",
+        "Germany",
+        "United States"
+      ],
+      "country_codes": [
+        "BE",
+        "CA",
+        "DE",
+        "FR",
+        "US"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 5,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "daily_labels": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "first_seen": "2027-01-01T00:53:18+00:00",
+      "last_seen": "2027-01-01T00:55:44+00:00"
     },
     {
       "name": "Play",
@@ -2751,141 +2757,23 @@
       "daily_counts": [
         0,
         0,
-        0,
         5,
+        0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-28T22:09:04+00:00",
       "last_seen": "2026-12-28T22:11:19+00:00"
-    },
-    {
-      "name": "Mimori",
-      "count": 5,
-      "victims": [
-        {
-          "id": "71e6c29c2389",
-          "group_name": "Mimori",
-          "victim_name": "Tiger Analytics",
-          "discovered": "2026-12-27T10:50:12+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/VGlnZXIgQW5hbHl0aWNzQE1pbW9yaQ",
-          "country": "India",
-          "country_code": "IN",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Tiger Analytics specializes in AI and advanced analytics solutions tailored for enterprises, addressing complex challenges with clarity and actionable insights. Their services encompass strategy and a",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "0a585ddd1d42",
-          "group_name": "Mimori",
-          "victim_name": "Focus Partners",
-          "discovered": "2026-12-27T10:49:36+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/Rm9jdXMgUGFydG5lcnNATWltb3Jp",
-          "country": "Ireland",
-          "country_code": "IE",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Focus Partners Wealth is a premier independent Registered Investment Advisor (RIA) that provides comprehensive, fiduciary-led wealth management and financial planning services for individual investors",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "3e77b4c32322",
-          "group_name": "Mimori",
-          "victim_name": "Blank Rome",
-          "discovered": "2026-12-27T10:49:00+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/QmxhbmsgUm9tZUBNaW1vcmk",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "What started in 1946 as two lawyers practicing together in one city has grown into an Am Law 100 firm with 750 attorneys working collaboratively to serve clients in 16 offices across the United States",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "5e9921ad0b3e",
-          "group_name": "Mimori",
-          "victim_name": "GRSM",
-          "discovered": "2026-12-27T10:48:23+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/R1JTTUBNaW1vcmk",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Offered $35.000 for deletion of files. GRSM50 is a company that operates in the Law Firms & Legal Services industry. It employs 1000to4999 people and has 250Mto500M of revenue. The company is headquar",
-          "source": "ransomware.live/rss"
-        },
-        {
-          "id": "a95fdaf8c0d4",
-          "group_name": "Mimori",
-          "victim_name": "Williams Mullen",
-          "discovered": "2026-12-27T10:47:47+00:00",
-          "discovered_date": "2026-12-27",
-          "post_url": "https://www.ransomware.live/id/V2lsbGlhbXMgTXVsbGVuQE1pbW9yaQ",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Founded in 1909 and headquartered in Richmond, Virginia, Williams Mullen is a full-service law firm that provides legal services, ranging from antitrust and business expansion to petroleum and trusts ",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [],
-      "countries": [
-        "India",
-        "Ireland",
-        "United States"
-      ],
-      "country_codes": [
-        "IE",
-        "IN",
-        "US"
-      ],
-      "trend": "down",
-      "trend_label": "Decelerating",
-      "recent_velocity": {
-        "last_3_days": 0,
-        "prior_3_days": 5
-      },
-      "daily_counts": [
-        0,
-        0,
-        5,
-        0,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31"
-      ],
-      "first_seen": "2026-12-27T10:47:47+00:00",
-      "last_seen": "2026-12-27T10:50:12+00:00"
     },
     {
       "name": "Kodot",
@@ -2900,7 +2788,7 @@
           "post_url": "https://www.ransomware.live/id/bWVkc2ltcGxlLmNvbUBLb2RvdA",
           "country": "Brazil",
           "country_code": "BR",
-          "sector": null,
+          "sector": "Education",
           "domain": "medsimple.com",
           "status": null,
           "description_snippet": "MedSimple.com is a Brazilian medical education platform that provides study resources for medical students, including question banks, flashcards, recorded lectures, and exam preparation materials. It ",
@@ -2915,7 +2803,7 @@
           "post_url": "https://www.ransomware.live/id/bW92ZWNpdGkuY29tQEtvZG90",
           "country": "Brazil",
           "country_code": "BR",
-          "sector": "Transportation",
+          "sector": null,
           "domain": "moveciti.com",
           "status": null,
           "description_snippet": "Moveciti.com is a digital urban mobility and transportation technology platform designed to make everyday travel more convenient, accessible, and efficient. It provides transportation-related services",
@@ -2930,7 +2818,7 @@
           "post_url": "https://www.ransomware.live/id/aW50ZXJpb3IuZ292LmtoQEtvZG90",
           "country": null,
           "country_code": "KH",
-          "sector": "Government & Defense",
+          "sector": null,
           "domain": "interior.gov.kh",
           "status": null,
           "description_snippet": "Cambodia’s Ministry of Interior, providing public access to government information, official announcements, administrative services, and updates on national security, local governance, and public admi",
@@ -2945,7 +2833,7 @@
           "post_url": "https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q",
           "country": null,
           "country_code": "KH",
-          "sector": "Government & Defense",
+          "sector": null,
           "domain": "mpwt.gov.kh",
           "status": null,
           "description_snippet": "Cambodia’s Ministry of Public Works and Transport. It provides information, news, and online services related to vehicle registration, driving licenses, transportation, road infrastructure, and public",
@@ -2953,8 +2841,7 @@
         }
       ],
       "industries": [
-        "Government & Defense",
-        "Transportation"
+        "Education"
       ],
       "countries": [
         "Brazil"
@@ -2974,18 +2861,18 @@
         0,
         0,
         0,
-        0,
         3,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-30T10:55:13+00:00",
       "last_seen": "2026-12-31T16:53:41+00:00"
@@ -3076,24 +2963,110 @@
       },
       "daily_counts": [
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-27T10:57:57+00:00",
       "last_seen": "2026-12-27T10:58:05+00:00"
+    },
+    {
+      "name": "Osiris",
+      "count": 3,
+      "victims": [
+        {
+          "id": "a4be931b1fc1",
+          "group_name": "Osiris",
+          "victim_name": "Carrington Colleges Group",
+          "discovered": "2027-01-01T04:39:12+00:00",
+          "discovered_date": "2027-01-01",
+          "post_url": "https://www.ransomware.live/id/Q2FycmluZ3RvbiBDb2xsZWdlcyBHcm91cEBvc2lyaXM",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Status: Countdown (publication 2027-01-08T04:00:26+00:00) | Country: United States | Revenue: $95,800,000 | Employees: 10001+",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "5bf3a558d26f",
+          "group_name": "Osiris",
+          "victim_name": "Yingli Green Energy Spain, S.L.U",
+          "discovered": "2027-01-01T03:10:10+00:00",
+          "discovered_date": "2027-01-01",
+          "post_url": "https://www.ransomware.live/id/WWluZ2xpIEdyZWVuIEVuZXJneSBTcGFpbiwgUy5MLlVAb3Npcmlz",
+          "country": "Spain",
+          "country_code": "ES",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Status: Countdown (publication 2027-01-08T02:15:03+00:00) | Country: Spain | Revenue: $30,000,000 | Employees: 11-50",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "d0732336b90c",
+          "group_name": "Osiris",
+          "victim_name": "Burns & Bynum",
+          "discovered": "2026-12-28T11:43:37+00:00",
+          "discovered_date": "2026-12-28",
+          "post_url": "https://www.ransomware.live/id/QnVybnMgJiBCeW51bUBvc2lyaXM",
+          "country": "United States",
+          "country_code": "US",
+          "sector": null,
+          "domain": null,
+          "status": null,
+          "description_snippet": "Status: Countdown (publication 2027-01-01T11:06:04+00:00) | Country: United States | Revenue: $5,000,000 | Employees: 11-50",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [],
+      "countries": [
+        "Spain",
+        "United States"
+      ],
+      "country_codes": [
+        "ES",
+        "US"
+      ],
+      "trend": "up",
+      "trend_label": "Accelerating",
+      "recent_velocity": {
+        "last_3_days": 2,
+        "prior_3_days": 1
+      },
+      "daily_counts": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      "daily_labels": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "first_seen": "2026-12-28T11:43:37+00:00",
+      "last_seen": "2027-01-01T04:39:12+00:00"
     },
     {
       "name": "M3Rx",
@@ -3167,21 +3140,21 @@
       },
       "daily_counts": [
         0,
-        0,
         1,
         0,
         1,
         0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-27T14:08:10+00:00",
       "last_seen": "2026-12-31T12:39:01+00:00"
@@ -3260,20 +3233,20 @@
       "daily_counts": [
         0,
         0,
-        0,
         1,
         0,
         1,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-28T21:21:12+00:00",
       "last_seen": "2026-12-31T08:21:19+00:00"
@@ -3343,24 +3316,96 @@
       },
       "daily_counts": [
         0,
-        0,
         3,
+        0,
         0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-27T11:08:22+00:00",
       "last_seen": "2026-12-27T11:08:22+00:00"
+    },
+    {
+      "name": "Paradox",
+      "count": 2,
+      "victims": [
+        {
+          "id": "839cc516190a",
+          "group_name": "Paradox",
+          "victim_name": "Carter Ledyard & Milburn",
+          "discovered": "2027-01-01T01:28:51+00:00",
+          "discovered_date": "2027-01-01",
+          "post_url": "https://www.ransomware.live/id/Q2FydGVyIExlZHlhcmQgJiBNaWxidXJuQFBhcmFkb3g",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Professional Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Meet our demands or it gets published.",
+          "source": "ransomware.live/rss"
+        },
+        {
+          "id": "0971fd73df83",
+          "group_name": "Paradox",
+          "victim_name": "KKR",
+          "discovered": "2026-12-29T00:25:33+00:00",
+          "discovered_date": "2026-12-29",
+          "post_url": "https://www.ransomware.live/id/S0tSQFBhcmFkb3g",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Financial Services",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Final strike to meet our demands.",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Financial Services",
+        "Professional Services"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "country_codes": [
+        "US"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 2,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "daily_labels": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "first_seen": "2026-12-29T00:25:33+00:00",
+      "last_seen": "2027-01-01T01:28:51+00:00"
     },
     {
       "name": "Everest",
@@ -3419,17 +3464,17 @@
         0,
         0,
         0,
-        0,
-        2
+        2,
+        0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-31T03:10:59+00:00",
       "last_seen": "2026-12-31T04:05:46+00:00"
@@ -3491,18 +3536,18 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-30T22:31:01+00:00",
       "last_seen": "2026-12-30T22:31:21+00:00"
@@ -3562,18 +3607,18 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-30T11:59:15+00:00",
       "last_seen": "2026-12-30T11:59:34+00:00"
@@ -3632,19 +3677,19 @@
         0,
         0,
         0,
+        1,
+        1,
         0,
-        1,
-        1,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-29T19:23:49+00:00",
       "last_seen": "2026-12-30T05:24:19+00:00"
@@ -3704,19 +3749,19 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-29T23:20:22+00:00",
       "last_seen": "2026-12-29T23:20:58+00:00"
@@ -3775,19 +3820,19 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-29T20:22:31+00:00",
       "last_seen": "2026-12-29T21:21:37+00:00"
@@ -3840,26 +3885,26 @@
       "trend": "insufficient_data",
       "trend_label": "Limited Data",
       "recent_velocity": {
-        "last_3_days": 2,
-        "prior_3_days": 0
+        "last_3_days": 1,
+        "prior_3_days": 1
       },
       "daily_counts": [
         0,
         0,
+        1,
+        1,
         0,
-        1,
-        1,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-28T10:53:07+00:00",
       "last_seen": "2026-12-29T08:22:33+00:00"
@@ -3918,21 +3963,21 @@
       },
       "daily_counts": [
         0,
-        0,
         1,
         0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-27T15:21:40+00:00",
       "last_seen": "2026-12-29T08:21:37+00:00"
@@ -3988,23 +4033,79 @@
       "daily_counts": [
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-28T19:42:46+00:00",
       "last_seen": "2026-12-28T19:43:06+00:00"
+    },
+    {
+      "name": "Iah6477",
+      "count": 1,
+      "victims": [
+        {
+          "id": "31a30b7dcbeb",
+          "group_name": "Iah6477",
+          "victim_name": "freshedgefood",
+          "discovered": "2026-12-31T20:57:26+00:00",
+          "discovered_date": "2026-12-31",
+          "post_url": "https://www.ransomware.live/id/ZnJlc2hlZGdlZm9vZEBpYWg2NDc3",
+          "country": "United States",
+          "country_code": "US",
+          "sector": "Agriculture And Food Production",
+          "domain": null,
+          "status": null,
+          "description_snippet": "Size: 349.6 GiB",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Agriculture And Food Production"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "country_codes": [
+        "US"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 1,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "first_seen": "2026-12-31T20:57:26+00:00",
+      "last_seen": "2026-12-31T20:57:26+00:00"
     },
     {
       "name": "Spirals",
@@ -4043,17 +4144,17 @@
         0,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-31T13:03:16+00:00",
       "last_seen": "2026-12-31T13:03:16+00:00"
@@ -4096,21 +4197,77 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-30T09:38:03+00:00",
       "last_seen": "2026-12-30T09:38:03+00:00"
+    },
+    {
+      "name": "Exodus",
+      "count": 1,
+      "victims": [
+        {
+          "id": "ff39cc98547c",
+          "group_name": "Exodus",
+          "victim_name": "Softok2",
+          "discovered": "2026-12-30T07:53:04+00:00",
+          "discovered_date": "2026-12-30",
+          "post_url": "https://www.ransomware.live/id/U29mdG9rMkBFeG9kdXM",
+          "country": "Mexico",
+          "country_code": "MX",
+          "sector": "Technology",
+          "domain": null,
+          "status": null,
+          "description_snippet": "se ah logrado acceder a los servidores de la empresa desarolladora \"softok\",no tienen datos de valor asi que decidimos modificar la mayoria de subdominios que manejan: bookstand.softok2.com bvm2-stage",
+          "source": "ransomware.live/rss"
+        }
+      ],
+      "industries": [
+        "Technology"
+      ],
+      "countries": [
+        "Mexico"
+      ],
+      "country_codes": [
+        "MX"
+      ],
+      "trend": "insufficient_data",
+      "trend_label": "Limited Data",
+      "recent_velocity": {
+        "last_3_days": 1,
+        "prior_3_days": 0
+      },
+      "daily_counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "daily_labels": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "first_seen": "2026-12-30T07:53:04+00:00",
+      "last_seen": "2026-12-30T07:53:04+00:00"
     },
     {
       "name": "Sub-Rosa",
@@ -4148,18 +4305,18 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-30T02:45:58+00:00",
       "last_seen": "2026-12-30T02:45:58+00:00"
@@ -4202,18 +4359,18 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-30T00:21:50+00:00",
       "last_seen": "2026-12-30T00:21:50+00:00"
@@ -4257,19 +4414,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-29T23:52:02+00:00",
       "last_seen": "2026-12-29T23:52:02+00:00"
@@ -4311,19 +4468,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-29T22:04:10+00:00",
       "last_seen": "2026-12-29T22:04:10+00:00"
@@ -4367,19 +4524,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-29T16:50:17+00:00",
       "last_seen": "2026-12-29T16:50:17+00:00"
@@ -4423,19 +4580,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-29T15:30:49+00:00",
       "last_seen": "2026-12-29T15:30:49+00:00"
@@ -4479,19 +4636,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-29T11:56:47+00:00",
       "last_seen": "2026-12-29T11:56:47+00:00"
@@ -4535,19 +4692,19 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-29T10:59:18+00:00",
       "last_seen": "2026-12-29T10:59:18+00:00"
@@ -4589,78 +4746,22 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-29T08:03:24+00:00",
       "last_seen": "2026-12-29T08:03:24+00:00"
-    },
-    {
-      "name": "Paradox",
-      "count": 1,
-      "victims": [
-        {
-          "id": "0971fd73df83",
-          "group_name": "Paradox",
-          "victim_name": "KKR",
-          "discovered": "2026-12-29T00:25:33+00:00",
-          "discovered_date": "2026-12-29",
-          "post_url": "https://www.ransomware.live/id/S0tSQFBhcmFkb3g",
-          "country": "United States",
-          "country_code": "US",
-          "sector": "Financial Services",
-          "domain": null,
-          "status": null,
-          "description_snippet": "Final strike to meet our demands.",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [
-        "Financial Services"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "country_codes": [
-        "US"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 1,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31"
-      ],
-      "first_seen": "2026-12-29T00:25:33+00:00",
-      "last_seen": "2026-12-29T00:25:33+00:00"
     },
     {
       "name": "Ivy Glimmer",
@@ -4696,77 +4797,23 @@
       "daily_counts": [
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-28T21:24:34+00:00",
       "last_seen": "2026-12-28T21:24:34+00:00"
-    },
-    {
-      "name": "Osiris",
-      "count": 1,
-      "victims": [
-        {
-          "id": "d0732336b90c",
-          "group_name": "Osiris",
-          "victim_name": "Burns & Bynum",
-          "discovered": "2026-12-28T11:43:37+00:00",
-          "discovered_date": "2026-12-28",
-          "post_url": "https://www.ransomware.live/id/QnVybnMgJiBCeW51bUBvc2lyaXM",
-          "country": "United States",
-          "country_code": "US",
-          "sector": null,
-          "domain": null,
-          "status": null,
-          "description_snippet": "Status: Countdown (publication 2027-01-01T11:06:04+00:00) | Country: United States | Revenue: $5,000,000 | Employees: 11-50",
-          "source": "ransomware.live/rss"
-        }
-      ],
-      "industries": [],
-      "countries": [
-        "United States"
-      ],
-      "country_codes": [
-        "US"
-      ],
-      "trend": "insufficient_data",
-      "trend_label": "Limited Data",
-      "recent_velocity": {
-        "last_3_days": 1,
-        "prior_3_days": 0
-      },
-      "daily_counts": [
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0
-      ],
-      "daily_labels": [
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31"
-      ],
-      "first_seen": "2026-12-28T11:43:37+00:00",
-      "last_seen": "2026-12-28T11:43:37+00:00"
     },
     {
       "name": "Incransom",
@@ -4781,16 +4828,14 @@
           "post_url": "https://www.ransomware.live/id/R0MgQmlvcGhhcm1hQGluY3JhbnNvbQ",
           "country": "South Korea",
           "country_code": "KR",
-          "sector": "Healthcare",
+          "sector": null,
           "domain": null,
           "status": null,
           "description_snippet": "Total Data: 1.72 TB: 2,391,157 Files, 8,252 Folders\n\nDocuments relating to: Alyglo GreenGene F, GC1134A / HM15421, GC1130, GC4006A (mCOVID) Lipid and other projects.\n\nThe data includes: Incident Test ",
           "source": "ransomware.live/rss"
         }
       ],
-      "industries": [
-        "Healthcare"
-      ],
+      "industries": [],
       "countries": [
         "South Korea"
       ],
@@ -4806,20 +4851,20 @@
       "daily_counts": [
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-28T02:06:37+00:00",
       "last_seen": "2026-12-28T02:06:37+00:00"
@@ -4859,21 +4904,21 @@
       },
       "daily_counts": [
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-27T18:45:00+00:00",
       "last_seen": "2026-12-27T18:45:00+00:00"
@@ -4909,21 +4954,21 @@
       },
       "daily_counts": [
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-27T11:36:59+00:00",
       "last_seen": "2026-12-27T11:36:59+00:00"
@@ -4963,27 +5008,192 @@
       },
       "daily_counts": [
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
         0
       ],
       "daily_labels": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "first_seen": "2026-12-27T11:17:26+00:00",
       "last_seen": "2026-12-27T11:17:26+00:00"
     }
   ],
   "victims": [
+    {
+      "id": "a4be931b1fc1",
+      "group_name": "Osiris",
+      "victim_name": "Carrington Colleges Group",
+      "discovered": "2027-01-01T04:39:12+00:00",
+      "discovered_date": "2027-01-01",
+      "post_url": "https://www.ransomware.live/id/Q2FycmluZ3RvbiBDb2xsZWdlcyBHcm91cEBvc2lyaXM",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Status: Countdown (publication 2027-01-08T04:00:26+00:00) | Country: United States | Revenue: $95,800,000 | Employees: 10001+",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "5bf3a558d26f",
+      "group_name": "Osiris",
+      "victim_name": "Yingli Green Energy Spain, S.L.U",
+      "discovered": "2027-01-01T03:10:10+00:00",
+      "discovered_date": "2027-01-01",
+      "post_url": "https://www.ransomware.live/id/WWluZ2xpIEdyZWVuIEVuZXJneSBTcGFpbiwgUy5MLlVAb3Npcmlz",
+      "country": "Spain",
+      "country_code": "ES",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Status: Countdown (publication 2027-01-08T02:15:03+00:00) | Country: Spain | Revenue: $30,000,000 | Employees: 11-50",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "839cc516190a",
+      "group_name": "Paradox",
+      "victim_name": "Carter Ledyard & Milburn",
+      "discovered": "2027-01-01T01:28:51+00:00",
+      "discovered_date": "2027-01-01",
+      "post_url": "https://www.ransomware.live/id/Q2FydGVyIExlZHlhcmQgJiBNaWxidXJuQFBhcmFkb3g",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Professional Services",
+      "domain": null,
+      "status": null,
+      "description_snippet": "Meet our demands or it gets published.",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "7c2ec1796775",
+      "group_name": "Blackledger",
+      "victim_name": "ShopWeDo",
+      "discovered": "2027-01-01T00:55:44+00:00",
+      "discovered_date": "2027-01-01",
+      "post_url": "https://www.ransomware.live/id/U2hvcFdlRG9AQmxhY2tsZWRnZXI",
+      "country": "Belgium",
+      "country_code": "BE",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Data obtained: Customer PII, Business information, Billing and delivery data, Order history, Payment metadata (no card number), Purchased items, Shipping and tracking, Product catalog\nDate breached: 2",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "edd8516eeb7d",
+      "group_name": "Blackledger",
+      "victim_name": "Rogers",
+      "discovered": "2027-01-01T00:55:12+00:00",
+      "discovered_date": "2027-01-01",
+      "post_url": "https://www.ransomware.live/id/Um9nZXJzQEJsYWNrbGVkZ2Vy",
+      "country": "Canada",
+      "country_code": "CA",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Data obtained: 4m records, Customer PII, Employee PII, Names, Email addresses, Phone numbers, Service addresses, Account and subscription data, Device identifiers, Service plans and activation dates, ",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "fa7275d57761",
+      "group_name": "Blackledger",
+      "victim_name": "CEVA Logistics",
+      "discovered": "2027-01-01T00:54:23+00:00",
+      "discovered_date": "2027-01-01",
+      "post_url": "https://www.ransomware.live/id/Q0VWQSBMb2dpc3RpY3NAQmxhY2tsZWRnZXI",
+      "country": "France",
+      "country_code": "FR",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Data obtained: 7,563,482 CSV rows, 7,490,233 distinct IDs, 5,967,773 unique contact_entities records, 1,454,134 distinct emails, 1,713,057 distinct phone numbers, 339,186 distinct structured addresses",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "3867dd1351cc",
+      "group_name": "Blackledger",
+      "victim_name": "Dachser",
+      "discovered": "2027-01-01T00:53:51+00:00",
+      "discovered_date": "2027-01-01",
+      "post_url": "https://www.ransomware.live/id/RGFjaHNlckBCbGFja2xlZGdlcg",
+      "country": "Germany",
+      "country_code": "DE",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Data obtained: 303,261 unique orders, 302,865 with full order detail, 35,371 consumer orders, 267,494 business orders, 41,259 customer/account records, 73,345 customer-directory rows, 33,186 distinct ",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "e60c54420998",
+      "group_name": "Blackledger",
+      "victim_name": "EasyShip",
+      "discovered": "2027-01-01T00:53:18+00:00",
+      "discovered_date": "2027-01-01",
+      "post_url": "https://www.ransomware.live/id/RWFzeVNoaXBAQmxhY2tsZWRnZXI",
+      "country": "United States",
+      "country_code": "US",
+      "sector": null,
+      "domain": null,
+      "status": null,
+      "description_snippet": "Data obtained: parsed.csv 127,798,157 bytes, 260,036 rows, items.csv 40,945,029 bytes, 369,881 line items, track_parsed.csv 67,957,707 bytes, policies_parsed.csv 4,614,148 bytes, full dump 24,068,953,",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "de98bf058e5c",
+      "group_name": "Wasp",
+      "victim_name": "Volvo Car Retail Solutions (TACDIS)",
+      "discovered": "2027-01-01T00:31:36+00:00",
+      "discovered_date": "2027-01-01",
+      "post_url": "https://www.ransomware.live/id/Vm9sdm8gQ2FyIFJldGFpbCBTb2x1dGlvbnMgKFRBQ0RJUylAV2FzcA",
+      "country": "Sweden",
+      "country_code": "SE",
+      "sector": "Transportation",
+      "domain": "www.volvocarretailsolutions.com",
+      "status": null,
+      "description_snippet": "[AI generated] N/A\n\nI don't have verified, reliable information specifically on an entity named \"Volvo Car Retail Solutions (TACDIS).\" While Volvo Car Group is a well-known Swedish automotive manufact",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "8ff93857c6e7",
+      "group_name": "Wasp",
+      "victim_name": "Cabrini Health",
+      "discovered": "2027-01-01T00:31:02+00:00",
+      "discovered_date": "2027-01-01",
+      "post_url": "https://www.ransomware.live/id/Q2FicmluaSBIZWFsdGhAV2FzcA",
+      "country": "Australia",
+      "country_code": "AU",
+      "sector": "Healthcare",
+      "domain": "www.cabrini.com.au",
+      "status": null,
+      "description_snippet": "[AI generated] Cabrini Health is an Australian not-for-profit private healthcare organization based in Melbourne, Victoria. Operating within the healthcare and hospital industry, it runs multiple hosp",
+      "source": "ransomware.live/rss"
+    },
+    {
+      "id": "31a30b7dcbeb",
+      "group_name": "Iah6477",
+      "victim_name": "freshedgefood",
+      "discovered": "2026-12-31T20:57:26+00:00",
+      "discovered_date": "2026-12-31",
+      "post_url": "https://www.ransomware.live/id/ZnJlc2hlZGdlZm9vZEBpYWg2NDc3",
+      "country": "United States",
+      "country_code": "US",
+      "sector": "Agriculture And Food Production",
+      "domain": null,
+      "status": null,
+      "description_snippet": "Size: 349.6 GiB",
+      "source": "ransomware.live/rss"
+    },
     {
       "id": "23d0d2436472",
       "group_name": "Kodot",
@@ -4993,7 +5203,7 @@
       "post_url": "https://www.ransomware.live/id/bWVkc2ltcGxlLmNvbUBLb2RvdA",
       "country": "Brazil",
       "country_code": "BR",
-      "sector": null,
+      "sector": "Education",
       "domain": "medsimple.com",
       "status": null,
       "description_snippet": "MedSimple.com is a Brazilian medical education platform that provides study resources for medical students, including question banks, flashcards, recorded lectures, and exam preparation materials. It ",
@@ -5323,7 +5533,7 @@
       "post_url": "https://www.ransomware.live/id/bW92ZWNpdGkuY29tQEtvZG90",
       "country": "Brazil",
       "country_code": "BR",
-      "sector": "Transportation",
+      "sector": null,
       "domain": "moveciti.com",
       "status": null,
       "description_snippet": "Moveciti.com is a digital urban mobility and transportation technology platform designed to make everyday travel more convenient, accessible, and efficient. It provides transportation-related services",
@@ -5338,7 +5548,7 @@
       "post_url": "https://www.ransomware.live/id/aW50ZXJpb3IuZ292LmtoQEtvZG90",
       "country": null,
       "country_code": "KH",
-      "sector": "Government & Defense",
+      "sector": null,
       "domain": "interior.gov.kh",
       "status": null,
       "description_snippet": "Cambodia’s Ministry of Interior, providing public access to government information, official announcements, administrative services, and updates on national security, local governance, and public admi",
@@ -5353,7 +5563,7 @@
       "post_url": "https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q",
       "country": null,
       "country_code": "KH",
-      "sector": "Government & Defense",
+      "sector": null,
       "domain": "mpwt.gov.kh",
       "status": null,
       "description_snippet": "Cambodia’s Ministry of Public Works and Transport. It provides information, news, and online services related to vehicle registration, driving licenses, transportation, road infrastructure, and public",
@@ -5368,7 +5578,7 @@
       "post_url": "https://www.ransomware.live/id/UkotMDA3IFJlZGFjdGVkQFJlZCBKb2hu",
       "country": null,
       "country_code": null,
-      "sector": "Other",
+      "sector": null,
       "domain": null,
       "status": null,
       "description_snippet": "Sector: Safety / Compliance",
@@ -6883,7 +7093,7 @@
       "post_url": "https://www.ransomware.live/id/R0MgQmlvcGhhcm1hQGluY3JhbnNvbQ",
       "country": "South Korea",
       "country_code": "KR",
-      "sector": "Healthcare",
+      "sector": null,
       "domain": null,
       "status": null,
       "description_snippet": "Total Data: 1.72 TB: 2,391,157 Files, 8,252 Folders\n\nDocuments relating to: Alyglo GreenGene F, GC1134A / HM15421, GC1130, GC4006A (mCOVID) Lipid and other projects.\n\nThe data includes: Incident Test ",
@@ -7817,171 +8027,6 @@
       "domain": null,
       "status": null,
       "description_snippet": "Sector: Cold Chain Logistics and Warehousing | Revenue: US$ 6,000,000",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "7507f1228ae4",
-      "group_name": "Exodus",
-      "victim_name": "DTN CHIAPAS",
-      "discovered": "2026-12-27T10:53:43+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/RFROIENISUFQQVNARXhvZHVz",
-      "country": "Mexico",
-      "country_code": "MX",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "se logro subir una webshell pudiendo ejecutar comandos en dtn chiapas.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "7e3d7dab4acc",
-      "group_name": "Exodus",
-      "victim_name": "SIA CCG UNAM",
-      "discovered": "2026-12-27T10:53:24+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/U0lBIENDRyBVTkFNQEV4b2R1cw",
-      "country": "Mexico",
-      "country_code": "MX",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "se logro obtener una webshell en sia unam.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "3b8a6fa3eddd",
-      "group_name": "Exodus",
-      "victim_name": "SIIA UABC",
-      "discovered": "2026-12-27T10:53:05+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/U0lJQSBVQUJDQEV4b2R1cw",
-      "country": "Mexico",
-      "country_code": "MX",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "se logro un acceso via webshell al Sistema Integral de Información Institucional.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "c12ee49f9a60",
-      "group_name": "Exodus",
-      "victim_name": "CONSULTADEUDA LANUS GOB ARG",
-      "discovered": "2026-12-27T10:52:46+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/Q09OU1VMVEFERVVEQSBMQU5VUyBHT0IgQVJHQEV4b2R1cw",
-      "country": "Argentina",
-      "country_code": "AR",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "se logro acceder al sistema de consultadeudas de lanus del gobierno argentino via webshell.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "ff2d56facaf1",
-      "group_name": "Exodus",
-      "victim_name": "CONCURSOS UFMT BR",
-      "discovered": "2026-12-27T10:52:25+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/Q09OQ1VSU09TIFVGTVQgQlJARXhvZHVz",
-      "country": "Brazil",
-      "country_code": "BR",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "se logro entrar al sistema de concursos ufmt brasil via webshell.",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "2c2e3fcfbed5",
-      "group_name": "Exodus",
-      "victim_name": "CFDI PUEBLA",
-      "discovered": "2026-12-27T10:52:06+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/Q0ZESSBQVUVCTEFARXhvZHVz",
-      "country": "Mexico",
-      "country_code": "MX",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "hemos accedido a su servidor,su informacion es nula,un poco mala para nuestro gusto asi que decidimos no complicarnos y mejor solo modificar un poco sus archivos,ya saben por las risas, felices fiesta",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "71e6c29c2389",
-      "group_name": "Mimori",
-      "victim_name": "Tiger Analytics",
-      "discovered": "2026-12-27T10:50:12+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/VGlnZXIgQW5hbHl0aWNzQE1pbW9yaQ",
-      "country": "India",
-      "country_code": "IN",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Tiger Analytics specializes in AI and advanced analytics solutions tailored for enterprises, addressing complex challenges with clarity and actionable insights. Their services encompass strategy and a",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "0a585ddd1d42",
-      "group_name": "Mimori",
-      "victim_name": "Focus Partners",
-      "discovered": "2026-12-27T10:49:36+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/Rm9jdXMgUGFydG5lcnNATWltb3Jp",
-      "country": "Ireland",
-      "country_code": "IE",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Focus Partners Wealth is a premier independent Registered Investment Advisor (RIA) that provides comprehensive, fiduciary-led wealth management and financial planning services for individual investors",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "3e77b4c32322",
-      "group_name": "Mimori",
-      "victim_name": "Blank Rome",
-      "discovered": "2026-12-27T10:49:00+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/QmxhbmsgUm9tZUBNaW1vcmk",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "What started in 1946 as two lawyers practicing together in one city has grown into an Am Law 100 firm with 750 attorneys working collaboratively to serve clients in 16 offices across the United States",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "5e9921ad0b3e",
-      "group_name": "Mimori",
-      "victim_name": "GRSM",
-      "discovered": "2026-12-27T10:48:23+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/R1JTTUBNaW1vcmk",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Offered $35.000 for deletion of files. GRSM50 is a company that operates in the Law Firms & Legal Services industry. It employs 1000to4999 people and has 250Mto500M of revenue. The company is headquar",
-      "source": "ransomware.live/rss"
-    },
-    {
-      "id": "a95fdaf8c0d4",
-      "group_name": "Mimori",
-      "victim_name": "Williams Mullen",
-      "discovered": "2026-12-27T10:47:47+00:00",
-      "discovered_date": "2026-12-27",
-      "post_url": "https://www.ransomware.live/id/V2lsbGlhbXMgTXVsbGVuQE1pbW9yaQ",
-      "country": "United States",
-      "country_code": "US",
-      "sector": null,
-      "domain": null,
-      "status": null,
-      "description_snippet": "Founded in 1909 and headquartered in Richmond, Virginia, Williams Mullen is a full-service law firm that provides legal services, ranging from antitrust and business expansion to petroleum and trusts ",
       "source": "ransomware.live/rss"
     }
   ]
