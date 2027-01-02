@@ -4,6 +4,159 @@
 const websiteContent = {
     "cyberShorts": [
         {
+            "date": "Jan 02 2027",
+            "headline": "d0wnp0ur Zero-Day Chains iOS 27—Zero User Interaction",
+            "title": "Exploit Kit d0wnp0ur Targets iOS 27 Users via Hacked Websites Without Interaction",
+            "content": "Threat actors are actively deploying the d0wnp0ur exploit kit to compromise iOS 27 devices through compromised websites without requiring any user interaction. The exploit chain leverages Apple's Safari web browser and is derived from the previously known sl0pra1n technique. This campaign affects iPhone users running iOS 27 who browse compromised domains, potentially leading to full device compromise. Security researchers at iVerify and Report URI identified this as the first known exploit chain targeting the iOS 27 operating system. Users should avoid visiting untrusted websites and apply iOS 27 security patches immediately upon release.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+            "relatedResources": [
+                {
+                    "label": "Active Directory Security",
+                    "url": "/guides/active-directory-security-hardening.html",
+                    "icon": "fa-sitemap"
+                }
+            ]
+        },
+        {
+            "date": "Dec 31 2026",
+            "headline": "3rd VMware vCenter Flaw—Exploited in 2 Months",
+            "title": "Third VMware vCenter Flaw CVE-2026-149566 Exploited in Two Months",
+            "content": "Threat actors are actively exploiting CVE-2026-149566, a high-severity authenticated command injection vulnerability within the sendmail workflow of VMware vCenter. Successful exploitation allows arbitrary command execution, granting attackers full control over the vCenter Server Appliance. This marks the third VMware vCenter flaw to be exploited in under two months, underscoring persistent targeting of enterprise virtualization infrastructure. Administrators must apply VMware security patches immediately and restrict network access to the vCenter management interface.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+            "relatedResources": [
+                {
+                    "label": "CVE Tracker",
+                    "url": "/cve-tracker.html",
+                    "icon": "fa-bug"
+                },
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 31 2026",
+            "headline": "Anthropic Blocks AI Breach—Google Gemini 4 Code Stolen",
+            "title": "Anthropic Foils Cyberattack Similar to Google Gemini 4 Code Theft",
+            "content": "AI company Anthropic successfully detected and blocked a cyberattack targeting its systems that mirrored a recent breach leading to Google's Gemini 4 code theft. The adversary employed techniques similar to those used against Google, though Anthropic's defenses prevented any unauthorized access to proprietary model weights. This incident highlights the ongoing targeting of artificial intelligence (AI) developers by sophisticated threat actors seeking to steal valuable training data. Organizations developing large language models (LLMs) must implement strict access controls and monitor for anomalous API traffic.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 31 2026",
+            "headline": "CISA Flags 8 Flaws—Trellix HX, vCenter, PaperCut",
+            "title": "CISA Adds 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+            "content": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added eight actively exploited vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog. The flaws impact Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF, with evidence confirming active exploitation in the wild. Administrators must prioritize patching these specific products to mitigate the risk of network intrusion and lateral movement. This action reflects CISA's ongoing focus on critical infrastructure vulnerabilities affecting enterprise endpoint and print management systems.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+            "relatedResources": [
+                {
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
+                }
+            ]
+        },
+        {
+            "date": "Dec 30 2026",
+            "headline": "ByteDance AI Agent—Critical Flaw Exploited in Attacks",
+            "title": "Critical ByteDance UI-TARS AI Agent Vulnerability Exploited in Attacks",
+            "content": "Threat actors are actively exploiting a critical vulnerability in ByteDance's UI-TARS AI agent due to an unpatched flaw in the source code distributed via the NPM repository. The max-severity flaw allows remote code execution, yet the patch was never pushed to the public NPM package despite being fixed in the internal source code. This gap leaves developers integrating the UI-TARS model vulnerable to supply chain attacks and unauthorized system access. Teams should audit their NPM dependencies immediately and migrate to patched internal builds.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+            "relatedResources": [
+                {
+                    "label": "CVE Prioritization Guide",
+                    "url": "/guides/cve-prioritization-patch-management.html",
+                    "icon": "fa-bug"
+                }
+            ]
+        },
+        {
+            "date": "Dec 30 2026",
+            "headline": "Tax Prep Firm ezTaxReturn Exposes 2.6 Million Records",
+            "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+            "content": "ezTaxReturn disclosed a data breach affecting 2.6 million individuals who utilized its online federal and state tax preparation services. The company did not specify the root cause of the unauthorized data access in its public statement. Affected users face elevated risks of identity theft and tax-related fraud during the current filing season. Security professionals recommend that impacted individuals monitor their credit reports and enable multi-factor authentication on financial accounts. This incident adds to the growing list of tax-season breaches targeting sensitive personal information.",
+            "source": "SecurityWeek",
+            "sourceUrl": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 30 2026",
+            "headline": "Ubiquiti Patches 10 UniFi OS Bugs—Critical 9.6 Flaw",
+            "title": "Ubiquiti Patches Critical Flaws in its UniFi Routers, Firewalls, and Gateways",
+            "content": "Ubiquiti released security patches for ten vulnerabilities in its UniFi OS, with severity ratings ranging from 5.4 (Medium) to 9.6 (Critical). The company stated that administrators must update to patched versions to mitigate the flaws, as no alternative workarounds exist. These vulnerabilities affect UniFi routers, firewalls, and gateways, potentially allowing unauthenticated remote code execution. Network administrators should apply the updates immediately to prevent threat actors from exploiting the critical 9.6 severity flaw. This release highlights the ongoing pressure on wireless networking vendors to secure edge infrastructure against evolving threats.",
+            "source": "CSO Online",
+            "sourceUrl": "https://www.csoonline.com/article/4265761/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways.html",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 30 2026",
+            "headline": "AI Tools Help Federal Defenders Outpace Intrusions",
+            "title": "How AI can help federal cyber defenders outpace adversaries",
+            "content": "Federal security teams are leveraging artificial intelligence (AI) to correlate evidence across fragmented systems and contain AI-enabled intrusions rapidly. These AI-driven capabilities allow agencies to respond to sophisticated threats without unnecessarily shutting down critical government services. The approach addresses the speed at which modern adversaries operate using automated attack methodologies. Agencies must integrate these AI tools into their existing security operations centers to maintain operational resilience. This trend signals a strategic shift toward autonomous defense mechanisms within public sector cybersecurity frameworks.",
+            "source": "CyberScoop",
+            "sourceUrl": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
+            "relatedResources": [
+                {
+                    "label": "NIST CSF 2.0 Implementation",
+                    "url": "/guides/nist-csf-2-implementation.html",
+                    "icon": "fa-check-double"
+                }
+            ]
+        },
+        {
+            "date": "Dec 28 2026",
+            "headline": "2026 Cybercriminals Deploy AI Workforce",
+            "title": "2026: The year cybercriminals hired an AI workforce",
+            "content": "Cybercriminals in 2026 increasingly deployed autonomous AI agents to execute complex cyberattacks with minimal human intervention. These AI systems accelerate the speed and scale of campaigns, enabling rapid exploitation of vulnerabilities across global networks. Threat actors utilize these agents to automate reconnaissance, credential stuffing, and malware deployment phases. Organizations must upgrade their endpoint detection and response (EDR) platforms to identify anomalous behaviors generated by these non-human actors. This evolution marks a pivotal shift in offensive tradecraft, demanding advanced defensive automation.",
+            "source": "Malwarebytes",
+            "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce",
+            "relatedResources": [
+                {
+                    "label": "Zero-Day Detection Guide",
+                    "url": "/guides/zero-day-detection.html",
+                    "icon": "fa-exclamation-triangle"
+                },
+                {
+                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
+                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
+                    "icon": "fa-shield-virus"
+                }
+            ]
+        },
+        {
+            "date": "Dec 31 2026",
+            "headline": "GitHub Fixes CI/CD Flaw Threatening Actions Workflows",
+            "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+            "content": "GitHub disclosed a security issue that could allow a threat actor to compromise certain GitHub Actions workflows, prompting immediate remediation. The company temporarily disrupted affected Actions workflows to prevent unauthorized code execution within continuous integration/continuous deployment (CI/CD) pipelines. This flaw highlights the risks associated with automated software supply chain processes and third-party repository integrations. Developers and security teams should audit their Actions configurations and enforce strict repository access controls. Maintaining strict verification of workflow files remains essential to protecting software integrity.",
+            "source": "The Hacker News",
+            "sourceUrl": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "Third-Party Risk Management",
+                    "url": "/guides/third-party-risk-management.html",
+                    "icon": "fa-handshake"
+                }
+            ]
+        },
+        {
             "date": "Jan 01 2027",
             "headline": "Proof of Exploit Beats Vulnerability Count in 2027",
             "title": "AI-Powered Autonomous Pentesting in 2027 Prioritizes Proof of Exploit Over Vulnerability Count",
@@ -39,75 +192,6 @@ const websiteContent = {
             ]
         },
         {
-            "date": "Dec 30 2026",
-            "headline": "CISA Adds 8 Exploited Vulnerabilities to KEV Catalog",
-            "title": "CISA Adds Eight Known Exploited Vulnerabilities Based on Active Exploitation",
-            "content": "CISA added eight vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog based on evidence of active exploitation. The list includes CVE-2026-13403, a Trellix HX Console Server-Side Request Forgery vulnerability, and CVE-2026-94182, a PaperCut NG/MF Weak Authentication vulnerability. Administrators must apply patches immediately to mitigate active threats against exposed systems. This update underscores the persistent targeting of enterprise management and print services.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 30 2026",
-            "headline": "Oscar Health Breaches Expose 8.1 Million Records",
-            "title": "Oscar Health Data Breaches Impact 8.1 Million People",
-            "content": "Three separate incidents at Oscar Health resulted in the theft of contact information, Social Security numbers, and health insurance details affecting 8.1 million people. The breaches exposed highly sensitive personally identifiable information (PII) and protected health information (PHI). Affected individuals face elevated risks of identity theft and targeted phishing campaigns. Oscar Health must enhance access controls and encryption protocols to prevent future data exfiltration.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
-            "relatedResources": []
-        },
-        {
-            "date": "Dec 29 2026",
-            "headline": "CISA Adds 4 More KEVs Including GLPI Flaw",
-            "title": "CISA Adds Four Known Exploited Vulnerabilities to KEV Catalog",
-            "content": "CISA added four vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog based on evidence of active exploitation. The list includes CVE-2020-15175, a Teclib GLPI Files or Directories Accessible to External Parties vulnerability, and CVE-2026-52728, a pluginsGLPI GenericObject Improper Control of Generation flaw. System administrators must prioritize patching these flaws to block active exploitation. This update reflects ongoing threats against helpdesk and asset management platforms.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 28 2026",
-            "headline": "CISA Adds 3 Actively Exploited Flaws to KEV Catalog",
-            "title": "CISA Expands Known Exploited Vulnerabilities Catalog With Three Actively Exploited Flaws",
-            "content": "The Cybersecurity and Infrastructure Security Agency (CISA) added three vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog on December 28, 2026, based on evidence of active exploitation. The flaws include CVE-2026-139968, a Six Apart Movable Type code injection vulnerability, and CVE-2026-152654, a SonicWall SMA1000 Appliances authentication bypass. Organizations running these specific platforms face immediate risks of unauthorized access and remote code execution. Security teams must prioritize patching these systems to mitigate active threats in production environments.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
             "date": "Jan 01 2027",
             "headline": "Anthropic Shared Claude Chat Titles With Sift for 2.5 Years",
             "title": "Anthropic Discloses Unintentional Data Sharing of Claude Chat Metadata With Fraud Detection Firm",
@@ -119,61 +203,6 @@ const websiteContent = {
                     "label": "LLM Security & Prompt Injection",
                     "url": "/guides/llm-security-prompt-injection.html",
                     "icon": "fa-robot"
-                }
-            ]
-        },
-        {
-            "date": "Dec 29 2026",
-            "headline": "Citrix Cloud Breach Exposes Customer Data",
-            "title": "Citrix Endpoint Management Cloud Breach Exposes Customer Data and Triggers Credential Resets",
-            "content": "Attackers breached the production environment of Citrix Endpoint Management on December 24, 2026, and stole customer data, including potentially sensitive authentication information. Citrix is urging all affected customers to rotate their credentials immediately to mitigate the risk of credential stuffing and account takeover. The intrusion exploited an unknown vulnerability in the cloud service's architecture to access sensitive backend systems. Organizations relying on Citrix cloud infrastructure should audit their access logs and enforce multi-factor authentication across all endpoints.",
-            "source": "CSO Online",
-            "sourceUrl": "https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html",
-            "relatedResources": [
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
-        },
-        {
-            "date": "Dec 29 2026",
-            "headline": "Early Detection Guide Targets Vendor Data Breaches",
-            "title": "Recorded Future Releases Guide to Early Detection of Vendor Data Breaches",
-            "content": "Recorded Future published an early detection guide on December 29, 2026, to help security teams spot vendor data breaches and assess third-party risk signals using threat intelligence. The guide outlines methodologies to reduce incident response times by identifying anomalous data access patterns across supply chains. Third-party vendors represent a critical attack surface, making continuous monitoring essential for maintaining enterprise security postures. Security leaders should integrate these threat intelligence frameworks into their vendor risk management programs immediately.",
-            "source": "Recorded Future",
-            "sourceUrl": "https://www.recordedfuture.com/blog/vendor-data-breach",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Third-Party Risk Management",
-                    "url": "/guides/third-party-risk-management.html",
-                    "icon": "fa-handshake"
-                }
-            ]
-        },
-        {
-            "date": "Dec 28 2026",
-            "headline": "12 AI-Discovered Bugs Exploited in 2026",
-            "title": "Attackers Exploited 12 Critical AI-Discovered Bugs Within Days in 2026",
-            "content": "In 2026, attackers exploited critical vulnerabilities that security researchers discovered using artificial intelligence (AI) on 12 separate occasions. AI-assisted tools accelerated the identification of hidden flaws, yet threat actors frequently weaponized these same bugs before vendors could deploy patches. This trend highlights the widening gap between vulnerability discovery and remediation cycles in modern software development. Security teams must implement automated patch management and continuous monitoring to close this critical exposure window.",
-            "source": "CSO Online",
-            "sourceUrl": "https://www.csoonline.com/article/4265401/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026.html",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
                 }
             ]
         },
@@ -286,71 +315,31 @@ const websiteContent = {
                     "icon": "fa-robot"
                 }
             ]
-        },
-        {
-            "date": "Dec 31 2026",
-            "headline": "ZeroTier Breach—Suspected Zero-Day Exposes Networks",
-            "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-            "content": "ZeroTier disclosed unauthorized access to its Legacy Central platform between December 18 and 22, 2026, driven by a suspected zero-day vulnerability. The incident targeted the virtual networking solutions provider's infrastructure, forcing a comprehensive security review of its access controls. Affected users must recreate their networks and rotate all associated credentials to mitigate lingering access risks. This breach underscores the persistent threat of zero-day exploitation against critical networking infrastructure in 2026. Organizations relying on ZeroTier for secure remote connectivity should audit their network configurations immediately.",
-            "source": "The Hacker News",
-            "sourceUrl": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-            "relatedResources": [
-                {
-                    "label": "Zero-Day Detection Guide",
-                    "url": "/guides/zero-day-detection.html",
-                    "icon": "fa-exclamation-triangle"
-                }
-            ]
-        },
-        {
-            "date": "Dec 31 2026",
-            "headline": "CISA Adds HaloPSA Authentication Bypass to KEV",
-            "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-            "content": "CISA added CVE-2026-160777 to its Known Exploited Vulnerabilities (KEV) Catalog after confirming active exploitation against Halo Service Solutions HaloPSA. The high-severity flaw enables authentication bypass via an alternate path or channel, allowing unauthenticated attackers to execute commands. Security teams must prioritize patching HaloPSA instances to prevent unauthorized administrative access and data exfiltration. This addition reflects ongoing adversary focus on exploiting legacy authentication mechanisms in enterprise helpdesk platforms. Administrators should apply the latest HaloPSA security patches and review access logs for anomalous activity.",
-            "source": "All CISA Advisories",
-            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
-            "relatedResources": [
-                {
-                    "label": "CVE Tracker",
-                    "url": "/cve-tracker.html",
-                    "icon": "fa-bug"
-                },
-                {
-                    "label": "CVE Prioritization Guide",
-                    "url": "/guides/cve-prioritization-patch-management.html",
-                    "icon": "fa-bug"
-                }
-            ]
-        },
-        {
-            "date": "Dec 31 2026",
-            "headline": "Anthropic Blocks Attackers—$100K Starlink Hack",
-            "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
-            "content": "Anthropic successfully detected and blocked a cyberattack targeting its AI infrastructure, mirroring a recent breach that led to Google's Gemini 4 code theft. Separately, threat actors compromised a Starlink terminal in a $100,000 cryptocurrency heist, highlighting vulnerabilities in satellite communication hardware. Security researchers also uncovered a stealthy Linux backdoor distributed through compromised software repositories, expanding the threat landscape for open-source environments. The Pentagon unveiled a revised cyber strategy to counter these escalating threats, while Google implemented new cryptanalysis safeguards to protect its generative AI models. Security professionals should validate supply chain integrity and enforce strict endpoint monitoring across Linux and satellite communication assets.",
-            "source": "SecurityWeek",
-            "sourceUrl": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                },
-                {
-                    "label": "EDR Comparison: CrowdStrike vs Defender vs Cortex XDR",
-                    "url": "/comparisons/crowdstrike-vs-microsoft-defender-vs-cortex-xdr.html",
-                    "icon": "fa-shield-virus"
-                }
-            ]
         }
     ],
     "aiShorts": [
         {
-            "date": "Dec 27 2026",
-            "headline": "AI-Assisted Attack Hits China Payments—2026 Ends on High Alert",
-            "title": "Asia-Pacific Region Ends 2026 Amid AI-Assisted Cyberattacks and Widespread Data Breaches",
-            "content": "A suspected AI-assisted attack targeted China's payment sector at the close of 2026, triggering a high-alert cyber posture across the Asia-Pacific region. The incident exposed millions of individuals' personal information through a string of subsequent data breaches. Security professionals must audit API logs and payment gateway access controls to detect anomalous automated traffic. This surge in AI-driven threats highlights a growing regional trend of threat actors leveraging machine learning for targeted financial fraud.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+            "date": "Jan 01 2027",
+            "headline": "Plaud Hack Exposes Private Voice Recordings",
+            "title": "Unsecured Plaud AI Voice Recorders Breach Exposes User Audio and Transcripts",
+            "content": "Plaud confirmed a data breach where an unauthorized actor accessed private user recordings, transcriptions, and AI-generated summaries from its AI voice recorder devices. The affected systems include the Plaud Note and Plaud Pin, which continuously record ambient audio and process it via cloud-based transcription services. This incident exposes users to severe privacy risks, including the potential exposure of sensitive personal and corporate conversations. Plaud built its brand on ambient recording capabilities, making this breach a critical failure of its data protection infrastructure. Users should immediately review their Plaud account settings, delete stored recordings, and disable cloud synchronization if possible.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                }
+            ]
+        },
+        {
+            "date": "Dec 31 2026",
+            "headline": "Agentic Discovery Tool Connects Agents to Open Data",
+            "title": "Agentic Resource Discovery 1.0 and Banyan Enable AI Agents to Query External Open Data",
+            "content": "Hugging Face released Agentic Resource Discovery 1.0 alongside Banyan to allow AI agents to autonomously discover and query external open datasets across the internet. The platform utilizes standardized application programming interfaces (APIs) to connect agentic workflows with structured data sources without manual intervention. This capability reduces integration overhead for developers building autonomous agents that require real-time information retrieval. The release targets enterprises deploying large language models (LLMs) in production environments requiring dynamic external context. Developers should evaluate the 1.0 SDK for compatibility with their existing vector database and retrieval pipelines.",
+            "source": "Hugging Face - Blog",
+            "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
             "relatedResources": [
                 {
                     "label": "Securing AI/ML Pipelines",
@@ -358,6 +347,123 @@ const websiteContent = {
                     "icon": "fa-brain"
                 }
             ]
+        },
+        {
+            "date": "Dec 30 2026",
+            "headline": "Disable Gemini Pop-Ups in Google Docs",
+            "title": "Google Docs Users Can Disable \"Write with Gemini\" Pop-Ups via Workspace Settings",
+            "content": "Google Docs users can eliminate unwanted \"Write with Gemini\" artificial intelligence (AI) suggestion pop-ups by adjusting their Google Workspace settings. The prompts appear when users open a blank document or select text, triggering the Gemini for Workspace feature by default. Disabling this requires navigating to Settings, selecting Apps, and turning off the Gemini integration toggle for individual accounts. This change prevents the automatic generation of AI-drafted text blocks that disrupt manual document creation workflows. Users should verify their Google Workspace edition supports these granular controls, as legacy personal accounts may lack this option.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 30 2026",
+            "headline": "FBI Probes Google Gemini Code Breach",
+            "title": "FBI Investigates Cyberattack That Stole Code From Google's Gemini AI Models",
+            "content": "The Federal Bureau of Investigation (FBI) is investigating a cyberattack against Google that enabled threat actors to steal source code from two recently released Gemini AI models. The Financial Times reported that Google is actively collaborating with the FBI to contain the incident and assess the full scope of the data exfiltration. The stolen code could expose proprietary training methodologies and architectural details to rival developers or nation-state intelligence groups. This breach highlights the increasing targeting of artificial intelligence (AI) supply chains by sophisticated cybercriminals seeking competitive intelligence. Organizations utilizing Google Cloud AI services should monitor security advisories and review access logs for anomalous activity.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 30 2026",
+            "headline": "Nvidia Support Leaves Neoclouds Vulnerable",
+            "title": "Nvidia's Withdrawal Poses Risk to Neoclouds Developing AI Models",
+            "content": "Nvidia-backed neoclouds—including CoreWeave, Crusoe, Lambda, and Nebius—face operational instability in 2027 as Nvidia potentially reduces its strategic investments in these compute rental firms. These neoclouds traditionally purchase Nvidia graphics processing units (GPUs) in bulk and lease the infrastructure to enterprises training and running large AI models. The withdrawal of financial backing threatens to disrupt the compute supply chain for developers dependent on rented Nvidia hardware for training cycles. The industry initially scaled through Nvidia's direct equity stakes and partnerships, creating a fragile dependency on a single chip vendor. AI developers should diversify their cloud infrastructure contracts to mitigate vendor lock-in risks with Nvidia-centric neocloud providers.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+            "relatedResources": [
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 30 2026",
+            "headline": "2026 AI Security Disasters—Rapid Cyber Failures",
+            "title": "2026 Emerges as the Year of AI Cybersecurity Disasters and Defensive Efforts",
+            "content": "April 2026 marked a rapid escalation in AI cybersecurity incidents that continued throughout the year. Specific vulnerabilities and model failures exposed critical weaknesses across enterprise AI deployments. Security teams and researchers raced to develop countermeasures against these fast-moving threats. The trend signals a critical need for rigorous AI red-teaming and robust application programming interface (API) security controls. Organizations must audit their generative AI pipelines and enforce strict model output validation protocols immediately.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 30 2026",
+            "headline": "Google Scraps Pixel 10 Camera Coach",
+            "title": "Google Discontinues Camera Coach Feature on Pixel 10 and Pixel 11 Devices",
+            "content": "Google is removing the Camera Coach feature from the Camera app on Pixel 10 and Pixel 11 devices on January 3, 2027. This automated photography assistant, introduced with the Pixel 10 series, failed to deliver consistent value to users. The removal affects owners of these specific hardware generations and highlights Google's pattern of discontinuing underperforming artificial intelligence (AI) integrations. Developers should monitor future Pixel software updates for similar deprecated modules. The tech giant is shifting its focus toward more reliable on-device machine learning models.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "Securing AI/ML Pipelines",
+                    "url": "/guides/securing-ai-ml-pipelines.html",
+                    "icon": "fa-brain"
+                }
+            ]
+        },
+        {
+            "date": "Dec 29 2026",
+            "headline": "TechCrunch 2026 Scoops Cover Cyber Defense",
+            "title": "TechCrunch Highlights Top 2026 Investigative Scoops in Cybersecurity and AI",
+            "content": "TechCrunch published a retrospective list of its top investigative reports from 2026. The coverage spans critical domains including cybersecurity, autonomous vehicles, and climate technology. These reports provided detailed analyses of emerging threats and venture capital shifts. Readers gain actionable intelligence on defense mechanisms and autonomous driving protocols. The publication continues to prioritize deep-dive journalism on complex technological infrastructures.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+            "relatedResources": [
+                {
+                    "label": "Ransomware Tracker",
+                    "url": "/ransomware-tracker.html",
+                    "icon": "fa-skull-crossbones"
+                },
+                {
+                    "label": "Active Directory Security",
+                    "url": "/guides/active-directory-security-hardening.html",
+                    "icon": "fa-sitemap"
+                }
+            ]
+        },
+        {
+            "date": "Dec 29 2026",
+            "headline": "Meta AI Chief Calls Humans Stupid",
+            "title": "Meta AI Chief Alexandr Wang Predicts Post-Work Society Driven by Artificial Intelligence",
+            "content": "Alexandr Wang, Meta's 29-year-old chief executive officer (CEO) of artificial intelligence (AI), stated at a private startup event that AI will eventually outpace human capabilities. A recording obtained by The New York Times captured him calling humans \"stupid\" and predicting a future where people do not work. This controversial remark from the AI division's leader reflects growing industry discourse on automation and labor displacement. Tech leaders and policymakers should prepare for workforce transitions driven by advanced AI systems. The comments underscore the ethical responsibilities of AI executives in public forums.",
+            "source": "AI | The Verge",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+            "relatedResources": []
+        },
+        {
+            "date": "Dec 29 2026",
+            "headline": "XPeng CEO Foresees Robot Profitability",
+            "title": "XPeng CEO Predicts Humanoid Robotics Will Outpace Automotive Profit Margins",
+            "content": "XPeng founder and chief executive officer (CEO) He Xiaopeng told TechCrunch that humanoid robotics will generate more profit than automotive sales within three to four years. This strategic pivot positions the company to capitalize on the emerging consumer robotics market. The shift affects XPeng's current vehicle manufacturing divisions and supply chain investments. Industry observers note this aligns with broader trends in autonomous driving and advanced actuator development. Investors should evaluate XPeng's robotics roadmap and hardware scaling capabilities.",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+            "relatedResources": []
         },
         {
             "date": "Jan 01 2027",
@@ -395,71 +501,6 @@ const websiteContent = {
                     "label": "Securing AI/ML Pipelines",
                     "url": "/guides/securing-ai-ml-pipelines.html",
                     "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 30 2026",
-            "headline": "Meta AI Chief Warned—Private AI Risks Exposed",
-            "title": "Meta's Chief AI Officer Privately Highlighted AI Risks Contrasting Public Narrative",
-            "content": "Internal communications revealed that Meta's Chief AI Officer painted a starkly different picture of AI risks than the company's public-facing optimistic narrative. The discrepancy underscores the tension between corporate marketing strategies and internal technical assessments of emerging threats. Security leaders should treat public AI safety statements as preliminary and independently validate risk models. Teams must maintain rigorous internal threat modeling to prepare for worst-case deployment scenarios.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 29 2026",
-            "headline": "2027 AI Costs Drop—Frontier Labs Face Margin Squeeze",
-            "title": "AI Infrastructure Consolidation Drives Down Usage Costs While Pressuring Frontier Lab Pricing Power in 2027",
-            "content": "AI investors and founders predict that the cost of consuming artificial intelligence (AI) intelligence will decrease in 2027 due to infrastructure consolidation. Frontier labs, which develop large-scale foundational models, will face diminished pricing power as open-source alternatives and optimized inference reduce operational overhead. This shift forces enterprise developers to renegotiate API rates and migrate workloads to more cost-effective cloud providers. Security professionals should audit current AI vendor contracts to mitigate budget overruns from future pricing volatility. The trend signals a transition from proprietary model dominance to commoditized, accessible compute resources.",
-            "source": "TechCrunch",
-            "sourceUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-            "relatedResources": [
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 29 2026",
-            "headline": "PlayStation Trains AI on User Data—Sony Faces Backlash",
-            "title": "Sony Utilized PlayStation Account Data to Train AI Systems Months Before User Notification",
-            "content": "Sony began using personal data automatically collected from PlayStation accounts to train its artificial intelligence (AI) systems months prior to notifying users. The company sent a delayed notification to PlayStation owners, including TechCrunch editor Tom Warren, on December 2, 2026, revealing the automated data harvesting. This practice affects millions of active PlayStation Network accounts and raises severe privacy concerns regarding consent and data retention policies. Consumers should review their PlayStation privacy settings and disable optional data sharing features to prevent unauthorized model training. Regulators may scrutinize Sony's compliance with the General Data Protection Regulation (GDPR) and regional privacy statutes.",
-            "source": "The Verge",
-            "sourceUrl": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-            "relatedResources": [
-                {
-                    "label": "Ransomware Tracker",
-                    "url": "/ransomware-tracker.html",
-                    "icon": "fa-skull-crossbones"
-                },
-                {
-                    "label": "Securing AI/ML Pipelines",
-                    "url": "/guides/securing-ai-ml-pipelines.html",
-                    "icon": "fa-brain"
-                }
-            ]
-        },
-        {
-            "date": "Dec 29 2026",
-            "headline": "Claude Office Suite Risks Workplace 'Slopification'",
-            "title": "Anthropic's Claude Integrates Document Suite to Expand Enterprise Footprint and Workflow Automation",
-            "content": "Anthropic launched Claude's integrated office suite, allowing users to generate and share documents directly alongside the chatbot interface. This feature targets enterprise developers and knowledge workers who spend extended periods interacting with Claude for text generation and coding assistance. The seamless integration risks accelerating workflow automation errors, commonly referred to as \"slopification,\" where unverified AI-generated content propagates across corporate networks. IT administrators must implement strict output validation protocols and content review workflows before deploying this suite in production environments. The move reflects a broader industry trend of bundling large language models (LLMs) with productivity software to increase user lock-in.",
-            "source": "The Verge",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-            "relatedResources": [
-                {
-                    "label": "LLM Security & Prompt Injection",
-                    "url": "/guides/llm-security-prompt-injection.html",
-                    "icon": "fa-robot"
                 }
             ]
         },
