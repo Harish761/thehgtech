@@ -1,7 +1,79 @@
 {
-  "last_updated": "2027-01-02T09:28:23.823793",
-  "total_incidents": 35175,
+  "last_updated": "2027-01-02T19:35:10.215725",
+  "total_incidents": 35181,
   "incidents": [
+    {
+      "id": "shiba_the_evaluation_company",
+      "victim_name": "The Evaluation Company",
+      "threat_actor": "Shiba",
+      "date_discovered": "2027-01-02T14:55:03.060897+00:00",
+      "industry": "Professional Services",
+      "website": "",
+      "claim": "Founded in 1982, based in New York City, New York, The Evaluation Company human expertise and industry-leading technology to provide credential evaluations, expert opinions, and verifications that unlock opportunities around the world",
+      "screenshot": "",
+      "url": "",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "anubis_fpm_heat_treating",
+      "victim_name": "FPM Heat Treating",
+      "threat_actor": "anubis",
+      "date_discovered": "2027-01-02T12:10:01.695293+00:00",
+      "industry": "Manufacturing",
+      "website": "",
+      "claim": "Too hot to handle.",
+      "screenshot": "https://images.ransomware.live/victims/1e146a2c8c7e8821e8d76294b998b9c6.png",
+      "url": "http://anubisyfkh5rixydjpoo3jqucauajz2juybrbtuglcppjj2y3eg3y6ad.onion/r/rL7lXwMorzvdFjscq3O7NZyBeVJZMvcGXnAN4PumG2rCR3lziGadRcfGJyT6lWjrxxiFjT5cWg7BE63cu43nkElvVU5ROGY4",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "panzer_experto_electrical_installations",
+      "victim_name": "Experto Electrical Installations",
+      "threat_actor": "Panzer",
+      "date_discovered": "2027-01-02T11:54:12.720937+00:00",
+      "industry": "Energy & Utilities",
+      "website": "",
+      "claim": "Our family business has been operating since 2005. We started from general construction services to soon specialize in electrical. Thanks to this, we know the specifics of the process of implementing large investments at every stage of construction. We have several dozen people a team of proven electricians. We perform subcontracting on large projects construction sites or comprehensive projects for the implementation of electrical installations from design to white assembly, including material delivery. Our standards are accuracy and flexibility. Strengths – helpful and forward-thinking foremen. Please contact us for pricing.",
+      "screenshot": "https://images.ransomware.live/victims/b7806861b25b52c35d213020628f9b94.png",
+      "url": "http://pnzruro7syvwvefx5mpo2fhzi4jftgquynsqf3vy5x3no57yp2iz4nyd.onion/company/experto-electrical-installations",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "majinahanashi_unis_llc",
+      "victim_name": "UNIS LLC",
+      "threat_actor": "Majinahanashi",
+      "date_discovered": "2027-01-02T11:02:28.229695+00:00",
+      "industry": "Transportation",
+      "website": "",
+      "claim": "A major American transportation and logistics company handles the transportation and storage of goods for other companies and also arranges for the delivery of orders to customers. HQ: 6800 Valley...",
+      "screenshot": "https://images.ransomware.live/victims/d8eae841681a47cefeceae9e65e5870e.png",
+      "url": "http://lthicpjqc7gkn5eq3epxndc2uig3yngvcbdya4u3m3byjod5km4yuwqd.onion/#post/blog-43",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "thegentlemen_movement_mortgage",
+      "victim_name": "Movement Mortgage",
+      "threat_actor": "thegentlemen",
+      "date_discovered": "2027-01-02T10:42:44.263225+00:00",
+      "industry": "Financial Services",
+      "website": "",
+      "claim": "movement.com Revenue $1.8 Billion. We have taken critical 242215 files/324GB DATA! Movement Mortgage, LLC of Indian Land, SC, founded in 2008 by Casey Crawford, who remains CEO, is a top-10 US retail mortgage lender (NMLS 39179) with more than 3,500 employees and 775-plus locations; Steve Smith is president and CFO. In 2025 it funded $20.4bn for 59,914 families, about $19.9bn and 57,781 loans on HMDA data, and carries a servicing portfolio of some $61-67bn. Scotsman Guide ranks it 10th overall and 7th in retail, J.D. Power placed it 5th for customer satisfaction, and it is the top lender in Washington state. As an Impact Lender it gives 40-50% of profits to the Movement Foundation, which has received $409m since 2012 and funds six Movement Schools; the Foundation is its largest shareholder. Official Tox ID for negotiations with this company: 1E05FCA5DBD32D0DB33A9F6****************************E9C681FB56B0025320714E4243",
+      "screenshot": "",
+      "url": "",
+      "source": "Ransomware.live OSINT API"
+    },
+    {
+      "id": "redpipe_ne***al",
+      "victim_name": "ne***al",
+      "threat_actor": "Redpipe",
+      "date_discovered": "2027-01-02T09:24:20.861000+00:00",
+      "industry": "Not Found",
+      "website": "",
+      "claim": "This case operates under a no-leak protocol. No data will be published. However, once the countdown expires, the corresponding decryption keys will be permanently destroyed and cannot be recovered under any circumstances.",
+      "screenshot": "https://images.ransomware.live/victims/70efc2745e715bb678c26b59a2b30c40.png",
+      "url": "http://redpipeeytqqg3zwls7xw6rapist4pdsxmtx7m3poglmvbf4r62jbpyd.onion/case/ff28c948-578e-dc1b-9ad1-47bd9600f161",
+      "source": "Ransomware.live OSINT API"
+    },
     {
       "id": "whitearmor_clayton_homes",
       "victim_name": "Clayton Homes",
@@ -993,7 +1065,7 @@
       "date_discovered": "2026-12-29T19:23:49.616661+00:00",
       "industry": "Healthcare",
       "website": "",
-      "claim": "Status: Pending\nU.S. Behavioral health insurance organization 1,856,831 Members with PII 478,374 Members with PHI 312 Mental health types 70,732 Mental health records 130,228 Substance addiction treatment 23,639 Substance addiction readmissions\nDeadline: 2027-01-02T18:00:00.000Z",
+      "claim": "Status: Pending\nU.S. Behavioral health insurance organization 1,856,831 Members with PII 478,374 Members with PHI 312 Mental health types 70,732 Mental health records 130,228 Substance addiction treatment 23,639 Substance addiction readmissions",
       "screenshot": "https://images.ransomware.live/victims/c2e7b189d370f82f1f7d6944f3cd9a67.png",
       "url": "http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/dicslzxfgoutusjggjlbsskqlhupmw",
       "source": "Ransomware.live OSINT API"
